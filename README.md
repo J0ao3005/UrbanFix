@@ -1,6 +1,6 @@
-# UrbanFix — Sprint 3
+# UrbanFix — Sprints 3 e 4
 
-Classes concretas na **forma canônica** e **testes funcionais** da API do UrbanFix
+Classes concretas na **forma canônica**, **testes funcionais** e **documentação de código em Doxygen (com gráficos)** da API do UrbanFix
 (Sistema Integrado de Logística para Reparos Públicos), implementadas a partir do
 Projeto da API (Sprint 2) e do **Diagrama UML de Classes Revisado**.
 
@@ -9,9 +9,10 @@ Luiza Oliveira Magalhães de Souza, Lourrane Lindsay Alves Evaristo.
 
 ## Estrutura do repositório
 
-```
+```text
 UrbanFix/
 ├── bin/                         executáveis gerados (urbanfix, funcional_tests, unit_tests)
+├── doc/                         documentação HTML e gráficos gerados pelo Doxygen (Sprint 4)
 ├── src/                         produto
 │   ├── main.cpp                 aplicação de console (menu por papel)
 │   ├── constantes.h             papéis, situações, porte, SLA de 48 h
@@ -28,6 +29,7 @@ UrbanFix/
 ├── test/
 │   ├── funcional/               main.cpp, funcional_tests.h, funcional_tests.cpp
 │   └── unit/                    main.cpp, unit_tests.h, unit_tests.cpp
+├── Doxyfile                     configuração do Doxygen e Graphviz (Sprint 4)
 └── Makefile
 ```
 
@@ -44,6 +46,17 @@ make clean             # apaga os executáveis
 
 Compila sem avisos em C++98, C++11 e C++17 (g++ e clang++, `-Wall -Wextra -pedantic`)
 e passa limpo com AddressSanitizer/UBSan.
+
+## Documentação de código (Doxygen — Sprint 4)
+
+A documentação HTML com os gráficos de dependência de arquivos (`#include` / dependentes),
+hierarquia/herança de classes, colaboração e chamadas é gerada com **Doxygen** e **Graphviz (`dot`)**:
+
+```bash
+doxygen Doxyfile
+```
+
+A saída fica em `doc/html/index.html` (e a hierarquia gráfica completa das classes em `doc/html/inherits.html`).
 
 ## Comentários das funções
 

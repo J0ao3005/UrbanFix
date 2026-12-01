@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['readme_2emd_0',['README.md',['../_r_e_a_d_m_e_8md.html',1,'']]],
+  ['realizada_1',['REALIZADA',['../namespace_situacao_ocorrencia.html#ae82dbe7cb1177c5993d6fa9366a6ac79',1,'SituacaoOcorrencia']]],
+  ['recipientid_2',['recipientId',['../class_alerta.html#a46dea381759661284633d3138bb33f2b',1,'Alerta']]],
+  ['record_3',['record',['../class_servico_ordens_servico.html#ac52b06586d37b0da917fd9c9cf61081f',1,'ServicoOrdensServico::record(int idOc, const ExecucaoOS &amp;exec, int idSessao)'],['../class_servico_ordens_servico.html#a9a9147c5e2cd4f168c9a7ac76e4382b3',1,'ServicoOrdensServico::record(int idEq, const Colecao&lt; ExecucaoOS &gt; &amp;lista, int idSessao)']]],
+  ['recordedat_4',['recordedAt',['../class_execucao_o_s.html#a456d8dac5f7adfa307375d5490d2c07a',1,'ExecucaoOS']]],
+  ['recordedat_5f_5',['recordedAt_',['../class_execucao_o_s.html#a5f85221b01c88c7af79af8438e799630',1,'ExecucaoOS']]],
+  ['registrar_6',['registrar',['../class_servico_ocorrencias.html#a9b29669dd356f573e5abcd67e5106416',1,'ServicoOcorrencias::registrar()'],['../class_servico_usuarios.html#a0ce9f002f1289e7b75ccb2a0e8c0199b',1,'ServicoUsuarios::registrar()']]],
+  ['regra_7',['Regra',['../class_regra.html',1,'Regra&lt; T &gt;'],['../class_regra.html#a5e2a0075f4a3a91b453fa6f9a06bbb5f',1,'Regra::Regra()'],['../class_regra.html#aa51bd2d2e3d11f7116d0409d3a172895',1,'Regra::Regra(const Regra &amp;)']]],
+  ['regra_2eh_8',['regra.h',['../regra_8h.html',1,'']]],
+  ['regra_3c_20dadosocorrencia_20_3e_9',['Regra&lt; DadosOcorrencia &gt;',['../class_regra.html',1,'']]],
+  ['regra_3c_20dadosusuario_20_3e_10',['Regra&lt; DadosUsuario &gt;',['../class_regra.html',1,'']]],
+  ['regra_5fcapacidade_5fequipe_2ecpp_11',['regra_capacidade_equipe.cpp',['../regra__capacidade__equipe_8cpp.html',1,'']]],
+  ['regra_5fcapacidade_5fequipe_2eh_12',['regra_capacidade_equipe.h',['../regra__capacidade__equipe_8h.html',1,'']]],
+  ['regracapacidadeequipe_13',['RegraCapacidadeEquipe',['../class_regra_capacidade_equipe.html',1,'RegraCapacidadeEquipe'],['../class_regra_capacidade_equipe.html#a39447017d92e6245971e716c896f71f1',1,'RegraCapacidadeEquipe::RegraCapacidadeEquipe()']]],
+  ['regras_5f_14',['regras_',['../class_servico_ocorrencias.html#a17e73ce8909d3643ca202a19d4c670e3',1,'ServicoOcorrencias::regras_'],['../class_servico_usuarios.html#ab719e70735f07a07581a1b79321c2a20',1,'ServicoUsuarios::regras_']]],
+  ['remove_15',['remove',['../class_servico.html#a5a22e13df30b551ad7d9e54139e95917',1,'Servico']]],
+  ['repositório_16',['Estrutura do repositório',['../index.html#autotoc_md1',1,'']]],
+  ['repositorio_17',['Repositorio',['../class_repositorio.html',1,'Repositorio'],['../class_repositorio.html#a43af9b5f7fea16cc97e16f6462217e72',1,'Repositorio::Repositorio()'],['../class_repositorio.html#a17813cc148a9f5efb593cbf7a1d01dbb',1,'Repositorio::Repositorio(const Repositorio &amp;)']]],
+  ['repositorio_2ecpp_18',['repositorio.cpp',['../repositorio_8cpp.html',1,'']]],
+  ['repositorio_2eh_19',['repositorio.h',['../repositorio_8h.html',1,'']]],
+  ['resolutiontime_20',['resolutionTime',['../class_servico_ordens_servico.html#aac506bf6429fcb5baef917fa9acfc34f',1,'ServicoOrdensServico']]],
+  ['revisado_21',['Correspondência com o UML revisado',['../index.html#autotoc_md5',1,'']]],
+  ['rodar_20linux_22',['Como compilar e rodar (Linux)',['../index.html#autotoc_md2',1,'']]],
+  ['role_23',['role',['../class_dados_usuario.html#a3eebfdc0d8efcfd0ea9267a7c9b5f062',1,'DadosUsuario::role()'],['../class_usuario.html#af46b3a2c3e3cb7c6e4ab3eb5aa63a34e',1,'Usuario::role()']]],
+  ['rununittests_24',['runUnitTests',['../unit__tests_8cpp.html#adc55d66d01b104380f72a64f36c4cb9d',1,'runUnitTests():&#160;unit_tests.cpp'],['../unit__tests_8h.html#adc55d66d01b104380f72a64f36c4cb9d',1,'runUnitTests():&#160;unit_tests.cpp']]]
+];
