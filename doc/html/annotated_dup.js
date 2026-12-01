@@ -1,0 +1,25 @@
+var annotated_dup =
+[
+    [ "Alerta", "class_alerta.html", "class_alerta" ],
+    [ "Colecao", "class_colecao.html", "class_colecao" ],
+    [ "Consulta", "class_consulta.html", "class_consulta" ],
+    [ "DadosOcorrencia", "class_dados_ocorrencia.html", "class_dados_ocorrencia" ],
+    [ "DadosUsuario", "class_dados_usuario.html", "class_dados_usuario" ],
+    [ "Data", "class_data.html", "class_data" ],
+    [ "ExecucaoOS", "class_execucao_o_s.html", "class_execucao_o_s" ],
+    [ "FiltroAlerta", "class_filtro_alerta.html", "class_filtro_alerta" ],
+    [ "FiltroHistorico", "class_filtro_historico.html", "class_filtro_historico" ],
+    [ "FiltroOcorrencia", "class_filtro_ocorrencia.html", "class_filtro_ocorrencia" ],
+    [ "Iterador", "class_iterador.html", "class_iterador" ],
+    [ "Ocorrencia", "class_ocorrencia.html", "class_ocorrencia" ],
+    [ "PendenciaSLA", "class_pendencia_s_l_a.html", "class_pendencia_s_l_a" ],
+    [ "Regra", "class_regra.html", "class_regra" ],
+    [ "RegraCapacidadeEquipe", "class_regra_capacidade_equipe.html", "class_regra_capacidade_equipe" ],
+    [ "Repositorio", "class_repositorio.html", "class_repositorio" ],
+    [ "Servico", "class_servico.html", "class_servico" ],
+    [ "ServicoOcorrencias", "class_servico_ocorrencias.html", "class_servico_ocorrencias" ],
+    [ "ServicoOrdensServico", "class_servico_ordens_servico.html", "class_servico_ordens_servico" ],
+    [ "ServicoUsuarios", "class_servico_usuarios.html", "class_servico_usuarios" ],
+    [ "Sessao", "class_sessao.html", "class_sessao" ],
+    [ "Usuario", "class_usuario.html", "class_usuario" ]
+];

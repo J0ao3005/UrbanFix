@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['da_20api_0',['Testes funcionais (mapa para os CTs do Projeto da API)',['../index.html#autotoc_md7',1,'']]],
+  ['dados_5f_1',['dados_',['../class_ocorrencia.html#a06949716bb42c73ee98c0017ab6ae487',1,'Ocorrencia::dados_'],['../class_usuario.html#a2f429ad761a909f28e58bac9ba84e816',1,'Usuario::dados_']]],
+  ['dados_5focorrencia_2ecpp_2',['dados_ocorrencia.cpp',['../dados__ocorrencia_8cpp.html',1,'']]],
+  ['dados_5focorrencia_2eh_3',['dados_ocorrencia.h',['../dados__ocorrencia_8h.html',1,'']]],
+  ['dados_5fusuario_2ecpp_4',['dados_usuario.cpp',['../dados__usuario_8cpp.html',1,'']]],
+  ['dados_5fusuario_2eh_5',['dados_usuario.h',['../dados__usuario_8h.html',1,'']]],
+  ['dadosocorrencia_6',['DadosOcorrencia',['../class_dados_ocorrencia.html',1,'DadosOcorrencia'],['../class_dados_ocorrencia.html#a0fd7c37159c687f88ad5f3cd2206a234',1,'DadosOcorrencia::DadosOcorrencia()'],['../class_dados_ocorrencia.html#ad1fda09aee08fbd479560bb156b9362a',1,'DadosOcorrencia::DadosOcorrencia(const std::string &amp;titulo, const Data &amp;data, const std::string &amp;horario, const std::string &amp;local, const std::string &amp;foto, const std::string &amp;categoria, const std::string &amp;porte, int idEquipe)'],['../class_dados_ocorrencia.html#a9c0e45c375dc6f12d144438e0756a958',1,'DadosOcorrencia::DadosOcorrencia(const DadosOcorrencia &amp;outro)']]],
+  ['dadosusuario_7',['DadosUsuario',['../class_dados_usuario.html',1,'DadosUsuario'],['../class_dados_usuario.html#a696a06a8eb4218182aae57d367c04c9e',1,'DadosUsuario::DadosUsuario()'],['../class_dados_usuario.html#a04da5fad22670a0482604610e3c132c6',1,'DadosUsuario::DadosUsuario(const std::string &amp;nome, const Data &amp;dataNascimento, const std::string &amp;vinculo, const std::string &amp;papel, int idEquipe=0)'],['../class_dados_usuario.html#a0cdbdadd2dbbaaeca628fb011bc8dc20',1,'DadosUsuario::DadosUsuario(const DadosUsuario &amp;outro)']]],
+  ['das_20funções_8',['Comentários das funções',['../index.html#autotoc_md4',1,'']]],
+  ['data_9',['Data',['../class_data.html',1,'Data'],['../class_data.html#af11f741cb7f587e2e495452a8905a22a',1,'Data::Data()'],['../class_data.html#a54e6811db5ae16cf9796802891bf2e53',1,'Data::Data(int ano, int mes, int dia)'],['../class_data.html#aa3e82ac1ba32c3420fd18adf63f7c0f4',1,'Data::Data(const Data &amp;outra)']]],
+  ['data_2ecpp_10',['data.cpp',['../data_8cpp.html',1,'']]],
+  ['data_2eh_11',['data.h',['../data_8h.html',1,'']]],
+  ['data_5f_12',['data_',['../class_dados_ocorrencia.html#aeaf9d54b01d30ac607f5097ac53acade',1,'DadosOcorrencia::data_'],['../class_execucao_o_s.html#aa5c32977cf025ce8ebe7d3f18c7ef281',1,'ExecucaoOS::data_']]],
+  ['date_13',['date',['../class_dados_ocorrencia.html#a3cfd860be942ce46480e80216c390a88',1,'DadosOcorrencia::date()'],['../class_execucao_o_s.html#a15f532d6847cac699c7f0ef51133a4f4',1,'ExecucaoOS::date()']]],
+  ['day_14',['day',['../class_data.html#af8baf811d51adfa1ade5e67401d9a8d2',1,'Data']]],
+  ['daysinmonth_15',['daysInMonth',['../class_data.html#a4b891f8a23e1acd50584660acd4fbcd9',1,'Data']]],
+  ['de_20código_20doxygen_20—_20sprint_204_16',['Documentação de código (Doxygen — Sprint 4)',['../index.html#autotoc_md3',1,'']]],
+  ['de_20implementação_17',['Decisões de implementação',['../index.html#autotoc_md8',1,'']]],
+  ['decisões_20de_20implementação_18',['Decisões de implementação',['../index.html#autotoc_md8',1,'']]],
+  ['details_19',['details',['../class_ocorrencia.html#a07f55aceb47df294c8241f7da2555ef1',1,'Ocorrencia::details()'],['../class_usuario.html#a7003113f5ef2ea7782204d8d45cd4abf',1,'Usuario::details()']]],
+  ['dia_5f_20',['dia_',['../class_data.html#a2585a93ef6839bdb4abc6924ad8cce53',1,'Data']]],
+  ['do_20projeto_20da_20api_21',['Testes funcionais (mapa para os CTs do Projeto da API)',['../index.html#autotoc_md7',1,'']]],
+  ['do_20repositório_22',['Estrutura do repositório',['../index.html#autotoc_md1',1,'']]],
+  ['documentação_20de_20código_20doxygen_20—_20sprint_204_23',['Documentação de código (Doxygen — Sprint 4)',['../index.html#autotoc_md3',1,'']]],
+  ['doxygen_20—_20sprint_204_24',['Documentação de código (Doxygen — Sprint 4)',['../index.html#autotoc_md3',1,'']]]
+];
