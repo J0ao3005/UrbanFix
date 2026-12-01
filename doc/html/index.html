@@ -1,0 +1,232 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: UrbanFix — Sprints 3 e 4</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 4</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div><div class="header">
+  <div class="headertitle"><div class="title">UrbanFix — Sprints 3 e 4 </div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
+<p>Classes concretas na <b>forma canônica</b>, <b>testes funcionais</b> e <b>documentação de código em Doxygen (com gráficos)</b> da API do UrbanFix (Sistema Integrado de Logística para Reparos Públicos), implementadas a partir do Projeto da API (Sprint 2) e do <b>Diagrama UML de Classes Revisado</b>.</p>
+<p>Autores: João Vitor Coelho Oliveira, Samara Paloma Lopes Augusto Ribeiro, Luiza Oliveira Magalhães de Souza, Lourrane Lindsay Alves Evaristo.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+Estrutura do repositório</h1>
+<div class="fragment"><div class="line">UrbanFix/</div>
+<div class="line">├── bin/                         executáveis gerados (urbanfix, funcional_tests, unit_tests)</div>
+<div class="line">├── doc/                         documentação HTML e gráficos gerados pelo Doxygen (Sprint 4)</div>
+<div class="line">├── src/                         produto</div>
+<div class="line">│   ├── main.cpp                 aplicação de console (menu por papel)</div>
+<div class="line">│   ├── constantes.h             papéis, situações, porte, SLA de 48 h</div>
+<div class="line">│   ├── data.h/.cpp              Data, horário HH:MM e instantes (time_t)</div>
+<div class="line">│   ├── dados_usuario.*  usuario.*  sessao.*</div>
+<div class="line">│   ├── dados_ocorrencia.*  ocorrencia.*</div>
+<div class="line">│   ├── execucao_os.*  pendencia_sla.*  alerta.*</div>
+<div class="line">│   ├── filtro_ocorrencia.*  filtro_historico.*  filtro_alerta.*</div>
+<div class="line">│   ├── colecao.h                Colecao&lt;T&gt; e Iterador&lt;T&gt; (templates)</div>
+<div class="line">│   ├── regra.h  consulta.h      interfaces Regra&lt;T&gt; e Consulta&lt;T, F&gt;</div>
+<div class="line">│   ├── regra_capacidade_equipe.*  regra da prefeitura cliente (5 ativas, 1 Pesado/dia)</div>
+<div class="line">│   ├── repositorio.*            singleton com os dados em memória</div>
+<div class="line">│   └── servico*.h/.cpp          Servico, ServicoUsuarios, ServicoOcorrencias, ServicoOrdensServico</div>
+<div class="line">├── test/</div>
+<div class="line">│   ├── funcional/               main.cpp, funcional_tests.h, funcional_tests.cpp</div>
+<div class="line">│   └── unit/                    main.cpp, unit_tests.h, unit_tests.cpp</div>
+<div class="line">├── Doxyfile                     configuração do Doxygen e Graphviz (Sprint 4)</div>
+<div class="line">└── Makefile</div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Como compilar e rodar (Linux)</h1>
+<div class="fragment"><div class="line">make                   # compila os três executáveis em bin/</div>
+<div class="line">./bin/funcional_tests  # testes funcionais (entrega da Sprint 3)</div>
+<div class="line">./bin/unit_tests       # testes unitários</div>
+<div class="line">make test              # roda os dois</div>
+<div class="line">./bin/urbanfix         # aplicação (opção 4 carrega usuários de demonstração)</div>
+<div class="line">make clean             # apaga os executáveis</div>
+</div><!-- fragment --><p>Compila sem avisos em C++98, C++11 e C++17 (g++ e clang++, <span class="tt">-Wall -Wextra -pedantic</span>) e passa limpo com AddressSanitizer/UBSan.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Documentação de código (Doxygen — Sprint 4)</h1>
+<p>A documentação HTML com os gráficos de dependência de arquivos (<span class="tt">#include</span> / dependentes), hierarquia/herança de classes, colaboração e chamadas é gerada com <b>Doxygen</b> e <b>Graphviz (<span class="tt">dot</span>)</b>:</p>
+<div class="fragment"><div class="line">doxygen Doxyfile</div>
+</div><!-- fragment --><p>A saída fica em <span class="tt">doc/html/index.html</span> (e a hierarquia gráfica completa das classes em <span class="tt">doc/html/inherits.html</span>).</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Comentários das funções</h1>
+<p>Toda função declarada nos cabeçalhos (<span class="tt">.h</span>) tem um comentário descrevendo o que faz, suas <b>Entradas</b> (parâmetros; os de saída por referência estão marcados como "(saída)") e sua <b>Saída</b> (retorno e efeitos). Nos <span class="tt">.cpp</span>, cada definição tem uma linha de comentário e os passos das validações estão numerados.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Correspondência com o UML revisado</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">UML  </th><th class="markdownTableHeadNone">Implementação  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_servico.html">Servico</a></span> com <span class="tt">sessoes: map&lt;int, const Sessao*&gt;</span>  </td><td class="markdownTableBodyNone">Agregação: guarda só o ponteiro; <span class="tt">remove</span> não destrói a <a class="el" href="class_sessao.html">Sessao</a>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_sessao.html">Sessao</a></span> com <span class="tt">usuario: const Usuario*</span>  </td><td class="markdownTableBodyNone">Cópia rasa  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_repositorio.html">Repositorio</a></span> singleton com <span class="tt">vector&lt;T&gt;</span> por valor  </td><td class="markdownTableBodyNone">Composição: <span class="tt">clear()</span> exclui tudo em cascata; cópia proibida  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_regra_capacidade_equipe.html">RegraCapacidadeEquipe</a> : <a class="el" href="class_regra.html">Regra</a>&lt;<a class="el" href="class_dados_ocorrencia.html">DadosOcorrencia</a>&gt;</span>  </td><td class="markdownTableBodyNone"><a class="el" href="class_regra.html">Regra</a> do cliente que consulta <span class="tt">countActiveByTeam</span> e <span class="tt">countHeavyByTeamAndDate</span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_dados_ocorrencia.html#a56687e1bb994f743b3e7ac098c907295">DadosOcorrencia::limitTime</a>(sla, lim&amp;)</span>  </td><td class="markdownTableBodyNone">Calcula o prazo (abertura + SLA); <span class="tt">limitTime(0, …)</span> dá a abertura  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">ExecucaoOS::attach(idEq, quando)</span>, <span class="tt">recordedAt: time_t</span>  </td><td class="markdownTableBodyNone">Chamado pelo serviço ao gravar  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt">PendenciaSLA::setStatus(e)</span>  </td><td class="markdownTableBodyNone">Aberta → Tratada  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_colecao.html">Colecao</a>&lt;T&gt;</span> com <span class="tt">itens: vector&lt;T&gt;</span>  </td><td class="markdownTableBodyNone">Cópia profunda; <span class="tt"><a class="el" href="class_iterador.html">Iterador</a>&lt;T&gt;</span> com <span class="tt">col: const <a class="el" href="class_colecao.html">Colecao</a>&lt;T&gt;*</span> (rasa)  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Forma canônica</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Classe  </th><th class="markdownTableHeadNone">Cópia  </th><th class="markdownTableHeadNone">Motivo  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="el" href="class_data.html">Data</a>, <a class="el" href="class_dados_usuario.html">DadosUsuario</a>, <a class="el" href="class_usuario.html">Usuario</a>, <a class="el" href="class_dados_ocorrencia.html">DadosOcorrencia</a>, <a class="el" href="class_ocorrencia.html">Ocorrencia</a>, <a class="el" href="class_execucao_o_s.html">ExecucaoOS</a>, <a class="el" href="class_pendencia_s_l_a.html">PendenciaSLA</a>, <a class="el" href="class_alerta.html">Alerta</a>, Filtros  </td><td class="markdownTableBodyNone">Profunda  </td><td class="markdownTableBodyNone">Valores com dados próprios  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a class="el" href="class_colecao.html">Colecao</a>&lt;T&gt;  </td><td class="markdownTableBodyNone">Profunda  </td><td class="markdownTableBodyNone">Dona dos itens; o resultado não altera o cadastro  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="el" href="class_sessao.html">Sessao</a>, <a class="el" href="class_iterador.html">Iterador</a>&lt;T&gt;  </td><td class="markdownTableBodyNone">Rasa  </td><td class="markdownTableBodyNone">Apenas apontam para o <a class="el" href="class_usuario.html">Usuario</a> / a <a class="el" href="class_colecao.html">Colecao</a>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a class="el" href="class_servico.html">Servico</a> e serviços, <a class="el" href="class_repositorio.html">Repositorio</a>  </td><td class="markdownTableBodyNone">Proibida (privada)  </td><td class="markdownTableBodyNone">Guardam sessões, regras e dados únicos  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a class="el" href="class_regra.html">Regra</a>&lt;T&gt;, <a class="el" href="class_consulta.html">Consulta</a>&lt;T, F&gt;, <a class="el" href="class_regra_capacidade_equipe.html">RegraCapacidadeEquipe</a>  </td><td class="markdownTableBodyNone">Proibida  </td><td class="markdownTableBodyNone">Contratos polimórficos, só por referência  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Testes funcionais (mapa para os CTs do Projeto da API)</h1>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Função  </th><th class="markdownTableHeadNone">Cobre  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#a47e2ce32d2fc7af4caa57996a3b6063a">cadastroFuncionalTest()</a></span>  </td><td class="markdownTableBodyNone">Cadastrar usuário (CT-01/02), Cadastrar ocorrência (CT-01/02: <a class="el" href="class_regra_capacidade_equipe.html">RegraCapacidadeEquipe</a>, exclusividade, foto/horário), Consultar ocorrência (CT-01/02)  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#a3f887e05559943672cd243f53744cd30">atendimentoFuncionalTest()</a></span>  </td><td class="markdownTableBodyNone">Registrar execução de OS (CT-01/02, lote tudo-ou-nada, exclusividade da equipe), Consultar histórico e SLA (CT-01: 75,0; CT-02: outro cidadão)  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#a943dfe0c597a01c9760c140715fed527">complexFuncionalTest()</a></span>  </td><td class="markdownTableBodyNone">Alertar sobre pendência de SLA (CT-01/02), duas regras plugadas, várias equipes e gestores, pendência externa, encerramento de sessões  </td></tr>
+</table>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Decisões de implementação</h1>
+<ul>
+<li><b>Capacidade é regra do cliente</b> (<span class="tt"><a class="el" href="class_regra_capacidade_equipe.html">RegraCapacidadeEquipe</a></span>, seção 3.2 e UML), plugada com <span class="tt">ocorrencias.add(regra)</span>. A <b>exclusividade</b> (o mesmo endereço + categoria não pode estar ativo em duas filas; só a equipe da ocorrência registra a OS) fica no núcleo.</li>
+<li><b>"Concluida com Atraso" é decidido pelo serviço</b>, comparando o reparo com o prazo de 48 h (<span class="tt"><a class="el" href="namespace_sla.html#a9d607243edf8172e9ca6196f6f21dd34">Sla::HORAS</a></span>). O SLA % conta as execuções "Concluida" sobre o total do período.</li>
+<li><b>Uma execução por ocorrência</b> (CT-02). Concluída → <span class="tt">Realizada</span>; Impedida → <span class="tt">Impedida</span>; ambas liberam a vaga da equipe.</li>
+<li><b>Pendências de SLA</b>: a rotina <span class="tt">generatePendingAlerts</span> cria pendências para ocorrências vencidas; sistemas externos podem acrescentar em <span class="tt"><a class="el" href="class_repositorio.html#a388ff855e302391f4d4c3a14bd865839">Repositorio::pendenciasSLA</a></span>. Pendência de ocorrência atendida vira <span class="tt">Tratada</span>.</li>
+<li><b>Sessões por referência</b>: a <span class="tt"><a class="el" href="class_sessao.html">Sessao</a></span> passada a <span class="tt">add()</span> precisa continuar existindo enquanto estiver aberta (não passe um objeto temporário).</li>
+<li><b>Auxiliares além do UML</b> (só leitura, no <a class="el" href="class_repositorio.html">Repositorio</a>): <span class="tt">findExecution</span>, <span class="tt">teamExists</span>, <span class="tt">hasActiveService</span>, <span class="tt">hasOpenPending</span>.</li>
+<li>Data/hora do reparo são parâmetros opcionais de <span class="tt"><a class="el" href="class_execucao_o_s.html">ExecucaoOS</a></span> (vazios = agora), o que torna o tempo de resolução testável. Os <span class="tt"><a class="el" href="src_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></span> de teste devolvem <span class="tt">0</span> (sucesso). </li>
+</ul>
+</div></div><!-- PageDoc -->
+<a href="doxygen_crawl.html"></a>
+</div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
