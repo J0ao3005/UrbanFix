@@ -1,8 +1,6 @@
-# UrbanFix — Sprints 3 e 4
+# UrbanFix — Sprints 3, 4 e 5
 
-Classes concretas na **forma canônica**, **testes funcionais** e **documentação de código em Doxygen (com gráficos)** da API do UrbanFix
-(Sistema Integrado de Logística para Reparos Públicos), implementadas a partir do
-Projeto da API (Sprint 2) e do **Diagrama UML de Classes Revisado**.
+Arquitetura em camadas com **DLL (`UrbanFixCore.dll`)**, **interface gráfica em Qt Widgets (`UrbanFixGUI.exe`)**, **testes automatizados com `QTest` (`UrbanFixGuiTests.exe`)** e **documentação de Design Patterns**, além das classes concretas na **forma canônica**, **testes funcionais** e **documentação em Doxygen** do núcleo do UrbanFix (Sistema Integrado de Logística para Reparos Públicos).
 
 Autores: João Vitor Coelho Oliveira, Samara Paloma Lopes Augusto Ribeiro,
 Luiza Oliveira Magalhães de Souza, Lourrane Lindsay Alves Evaristo.
@@ -11,21 +9,22 @@ Luiza Oliveira Magalhães de Souza, Lourrane Lindsay Alves Evaristo.
 
 ```text
 UrbanFix/
-├── bin/                         executáveis gerados (urbanfix, funcional_tests, unit_tests)
-├── doc/                         documentação HTML e gráficos gerados pelo Doxygen (Sprint 4)
-├── src/                         produto
-│   ├── main.cpp                 aplicação de console (menu por papel)
-│   ├── constantes.h             papéis, situações, porte, SLA de 48 h
-│   ├── data.h/.cpp              Data, horário HH:MM e instantes (time_t)
-│   ├── dados_usuario.*  usuario.*  sessao.*
-│   ├── dados_ocorrencia.*  ocorrencia.*
-│   ├── execucao_os.*  pendencia_sla.*  alerta.*
-│   ├── filtro_ocorrencia.*  filtro_historico.*  filtro_alerta.*
-│   ├── colecao.h                Colecao<T> e Iterador<T> (templates)
-│   ├── regra.h  consulta.h      interfaces Regra<T> e Consulta<T, F>
-│   ├── regra_capacidade_equipe.*  regra da prefeitura cliente (5 ativas, 1 Pesado/dia)
-│   ├── repositorio.*            singleton com os dados em memória
-│   └── servico*.h/.cpp          Servico, ServicoUsuarios, ServicoOcorrencias, ServicoOrdensServico
+├── Urbanfix.pro                 projeto unificado qmake (TEMPLATE = subdirs: core, gui, tests)
+├── bin/                         executáveis gerados do núcleo (urbanfix, funcional_tests, unit_tests)
+├── core/                        módulo de núcleo (gera UrbanFixCore.dll e libUrbanFixCore.a)
+│   ├── include/                 interface pública desacoplada (i_nucleo_urbanfix.h, urbanfix_global.h)
+│   ├── src/                     implementação da fachada (nucleo_urbanfix_impl.cpp) e domínio
+│   └── core.pro                 configuração qmake da biblioteca dinâmica
+├── gui/                         módulo de interface gráfica em Qt Widgets (UrbanFixGUI.exe)
+│   ├── mainwindow.ui            telas em abas criadas no Qt Designer
+│   ├── mainwindow.h/.cpp        conexão de sinais/slots e atualização de tabelas/SLA/alertas
+│   ├── main.cpp                 ponto de entrada da aplicação desktop
+│   └── gui.pro                  configuração qmake da GUI
+├── tests/                       módulo de testes automatizados com QTest (UrbanFixGuiTests.exe)
+│   ├── tst_urbanfix.h/.cpp      casos de teste da DLL e interação de GUI
+│   └── tests.pro                configuração qmake com testlib
+├── doc/                         documentação HTML/Doxygen e design_patterns.md
+├── src/                         código-fonte original do núcleo (console / Sprints 3 e 4)
 ├── test/
 │   ├── funcional/               main.cpp, funcional_tests.h, funcional_tests.cpp
 │   └── unit/                    main.cpp, unit_tests.h, unit_tests.cpp
@@ -33,7 +32,27 @@ UrbanFix/
 └── Makefile
 ```
 
-## Como compilar e rodar (Linux)
+## Como compilar e rodar
+
+### Arquitetura Qt / DLL (Sprint 5 — Windows / MinGW)
+
+```powershell
+# Na raiz do repositório (D:\ENG1\UrbanFix)
+qmake Urbanfix.pro
+mingw32-make
+
+# Copiar a DLL gerada para as pastas de execução da GUI e dos testes
+Copy-Item "core\release\UrbanFixCore.dll" "gui\release\"
+Copy-Item "core\release\UrbanFixCore.dll" "tests\release\"
+
+# Rodar a suíte automatizada QTest
+.\tests\release\UrbanFixGuiTests.exe
+
+# Rodar a interface gráfica
+.\gui\release\UrbanFixGUI.exe
+```
+
+### Núcleo e testes de console (Sprints 3 e 4 — Linux)
 
 ```bash
 make                   # compila os três executáveis em bin/
@@ -44,8 +63,20 @@ make test              # roda os dois
 make clean             # apaga os executáveis
 ```
 
-Compila sem avisos em C++98, C++11 e C++17 (g++ e clang++, `-Wall -Wextra -pedantic`)
+O núcleo compila sem avisos em C++98, C++11 e C++17 (g++ e clang++, `-Wall -Wextra -pedantic`)
 e passa limpo com AddressSanitizer/UBSan.
+
+## Design Patterns (Sprint 5)
+
+A análise detalhada está em `doc/design_patterns.md`. Os principais padrões aplicados são:
+
+* **Singleton:** `Repositorio` (`core/src/repositorio.*`) como fonte única dos dados em memória.
+* **Facade:** `INucleoUrbanFix` (`core/include/i_nucleo_urbanfix.h`) e `NucleoUrbanFixImpl` (`core/src/nucleo_urbanfix_impl.cpp`) orquestrando os serviços sem vazar tipos internos para a `gui/` ou `tests/`.
+* **Factory Method:** `criarNucleoUrbanFix()` e `destruirNucleoUrbanFix(...)` exportados com `extern "C"` na fronteira da DLL.
+* **Strategy / Specification:** `Regra<T>` e `RegraCapacidadeEquipe` (`core/src/regra_capacidade_equipe.*`), plugada em `ServicoOcorrencias`.
+* **Iterator:** `Colecao<T>` e `Iterador<T>` (`core/src/colecao.h`) sobre os resultados de `Consulta<T, F>`.
+* **Observer:** sinais e slots do Qt conectando controles do `mainwindow.ui` aos slots da `MainWindow`.
+* **DTO e Value Object:** structs `Dto*` na fronteira da DLL e objetos de valor imutáveis/copiáveis no domínio (`DadosUsuario`, `DadosOcorrencia`, `Data`, filtros).
 
 ## Documentação de código (Doxygen — Sprint 4)
 
@@ -83,18 +114,19 @@ comentário e os passos das validações estão numerados.
 | Classe | Cópia | Motivo |
 |---|---|---|
 | Data, DadosUsuario, Usuario, DadosOcorrencia, Ocorrencia, ExecucaoOS, PendenciaSLA, Alerta, Filtros | Profunda | Valores com dados próprios |
-| Colecao&lt;T&gt; | Profunda | Dona dos itens; o resultado não altera o cadastro |
-| Sessao, Iterador&lt;T&gt; | Rasa | Apenas apontam para o Usuario / a Colecao |
+| Colecao<T> | Profunda | Dona dos itens; o resultado não altera o cadastro |
+| Sessao, Iterador<T> | Rasa | Apenas apontam para o Usuario / a Colecao |
 | Servico e serviços, Repositorio | Proibida (privada) | Guardam sessões, regras e dados únicos |
-| Regra&lt;T&gt;, Consulta&lt;T, F&gt;, RegraCapacidadeEquipe | Proibida | Contratos polimórficos, só por referência |
+| Regra<T>, Consulta<T, F>, RegraCapacidadeEquipe | Proibida | Contratos polimórficos, só por referência |
 
-## Testes funcionais (mapa para os CTs do Projeto da API)
+## Testes funcionais e automatizados
 
-| Função | Cobre |
+| Suíte / Função | Cobre |
 |---|---|
 | `cadastroFuncionalTest()` | Cadastrar usuário (CT-01/02), Cadastrar ocorrência (CT-01/02: RegraCapacidadeEquipe, exclusividade, foto/horário), Consultar ocorrência (CT-01/02) |
 | `atendimentoFuncionalTest()` | Registrar execução de OS (CT-01/02, lote tudo-ou-nada, exclusividade da equipe), Consultar histórico e SLA (CT-01: 75,0; CT-02: outro cidadão) |
 | `complexFuncionalTest()` | Alertar sobre pendência de SLA (CT-01/02), duas regras plugadas, várias equipes e gestores, pendência externa, encerramento de sessões |
+| `TstUrbanFix` (`QTest`) | Operações da `UrbanFixCore.dll` e interações de GUI (`QTest::keyClicks`, `QTest::mouseClick`, atualização de tabela e bloqueio por perfil/sessão) |
 
 ## Decisões de implementação
 
