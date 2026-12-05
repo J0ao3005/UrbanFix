@@ -15,12 +15,27 @@ public:
     explicit MainWindow(QWidget *parent = nullptr);
     ~MainWindow() override;
 
-private slots:
-    void atualizarDadosNucleo();
+    INucleoUrbanFix* nucleoInstancia() const { return nucleo_; }
+    int sessaoAtual() const { return idSessaoAtual_; }
+
+public slots:
+    void recarregarTudo();
+    void onTrocarSessao();
+    void onRegistrarUsuario();
+    void onRegistrarOcorrencia();
+    void onAtualizarOcorrencias();
+    void onRegistrarExecucaoOS();
+    void onGerarAlertasSLA();
+    void onAtualizarOS();
 
 private:
+    void carregarComboUsuarios();
+    void atualizarTabelaUsuarios();
+
     Ui::MainWindow *ui;
-    INucleoUrbanFix *nucleo;
+    INucleoUrbanFix *nucleo_;
+    int idSessaoAtual_;
+    int idUsuarioAtual_;
 };
 
 #endif // MAINWINDOW_H

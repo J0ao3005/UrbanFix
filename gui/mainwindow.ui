@@ -6,38 +6,377 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>640</width>
-    <height>360</height>
+    <width>980</width>
+    <height>680</height>
    </rect>
   </property>
   <property name="windowTitle">
-   <string>UrbanFix - Painel Principal</string>
+   <string>UrbanFix - Sistema de Gestao Urbana</string>
   </property>
   <widget class="QWidget" name="centralwidget">
-   <layout class="QVBoxLayout" name="verticalLayout">
+   <layout class="QVBoxLayout" name="verticalLayoutPrincipal">
     <item>
-     <widget class="QLabel" name="labelStatusNucleo">
-      <property name="text">
-       <string>Carregando núcleo...</string>
+     <widget class="QGroupBox" name="groupBoxSessao">
+      <property name="title">
+       <string>Sessao Ativa e Estado do Nucleo (DLL)</string>
       </property>
+      <layout class="QHBoxLayout" name="horizontalLayoutSessao">
+       <item>
+        <widget class="QLabel" name="labelStatusNucleo">
+         <property name="text">
+          <string>Nucleo carregado</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="labelUsuarioAtual">
+         <property name="text">
+          <string>Usuario: nenhum</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QComboBox" name="comboSessaoUsuario"/>
+       </item>
+       <item>
+        <widget class="QPushButton" name="btnTrocarSessao">
+         <property name="text">
+          <string>Entrar como Usuario</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
      </widget>
     </item>
     <item>
-     <widget class="QLabel" name="labelTotalOcorrencias">
-      <property name="text">
-       <string>Total de ocorrências: 0</string>
+     <widget class="QTabWidget" name="tabWidgetModulos">
+      <property name="currentIndex">
+       <number>0</number>
       </property>
-     </widget>
-    </item>
-    <item>
-     <widget class="QPushButton" name="botaoAtualizar">
-      <property name="text">
-       <string>Atualizar dados da DLL</string>
-      </property>
+      <widget class="QWidget" name="tabOcorrencias">
+       <attribute name="title">
+        <string>Ocorrencias Urbanas</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayoutOcorrencias">
+        <item>
+         <widget class="QGroupBox" name="groupBoxNovaOcorrencia">
+          <property name="title">
+           <string>Registrar Nova Ocorrencia (requer sessao de Cidadao)</string>
+          </property>
+          <layout class="QGridLayout" name="gridLayoutOcorrencia">
+           <item row="0" column="0">
+            <widget class="QLabel" name="lblTituloOc">
+             <property name="text"><string>Titulo:</string></property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLineEdit" name="inputOcTitulo">
+             <property name="placeholderText"><string>Ex: Buraco na via principal</string></property>
+            </widget>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="lblDataOc">
+             <property name="text"><string>Data (dd/mm/aaaa):</string></property>
+            </widget>
+           </item>
+           <item row="0" column="3">
+            <widget class="QLineEdit" name="inputOcData">
+             <property name="text"><string>05/12/2026</string></property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="lblEnderecoOc">
+             <property name="text"><string>Endereco / GPS:</string></property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QLineEdit" name="inputOcEndereco">
+             <property name="placeholderText"><string>Rua Direita, 120 - Centro</string></property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QLabel" name="lblHorarioOc">
+             <property name="text"><string>Horario (HH:MM):</string></property>
+            </widget>
+           </item>
+           <item row="1" column="3">
+            <widget class="QLineEdit" name="inputOcHorario">
+             <property name="text"><string>14:30</string></property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="lblCategoriaOc">
+             <property name="text"><string>Categoria:</string></property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QComboBox" name="comboOcCategoria">
+             <item><property name="text"><string>Pavimentacao</string></property></item>
+             <item><property name="text"><string>Iluminacao</string></property></item>
+             <item><property name="text"><string>Limpeza</string></property></item>
+            </widget>
+           </item>
+           <item row="2" column="2">
+            <widget class="QLabel" name="lblPorteOc">
+             <property name="text"><string>Porte / Equipe:</string></property>
+            </widget>
+           </item>
+           <item row="2" column="3">
+            <layout class="QHBoxLayout" name="horizontalLayoutPorteEquipe">
+             <item>
+              <widget class="QComboBox" name="comboOcPorte">
+               <item><property name="text"><string>Leve</string></property></item>
+               <item><property name="text"><string>Pesado</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSpinBox" name="spinOcEquipe">
+               <property name="minimum"><number>1</number></property>
+               <property name="maximum"><number>99</number></property>
+               <property name="value"><number>1</number></property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="lblFotoOc">
+             <property name="text"><string>Arquivo Foto:</string></property>
+            </widget>
+           </item>
+           <item row="3" column="1" colspan="2">
+            <widget class="QLineEdit" name="inputOcFoto">
+             <property name="text"><string>foto_ocorrencia.jpg</string></property>
+            </widget>
+           </item>
+           <item row="3" column="3">
+            <widget class="QPushButton" name="btnRegistrarOcorrencia">
+             <property name="text"><string>Registrar Ocorrencia</string></property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayoutFiltroOc">
+          <item>
+           <widget class="QComboBox" name="comboFiltroSituacaoOc">
+            <item><property name="text"><string>Todas</string></property></item>
+            <item><property name="text"><string>Confirmada</string></property></item>
+            <item><property name="text"><string>Realizada</string></property></item>
+            <item><property name="text"><string>Impedida</string></property></item>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnAtualizarOcorrencias">
+            <property name="text"><string>Consultar / Atualizar Lista</string></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tabelaOcorrencias">
+          <property name="columnCount"><number>8</number></property>
+          <column><property name="text"><string>Protocolo</string></property></column>
+          <column><property name="text"><string>Titulo</string></property></column>
+          <column><property name="text"><string>Data/Hora</string></property></column>
+          <column><property name="text"><string>Endereco</string></property></column>
+          <column><property name="text"><string>Categoria</string></property></column>
+          <column><property name="text"><string>Porte</string></property></column>
+          <column><property name="text"><string>Equipe</string></property></column>
+          <column><property name="text"><string>Situacao</string></property></column>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tabOrdensServico">
+       <attribute name="title">
+        <string>Ordens de Servico e SLA</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayoutOS">
+        <item>
+         <widget class="QGroupBox" name="groupBoxExecucaoOS">
+          <property name="title">
+           <string>Registrar Execucao de OS (requer sessao de Equipe de Campo)</string>
+          </property>
+          <layout class="QGridLayout" name="gridLayoutOS">
+           <item row="0" column="0">
+            <widget class="QLabel" name="lblOsProtocolo">
+             <property name="text"><string>Protocolo Ocorrencia:</string></property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QSpinBox" name="spinOsProtocolo">
+             <property name="minimum"><number>100</number></property>
+             <property name="maximum"><number>999999</number></property>
+            </widget>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="lblOsSituacao">
+             <property name="text"><string>Situacao Execucao:</string></property>
+            </widget>
+           </item>
+           <item row="0" column="3">
+            <widget class="QComboBox" name="comboOsSituacao">
+             <item><property name="text"><string>Concluida</string></property></item>
+             <item><property name="text"><string>Impedida</string></property></item>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="lblOsFoto">
+             <property name="text"><string>Foto Comprovacao:</string></property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QLineEdit" name="inputOsFoto">
+             <property name="text"><string>reparo_concluido.jpg</string></property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QLabel" name="lblOsDataHora">
+             <property name="text"><string>Data / Hora (opcional):</string></property>
+            </widget>
+           </item>
+           <item row="1" column="3">
+            <layout class="QHBoxLayout" name="horizontalLayoutOsDataHora">
+             <item>
+              <widget class="QLineEdit" name="inputOsData">
+               <property name="placeholderText"><string>dd/mm/aaaa</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="inputOsHorario">
+               <property name="placeholderText"><string>HH:MM</string></property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item row="2" column="0" colspan="2">
+            <widget class="QPushButton" name="btnRegistrarExecucaoOS">
+             <property name="text"><string>Registrar Execucao da OS</string></property>
+            </widget>
+           </item>
+           <item row="2" column="2">
+            <widget class="QPushButton" name="btnGerarAlertas">
+             <property name="text"><string>Rodar Rotina Alertas SLA</string></property>
+            </widget>
+           </item>
+           <item row="2" column="3">
+            <widget class="QPushButton" name="btnAtualizarOS">
+             <property name="text"><string>Atualizar Historico e Alertas</string></property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelResumoSLA">
+          <property name="text"><string>SLA no periodo: N/A</string></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tabelaHistoricoOS">
+          <property name="columnCount"><number>5</number></property>
+          <column><property name="text"><string>Protocolo</string></property></column>
+          <column><property name="text"><string>Situacao OS</string></property></column>
+          <column><property name="text"><string>Equipe</string></property></column>
+          <column><property name="text"><string>Data/Hora Reparo</string></property></column>
+          <column><property name="text"><string>Foto Comprovacao</string></property></column>
+         </widget>
+        </item>
+        <item>
+         <widget class="QListWidget" name="listaAlertas"/>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tabUsuarios">
+       <attribute name="title">
+        <string>Usuarios (Admin)</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayoutUsuarios">
+        <item>
+         <widget class="QGroupBox" name="groupBoxNovoUsuario">
+          <property name="title">
+           <string>Cadastrar Novo Usuario (requer sessao de Administrador)</string>
+          </property>
+          <layout class="QGridLayout" name="gridLayoutUsuario">
+           <item row="0" column="0">
+            <widget class="QLabel" name="lblUsrNome">
+             <property name="text"><string>Nome Completo:</string></property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLineEdit" name="inputUsrNome">
+             <property name="placeholderText"><string>Maria Silva</string></property>
+            </widget>
+           </item>
+           <item row="0" column="2">
+            <widget class="QLabel" name="lblUsrNasc">
+             <property name="text"><string>Nascimento (dd/mm/aaaa):</string></property>
+            </widget>
+           </item>
+           <item row="0" column="3">
+            <widget class="QLineEdit" name="inputUsrNascimento">
+             <property name="text"><string>12/04/1995</string></property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="lblUsrVinculo">
+             <property name="text"><string>Vinculo:</string></property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QLineEdit" name="inputUsrVinculo">
+             <property name="text"><string>Prefeitura</string></property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="QLabel" name="lblUsrPapel">
+             <property name="text"><string>Papel / Equipe:</string></property>
+            </widget>
+           </item>
+           <item row="1" column="3">
+            <layout class="QHBoxLayout" name="horizontalLayoutPapelEquipe">
+             <item>
+              <widget class="QComboBox" name="comboUsrPapel">
+               <item><property name="text"><string>Cidadao</string></property></item>
+               <item><property name="text"><string>Equipe de Campo</string></property></item>
+               <item><property name="text"><string>Gestor Publico</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSpinBox" name="spinUsrEquipe">
+               <property name="minimum"><number>0</number></property>
+               <property name="maximum"><number>99</number></property>
+               <property name="value"><number>0</number></property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item row="2" column="3">
+            <widget class="QPushButton" name="btnCadastrarUsuario">
+             <property name="text"><string>Cadastrar Usuario</string></property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tabelaUsuarios">
+          <property name="columnCount"><number>5</number></property>
+          <column><property name="text"><string>ID</string></property></column>
+          <column><property name="text"><string>Nome</string></property></column>
+          <column><property name="text"><string>Nascimento</string></property></column>
+          <column><property name="text"><string>Vinculo</string></property></column>
+          <column><property name="text"><string>Papel / Equipe</string></property></column>
+         </widget>
+        </item>
+       </layout>
+      </widget>
      </widget>
     </item>
    </layout>
   </widget>
+  <widget class="QStatusBar" name="statusbar"/>
  </widget>
  <resources/>
  <connections/>
