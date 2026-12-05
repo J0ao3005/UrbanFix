@@ -6,7 +6,15 @@ CONFIG -= app_bundle
 TARGET = UrbanFixGuiTests
 
 INCLUDEPATH += $$PWD/../core/include $$PWD/../gui
-LIBS += -L$$OUT_PWD/../core -lUrbanFixCore
+LIBS += -L$$OUT_PWD/../core/release -lUrbanFixCore
 
-HEADERS +=
-SOURCES +=
+HEADERS += \
+    ../gui/mainwindow.h \
+    tst_urbanfix.h
+
+SOURCES += \
+    ../gui/mainwindow.cpp \
+    tst_urbanfix.cpp
+
+FORMS += \
+    ../gui/mainwindow.ui
