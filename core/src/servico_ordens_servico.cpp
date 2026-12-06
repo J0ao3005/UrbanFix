@@ -3,11 +3,11 @@
 #include <vector>
 
 #include "constantes.h"
-#include "repositorio.h"
+#include "i_repositorio.h"
+#include "utilitarios.h"
 
 // Construtor padrão.
-ServicoOrdensServico::ServicoOrdensServico()
-    : Servico(), Consulta<ExecucaoOS, FiltroHistorico>(), Consulta<Alerta, FiltroAlerta>() {}
+ServicoOrdensServico::ServicoOrdensServico() : IServico(), IServicoOrdensServico(), Servico() {}
 
 // Destrutor.
 ServicoOrdensServico::~ServicoOrdensServico() {}
@@ -20,11 +20,10 @@ Colecao<Ocorrencia> ServicoOrdensServico::listPending(int idEquipe, int idSessao
     const Usuario* u = user(idSessao);
     if (!u) return resultado;
     bool equipe = u->role() == Papel::EQUIPE_CAMPO;
-    bool todos = u->role() == Papel::GESTOR || u->role() == Papel::ADMINISTRADOR;
-    if (!equipe && !todos) return resultado;
+    if (!equipe && !visaoTotal(u->role())) return resultado;
     if (equipe && idEquipe != u->teamId()) return resultado;
 
-    const std::vector<Ocorrencia>& lista = Repositorio::instance().ocorrencias;
+    const std::vector<Ocorrencia>& lista = repositorio().occurrences();
     for (size_t i = 0; i < lista.size(); ++i)
         if (lista[i].teamId() == idEquipe && lista[i].status() == SituacaoOcorrencia::CONFIRMADA)
             resultado.add(lista[i]);
@@ -36,7 +35,7 @@ Colecao<Ocorrencia> ServicoOrdensServico::listPending(int idEquipe, int idSessao
 // Valida a execução e monta a versão final (situação decidida pelo prazo).
 bool ServicoOrdensServico::prepare(const Usuario& equipe, int idOc, const ExecucaoOS& exec,
                                    ExecucaoOS& pronta) const {
-    const Repositorio& repo = Repositorio::instance();
+    const IRepositorio& repo = repositorio();
     if (exec.occurrenceId() != idOc) return false;
 
     const Ocorrencia* oc = repo.findOccurrence(idOc);
@@ -46,9 +45,8 @@ bool ServicoOrdensServico::prepare(const Usuario& equipe, int idOc, const Execuc
     if (repo.findExecution(idOc)) return false;                         // uma execução por ocorrência
 
     const std::string sit = exec.status();
+    if (!situacaoExecucaoValida(sit)) return false;
     bool impedida = sit == SituacaoExecucao::IMPEDIDA;
-    if (!impedida && sit != SituacaoExecucao::CONCLUIDA && sit != SituacaoExecucao::CONCLUIDA_ATRASO)
-        return false;
     if (exec.proofPhoto().empty()) return false;
 
     // instante do reparo: informado pela equipe ou "agora"
@@ -76,18 +74,12 @@ bool ServicoOrdensServico::prepare(const Usuario& equipe, int idOc, const Execuc
 
 // Grava a execução e atualiza a ocorrência (libera a vaga da equipe).
 void ServicoOrdensServico::commit(const ExecucaoOS& pronta) {
-    Repositorio& repo = Repositorio::instance();
-    repo.execucoesOS.push_back(pronta);
+    IRepositorio& repo = repositorio();
+    repo.addExecution(pronta);
     const std::string nova = pronta.status() == SituacaoExecucao::IMPEDIDA
                                  ? SituacaoOcorrencia::IMPEDIDA
                                  : SituacaoOcorrencia::REALIZADA;
-    for (size_t i = 0; i < repo.ocorrencias.size(); ++i) {
-        Ocorrencia& oc = repo.ocorrencias[i];
-        if (oc.id() == pronta.occurrenceId()) {
-            oc = Ocorrencia(oc.id(), oc.citizenId(), oc.details(), nova);
-            return;
-        }
-    }
+    repo.updateOccurrenceStatus(pronta.occurrenceId(), nova);
 }
 
 // Registro individual.
@@ -125,14 +117,13 @@ bool ServicoOrdensServico::record(int idEq, const Colecao<ExecucaoOS>& lista, in
 bool ServicoOrdensServico::resolutionTime(int idOc, int& minutos, int idSessao) const {
     const Usuario* u = user(idSessao);
     if (!u) return false;
-    const Repositorio& repo = Repositorio::instance();
+    const IRepositorio& repo = repositorio();
     const Ocorrencia* oc = repo.findOccurrence(idOc);
     const ExecucaoOS* ex = repo.findExecution(idOc);
     if (!oc || !ex || ex->status() == SituacaoExecucao::IMPEDIDA) return false;
 
     const std::string papel = u->role();
-    bool permitido = papel == Papel::GESTOR || papel == Papel::ADMINISTRADOR ||
-                     (papel == Papel::EQUIPE_CAMPO && oc->teamId() == u->teamId());
+    bool permitido = visaoTotal(papel) || (papel == Papel::EQUIPE_CAMPO && oc->teamId() == u->teamId());
     if (!permitido) return false;
 
     std::time_t abertura;
@@ -154,25 +145,23 @@ Colecao<ExecucaoOS> ServicoOrdensServico::history(const FiltroHistorico& f, int 
     const std::string papel = u->role();
     bool cidadao = papel == Papel::CIDADAO;
     bool equipe = papel == Papel::EQUIPE_CAMPO;
-    bool todos = papel == Papel::GESTOR || papel == Papel::ADMINISTRADOR;
-    if (!cidadao && !equipe && !todos) return resultado;
+    if (!cidadao && !equipe && !visaoTotal(papel)) return resultado;
     if (cidadao && ((f.citizenId() != 0 && f.citizenId() != u->id()) || f.teamId() != 0))
         return resultado;
     if (equipe && f.teamId() != 0 && f.teamId() != u->teamId()) return resultado;
     permitido = true;
 
-    const Repositorio& repo = Repositorio::instance();
-    for (size_t i = 0; i < repo.execucoesOS.size(); ++i) {
-        const ExecucaoOS& ex = repo.execucoesOS[i];
+    const IRepositorio& repo = repositorio();
+    const std::vector<ExecucaoOS>& execucoes = repo.executions();
+    for (size_t i = 0; i < execucoes.size(); ++i) {
+        const ExecucaoOS& ex = execucoes[i];
         const Ocorrencia* oc = repo.findOccurrence(ex.occurrenceId());
         if (!oc) continue;
         if (cidadao && oc->citizenId() != u->id()) continue;
         if (equipe && ex.teamId() != u->teamId()) continue;
         if (f.citizenId() != 0 && oc->citizenId() != f.citizenId()) continue;
         if (f.teamId() != 0 && ex.teamId() != f.teamId()) continue;
-        Data d = oc->details().date();
-        if (!f.start().isNull() && d < f.start()) continue;
-        if (!f.end().isNull() && f.end() < d) continue;
+        if (!dentroDoPeriodo(oc->details().date(), f.start(), f.end())) continue;
         resultado.add(ex);
     }
     return resultado;
@@ -201,38 +190,35 @@ bool ServicoOrdensServico::slaPercentage(const FiltroHistorico& f, double& perc,
 bool ServicoOrdensServico::generatePendingAlerts(int idSessao) {
     const Usuario* u = user(idSessao);
     if (!u || u->role() != Papel::SISTEMA) return false;
-    Repositorio& repo = Repositorio::instance();
+    IRepositorio& repo = repositorio();
     std::time_t agora = Data::now();
 
-    // 1) ocorrências vencidas viram pendências
-    for (size_t i = 0; i < repo.ocorrencias.size(); ++i) {
-        const Ocorrencia& oc = repo.ocorrencias[i];
+    // 1) ocorrências vencidas viram pendências (índices: o vetor pode crescer no laço)
+    for (size_t i = 0; i < repo.occurrences().size(); ++i) {
+        const Ocorrencia& oc = repo.occurrences()[i];
         std::time_t prazo;
         if (oc.status() == SituacaoOcorrencia::CONFIRMADA && oc.details().limitTime(Sla::HORAS, prazo) &&
             prazo < agora && !repo.hasOpenPending(oc.id()))
-            repo.pendenciasSLA.push_back(PendenciaSLA(repo.newId(), oc.id(), oc.teamId()));
+            repo.addPendingSla(PendenciaSLA(repo.newId(), oc.id(), oc.teamId()));
     }
 
     // 2) pendências cuja ocorrência foi atendida ficam tratadas
-    for (size_t i = 0; i < repo.pendenciasSLA.size(); ++i) {
-        PendenciaSLA& p = repo.pendenciasSLA[i];
+    for (size_t i = 0; i < repo.pendingSlas().size(); ++i) {
+        const PendenciaSLA& p = repo.pendingSlas()[i];
         if (p.status() != SituacaoPendencia::ABERTA) continue;
         const Ocorrencia* oc = repo.findOccurrence(p.occurrenceId());
-        if (!oc || oc->status() != SituacaoOcorrencia::CONFIRMADA) p.setStatus(SituacaoPendencia::TRATADA);
+        if (!oc || oc->status() != SituacaoOcorrencia::CONFIRMADA)
+            repo.updatePendingSlaStatus(p.id(), SituacaoPendencia::TRATADA);
     }
 
-    // 3) um alerta por Gestor da equipe, sem duplicar
-    for (size_t p = 0; p < repo.pendenciasSLA.size(); ++p) {
-        if (repo.pendenciasSLA[p].status() != SituacaoPendencia::ABERTA) continue;
-        int idPend = repo.pendenciasSLA[p].id();
-        int idEq = repo.pendenciasSLA[p].teamId();
-        for (size_t i = 0; i < repo.usuarios.size(); ++i) {
-            const Usuario& g = repo.usuarios[i];
-            if (g.role() != Papel::GESTOR || g.teamId() != idEq) continue;
-            bool existe = false;
-            for (size_t a = 0; a < repo.alertas.size() && !existe; ++a)
-                existe = repo.alertas[a].recipientId() == g.id() && repo.alertas[a].pendingSlaId() == idPend;
-            if (!existe) repo.alertas.push_back(Alerta(g.id(), idPend));
+    // 3) um alerta por Gestor da equipe; addAlert não duplica
+    for (size_t p = 0; p < repo.pendingSlas().size(); ++p) {
+        const PendenciaSLA& pend = repo.pendingSlas()[p];
+        if (pend.status() != SituacaoPendencia::ABERTA) continue;
+        for (size_t i = 0; i < repo.users().size(); ++i) {
+            const Usuario& g = repo.users()[i];
+            if (g.role() == Papel::GESTOR && g.teamId() == pend.teamId())
+                repo.addAlert(Alerta(g.id(), pend.id()));
         }
     }
     return true;
@@ -243,11 +229,12 @@ Colecao<Alerta> ServicoOrdensServico::query(const FiltroAlerta&, int idSessao) {
     Colecao<Alerta> resultado;
     const Usuario* u = user(idSessao);
     if (!u) return resultado;
-    const Repositorio& repo = Repositorio::instance();
-    for (size_t i = 0; i < repo.alertas.size(); ++i) {
-        if (repo.alertas[i].recipientId() != u->id()) continue;
-        const PendenciaSLA* p = repo.findPendingSla(repo.alertas[i].pendingSlaId());
-        if (p && p->status() == SituacaoPendencia::ABERTA) resultado.add(repo.alertas[i]);
+    const IRepositorio& repo = repositorio();
+    const std::vector<Alerta>& alertas = repo.alerts();
+    for (size_t i = 0; i < alertas.size(); ++i) {
+        if (alertas[i].recipientId() != u->id()) continue;
+        const PendenciaSLA* p = repo.findPendingSla(alertas[i].pendingSlaId());
+        if (p && p->status() == SituacaoPendencia::ABERTA) resultado.add(alertas[i]);
     }
     return resultado;
 }

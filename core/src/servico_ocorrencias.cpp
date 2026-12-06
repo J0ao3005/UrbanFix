@@ -1,11 +1,11 @@
 #include "servico_ocorrencias.h"
 
 #include "constantes.h"
-#include "repositorio.h"
+#include "i_repositorio.h"
+#include "utilitarios.h"
 
 // Construtor padrão.
-ServicoOcorrencias::ServicoOcorrencias()
-    : Servico(), Consulta<Ocorrencia, FiltroOcorrencia>(), regras_() {}
+ServicoOcorrencias::ServicoOcorrencias() : IServico(), IServicoOcorrencias(), Servico(), regras_() {}
 
 // Destrutor: as regras pertencem à aplicação.
 ServicoOcorrencias::~ServicoOcorrencias() {}
@@ -16,7 +16,7 @@ void ServicoOcorrencias::add(const Regra<DadosOcorrencia>& r) { regras_.push_bac
 // Registra a ocorrência depois de todas as validações.
 bool ServicoOcorrencias::registrar(const DadosOcorrencia& dados, Ocorrencia& ocorrencia,
                                    int idSessao) {
-    Repositorio& repo = Repositorio::instance();
+    IRepositorio& repo = repositorio();
 
     // 1) sessão de Cidadão cadastrado
     const Usuario* cidadao = user(idSessao);
@@ -29,7 +29,7 @@ bool ServicoOcorrencias::registrar(const DadosOcorrencia& dados, Ocorrencia& oco
     if (!dados.date().valid() || !dados.validStartTime()) return false;
 
     // 3) porte e equipe
-    if (dados.weight() != Porte::LEVE && dados.weight() != Porte::PESADO) return false;
+    if (!porteValido(dados.weight())) return false;
     if (!repo.teamExists(dados.teamId())) return false;
 
     // 4) exclusividade: o mesmo serviço não pode estar ativo em duas filas
@@ -41,7 +41,7 @@ bool ServicoOcorrencias::registrar(const DadosOcorrencia& dados, Ocorrencia& oco
 
     // grava na fila exclusiva da equipe
     Ocorrencia nova(repo.newId(), cidadao->id(), dados, SituacaoOcorrencia::CONFIRMADA);
-    repo.ocorrencias.push_back(nova);
+    repo.addOccurrence(nova);
     ocorrencia = nova;
     return true;
 }
@@ -55,20 +55,17 @@ Colecao<Ocorrencia> ServicoOcorrencias::query(const FiltroOcorrencia& f, int idS
     const std::string papel = u->role();
     bool cidadao = papel == Papel::CIDADAO;
     bool equipe = papel == Papel::EQUIPE_CAMPO;
-    bool todos = papel == Papel::GESTOR || papel == Papel::ADMINISTRADOR;
-    if (!cidadao && !equipe && !todos) return resultado;
+    if (!cidadao && !equipe && !visaoTotal(papel)) return resultado;
     if (equipe && f.teamId() != 0 && f.teamId() != u->teamId()) return resultado;  // outra equipe
 
-    const std::vector<Ocorrencia>& lista = Repositorio::instance().ocorrencias;
+    const std::vector<Ocorrencia>& lista = repositorio().occurrences();
     for (size_t i = 0; i < lista.size(); ++i) {
         const Ocorrencia& oc = lista[i];
         if (cidadao && oc.citizenId() != u->id()) continue;
         if (equipe && oc.teamId() != u->teamId()) continue;
         if (f.teamId() != 0 && oc.teamId() != f.teamId()) continue;
         if (!f.status().empty() && oc.status() != f.status()) continue;
-        Data d = oc.details().date();
-        if (!f.start().isNull() && d < f.start()) continue;
-        if (!f.end().isNull() && f.end() < d) continue;
+        if (!dentroDoPeriodo(oc.details().date(), f.start(), f.end())) continue;
         resultado.add(oc);
     }
     return resultado;

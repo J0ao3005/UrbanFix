@@ -27,11 +27,18 @@ HEADERS += \
     src/filtro_historico.h \
     src/filtro_alerta.h \
     src/regra_capacidade_equipe.h \
+    src/i_repositorio.h \
     src/repositorio.h \
+    src/i_servico.h \
+    src/i_servico_usuarios.h \
+    src/i_servico_ocorrencias.h \
+    src/i_servico_ordens_servico.h \
     src/servico.h \
     src/servico_usuarios.h \
     src/servico_ocorrencias.h \
-    src/servico_ordens_servico.h
+    src/servico_ordens_servico.h \
+    src/utilitarios.h \
+    src/fabrica.h
 
 SOURCES += \
     src/nucleo_urbanfix_impl.cpp \
@@ -52,4 +59,6 @@ SOURCES += \
     src/servico.cpp \
     src/servico_usuarios.cpp \
     src/servico_ocorrencias.cpp \
-    src/servico_ordens_servico.cpp
+    src/servico_ordens_servico.cpp \
+    src/utilitarios.cpp \
+    src/fabrica.cpp

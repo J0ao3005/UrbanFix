@@ -3,7 +3,7 @@
 int Servico::proximoIdSessao_ = 1;
 
 // Construtor padrão: nenhuma sessão.
-Servico::Servico() : sessoes_() {}
+Servico::Servico() : IServico(), sessoes_() {}
 
 // Destrutor: só esquece os ponteiros; as Sessoes pertencem à aplicação.
 Servico::~Servico() {}
