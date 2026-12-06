@@ -1,46 +1,28 @@
-#ifndef UNIT_TESTS_H
-#define UNIT_TESTS_H
+#ifndef UNIT_TESTS
+#define UNIT_TESTS
 
-// Testes unitários: cada função verifica uma classe isoladamente, incluindo os
-// membros da forma canônica (construtor padrão, construtor de cópia, operador de
-// atribuição e destrutor).
-// Todas as funções têm a mesma interface:
-//   Entradas: nenhuma.
-//   Saída: nenhuma. Imprimem "[ok] <classe>" se todas as verificações passarem;
-//          se alguma falhar, o assert interrompe o programa indicando arquivo e linha.
+// Testes unitários das funções de ESCOPO GLOBAL do produto:
+//   src/utilitarios.h  - verificações de domínio compartilhadas
+//   src/fabrica.h      - criação das classes concretas pelas interfaces
+//   src/i_repositorio.h - repositorio(), acesso ao armazenamento
+// Cada função de teste tem o nome "unit_" + nome da função testada.
+// Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
-/** Testa Data: validade, comparação, conversão de horário e instantes. */
-void unitData();
-/** Testa DadosUsuario: construtores, cópia, atribuição e consultas. */
-void unitDadosUsuario();
-/** Testa Usuario: construtores e cópia profunda. */
-void unitUsuario();
-/** Testa Sessao: cópia rasa (aponta para o mesmo Usuario). */
-void unitSessao();
-/** Testa DadosOcorrencia: consultas, validStartTime e limitTime. */
-void unitDadosOcorrencia();
-/** Testa Ocorrencia: construtores, cópia e consultas. */
-void unitOcorrencia();
-/** Testa ExecucaoOS: construtores, cópia e attach. */
-void unitExecucaoOS();
-/** Testa PendenciaSLA: construtores, cópia e setStatus. */
-void unitPendenciaSLA();
-/** Testa Alerta: construtores e cópia. */
-void unitAlerta();
-/** Testa FiltroOcorrencia, FiltroHistorico e FiltroAlerta. */
-void unitFiltros();
-/** Testa Colecao: operações, cópia profunda e exceções de índice. */
-void unitColecao();
-/** Testa Iterador: percurso, cópia rasa e exceção no fim. */
-void unitIterador();
-/** Testa Repositorio: singleton, buscas, contagens e clear. */
-void unitRepositorio();
-/** Testa Servico: abertura e encerramento de sessões, ids únicos. */
-void unitServico();
-/** Testa RegraCapacidadeEquipe: limites de ativas e de pesados por dia. */
-void unitRegraCapacidadeEquipe();
+void unit_aparar(void);
+void unit_textoParaData(void);
+void unit_dentroDoPeriodo(void);
+void unit_visaoTotal(void);
+void unit_papelCadastravel(void);
+void unit_papelComEquipe(void);
+void unit_porteValido(void);
+void unit_situacaoExecucaoValida(void);
+void unit_repositorio(void);
+void unit_criarServicoUsuarios(void);
+void unit_criarServicoOcorrencias(void);
+void unit_criarServicoOrdensServico(void);
+void unit_criarRegraCapacidadeEquipe(void);
 
-/** Executa todos os testes unitários acima, em sequência. */
-void runUnitTests();
+/** Executa todos os testes unitários das funções globais. */
+void run_unit_tests_globals(void);
 
 #endif
