@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>UrbanFix: UrbanFix — Sprints 3 e 4</title>
+<title>UrbanFix: UrbanFix — Sprints 3 a 6</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 4</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html','',''); });
+$(function(){initNavTree('index.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -110,112 +89,211 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">UrbanFix — Sprints 3 e 4 </div></div>
+  <div class="headertitle"><div class="title">UrbanFix — Sprints 3 a 6 </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
-<p>Classes concretas na <b>forma canônica</b>, <b>testes funcionais</b> e <b>documentação de código em Doxygen (com gráficos)</b> da API do UrbanFix (Sistema Integrado de Logística para Reparos Públicos), implementadas a partir do Projeto da API (Sprint 2) e do <b>Diagrama UML de Classes Revisado</b>.</p>
+<div class="textblock"><p><a class="anchor" id="md_README"></a></p>
+<p><b>Sprint 6:</b> API definida por <b>interfaces separadas das classes concretas</b> (<span class="tt">src/i_*.h</span> + fábrica em <span class="tt"><a class="el" href="fabrica_8h.html">src/fabrica.h</a></span>) e <b>testes unitários por classe e por método</b> (<span class="tt">test/unit/unit_&lt;Classe&gt;.h/.cpp</span>).</p>
+<p>Arquitetura em camadas com <b>DLL (<span class="tt">UrbanFixCore.dll</span>)</b>, <b>interface gráfica em Qt Widgets (<span class="tt">UrbanFixGUI.exe</span>)</b>, <b>testes automatizados com <span class="tt">QTest</span> (<span class="tt">UrbanFixGuiTests.exe</span>)</b> e <b>documentação de Design Patterns</b>, além das classes concretas na <b>forma canônica</b>, <b>testes funcionais</b> e <b>documentação em Doxygen</b> do núcleo do UrbanFix (Sistema Integrado de Logística para Reparos Públicos).</p>
 <p>Autores: João Vitor Coelho Oliveira, Samara Paloma Lopes Augusto Ribeiro, Luiza Oliveira Magalhães de Souza, Lourrane Lindsay Alves Evaristo.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
 Estrutura do repositório</h1>
 <div class="fragment"><div class="line">UrbanFix/</div>
-<div class="line">├── bin/                         executáveis gerados (urbanfix, funcional_tests, unit_tests)</div>
-<div class="line">├── doc/                         documentação HTML e gráficos gerados pelo Doxygen (Sprint 4)</div>
-<div class="line">├── src/                         produto</div>
-<div class="line">│   ├── main.cpp                 aplicação de console (menu por papel)</div>
-<div class="line">│   ├── constantes.h             papéis, situações, porte, SLA de 48 h</div>
-<div class="line">│   ├── data.h/.cpp              Data, horário HH:MM e instantes (time_t)</div>
-<div class="line">│   ├── dados_usuario.*  usuario.*  sessao.*</div>
-<div class="line">│   ├── dados_ocorrencia.*  ocorrencia.*</div>
-<div class="line">│   ├── execucao_os.*  pendencia_sla.*  alerta.*</div>
-<div class="line">│   ├── filtro_ocorrencia.*  filtro_historico.*  filtro_alerta.*</div>
-<div class="line">│   ├── colecao.h                Colecao&lt;T&gt; e Iterador&lt;T&gt; (templates)</div>
-<div class="line">│   ├── regra.h  consulta.h      interfaces Regra&lt;T&gt; e Consulta&lt;T, F&gt;</div>
-<div class="line">│   ├── regra_capacidade_equipe.*  regra da prefeitura cliente (5 ativas, 1 Pesado/dia)</div>
-<div class="line">│   ├── repositorio.*            singleton com os dados em memória</div>
-<div class="line">│   └── servico*.h/.cpp          Servico, ServicoUsuarios, ServicoOcorrencias, ServicoOrdensServico</div>
+<div class="line">├── Urbanfix.pro                 projeto unificado qmake (TEMPLATE = subdirs: core, gui, tests)</div>
+<div class="line">├── bin/                         executáveis gerados do núcleo (urbanfix, funcional_tests, unit_tests)</div>
+<div class="line">├── core/                        módulo de núcleo (gera UrbanFixCore.dll e libUrbanFixCore.a)</div>
+<div class="line">│   ├── include/                 interface pública desacoplada (i_nucleo_urbanfix.h, urbanfix_global.h)</div>
+<div class="line">│   ├── src/                     implementação da fachada (nucleo_urbanfix_impl.cpp) e domínio</div>
+<div class="line">│   └── core.pro                 configuração qmake da biblioteca dinâmica</div>
+<div class="line">├── gui/                         módulo de interface gráfica em Qt Widgets (UrbanFixGUI.exe)</div>
+<div class="line">│   ├── mainwindow.ui            telas em abas criadas no Qt Designer</div>
+<div class="line">│   ├── mainwindow.h/.cpp        conexão de sinais/slots e atualização de tabelas/SLA/alertas</div>
+<div class="line">│   ├── main.cpp                 ponto de entrada da aplicação desktop</div>
+<div class="line">│   └── gui.pro                  configuração qmake da GUI</div>
+<div class="line">├── tests/                       módulo de testes automatizados com QTest (UrbanFixGuiTests.exe)</div>
+<div class="line">│   ├── tst_urbanfix.h/.cpp      casos de teste da DLL e interação de GUI</div>
+<div class="line">│   └── tests.pro                configuração qmake com testlib</div>
+<div class="line">├── doc/                         documentação HTML/Doxygen e design_patterns.md</div>
+<div class="line">├── src/                         núcleo do produto (console); main.cpp do produto</div>
+<div class="line">│   ├── i_*.h                    INTERFACES da API (Sprint 6)</div>
+<div class="line">│   ├── fabrica.h/.cpp           fábrica: único ponto que instancia as classes concretas</div>
+<div class="line">│   ├── utilitarios.h/.cpp       funções de escopo global (verificações de domínio)</div>
+<div class="line">│   └── *.h/.cpp                 classes concretas e objetos de valor</div>
 <div class="line">├── test/</div>
 <div class="line">│   ├── funcional/               main.cpp, funcional_tests.h, funcional_tests.cpp</div>
-<div class="line">│   └── unit/                    main.cpp, unit_tests.h, unit_tests.cpp</div>
-<div class="line">├── Doxyfile                     configuração do Doxygen e Graphviz (Sprint 4)</div>
-<div class="line">└── Makefile</div>
+<div class="line">│   └── unit/                    main.cpp, unit_tests.h/.cpp (funções globais),</div>
+<div class="line">│                                unit_&lt;Classe&gt;.h/.cpp (uma dupla por classe), cenario_teste.h/.cpp</div>
+<div class="line">├── Doxyfile                     configuração do Doxygen e Graphviz</div>
+<div class="line">└── Makefile                     compila o produto e os testes de console em bin/</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
-Como compilar e rodar (Linux)</h1>
-<div class="fragment"><div class="line">make                   # compila os três executáveis em bin/</div>
-<div class="line">./bin/funcional_tests  # testes funcionais (entrega da Sprint 3)</div>
-<div class="line">./bin/unit_tests       # testes unitários</div>
+Sprint 6 — API definida por interfaces</h1>
+<p>Cada parte da API com comportamento tem uma <b>interface</b> (classe abstrata, só métodos virtuais puros, cópia proibida) separada da <b>classe concreta</b> que a implementa. Os clientes — <span class="tt"><a class="el" href="src_2main_8cpp.html">src/main.cpp</a></span>, os testes funcionais e a fachada da DLL (<span class="tt">NucleoUrbanFixImpl</span>) — incluem <b>somente as interfaces</b> e obtêm os objetos pela fábrica.</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Interface (contrato)  </th><th class="markdownTableHeadNone">Classe concreta  </th><th class="markdownTableHeadNone">Como o cliente obtém  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classIServico.html">IServico</a></span> (<span class="tt"><a class="el" href="i__servico_8h.html">i_servico.h</a></span>)  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classServico.html">Servico</a></span> (<span class="tt"><a class="el" href="servico_8h.html">servico.h</a></span>)  </td><td class="markdownTableBodyNone">base das implementações abaixo  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classIServicoUsuarios.html">IServicoUsuarios</a></span> (<span class="tt"><a class="el" href="i__servico__usuarios_8h.html">i_servico_usuarios.h</a></span>)  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classServicoUsuarios.html">ServicoUsuarios</a></span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="fabrica_8cpp.html#a3486b1269216833f0b27a736103b21d3">criarServicoUsuarios()</a></span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classIServicoOcorrencias.html">IServicoOcorrencias</a></span> (<span class="tt"><a class="el" href="i__servico__ocorrencias_8h.html">i_servico_ocorrencias.h</a></span>)  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classServicoOcorrencias.html">ServicoOcorrencias</a></span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="fabrica_8cpp.html#a71994899b8a1fddf9e8b024ab8d25b22">criarServicoOcorrencias()</a></span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classIServicoOrdensServico.html">IServicoOrdensServico</a></span> (<span class="tt"><a class="el" href="i__servico__ordens__servico_8h.html">i_servico_ordens_servico.h</a></span>)  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classServicoOrdensServico.html">ServicoOrdensServico</a></span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="fabrica_8cpp.html#a10a2223c64d649059b3bbbabaabaa13b">criarServicoOrdensServico()</a></span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classIRepositorio.html">IRepositorio</a></span> (<span class="tt"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></span>)  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span> (singleton)  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio()</a></span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classRegra.html">Regra</a>&lt;T&gt;</span> (<span class="tt"><a class="el" href="regra_8h.html">regra.h</a></span>)  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a></span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="fabrica_8cpp.html#a4119bfcc6aaca3a323af1f063ddb2f72">criarRegraCapacidadeEquipe()</a></span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classConsulta.html">Consulta</a>&lt;T, F&gt;</span> (<span class="tt"><a class="el" href="consulta_8h.html">consulta.h</a></span>)  </td><td class="markdownTableBodyNone">os três serviços (<span class="tt">query</span>)  </td><td class="markdownTableBodyNone">pela interface do serviço  </td></tr>
+</table>
+<ul>
+<li>As interfaces de serviço estendem <span class="tt"><a class="el" href="classIServico.html">IServico</a></span> por <b>herança virtual</b>; cada classe concreta herda a guarda de sessões de <span class="tt"><a class="el" href="classServico.html">Servico</a></span>. Assim <span class="tt">add(Sessao)</span>/<span class="tt">remove</span> têm uma única implementação.</li>
+<li><span class="tt"><a class="el" href="classIRepositorio.html">IRepositorio</a></span> <b>encapsula os dados</b>: os vetores do <span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span> passaram a ser privados; leitura por <span class="tt">users()</span>, <span class="tt">occurrences()</span>, <span class="tt">executions()</span>, <span class="tt">pendingSlas()</span>, <span class="tt">alerts()</span> (referências constantes) e escrita só por <span class="tt">addUser</span>, <span class="tt">addOccurrence</span>, <span class="tt">updateOccurrenceStatus</span>, <span class="tt">addExecution</span>, <span class="tt">addPendingSla</span>, <span class="tt">updatePendingSlaStatus</span> e <span class="tt">addAlert</span> (que não duplica alertas). Os serviços e a regra de capacidade dependem só de <span class="tt"><a class="el" href="classIRepositorio.html">IRepositorio</a></span>.</li>
+<li><b>Objetos de valor continuam concretos</b> (<span class="tt"><a class="el" href="classData.html">Data</a></span>, <span class="tt"><a class="el" href="classDadosUsuario.html">DadosUsuario</a></span>, <span class="tt"><a class="el" href="classUsuario.html">Usuario</a></span>, <span class="tt"><a class="el" href="classSessao.html">Sessao</a></span>, <span class="tt"><a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a></span>, <span class="tt"><a class="el" href="classOcorrencia.html">Ocorrencia</a></span>, <span class="tt"><a class="el" href="classExecucaoOS.html">ExecucaoOS</a></span>, <span class="tt"><a class="el" href="classPendenciaSLA.html">PendenciaSLA</a></span>, <span class="tt"><a class="el" href="classAlerta.html">Alerta</a></span>, filtros, <span class="tt"><a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;</span>, <span class="tt"><a class="el" href="classIterador.html">Iterador</a>&lt;T&gt;</span>), conforme a tabela 3.3 do Projeto da API: são copiados por valor e devolvidos dentro de <span class="tt"><a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;</span>, o que uma classe abstrata não permite.</li>
+<li>As verificações repetidas nos serviços viraram <b>funções globais</b> em <span class="tt"><a class="el" href="utilitarios_8h.html">utilitarios.h</a></span> (<span class="tt"><a class="el" href="utilitarios_8cpp.html#aded9a9d3af008e0d90f3189f82f55dd0">dentroDoPeriodo</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#a41fe2e1440ea0fc30f6b81feda2043cf">visaoTotal</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#a26f576e89ed957c1fbceefc8439fd15b">papelCadastravel</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#aef573b14276b2853c6498a64537c6a2c">papelComEquipe</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#ab064e0fe8cbf6b0c13477feba2e4bb07">porteValido</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#a6adbf30a21ad01e30eb3e8cb4680be9c">situacaoExecucaoValida</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#a464db3811e0d390f3c3df7c8af0a9ee8">aparar</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#afd9ff0c048b33c8424a9eb3f1f2a0132">textoParaData</a></span>), usadas pelos serviços, pelo console e pela DLL.</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Testes unitários (Sprint 6)</h1>
+<p>Convenção do enunciado, seguida à risca:</p>
+<ul>
+<li><b>Uma dupla de arquivos por classe</b> do produto: <span class="tt">test/unit/unit_&lt;Classe&gt;.h</span> e <span class="tt">unit_&lt;Classe&gt;.cpp</span>.</li>
+<li><b>Uma função por método</b>: <span class="tt">void unit_&lt;Classe&gt;_&lt;metodo&gt;(void)</span> — inclusive construtor, construtor de cópia (<span class="tt">copyConstructor</span>), atribuição (<span class="tt">operatorAssign</span>), destrutor e operadores. Métodos sobrecarregados têm um sufixo (<span class="tt">recordLote</span>, <span class="tt">queryHistorico</span>, <span class="tt">queryAlertas</span>).</li>
+<li><b>Uma função que roda todos os testes da classe</b>: <span class="tt">void run_unit_tests_&lt;Classe&gt;(void)</span>.</li>
+<li><b>Funções de escopo global</b> em <span class="tt"><a class="el" href="unit__tests_8h.html">unit_tests.h</a>/.cpp</span>: <span class="tt">void unit_&lt;funcao&gt;(void)</span> e <span class="tt"><a class="el" href="unit__tests_8cpp.html#a3c0e95dc2c0e773fe7c7e0a2c06b2aa1">run_unit_tests_globals()</a></span>.</li>
+<li><span class="tt"><a class="el" href="test_2unit_2main_8cpp.html">test/unit/main.cpp</a></span> inclui todos os <span class="tt">.h</span> e chama cada <span class="tt">run_unit_tests_...()</span>.</li>
+<li>As interfaces também têm arquivo de teste: verificam o contrato (classe abstrata, destrutor virtual, herança) e chamam cada operação <b>só pela interface</b>; <span class="tt"><a class="el" href="classRegra.html">Regra</a></span> e <span class="tt"><a class="el" href="classConsulta.html">Consulta</a></span> usam implementações de teste.</li>
+<li>Os casos de teste usam os <b>dados dos CT-01/CT-02</b> do Projeto da API (Carlos Mendes 15/07/1992, "Buraco na
+  via" 13/10/2026 10:15, reparo às 14:15 = 240 min, SLA de 75,0%, alerta da pendência para a Gestora Marina...).</li>
+</ul>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Grupo  </th><th class="markdownTableHeadNone">Arquivos <span class="tt">unit_*.cpp</span>  </th><th class="markdownTableHeadNone">Testes  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Funções globais  </td><td class="markdownTableBodyNone"><span class="tt">unit_tests</span>  </td><td class="markdownTableBodyNone">13  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Objetos de valor  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classData.html">Data</a></span> (22), <span class="tt"><a class="el" href="classDadosUsuario.html">DadosUsuario</a></span> (9), <span class="tt"><a class="el" href="classUsuario.html">Usuario</a></span> (9), <span class="tt"><a class="el" href="classSessao.html">Sessao</a></span> (6), <span class="tt"><a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a></span> (14), <span class="tt"><a class="el" href="classOcorrencia.html">Ocorrencia</a></span> (10), <span class="tt"><a class="el" href="classExecucaoOS.html">ExecucaoOS</a></span> (12), <span class="tt"><a class="el" href="classPendenciaSLA.html">PendenciaSLA</a></span> (9), <span class="tt"><a class="el" href="classAlerta.html">Alerta</a></span> (6), <span class="tt"><a class="el" href="classFiltroOcorrencia.html">FiltroOcorrencia</a></span> (8), <span class="tt"><a class="el" href="classFiltroHistorico.html">FiltroHistorico</a></span> (8), <span class="tt"><a class="el" href="classFiltroAlerta.html">FiltroAlerta</a></span> (4), <span class="tt"><a class="el" href="classColecao.html">Colecao</a></span> (10), <span class="tt"><a class="el" href="classIterador.html">Iterador</a></span> (6)  </td><td class="markdownTableBodyNone">133  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Interfaces  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classRegra.html">Regra</a></span> (3), <span class="tt"><a class="el" href="classConsulta.html">Consulta</a></span> (3), <span class="tt"><a class="el" href="classIRepositorio.html">IRepositorio</a></span> (25), <span class="tt"><a class="el" href="classIServico.html">IServico</a></span> (4), <span class="tt"><a class="el" href="classIServicoUsuarios.html">IServicoUsuarios</a></span> (4), <span class="tt"><a class="el" href="classIServicoOcorrencias.html">IServicoOcorrencias</a></span> (5), <span class="tt"><a class="el" href="classIServicoOrdensServico.html">IServicoOrdensServico</a></span> (10)  </td><td class="markdownTableBodyNone">54  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Classes concretas  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a></span> (5), <span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span> (26), <span class="tt"><a class="el" href="classServico.html">Servico</a></span> (6), <span class="tt"><a class="el" href="classServicoUsuarios.html">ServicoUsuarios</a></span> (4), <span class="tt"><a class="el" href="classServicoOcorrencias.html">ServicoOcorrencias</a></span> (5), <span class="tt"><a class="el" href="classServicoOrdensServico.html">ServicoOrdensServico</a></span> (10)  </td><td class="markdownTableBodyNone">56  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><b>Total</b>  </td><td class="markdownTableBodyNone">27 classes + funções globais  </td><td class="markdownTableBodyNone"><b>256</b>  </td></tr>
+</table>
+<p>Os métodos privados (<span class="tt"><a class="el" href="classServicoOrdensServico.html#af5e8b44cfb3d5acc7714caa66ec743b5">ServicoOrdensServico::prepare</a></span>, <span class="tt">commit</span> e <span class="tt">history</span>) são cobertos pelos testes dos métodos públicos que os chamam; os protegidos de <span class="tt"><a class="el" href="classServico.html">Servico</a></span> (<span class="tt">session</span>, <span class="tt">user</span>) são testados por uma subclasse de teste. Cada <span class="tt">.cpp</span> de teste começa com <span class="tt">#undef NDEBUG</span>, para que os <span class="tt">assert</span> nunca sejam desligados.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Como compilar e rodar</h1>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Núcleo, produto e testes de console (Linux ou Windows/MinGW)</h2>
+<div class="fragment"><div class="line">make                   # compila os três executáveis em bin/   (Windows: mingw32-make)</div>
+<div class="line">make unit              # roda os testes unitários</div>
+<div class="line">make funcional         # roda os testes funcionais</div>
 <div class="line">make test              # roda os dois</div>
 <div class="line">./bin/urbanfix         # aplicação (opção 4 carrega usuários de demonstração)</div>
 <div class="line">make clean             # apaga os executáveis</div>
-</div><!-- fragment --><p>Compila sem avisos em C++98, C++11 e C++17 (g++ e clang++, <span class="tt">-Wall -Wextra -pedantic</span>) e passa limpo com AddressSanitizer/UBSan.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
-Documentação de código (Doxygen — Sprint 4)</h1>
+</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Arquitetura Qt / DLL (Windows / MinGW)</h2>
+<p>O qmake gera o Makefile com outro nome (<span class="tt">Makefile.qt</span>, ignorado pelo Git), para não sobrescrever o <span class="tt">Makefile</span> do núcleo:</p>
+<div class="fragment"><div class="line"># Na raiz do repositório</div>
+<div class="line">qmake -o Makefile.qt Urbanfix.pro</div>
+<div class="line">mingw32-make -f Makefile.qt</div>
+<div class="line"> </div>
+<div class="line"># Copiar a DLL gerada para as pastas de execução da GUI e dos testes</div>
+<div class="line">Copy-Item &quot;core\release\UrbanFixCore.dll&quot; &quot;gui\release\&quot;</div>
+<div class="line">Copy-Item &quot;core\release\UrbanFixCore.dll&quot; &quot;tests\release\&quot;</div>
+<div class="line"> </div>
+<div class="line"># Rodar a suíte automatizada QTest</div>
+<div class="line">.\tests\release\UrbanFixGuiTests.exe</div>
+<div class="line"> </div>
+<div class="line"># Rodar a interface gráfica</div>
+<div class="line">.\gui\release\UrbanFixGUI.exe</div>
+</div><!-- fragment --><p>O núcleo e os testes compilam sem avisos em C++98, C++11 e C++17 (g++ e clang++, <span class="tt">-Wall -Wextra -pedantic</span>) e passam limpos com AddressSanitizer/UBSan.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Design Patterns (Sprints 5 e 6)</h1>
+<p>A análise detalhada está em <span class="tt">doc/design_patterns.md</span>. Os principais padrões aplicados são:</p>
+<ul>
+<li><b>Interface / Implementação + Fábrica (Sprint 6):</b> <span class="tt">src/i_*.h</span>, <span class="tt"><a class="el" href="fabrica_8h.html">src/fabrica.h</a></span> e <span class="tt"><a class="el" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio()</a></span>.</li>
+<li><b>Singleton:</b> <span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span> (<span class="tt">core/src/repositorio.*</span>) como fonte única dos dados em memória.</li>
+<li><b>Facade:</b> <span class="tt">INucleoUrbanFix</span> (<span class="tt">core/include/i_nucleo_urbanfix.h</span>) e <span class="tt">NucleoUrbanFixImpl</span> (<span class="tt">core/src/nucleo_urbanfix_impl.cpp</span>) orquestrando os serviços sem vazar tipos internos para a <span class="tt">gui/</span> ou <span class="tt">tests/</span>.</li>
+<li><b>Factory Method:</b> <span class="tt">criarNucleoUrbanFix()</span> e <span class="tt">destruirNucleoUrbanFix(...)</span> exportados com <span class="tt">extern "C"</span> na fronteira da DLL.</li>
+<li><b>Strategy / Specification:</b> <span class="tt"><a class="el" href="classRegra.html">Regra</a>&lt;T&gt;</span> e <span class="tt"><a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a></span> (<span class="tt">core/src/regra_capacidade_equipe.*</span>), plugada em <span class="tt"><a class="el" href="classServicoOcorrencias.html">ServicoOcorrencias</a></span>.</li>
+<li><b>Iterator:</b> <span class="tt"><a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;</span> e <span class="tt"><a class="el" href="classIterador.html">Iterador</a>&lt;T&gt;</span> (<span class="tt">core/src/colecao.h</span>) sobre os resultados de <span class="tt"><a class="el" href="classConsulta.html">Consulta</a>&lt;T, F&gt;</span>.</li>
+<li><b>Observer:</b> sinais e slots do Qt conectando controles do <span class="tt">mainwindow.ui</span> aos slots da <span class="tt">MainWindow</span>.</li>
+<li><b>DTO e Value Object:</b> structs <span class="tt">Dto*</span> na fronteira da DLL e objetos de valor imutáveis/copiáveis no domínio (<span class="tt"><a class="el" href="classDadosUsuario.html">DadosUsuario</a></span>, <span class="tt"><a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a></span>, <span class="tt"><a class="el" href="classData.html">Data</a></span>, filtros).</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Documentação de código (Doxygen)</h1>
 <p>A documentação HTML com os gráficos de dependência de arquivos (<span class="tt">#include</span> / dependentes), hierarquia/herança de classes, colaboração e chamadas é gerada com <b>Doxygen</b> e <b>Graphviz (<span class="tt">dot</span>)</b>:</p>
 <div class="fragment"><div class="line">doxygen Doxyfile</div>
 </div><!-- fragment --><p>A saída fica em <span class="tt">doc/html/index.html</span> (e a hierarquia gráfica completa das classes em <span class="tt">doc/html/inherits.html</span>).</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
 Comentários das funções</h1>
 <p>Toda função declarada nos cabeçalhos (<span class="tt">.h</span>) tem um comentário descrevendo o que faz, suas <b>Entradas</b> (parâmetros; os de saída por referência estão marcados como "(saída)") e sua <b>Saída</b> (retorno e efeitos). Nos <span class="tt">.cpp</span>, cada definição tem uma linha de comentário e os passos das validações estão numerados.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
 Correspondência com o UML revisado</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">UML  </th><th class="markdownTableHeadNone">Implementação  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_servico.html">Servico</a></span> com <span class="tt">sessoes: map&lt;int, const Sessao*&gt;</span>  </td><td class="markdownTableBodyNone">Agregação: guarda só o ponteiro; <span class="tt">remove</span> não destrói a <a class="el" href="class_sessao.html">Sessao</a>  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classServico.html">Servico</a></span> com <span class="tt">sessoes: map&lt;int, const Sessao*&gt;</span>  </td><td class="markdownTableBodyNone">Agregação: guarda só o ponteiro; <span class="tt">remove</span> não destrói a <a class="el" href="classSessao.html">Sessao</a>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_sessao.html">Sessao</a></span> com <span class="tt">usuario: const Usuario*</span>  </td><td class="markdownTableBodyNone">Cópia rasa  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classIServico.html">IServico</a></span>, <span class="tt"><a class="el" href="classIServicoUsuarios.html">IServicoUsuarios</a></span>, <span class="tt"><a class="el" href="classIServicoOcorrencias.html">IServicoOcorrencias</a></span>, <span class="tt"><a class="el" href="classIServicoOrdensServico.html">IServicoOrdensServico</a></span>, <span class="tt"><a class="el" href="classIRepositorio.html">IRepositorio</a></span>  </td><td class="markdownTableBodyNone">Interfaces da API (Sprint 6), implementadas pelas classes concretas de mesmo nome sem o <span class="tt">I</span>  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_repositorio.html">Repositorio</a></span> singleton com <span class="tt">vector&lt;T&gt;</span> por valor  </td><td class="markdownTableBodyNone">Composição: <span class="tt">clear()</span> exclui tudo em cascata; cópia proibida  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classSessao.html">Sessao</a></span> com <span class="tt">usuario: const Usuario*</span>  </td><td class="markdownTableBodyNone">Cópia rasa  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_regra_capacidade_equipe.html">RegraCapacidadeEquipe</a> : <a class="el" href="class_regra.html">Regra</a>&lt;<a class="el" href="class_dados_ocorrencia.html">DadosOcorrencia</a>&gt;</span>  </td><td class="markdownTableBodyNone"><a class="el" href="class_regra.html">Regra</a> do cliente que consulta <span class="tt">countActiveByTeam</span> e <span class="tt">countHeavyByTeamAndDate</span>  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span> singleton com <span class="tt">vector&lt;T&gt;</span> por valor  </td><td class="markdownTableBodyNone">Composição (vetores privados): <span class="tt">clear()</span> exclui tudo em cascata; cópia proibida  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_dados_ocorrencia.html#a56687e1bb994f743b3e7ac098c907295">DadosOcorrencia::limitTime</a>(sla, lim&amp;)</span>  </td><td class="markdownTableBodyNone">Calcula o prazo (abertura + SLA); <span class="tt">limitTime(0, …)</span> dá a abertura  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a> : <a class="el" href="classRegra.html">Regra</a>&lt;<a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a>&gt;</span>  </td><td class="markdownTableBodyNone"><a class="el" href="classRegra.html">Regra</a> do cliente que consulta <span class="tt">countActiveByTeam</span> e <span class="tt">countHeavyByTeamAndDate</span>  </td></tr>
 <tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classDadosOcorrencia.html#a56687e1bb994f743b3e7ac098c907295">DadosOcorrencia::limitTime</a>(sla, lim&amp;)</span>  </td><td class="markdownTableBodyNone">Calcula o prazo (abertura + SLA); <span class="tt">limitTime(0, …)</span> dá a abertura  </td></tr>
+<tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt">ExecucaoOS::attach(idEq, quando)</span>, <span class="tt">recordedAt: time_t</span>  </td><td class="markdownTableBodyNone">Chamado pelo serviço ao gravar  </td></tr>
-<tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">PendenciaSLA::setStatus(e)</span>  </td><td class="markdownTableBodyNone">Aberta → Tratada  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="class_colecao.html">Colecao</a>&lt;T&gt;</span> com <span class="tt">itens: vector&lt;T&gt;</span>  </td><td class="markdownTableBodyNone">Cópia profunda; <span class="tt"><a class="el" href="class_iterador.html">Iterador</a>&lt;T&gt;</span> com <span class="tt">col: const <a class="el" href="class_colecao.html">Colecao</a>&lt;T&gt;*</span> (rasa)  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">PendenciaSLA::setStatus(e)</span>  </td><td class="markdownTableBodyNone">Aberta → Tratada  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;</span> com <span class="tt">itens: vector&lt;T&gt;</span>  </td><td class="markdownTableBodyNone">Cópia profunda; <span class="tt"><a class="el" href="classIterador.html">Iterador</a>&lt;T&gt;</span> com <span class="tt">col: const <a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;*</span> (rasa)  </td></tr>
 </table>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
 Forma canônica</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Classe  </th><th class="markdownTableHeadNone">Cópia  </th><th class="markdownTableHeadNone">Motivo  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a class="el" href="class_data.html">Data</a>, <a class="el" href="class_dados_usuario.html">DadosUsuario</a>, <a class="el" href="class_usuario.html">Usuario</a>, <a class="el" href="class_dados_ocorrencia.html">DadosOcorrencia</a>, <a class="el" href="class_ocorrencia.html">Ocorrencia</a>, <a class="el" href="class_execucao_o_s.html">ExecucaoOS</a>, <a class="el" href="class_pendencia_s_l_a.html">PendenciaSLA</a>, <a class="el" href="class_alerta.html">Alerta</a>, Filtros  </td><td class="markdownTableBodyNone">Profunda  </td><td class="markdownTableBodyNone">Valores com dados próprios  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="classData.html">Data</a>, <a class="el" href="classDadosUsuario.html">DadosUsuario</a>, <a class="el" href="classUsuario.html">Usuario</a>, <a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a>, <a class="el" href="classOcorrencia.html">Ocorrencia</a>, <a class="el" href="classExecucaoOS.html">ExecucaoOS</a>, <a class="el" href="classPendenciaSLA.html">PendenciaSLA</a>, <a class="el" href="classAlerta.html">Alerta</a>, Filtros  </td><td class="markdownTableBodyNone">Profunda  </td><td class="markdownTableBodyNone">Valores com dados próprios  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a class="el" href="class_colecao.html">Colecao</a>&lt;T&gt;  </td><td class="markdownTableBodyNone">Profunda  </td><td class="markdownTableBodyNone">Dona dos itens; o resultado não altera o cadastro  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="classColecao.html">Colecao&lt;T&gt;</a>  </td><td class="markdownTableBodyNone">Profunda  </td><td class="markdownTableBodyNone">Dona dos itens; o resultado não altera o cadastro  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a class="el" href="class_sessao.html">Sessao</a>, <a class="el" href="class_iterador.html">Iterador</a>&lt;T&gt;  </td><td class="markdownTableBodyNone">Rasa  </td><td class="markdownTableBodyNone">Apenas apontam para o <a class="el" href="class_usuario.html">Usuario</a> / a <a class="el" href="class_colecao.html">Colecao</a>  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="classSessao.html">Sessao</a>, <a class="el" href="classIterador.html">Iterador&lt;T&gt;</a>  </td><td class="markdownTableBodyNone">Rasa  </td><td class="markdownTableBodyNone">Apenas apontam para o <a class="el" href="classUsuario.html">Usuario</a> / a <a class="el" href="classColecao.html">Colecao</a>  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><a class="el" href="class_servico.html">Servico</a> e serviços, <a class="el" href="class_repositorio.html">Repositorio</a>  </td><td class="markdownTableBodyNone">Proibida (privada)  </td><td class="markdownTableBodyNone">Guardam sessões, regras e dados únicos  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="classServico.html">Servico</a> e serviços, <a class="el" href="classRepositorio.html">Repositorio</a>  </td><td class="markdownTableBodyNone">Proibida (privada)  </td><td class="markdownTableBodyNone">Guardam sessões, regras e dados únicos  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><a class="el" href="class_regra.html">Regra</a>&lt;T&gt;, <a class="el" href="class_consulta.html">Consulta</a>&lt;T, F&gt;, <a class="el" href="class_regra_capacidade_equipe.html">RegraCapacidadeEquipe</a>  </td><td class="markdownTableBodyNone">Proibida  </td><td class="markdownTableBodyNone">Contratos polimórficos, só por referência  </td></tr>
+<td class="markdownTableBodyNone"><a class="el" href="classRegra.html">Regra&lt;T&gt;</a>, <a class="el" href="classConsulta.html">Consulta&lt;T, F&gt;</a>, <a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>  </td><td class="markdownTableBodyNone">Proibida  </td><td class="markdownTableBodyNone">Contratos polimórficos, só por referência  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a class="el" href="classIServico.html">IServico</a>, <a class="el" href="classIServicoUsuarios.html">IServicoUsuarios</a>, <a class="el" href="classIServicoOcorrencias.html">IServicoOcorrencias</a>, <a class="el" href="classIServicoOrdensServico.html">IServicoOrdensServico</a>, <a class="el" href="classIRepositorio.html">IRepositorio</a>  </td><td class="markdownTableBodyNone">Proibida  </td><td class="markdownTableBodyNone">Interfaces: só por referência ou ponteiro; construtor protegido  </td></tr>
 </table>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
-Testes funcionais (mapa para os CTs do Projeto da API)</h1>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+Testes funcionais e automatizados</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
-<th class="markdownTableHeadNone">Função  </th><th class="markdownTableHeadNone">Cobre  </th></tr>
+<th class="markdownTableHeadNone">Suíte / Função  </th><th class="markdownTableHeadNone">Cobre  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#a47e2ce32d2fc7af4caa57996a3b6063a">cadastroFuncionalTest()</a></span>  </td><td class="markdownTableBodyNone">Cadastrar usuário (CT-01/02), Cadastrar ocorrência (CT-01/02: <a class="el" href="class_regra_capacidade_equipe.html">RegraCapacidadeEquipe</a>, exclusividade, foto/horário), Consultar ocorrência (CT-01/02)  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#a47e2ce32d2fc7af4caa57996a3b6063a">cadastroFuncionalTest()</a></span>  </td><td class="markdownTableBodyNone">Cadastrar usuário (CT-01/02), Cadastrar ocorrência (CT-01/02: <a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>, exclusividade, foto/horário), Consultar ocorrência (CT-01/02)  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#a3f887e05559943672cd243f53744cd30">atendimentoFuncionalTest()</a></span>  </td><td class="markdownTableBodyNone">Registrar execução de OS (CT-01/02, lote tudo-ou-nada, exclusividade da equipe), Consultar histórico e SLA (CT-01: 75,0; CT-02: outro cidadão)  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><span class="tt"><a class="el" href="funcional__tests_8cpp.html#a943dfe0c597a01c9760c140715fed527">complexFuncionalTest()</a></span>  </td><td class="markdownTableBodyNone">Alertar sobre pendência de SLA (CT-01/02), duas regras plugadas, várias equipes e gestores, pendência externa, encerramento de sessões  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><span class="tt">TstUrbanFix</span> (<span class="tt">QTest</span>)  </td><td class="markdownTableBodyNone">Operações da <span class="tt">UrbanFixCore.dll</span> e interações de GUI (<span class="tt">QTest::keyClicks</span>, <span class="tt">QTest::mouseClick</span>, atualização de tabela e bloqueio por perfil/sessão)  </td></tr>
 </table>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
 Decisões de implementação</h1>
 <ul>
-<li><b>Capacidade é regra do cliente</b> (<span class="tt"><a class="el" href="class_regra_capacidade_equipe.html">RegraCapacidadeEquipe</a></span>, seção 3.2 e UML), plugada com <span class="tt">ocorrencias.add(regra)</span>. A <b>exclusividade</b> (o mesmo endereço + categoria não pode estar ativo em duas filas; só a equipe da ocorrência registra a OS) fica no núcleo.</li>
-<li><b>"Concluida com Atraso" é decidido pelo serviço</b>, comparando o reparo com o prazo de 48 h (<span class="tt"><a class="el" href="namespace_sla.html#a9d607243edf8172e9ca6196f6f21dd34">Sla::HORAS</a></span>). O SLA % conta as execuções "Concluida" sobre o total do período.</li>
+<li><b>Capacidade é regra do cliente</b> (<span class="tt"><a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a></span>, seção 3.2 e UML), plugada com <span class="tt">ocorrencias.add(regra)</span>. A <b>exclusividade</b> (o mesmo endereço + categoria não pode estar ativo em duas filas; só a equipe da ocorrência registra a OS) fica no núcleo.</li>
+<li><b>"Concluida com Atraso" é decidido pelo serviço</b>, comparando o reparo com o prazo de 48 h (<span class="tt"><a class="el" href="namespaceSla.html#a9d607243edf8172e9ca6196f6f21dd34">Sla::HORAS</a></span>). O SLA % conta as execuções "Concluida" sobre o total do período.</li>
 <li><b>Uma execução por ocorrência</b> (CT-02). Concluída → <span class="tt">Realizada</span>; Impedida → <span class="tt">Impedida</span>; ambas liberam a vaga da equipe.</li>
-<li><b>Pendências de SLA</b>: a rotina <span class="tt">generatePendingAlerts</span> cria pendências para ocorrências vencidas; sistemas externos podem acrescentar em <span class="tt"><a class="el" href="class_repositorio.html#a388ff855e302391f4d4c3a14bd865839">Repositorio::pendenciasSLA</a></span>. Pendência de ocorrência atendida vira <span class="tt">Tratada</span>.</li>
-<li><b>Sessões por referência</b>: a <span class="tt"><a class="el" href="class_sessao.html">Sessao</a></span> passada a <span class="tt">add()</span> precisa continuar existindo enquanto estiver aberta (não passe um objeto temporário).</li>
-<li><b>Auxiliares além do UML</b> (só leitura, no <a class="el" href="class_repositorio.html">Repositorio</a>): <span class="tt">findExecution</span>, <span class="tt">teamExists</span>, <span class="tt">hasActiveService</span>, <span class="tt">hasOpenPending</span>.</li>
-<li>Data/hora do reparo são parâmetros opcionais de <span class="tt"><a class="el" href="class_execucao_o_s.html">ExecucaoOS</a></span> (vazios = agora), o que torna o tempo de resolução testável. Os <span class="tt"><a class="el" href="src_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></span> de teste devolvem <span class="tt">0</span> (sucesso). </li>
+<li><b>Pendências de SLA</b>: a rotina <span class="tt">generatePendingAlerts</span> cria pendências para ocorrências vencidas; sistemas externos podem acrescentar com <span class="tt"><a class="el" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio()</a>.addPendingSla(...)</span>. Pendência de ocorrência atendida vira <span class="tt">Tratada</span>.</li>
+<li><b>Sessões por referência</b>: a <span class="tt"><a class="el" href="classSessao.html">Sessao</a></span> passada a <span class="tt">add()</span> precisa continuar existindo enquanto estiver aberta (não passe um objeto temporário).</li>
+<li><b>Auxiliares além do UML</b> (no <a class="el" href="classRepositorio.html">Repositorio</a>): <span class="tt">findExecution</span>, <span class="tt">teamExists</span>, <span class="tt">hasActiveService</span>, <span class="tt">hasOpenPending</span> e as operações de gravação da interface <span class="tt"><a class="el" href="classIRepositorio.html">IRepositorio</a></span>.</li>
+<li>Data/hora do reparo são parâmetros opcionais de <span class="tt"><a class="el" href="classExecucaoOS.html">ExecucaoOS</a></span> (vazios = agora), o que torna o tempo de resolução testável. Os <span class="tt"><a class="el" href="src_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></span> de teste devolvem <span class="tt">0</span> (sucesso). </li>
 </ul>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
@@ -225,7 +303,7 @@ Decisões de implementação</h1>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

@@ -1,0 +1,373 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_Data.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('unit__Data_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_Data.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit__Data_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;ctime&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Data_8h.html">unit_Data.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="cenario__teste_8h.html">cenario_teste.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="data_8h.html">../../src/data.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="foldopen" id="foldopen00009" data-start="{" data-end="}">
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#ad8a0e3a296641316f9aa6e277878e917">    9</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#ad8a0e3a296641316f9aa6e277878e917">unit_Data_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>    <a class="code hl_class" href="classData.html">Data</a> nula;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    assert(nula.<a class="code hl_function" href="classData.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64">year</a>() == 0 &amp;&amp; nula.<a class="code hl_function" href="classData.html#ace122dff1acb120059fbf41c6b0975fb">month</a>() == 0 &amp;&amp; nula.<a class="code hl_function" href="classData.html#af8baf811d51adfa1ade5e67401d9a8d2">day</a>() == 0);</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <a class="code hl_class" href="classData.html">Data</a> d(2026, 10, 13);</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    assert(d.<a class="code hl_function" href="classData.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64">year</a>() == 2026 &amp;&amp; d.<a class="code hl_function" href="classData.html#ace122dff1acb120059fbf41c6b0975fb">month</a>() == 10 &amp;&amp; d.<a class="code hl_function" href="classData.html#af8baf811d51adfa1ade5e67401d9a8d2">day</a>() == 13);</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <a class="code hl_class" href="classData.html">Data</a> invalida(2026, 13, 40);  <span class="comment">// o construtor não valida</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    assert(invalida.<a class="code hl_function" href="classData.html#ace122dff1acb120059fbf41c6b0975fb">month</a>() == 13 &amp;&amp; !invalida.<a class="code hl_function" href="classData.html#a0693535e64514ebdea90a3d3b94ba9ac">valid</a>());</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>}</div>
+</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="}">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a74f0fb8cc3b86b141ee5f01a40297ed5">   18</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a74f0fb8cc3b86b141ee5f01a40297ed5">unit_Data_copyConstructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <a class="code hl_class" href="classData.html">Data</a> original(2026, 10, 13);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <a class="code hl_class" href="classData.html">Data</a> copia(original);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    assert(copia == original);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    original = <a class="code hl_class" href="classData.html">Data</a>(2000, 1, 1);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    assert(copia == <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13));  <span class="comment">// cópia profunda: independente do original</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>}</div>
+</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="}">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a438de7507eeeebb1b53060c5920baed6">   26</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a438de7507eeeebb1b53060c5920baed6">unit_Data_operatorAssign</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <a class="code hl_class" href="classData.html">Data</a> d(2026, 10, 13);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_class" href="classData.html">Data</a> a;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    a = d;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    assert(a == d);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_class" href="classData.html">Data</a>&amp; mesma = a;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    a = mesma;  <span class="comment">// auto-atribuição</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    assert(a == d);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_class" href="classData.html">Data</a> b, c;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    b = c = d;  <span class="comment">// encadeamento devolve referência</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    assert(b == d &amp;&amp; c == d);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>}</div>
+</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a3fbfd7d0bc2f21a18df84550ab0321f8">   39</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a3fbfd7d0bc2f21a18df84550ab0321f8">unit_Data_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <a class="code hl_class" href="classData.html">Data</a>* d = <span class="keyword">new</span> <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">delete</span> d;  <span class="comment">// não há recursos alocados: só não pode falhar</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    { <a class="code hl_class" href="classData.html">Data</a> local(2026, 1, 1); }</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>}</div>
+</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="foldopen" id="foldopen00045" data-start="{" data-end="}">
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a3371b506b7c681171213fc44872684a1">   45</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a3371b506b7c681171213fc44872684a1">unit_Data_year</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13).year() == 2026);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    assert(<a class="code hl_class" href="classData.html">Data</a>().year() == 0);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>}</div>
+</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#acdbe87bc5076f10f152f12734173a708">   50</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#acdbe87bc5076f10f152f12734173a708">unit_Data_month</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13).month() == 10);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 1, 13).month() == 1);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
+</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="foldopen" id="foldopen00055" data-start="{" data-end="}">
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#aeed56364840ce5297dcd0507715a6484">   55</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#aeed56364840ce5297dcd0507715a6484">unit_Data_day</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13).day() == 13);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 31).day() == 31);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>}</div>
+</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="foldopen" id="foldopen00060" data-start="{" data-end="}">
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a65d4a444068fcbbfcfbc2eac34bb3b64">   60</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a65d4a444068fcbbfcfbc2eac34bb3b64">unit_Data_valid</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13).valid());</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2024, 2, 29).valid() &amp;&amp; !<a class="code hl_class" href="classData.html">Data</a>(2026, 2, 29).valid());  <span class="comment">// bissexto</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2000, 2, 29).valid() &amp;&amp; !<a class="code hl_class" href="classData.html">Data</a>(1900, 2, 29).valid());  <span class="comment">// regra dos 100/400</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    assert(!<a class="code hl_class" href="classData.html">Data</a>(2026, 13, 1).valid() &amp;&amp; !<a class="code hl_class" href="classData.html">Data</a>(2026, 0, 1).valid());</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    assert(!<a class="code hl_class" href="classData.html">Data</a>(2026, 4, 31).valid() &amp;&amp; !<a class="code hl_class" href="classData.html">Data</a>(2026, 1, 0).valid());</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    assert(!<a class="code hl_class" href="classData.html">Data</a>(1899, 12, 31).valid() &amp;&amp; !<a class="code hl_class" href="classData.html">Data</a>(3000, 1, 1).valid());</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    assert(!<a class="code hl_class" href="classData.html">Data</a>().valid());</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>}</div>
+</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="foldopen" id="foldopen00070" data-start="{" data-end="}">
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a202f0d9fd19c52291218f2bfb9a5e226">   70</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a202f0d9fd19c52291218f2bfb9a5e226">unit_Data_isNull</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    assert(<a class="code hl_class" href="classData.html">Data</a>().isNull());</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    assert(!<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13).isNull());</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    assert(!<a class="code hl_class" href="classData.html">Data</a>(0, 0, 1).isNull());</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>}</div>
+</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="foldopen" id="foldopen00076" data-start="{" data-end="}">
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a9f8ef0221584ebafc3bd8c113427a2cc">   76</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a9f8ef0221584ebafc3bd8c113427a2cc">unit_Data_key</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13).key() == 20261013);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    assert(<a class="code hl_class" href="classData.html">Data</a>().key() == 0);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 1, 2).key() &lt; <a class="code hl_class" href="classData.html">Data</a>(2026, 2, 1).key());</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>}</div>
+</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="foldopen" id="foldopen00082" data-start="{" data-end="}">
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#af599fa67a5aa51ae323464027ae7d415">   82</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#af599fa67a5aa51ae323464027ae7d415">unit_Data_toDays</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(1970, 1, 1).toDays() == 0);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(1970, 1, 2).toDays() == 1);</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(1969, 12, 31).toDays() == -1);</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 3, 1).toDays() - <a class="code hl_class" href="classData.html">Data</a>(2026, 2, 28).toDays() == 1);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2024, 3, 1).toDays() - <a class="code hl_class" href="classData.html">Data</a>(2024, 2, 28).toDays() == 2);  <span class="comment">// 29/02</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>}</div>
+</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
+<div class="foldopen" id="foldopen00090" data-start="{" data-end="}">
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#ab82f9cb47d0927ed1e50f1abd8e5159d">   90</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#ab82f9cb47d0927ed1e50f1abd8e5159d">unit_Data_toString</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13).toString() == <span class="stringliteral">&quot;13/10/2026&quot;</span>);</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 1, 5).toString() == <span class="stringliteral">&quot;05/01/2026&quot;</span>);</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    assert(<a class="code hl_class" href="classData.html">Data</a>().toString() == <span class="stringliteral">&quot;00/00/0000&quot;</span>);</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>}</div>
+</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
+<div class="foldopen" id="foldopen00096" data-start="{" data-end="}">
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#ab0bafc1583be6b8b670943594e0ebf15">   96</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#ab0bafc1583be6b8b670943594e0ebf15">unit_Data_operatorEqual</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13) == <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13));</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    assert(!(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13) == <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 14)));</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>}</div>
+</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="foldopen" id="foldopen00101" data-start="{" data-end="}">
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a0063166f3b3015f3bd95283fbdcb7402">  101</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a0063166f3b3015f3bd95283fbdcb7402">unit_Data_operatorNotEqual</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13) != <a class="code hl_class" href="classData.html">Data</a>(2026, 11, 13));</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    assert(!(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13) != <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13)));</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>}</div>
+</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span> </div>
+<div class="foldopen" id="foldopen00106" data-start="{" data-end="}">
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#aeb82ac9e54ea18c2f924f083ea5bf99e">  106</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#aeb82ac9e54ea18c2f924f083ea5bf99e">unit_Data_operatorLess</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 12) &lt; <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13));</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2025, 12, 31) &lt; <a class="code hl_class" href="classData.html">Data</a>(2026, 1, 1));</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    assert(!(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13) &lt; <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13)));</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>}</div>
+</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="foldopen" id="foldopen00112" data-start="{" data-end="}">
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a61ee5b79f19b822e22d2817ef90b074b">  112</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a61ee5b79f19b822e22d2817ef90b074b">unit_Data_operatorLessEqual</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13) &lt;= <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13));</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 12) &lt;= <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13));</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    assert(!(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 14) &lt;= <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13)));</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>}</div>
+</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span> </div>
+<div class="foldopen" id="foldopen00118" data-start="{" data-end="}">
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#af641b6aea19134a97921c8b1f3bc802e">  118</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#af641b6aea19134a97921c8b1f3bc802e">unit_Data_today</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    <a class="code hl_class" href="classData.html">Data</a> hoje = <a class="code hl_function" href="classData.html#aa3e1b32497071dfcf0a10b54ff7db152">Data::today</a>();</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    assert(hoje.<a class="code hl_function" href="classData.html#a0693535e64514ebdea90a3d3b94ba9ac">valid</a>());</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    assert(<a class="code hl_class" href="classData.html">Data</a>(2026, 1, 1) &lt;= hoje);</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>}</div>
+</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
+<div class="foldopen" id="foldopen00124" data-start="{" data-end="}">
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a3e85fc39cd0fa6be9341363d1fec14cb">  124</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a3e85fc39cd0fa6be9341363d1fec14cb">unit_Data_daysInMonth</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    assert(<a class="code hl_function" href="classData.html#a4b891f8a23e1acd50584660acd4fbcd9">Data::daysInMonth</a>(2026, 1) == 31 &amp;&amp; <a class="code hl_function" href="classData.html#a4b891f8a23e1acd50584660acd4fbcd9">Data::daysInMonth</a>(2026, 4) == 30);</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    assert(<a class="code hl_function" href="classData.html#a4b891f8a23e1acd50584660acd4fbcd9">Data::daysInMonth</a>(2026, 2) == 28 &amp;&amp; <a class="code hl_function" href="classData.html#a4b891f8a23e1acd50584660acd4fbcd9">Data::daysInMonth</a>(2024, 2) == 29);</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    assert(<a class="code hl_function" href="classData.html#a4b891f8a23e1acd50584660acd4fbcd9">Data::daysInMonth</a>(2026, 0) == 0 &amp;&amp; <a class="code hl_function" href="classData.html#a4b891f8a23e1acd50584660acd4fbcd9">Data::daysInMonth</a>(2026, 13) == 0);</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>}</div>
+</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="foldopen" id="foldopen00130" data-start="{" data-end="}">
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a5e0c03f0b1a76e3df72c4d6b1608e59f">  130</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a5e0c03f0b1a76e3df72c4d6b1608e59f">unit_Data_validTime</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    assert(<a class="code hl_function" href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a>(<span class="stringliteral">&quot;00:00&quot;</span>) &amp;&amp; <a class="code hl_function" href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a>(<span class="stringliteral">&quot;23:59&quot;</span>) &amp;&amp; <a class="code hl_function" href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a>(<span class="stringliteral">&quot;10:15&quot;</span>));</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    assert(!<a class="code hl_function" href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a>(<span class="stringliteral">&quot;24:00&quot;</span>) &amp;&amp; !<a class="code hl_function" href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a>(<span class="stringliteral">&quot;23:60&quot;</span>));</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    assert(!<a class="code hl_function" href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a>(<span class="stringliteral">&quot;9:15&quot;</span>) &amp;&amp; !<a class="code hl_function" href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a>(<span class="stringliteral">&quot;&quot;</span>) &amp;&amp; !<a class="code hl_function" href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a>(<span class="stringliteral">&quot;10h15&quot;</span>));</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>}</div>
+</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
+<div class="foldopen" id="foldopen00136" data-start="{" data-end="}">
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a17b962cad0f962343a859eb6e9c10ec0">  136</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a17b962cad0f962343a859eb6e9c10ec0">unit_Data_timeToMinutes</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    assert(<a class="code hl_function" href="classData.html#adb00a6d7015adc53890027338e59b44d">Data::timeToMinutes</a>(<span class="stringliteral">&quot;00:00&quot;</span>) == 0);</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    assert(<a class="code hl_function" href="classData.html#adb00a6d7015adc53890027338e59b44d">Data::timeToMinutes</a>(<span class="stringliteral">&quot;10:15&quot;</span>) == 615);</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    assert(<a class="code hl_function" href="classData.html#adb00a6d7015adc53890027338e59b44d">Data::timeToMinutes</a>(<span class="stringliteral">&quot;23:59&quot;</span>) == 23 * 60 + 59);</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    assert(<a class="code hl_function" href="classData.html#adb00a6d7015adc53890027338e59b44d">Data::timeToMinutes</a>(<span class="stringliteral">&quot;ab:cd&quot;</span>) == -1 &amp;&amp; <a class="code hl_function" href="classData.html#adb00a6d7015adc53890027338e59b44d">Data::timeToMinutes</a>(<span class="stringliteral">&quot;10:1&quot;</span>) == -1);</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>}</div>
+</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span> </div>
+<div class="foldopen" id="foldopen00143" data-start="{" data-end="}">
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#a82980ba47265835ca8f1e53cade3839d">  143</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#a82980ba47265835ca8f1e53cade3839d">unit_Data_timestamp</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    assert(<a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a>(<a class="code hl_class" href="classData.html">Data</a>(1970, 1, 1), <span class="stringliteral">&quot;00:00&quot;</span>) == 0);</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    assert(<a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a>(<a class="code hl_class" href="classData.html">Data</a>(1970, 1, 2), <span class="stringliteral">&quot;01:00&quot;</span>) == 86400 + 3600);</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    std::time_t abertura = <a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a>(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13), <span class="stringliteral">&quot;10:15&quot;</span>);</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    std::time_t reparo = <a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a>(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13), <span class="stringliteral">&quot;14:15&quot;</span>);</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    assert(reparo - abertura == 4 * 3600);  <span class="comment">// CT-01 de &quot;Registrar execução de OS&quot;: 240 min</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    assert(<a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a>(<a class="code hl_class" href="classData.html">Data</a>(), <span class="stringliteral">&quot;10:00&quot;</span>) == -1 &amp;&amp; <a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a>(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13), <span class="stringliteral">&quot;xx&quot;</span>) == -1);</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>}</div>
+</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
+<div class="foldopen" id="foldopen00152" data-start="{" data-end="}">
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#af11f92377b14f5ed006eeaf83c5ade33">  152</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#af11f92377b14f5ed006eeaf83c5ade33">unit_Data_now</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    std::time_t agora = <a class="code hl_function" href="classData.html#ac1678836d65320c0270092a144284edd">Data::now</a>();</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    assert(agora &gt; <a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a>(<a class="code hl_class" href="classData.html">Data</a>(2026, 1, 1), <span class="stringliteral">&quot;00:00&quot;</span>));</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    std::time_t inicioHoje = <a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a>(<a class="code hl_function" href="classData.html#aa3e1b32497071dfcf0a10b54ff7db152">Data::today</a>(), <span class="stringliteral">&quot;00:00&quot;</span>);</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    assert(agora &gt;= inicioHoje &amp;&amp; agora &lt; inicioHoje + 86400 + 60);  <span class="comment">// mesma escala de timestamp()</span></div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>}</div>
+</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span> </div>
+<div class="foldopen" id="foldopen00159" data-start="{" data-end="}">
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno"><a class="line" href="unit__Data_8cpp.html#af73181832aec8958648575e5777575d0">  159</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Data_8cpp.html#af73181832aec8958648575e5777575d0">run_unit_tests_Data</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>    <a class="code hl_function" href="unit__Data_8cpp.html#ad8a0e3a296641316f9aa6e277878e917">unit_Data_constructor</a>();</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a74f0fb8cc3b86b141ee5f01a40297ed5">unit_Data_copyConstructor</a>();</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a438de7507eeeebb1b53060c5920baed6">unit_Data_operatorAssign</a>();</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a3fbfd7d0bc2f21a18df84550ab0321f8">unit_Data_destructor</a>();</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a3371b506b7c681171213fc44872684a1">unit_Data_year</a>();</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    <a class="code hl_function" href="unit__Data_8cpp.html#acdbe87bc5076f10f152f12734173a708">unit_Data_month</a>();</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    <a class="code hl_function" href="unit__Data_8cpp.html#aeed56364840ce5297dcd0507715a6484">unit_Data_day</a>();</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a65d4a444068fcbbfcfbc2eac34bb3b64">unit_Data_valid</a>();</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a202f0d9fd19c52291218f2bfb9a5e226">unit_Data_isNull</a>();</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a9f8ef0221584ebafc3bd8c113427a2cc">unit_Data_key</a>();</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>    <a class="code hl_function" href="unit__Data_8cpp.html#af599fa67a5aa51ae323464027ae7d415">unit_Data_toDays</a>();</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    <a class="code hl_function" href="unit__Data_8cpp.html#ab82f9cb47d0927ed1e50f1abd8e5159d">unit_Data_toString</a>();</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>    <a class="code hl_function" href="unit__Data_8cpp.html#ab0bafc1583be6b8b670943594e0ebf15">unit_Data_operatorEqual</a>();</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a0063166f3b3015f3bd95283fbdcb7402">unit_Data_operatorNotEqual</a>();</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    <a class="code hl_function" href="unit__Data_8cpp.html#aeb82ac9e54ea18c2f924f083ea5bf99e">unit_Data_operatorLess</a>();</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a61ee5b79f19b822e22d2817ef90b074b">unit_Data_operatorLessEqual</a>();</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    <a class="code hl_function" href="unit__Data_8cpp.html#af641b6aea19134a97921c8b1f3bc802e">unit_Data_today</a>();</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a3e85fc39cd0fa6be9341363d1fec14cb">unit_Data_daysInMonth</a>();</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a5e0c03f0b1a76e3df72c4d6b1608e59f">unit_Data_validTime</a>();</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a17b962cad0f962343a859eb6e9c10ec0">unit_Data_timeToMinutes</a>();</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>    <a class="code hl_function" href="unit__Data_8cpp.html#a82980ba47265835ca8f1e53cade3839d">unit_Data_timestamp</a>();</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    <a class="code hl_function" href="unit__Data_8cpp.html#af11f92377b14f5ed006eeaf83c5ade33">unit_Data_now</a>();</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>    <a class="code hl_function" href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="stringliteral">&quot;Data&quot;</span>, 22);</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>}</div>
+</div>
+<div class="ttc" id="acenario__teste_8cpp_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html"><div class="ttname"><a href="cenario__teste_8h.html">cenario_teste.h</a></div></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="aclassData_html_a0693535e64514ebdea90a3d3b94ba9ac"><div class="ttname"><a href="classData.html#a0693535e64514ebdea90a3d3b94ba9ac">Data::valid</a></div><div class="ttdeci">bool valid() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00043">data.cpp:43</a></div></div>
+<div class="ttc" id="aclassData_html_a359fb7ccbb1ddab8150b12ef9a765813"><div class="ttname"><a href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a></div><div class="ttdeci">static std::time_t timestamp(const Data &amp;data, const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00100">data.cpp:100</a></div></div>
+<div class="ttc" id="aclassData_html_a3f12a9a51ee0bd2e05c7c74d3ddb7e64"><div class="ttname"><a href="classData.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64">Data::year</a></div><div class="ttdeci">int year() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00027">data.cpp:27</a></div></div>
+<div class="ttc" id="aclassData_html_a49d00e88cb7d57d63e8d48717ef4b0a1"><div class="ttname"><a href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a></div><div class="ttdeci">static bool validTime(const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00097">data.cpp:97</a></div></div>
+<div class="ttc" id="aclassData_html_a4b891f8a23e1acd50584660acd4fbcd9"><div class="ttname"><a href="classData.html#a4b891f8a23e1acd50584660acd4fbcd9">Data::daysInMonth</a></div><div class="ttdeci">static int daysInMonth(int ano, int mes)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00032">data.cpp:32</a></div></div>
+<div class="ttc" id="aclassData_html_aa3e1b32497071dfcf0a10b54ff7db152"><div class="ttname"><a href="classData.html#aa3e1b32497071dfcf0a10b54ff7db152">Data::today</a></div><div class="ttdeci">static Data today()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00077">data.cpp:77</a></div></div>
+<div class="ttc" id="aclassData_html_ac1678836d65320c0270092a144284edd"><div class="ttname"><a href="classData.html#ac1678836d65320c0270092a144284edd">Data::now</a></div><div class="ttdeci">static std::time_t now()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00107">data.cpp:107</a></div></div>
+<div class="ttc" id="aclassData_html_ace122dff1acb120059fbf41c6b0975fb"><div class="ttname"><a href="classData.html#ace122dff1acb120059fbf41c6b0975fb">Data::month</a></div><div class="ttdeci">int month() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00028">data.cpp:28</a></div></div>
+<div class="ttc" id="aclassData_html_adb00a6d7015adc53890027338e59b44d"><div class="ttname"><a href="classData.html#adb00a6d7015adc53890027338e59b44d">Data::timeToMinutes</a></div><div class="ttdeci">static int timeToMinutes(const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00084">data.cpp:84</a></div></div>
+<div class="ttc" id="aclassData_html_af8baf811d51adfa1ade5e67401d9a8d2"><div class="ttname"><a href="classData.html#af8baf811d51adfa1ade5e67401d9a8d2">Data::day</a></div><div class="ttdeci">int day() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00029">data.cpp:29</a></div></div>
+<div class="ttc" id="adata_8h_html"><div class="ttname"><a href="data_8h.html">data.h</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a0063166f3b3015f3bd95283fbdcb7402"><div class="ttname"><a href="unit__Data_8cpp.html#a0063166f3b3015f3bd95283fbdcb7402">unit_Data_operatorNotEqual</a></div><div class="ttdeci">void unit_Data_operatorNotEqual(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00101">unit_Data.cpp:101</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a17b962cad0f962343a859eb6e9c10ec0"><div class="ttname"><a href="unit__Data_8cpp.html#a17b962cad0f962343a859eb6e9c10ec0">unit_Data_timeToMinutes</a></div><div class="ttdeci">void unit_Data_timeToMinutes(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00136">unit_Data.cpp:136</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a202f0d9fd19c52291218f2bfb9a5e226"><div class="ttname"><a href="unit__Data_8cpp.html#a202f0d9fd19c52291218f2bfb9a5e226">unit_Data_isNull</a></div><div class="ttdeci">void unit_Data_isNull(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00070">unit_Data.cpp:70</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a3371b506b7c681171213fc44872684a1"><div class="ttname"><a href="unit__Data_8cpp.html#a3371b506b7c681171213fc44872684a1">unit_Data_year</a></div><div class="ttdeci">void unit_Data_year(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00045">unit_Data.cpp:45</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a3e85fc39cd0fa6be9341363d1fec14cb"><div class="ttname"><a href="unit__Data_8cpp.html#a3e85fc39cd0fa6be9341363d1fec14cb">unit_Data_daysInMonth</a></div><div class="ttdeci">void unit_Data_daysInMonth(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00124">unit_Data.cpp:124</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a3fbfd7d0bc2f21a18df84550ab0321f8"><div class="ttname"><a href="unit__Data_8cpp.html#a3fbfd7d0bc2f21a18df84550ab0321f8">unit_Data_destructor</a></div><div class="ttdeci">void unit_Data_destructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00039">unit_Data.cpp:39</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a438de7507eeeebb1b53060c5920baed6"><div class="ttname"><a href="unit__Data_8cpp.html#a438de7507eeeebb1b53060c5920baed6">unit_Data_operatorAssign</a></div><div class="ttdeci">void unit_Data_operatorAssign(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00026">unit_Data.cpp:26</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a5e0c03f0b1a76e3df72c4d6b1608e59f"><div class="ttname"><a href="unit__Data_8cpp.html#a5e0c03f0b1a76e3df72c4d6b1608e59f">unit_Data_validTime</a></div><div class="ttdeci">void unit_Data_validTime(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00130">unit_Data.cpp:130</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a61ee5b79f19b822e22d2817ef90b074b"><div class="ttname"><a href="unit__Data_8cpp.html#a61ee5b79f19b822e22d2817ef90b074b">unit_Data_operatorLessEqual</a></div><div class="ttdeci">void unit_Data_operatorLessEqual(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00112">unit_Data.cpp:112</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a65d4a444068fcbbfcfbc2eac34bb3b64"><div class="ttname"><a href="unit__Data_8cpp.html#a65d4a444068fcbbfcfbc2eac34bb3b64">unit_Data_valid</a></div><div class="ttdeci">void unit_Data_valid(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00060">unit_Data.cpp:60</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a74f0fb8cc3b86b141ee5f01a40297ed5"><div class="ttname"><a href="unit__Data_8cpp.html#a74f0fb8cc3b86b141ee5f01a40297ed5">unit_Data_copyConstructor</a></div><div class="ttdeci">void unit_Data_copyConstructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00018">unit_Data.cpp:18</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a82980ba47265835ca8f1e53cade3839d"><div class="ttname"><a href="unit__Data_8cpp.html#a82980ba47265835ca8f1e53cade3839d">unit_Data_timestamp</a></div><div class="ttdeci">void unit_Data_timestamp(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00143">unit_Data.cpp:143</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_a9f8ef0221584ebafc3bd8c113427a2cc"><div class="ttname"><a href="unit__Data_8cpp.html#a9f8ef0221584ebafc3bd8c113427a2cc">unit_Data_key</a></div><div class="ttdeci">void unit_Data_key(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00076">unit_Data.cpp:76</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_ab0bafc1583be6b8b670943594e0ebf15"><div class="ttname"><a href="unit__Data_8cpp.html#ab0bafc1583be6b8b670943594e0ebf15">unit_Data_operatorEqual</a></div><div class="ttdeci">void unit_Data_operatorEqual(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00096">unit_Data.cpp:96</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_ab82f9cb47d0927ed1e50f1abd8e5159d"><div class="ttname"><a href="unit__Data_8cpp.html#ab82f9cb47d0927ed1e50f1abd8e5159d">unit_Data_toString</a></div><div class="ttdeci">void unit_Data_toString(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00090">unit_Data.cpp:90</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_acdbe87bc5076f10f152f12734173a708"><div class="ttname"><a href="unit__Data_8cpp.html#acdbe87bc5076f10f152f12734173a708">unit_Data_month</a></div><div class="ttdeci">void unit_Data_month(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00050">unit_Data.cpp:50</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_ad8a0e3a296641316f9aa6e277878e917"><div class="ttname"><a href="unit__Data_8cpp.html#ad8a0e3a296641316f9aa6e277878e917">unit_Data_constructor</a></div><div class="ttdeci">void unit_Data_constructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00009">unit_Data.cpp:9</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_aeb82ac9e54ea18c2f924f083ea5bf99e"><div class="ttname"><a href="unit__Data_8cpp.html#aeb82ac9e54ea18c2f924f083ea5bf99e">unit_Data_operatorLess</a></div><div class="ttdeci">void unit_Data_operatorLess(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00106">unit_Data.cpp:106</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_aeed56364840ce5297dcd0507715a6484"><div class="ttname"><a href="unit__Data_8cpp.html#aeed56364840ce5297dcd0507715a6484">unit_Data_day</a></div><div class="ttdeci">void unit_Data_day(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00055">unit_Data.cpp:55</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_af11f92377b14f5ed006eeaf83c5ade33"><div class="ttname"><a href="unit__Data_8cpp.html#af11f92377b14f5ed006eeaf83c5ade33">unit_Data_now</a></div><div class="ttdeci">void unit_Data_now(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00152">unit_Data.cpp:152</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_af599fa67a5aa51ae323464027ae7d415"><div class="ttname"><a href="unit__Data_8cpp.html#af599fa67a5aa51ae323464027ae7d415">unit_Data_toDays</a></div><div class="ttdeci">void unit_Data_toDays(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00082">unit_Data.cpp:82</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_af641b6aea19134a97921c8b1f3bc802e"><div class="ttname"><a href="unit__Data_8cpp.html#af641b6aea19134a97921c8b1f3bc802e">unit_Data_today</a></div><div class="ttdeci">void unit_Data_today(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00118">unit_Data.cpp:118</a></div></div>
+<div class="ttc" id="aunit__Data_8cpp_html_af73181832aec8958648575e5777575d0"><div class="ttname"><a href="unit__Data_8cpp.html#af73181832aec8958648575e5777575d0">run_unit_tests_Data</a></div><div class="ttdeci">void run_unit_tests_Data(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00159">unit_Data.cpp:159</a></div></div>
+<div class="ttc" id="aunit__Data_8h_html"><div class="ttname"><a href="unit__Data_8h.html">unit_Data.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit__Data_8cpp.html">unit_Data.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

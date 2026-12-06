@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Referência do diretório test/unit</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 4</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('dir_6a07fdbc4b50e86806a88566ca8f66e4.html','',''); });
+$(function(){initNavTree('dir_6a07fdbc4b50e86806a88566ca8f66e4.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -116,14 +95,70 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dir_6a07fdbc4b
 <div class="dynheader">
 Grafo de dependências do diretório unit:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="dir_6a07fdbc4b50e86806a88566ca8f66e4_dep.svg" width="96" height="160"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="dir_6a07fdbc4b50e86806a88566ca8f66e4_dep.svg" width="99" height="163"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-files" class="groupheader"><a id="files" name="files"></a>
 Ficheiros</h2></td></tr>
-<tr class="memitem:main_2Ecpp" id="r_main_2Ecpp"><td class="memItemLeft"><a href="test_2unit_2main_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight"><a class="el" href="test_2unit_2main_8cpp.html">main.cpp</a></td></tr>
-<tr class="memitem:unit_5Ftests_2Ecpp" id="r_unit_5Ftests_2Ecpp"><td class="memItemLeft"><a href="unit__tests_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td></tr>
-<tr class="memitem:unit_5Ftests_2Eh" id="r_unit_5Ftests_2Eh"><td class="memItemLeft"><a href="unit__tests_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight"><a class="el" href="unit__tests_8h.html">unit_tests.h</a></td></tr>
+<tr class="memitem:cenario_5Fteste_2Ecpp" id="r_cenario_5Fteste_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="cenario__teste_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cenario__teste_8cpp.html">cenario_teste.cpp</a></td></tr>
+<tr class="memitem:cenario_5Fteste_2Eh" id="r_cenario_5Fteste_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="cenario__teste_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="cenario__teste_8h.html">cenario_teste.h</a></td></tr>
+<tr class="memitem:main_2Ecpp" id="r_main_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="test_2unit_2main_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="test_2unit_2main_8cpp.html">main.cpp</a></td></tr>
+<tr class="memitem:unit_5FAlerta_2Ecpp" id="r_unit_5FAlerta_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Alerta_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Alerta_8cpp.html">unit_Alerta.cpp</a></td></tr>
+<tr class="memitem:unit_5FAlerta_2Eh" id="r_unit_5FAlerta_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Alerta_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Alerta_8h.html">unit_Alerta.h</a></td></tr>
+<tr class="memitem:unit_5FColecao_2Ecpp" id="r_unit_5FColecao_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Colecao_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Colecao_8cpp.html">unit_Colecao.cpp</a></td></tr>
+<tr class="memitem:unit_5FColecao_2Eh" id="r_unit_5FColecao_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Colecao_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Colecao_8h.html">unit_Colecao.h</a></td></tr>
+<tr class="memitem:unit_5FConsulta_2Ecpp" id="r_unit_5FConsulta_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Consulta_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Consulta_8cpp.html">unit_Consulta.cpp</a></td></tr>
+<tr class="memitem:unit_5FConsulta_2Eh" id="r_unit_5FConsulta_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Consulta_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Consulta_8h.html">unit_Consulta.h</a></td></tr>
+<tr class="memitem:unit_5FDadosOcorrencia_2Ecpp" id="r_unit_5FDadosOcorrencia_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__DadosOcorrencia_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__DadosOcorrencia_8cpp.html">unit_DadosOcorrencia.cpp</a></td></tr>
+<tr class="memitem:unit_5FDadosOcorrencia_2Eh" id="r_unit_5FDadosOcorrencia_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__DadosOcorrencia_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__DadosOcorrencia_8h.html">unit_DadosOcorrencia.h</a></td></tr>
+<tr class="memitem:unit_5FDadosUsuario_2Ecpp" id="r_unit_5FDadosUsuario_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__DadosUsuario_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__DadosUsuario_8cpp.html">unit_DadosUsuario.cpp</a></td></tr>
+<tr class="memitem:unit_5FDadosUsuario_2Eh" id="r_unit_5FDadosUsuario_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__DadosUsuario_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__DadosUsuario_8h.html">unit_DadosUsuario.h</a></td></tr>
+<tr class="memitem:unit_5FData_2Ecpp" id="r_unit_5FData_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Data_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Data_8cpp.html">unit_Data.cpp</a></td></tr>
+<tr class="memitem:unit_5FData_2Eh" id="r_unit_5FData_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Data_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Data_8h.html">unit_Data.h</a></td></tr>
+<tr class="memitem:unit_5FExecucaoOS_2Ecpp" id="r_unit_5FExecucaoOS_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__ExecucaoOS_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__ExecucaoOS_8cpp.html">unit_ExecucaoOS.cpp</a></td></tr>
+<tr class="memitem:unit_5FExecucaoOS_2Eh" id="r_unit_5FExecucaoOS_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__ExecucaoOS_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__ExecucaoOS_8h.html">unit_ExecucaoOS.h</a></td></tr>
+<tr class="memitem:unit_5FFiltroAlerta_2Ecpp" id="r_unit_5FFiltroAlerta_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__FiltroAlerta_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__FiltroAlerta_8cpp.html">unit_FiltroAlerta.cpp</a></td></tr>
+<tr class="memitem:unit_5FFiltroAlerta_2Eh" id="r_unit_5FFiltroAlerta_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__FiltroAlerta_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__FiltroAlerta_8h.html">unit_FiltroAlerta.h</a></td></tr>
+<tr class="memitem:unit_5FFiltroHistorico_2Ecpp" id="r_unit_5FFiltroHistorico_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__FiltroHistorico_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__FiltroHistorico_8cpp.html">unit_FiltroHistorico.cpp</a></td></tr>
+<tr class="memitem:unit_5FFiltroHistorico_2Eh" id="r_unit_5FFiltroHistorico_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__FiltroHistorico_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__FiltroHistorico_8h.html">unit_FiltroHistorico.h</a></td></tr>
+<tr class="memitem:unit_5FFiltroOcorrencia_2Ecpp" id="r_unit_5FFiltroOcorrencia_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__FiltroOcorrencia_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__FiltroOcorrencia_8cpp.html">unit_FiltroOcorrencia.cpp</a></td></tr>
+<tr class="memitem:unit_5FFiltroOcorrencia_2Eh" id="r_unit_5FFiltroOcorrencia_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__FiltroOcorrencia_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__FiltroOcorrencia_8h.html">unit_FiltroOcorrencia.h</a></td></tr>
+<tr class="memitem:unit_5FIRepositorio_2Ecpp" id="r_unit_5FIRepositorio_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__IRepositorio_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IRepositorio_8cpp.html">unit_IRepositorio.cpp</a></td></tr>
+<tr class="memitem:unit_5FIRepositorio_2Eh" id="r_unit_5FIRepositorio_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__IRepositorio_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IRepositorio_8h.html">unit_IRepositorio.h</a></td></tr>
+<tr class="memitem:unit_5FIServico_2Ecpp" id="r_unit_5FIServico_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__IServico_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IServico_8cpp.html">unit_IServico.cpp</a></td></tr>
+<tr class="memitem:unit_5FIServico_2Eh" id="r_unit_5FIServico_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__IServico_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IServico_8h.html">unit_IServico.h</a></td></tr>
+<tr class="memitem:unit_5FIServicoOcorrencias_2Ecpp" id="r_unit_5FIServicoOcorrencias_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__IServicoOcorrencias_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IServicoOcorrencias_8cpp.html">unit_IServicoOcorrencias.cpp</a></td></tr>
+<tr class="memitem:unit_5FIServicoOcorrencias_2Eh" id="r_unit_5FIServicoOcorrencias_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__IServicoOcorrencias_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IServicoOcorrencias_8h.html">unit_IServicoOcorrencias.h</a></td></tr>
+<tr class="memitem:unit_5FIServicoOrdensServico_2Ecpp" id="r_unit_5FIServicoOrdensServico_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__IServicoOrdensServico_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IServicoOrdensServico_8cpp.html">unit_IServicoOrdensServico.cpp</a></td></tr>
+<tr class="memitem:unit_5FIServicoOrdensServico_2Eh" id="r_unit_5FIServicoOrdensServico_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__IServicoOrdensServico_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IServicoOrdensServico_8h.html">unit_IServicoOrdensServico.h</a></td></tr>
+<tr class="memitem:unit_5FIServicoUsuarios_2Ecpp" id="r_unit_5FIServicoUsuarios_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__IServicoUsuarios_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IServicoUsuarios_8cpp.html">unit_IServicoUsuarios.cpp</a></td></tr>
+<tr class="memitem:unit_5FIServicoUsuarios_2Eh" id="r_unit_5FIServicoUsuarios_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__IServicoUsuarios_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__IServicoUsuarios_8h.html">unit_IServicoUsuarios.h</a></td></tr>
+<tr class="memitem:unit_5FIterador_2Ecpp" id="r_unit_5FIterador_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Iterador_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Iterador_8cpp.html">unit_Iterador.cpp</a></td></tr>
+<tr class="memitem:unit_5FIterador_2Eh" id="r_unit_5FIterador_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Iterador_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Iterador_8h.html">unit_Iterador.h</a></td></tr>
+<tr class="memitem:unit_5FOcorrencia_2Ecpp" id="r_unit_5FOcorrencia_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Ocorrencia_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Ocorrencia_8cpp.html">unit_Ocorrencia.cpp</a></td></tr>
+<tr class="memitem:unit_5FOcorrencia_2Eh" id="r_unit_5FOcorrencia_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Ocorrencia_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Ocorrencia_8h.html">unit_Ocorrencia.h</a></td></tr>
+<tr class="memitem:unit_5FPendenciaSLA_2Ecpp" id="r_unit_5FPendenciaSLA_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__PendenciaSLA_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__PendenciaSLA_8cpp.html">unit_PendenciaSLA.cpp</a></td></tr>
+<tr class="memitem:unit_5FPendenciaSLA_2Eh" id="r_unit_5FPendenciaSLA_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__PendenciaSLA_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__PendenciaSLA_8h.html">unit_PendenciaSLA.h</a></td></tr>
+<tr class="memitem:unit_5FRegra_2Ecpp" id="r_unit_5FRegra_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Regra_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Regra_8cpp.html">unit_Regra.cpp</a></td></tr>
+<tr class="memitem:unit_5FRegra_2Eh" id="r_unit_5FRegra_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Regra_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Regra_8h.html">unit_Regra.h</a></td></tr>
+<tr class="memitem:unit_5FRegraCapacidadeEquipe_2Ecpp" id="r_unit_5FRegraCapacidadeEquipe_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__RegraCapacidadeEquipe_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__RegraCapacidadeEquipe_8cpp.html">unit_RegraCapacidadeEquipe.cpp</a></td></tr>
+<tr class="memitem:unit_5FRegraCapacidadeEquipe_2Eh" id="r_unit_5FRegraCapacidadeEquipe_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__RegraCapacidadeEquipe_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__RegraCapacidadeEquipe_8h.html">unit_RegraCapacidadeEquipe.h</a></td></tr>
+<tr class="memitem:unit_5FRepositorio_2Ecpp" id="r_unit_5FRepositorio_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Repositorio_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Repositorio_8cpp.html">unit_Repositorio.cpp</a></td></tr>
+<tr class="memitem:unit_5FRepositorio_2Eh" id="r_unit_5FRepositorio_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Repositorio_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Repositorio_8h.html">unit_Repositorio.h</a></td></tr>
+<tr class="memitem:unit_5FServico_2Ecpp" id="r_unit_5FServico_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Servico_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Servico_8cpp.html">unit_Servico.cpp</a></td></tr>
+<tr class="memitem:unit_5FServico_2Eh" id="r_unit_5FServico_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Servico_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Servico_8h.html">unit_Servico.h</a></td></tr>
+<tr class="memitem:unit_5FServicoOcorrencias_2Ecpp" id="r_unit_5FServicoOcorrencias_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__ServicoOcorrencias_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__ServicoOcorrencias_8cpp.html">unit_ServicoOcorrencias.cpp</a></td></tr>
+<tr class="memitem:unit_5FServicoOcorrencias_2Eh" id="r_unit_5FServicoOcorrencias_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__ServicoOcorrencias_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__ServicoOcorrencias_8h.html">unit_ServicoOcorrencias.h</a></td></tr>
+<tr class="memitem:unit_5FServicoOrdensServico_2Ecpp" id="r_unit_5FServicoOrdensServico_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__ServicoOrdensServico_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__ServicoOrdensServico_8cpp.html">unit_ServicoOrdensServico.cpp</a></td></tr>
+<tr class="memitem:unit_5FServicoOrdensServico_2Eh" id="r_unit_5FServicoOrdensServico_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__ServicoOrdensServico_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__ServicoOrdensServico_8h.html">unit_ServicoOrdensServico.h</a></td></tr>
+<tr class="memitem:unit_5FServicoUsuarios_2Ecpp" id="r_unit_5FServicoUsuarios_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__ServicoUsuarios_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__ServicoUsuarios_8cpp.html">unit_ServicoUsuarios.cpp</a></td></tr>
+<tr class="memitem:unit_5FServicoUsuarios_2Eh" id="r_unit_5FServicoUsuarios_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__ServicoUsuarios_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__ServicoUsuarios_8h.html">unit_ServicoUsuarios.h</a></td></tr>
+<tr class="memitem:unit_5FSessao_2Ecpp" id="r_unit_5FSessao_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Sessao_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Sessao_8cpp.html">unit_Sessao.cpp</a></td></tr>
+<tr class="memitem:unit_5FSessao_2Eh" id="r_unit_5FSessao_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Sessao_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Sessao_8h.html">unit_Sessao.h</a></td></tr>
+<tr class="memitem:unit_5Ftests_2Ecpp" id="r_unit_5Ftests_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__tests_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td></tr>
+<tr class="memitem:unit_5Ftests_2Eh" id="r_unit_5Ftests_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__tests_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__tests_8h.html">unit_tests.h</a></td></tr>
+<tr class="memitem:unit_5FUsuario_2Ecpp" id="r_unit_5FUsuario_2Ecpp"><td class="memItemLeft" align="right" valign="top"><a href="unit__Usuario_8cpp_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Usuario_8cpp.html">unit_Usuario.cpp</a></td></tr>
+<tr class="memitem:unit_5FUsuario_2Eh" id="r_unit_5FUsuario_2Eh"><td class="memItemLeft" align="right" valign="top"><a href="unit__Usuario_8h_source.html"><span class="icondoc"><div class="doc-icon"></div></span></a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="unit__Usuario_8h.html">unit_Usuario.h</a></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -139,7 +174,7 @@ Ficheiros</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

@@ -1,0 +1,143 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de src/i_servico.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('i__servico_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">i_servico.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="i__servico_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef URBANFIX_I_SERVICO_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define URBANFIX_I_SERVICO_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="sessao_8h.html">sessao.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">// INTERFACE da API: contrato comum a todos os serviços (abrir e encerrar sessões).</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment">// Não tem dados nem implementação: a classe concreta é Servico (servico.h).</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment">// Herança VIRTUAL nas interfaces derivadas (IServicoUsuarios, IServicoOcorrencias,</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// IServicoOrdensServico), para que a implementação de Servico seja a única.</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">// Classe abstrata: só existe por referência ou ponteiro; cópia proibida.</span></div>
+<div class="foldopen" id="foldopen00011" data-start="{" data-end="};">
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="classIServico.html">   11</a></span><span class="keyword">class </span><a class="code hl_function" href="classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico</a> {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classIServico.html#adc95f3e52c3d5dc60e7adc9dfd120143">   14</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classIServico.html#adc95f3e52c3d5dc60e7adc9dfd120143">~IServico</a>() {}</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">   21</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">add</a>(<span class="keyword">const</span> <a class="code hl_class" href="classSessao.html">Sessao</a>&amp; sessao) = 0;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="classIServico.html#a77a66682f18084647b88321de260f7a4">   28</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIServico.html#a77a66682f18084647b88321de260f7a4">remove</a>(<span class="keywordtype">int</span> idSessao) = 0;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1">   32</a></span>    <a class="code hl_function" href="classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico</a>() {}</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="classIServico.html#a1d8faa537e5d989019066ae386203098">   35</a></span>    <a class="code hl_function" href="classIServico.html#a1d8faa537e5d989019066ae386203098">IServico</a>(<span class="keyword">const</span> <a class="code hl_function" href="classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico</a>&amp;);             <span class="comment">// cópia proibida</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classIServico.html#a0d1bb7d82bbea75c535032099b255de3">   36</a></span>    <a class="code hl_function" href="classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico</a>&amp; <a class="code hl_function" href="classIServico.html#a0d1bb7d82bbea75c535032099b255de3">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico</a>&amp;);  <span class="comment">// atribuição proibida</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>};</div>
+</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclassIServico_html_a0cc734acf89e3e1fae54bca12f074ee4"><div class="ttname"><a href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add</a></div><div class="ttdeci">virtual int add(const Sessao &amp;sessao)=0</div></div>
+<div class="ttc" id="aclassIServico_html_a0d1bb7d82bbea75c535032099b255de3"><div class="ttname"><a href="classIServico.html#a0d1bb7d82bbea75c535032099b255de3">IServico::operator=</a></div><div class="ttdeci">IServico &amp; operator=(const IServico &amp;)</div></div>
+<div class="ttc" id="aclassIServico_html_a1d8faa537e5d989019066ae386203098"><div class="ttname"><a href="classIServico.html#a1d8faa537e5d989019066ae386203098">IServico::IServico</a></div><div class="ttdeci">IServico(const IServico &amp;)</div></div>
+<div class="ttc" id="aclassIServico_html_a77a66682f18084647b88321de260f7a4"><div class="ttname"><a href="classIServico.html#a77a66682f18084647b88321de260f7a4">IServico::remove</a></div><div class="ttdeci">virtual bool remove(int idSessao)=0</div></div>
+<div class="ttc" id="aclassIServico_html_a9dbad1a127fc74fe481d532fdc73d2c1"><div class="ttname"><a href="classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico::IServico</a></div><div class="ttdeci">IServico()</div><div class="ttdef"><b>Definição</b> <a href="#l00032">i_servico.h:32</a></div></div>
+<div class="ttc" id="aclassIServico_html_adc95f3e52c3d5dc60e7adc9dfd120143"><div class="ttname"><a href="classIServico.html#adc95f3e52c3d5dc60e7adc9dfd120143">IServico::~IServico</a></div><div class="ttdeci">virtual ~IServico()</div><div class="ttdef"><b>Definição</b> <a href="#l00014">i_servico.h:14</a></div></div>
+<div class="ttc" id="aclassSessao_html"><div class="ttname"><a href="classSessao.html">Sessao</a></div><div class="ttdef"><b>Definição</b> <a href="sessao_8h_source.html#l00008">sessao.h:8</a></div></div>
+<div class="ttc" id="asessao_8h_html"><div class="ttname"><a href="sessao_8h.html">sessao.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="i__servico_8h.html">i_servico.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

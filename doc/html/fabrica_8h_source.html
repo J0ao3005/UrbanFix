@@ -1,0 +1,142 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de src/fabrica.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('fabrica_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">fabrica.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="fabrica_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef URBANFIX_FABRICA_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define URBANFIX_FABRICA_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="i__servico__ocorrencias_8h.html">i_servico_ocorrencias.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="i__servico__ordens__servico_8h.html">i_servico_ordens_servico.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="i__servico__usuarios_8h.html">i_servico_usuarios.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="regra_8h.html">regra.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">// Fábrica (funções de escopo global): é o ÚNICO ponto do programa cliente que conhece</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment">// as classes concretas. A aplicação e os testes trabalham só com as interfaces.</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment">// Os objetos são criados com new; o chamador é o dono e os libera com delete</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// pela própria interface (os destrutores são virtuais).</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><a class="code hl_class" href="classIServicoUsuarios.html">IServicoUsuarios</a>* <a class="code hl_function" href="fabrica_8h.html#a3486b1269216833f0b27a736103b21d3">criarServicoUsuarios</a>();</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><a class="code hl_class" href="classIServicoOcorrencias.html">IServicoOcorrencias</a>* <a class="code hl_function" href="fabrica_8h.html#a71994899b8a1fddf9e8b024ab8d25b22">criarServicoOcorrencias</a>();</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><a class="code hl_class" href="classIServicoOrdensServico.html">IServicoOrdensServico</a>* <a class="code hl_function" href="fabrica_8h.html#a10a2223c64d649059b3bbbabaabaa13b">criarServicoOrdensServico</a>();</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><a class="code hl_class" href="classRegra.html">Regra&lt;DadosOcorrencia&gt;</a>* <a class="code hl_function" href="fabrica_8h.html#a40844ad7b6ee160feb14cb5bde88581c">criarRegraCapacidadeEquipe</a>(<span class="keywordtype">int</span> maxAtivas = 5, <span class="keywordtype">int</span> maxPesadosDia = 1);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclassIServicoOcorrencias_html"><div class="ttname"><a href="classIServicoOcorrencias.html">IServicoOcorrencias</a></div><div class="ttdef"><b>Definição</b> <a href="i__servico__ocorrencias_8h_source.html#l00015">i_servico_ocorrencias.h:16</a></div></div>
+<div class="ttc" id="aclassIServicoOrdensServico_html"><div class="ttname"><a href="classIServicoOrdensServico.html">IServicoOrdensServico</a></div><div class="ttdef"><b>Definição</b> <a href="i__servico__ordens__servico_8h_source.html#l00018">i_servico_ordens_servico.h:20</a></div></div>
+<div class="ttc" id="aclassIServicoUsuarios_html"><div class="ttname"><a href="classIServicoUsuarios.html">IServicoUsuarios</a></div><div class="ttdef"><b>Definição</b> <a href="i__servico__usuarios_8h_source.html#l00012">i_servico_usuarios.h:12</a></div></div>
+<div class="ttc" id="aclassRegra_html"><div class="ttname"><a href="classRegra.html">Regra</a></div><div class="ttdef"><b>Definição</b> <a href="regra_8h_source.html#l00009">regra.h:9</a></div></div>
+<div class="ttc" id="adados__ocorrencia_8h_html"><div class="ttname"><a href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a></div></div>
+<div class="ttc" id="afabrica_8h_html_a10a2223c64d649059b3bbbabaabaa13b"><div class="ttname"><a href="fabrica_8h.html#a10a2223c64d649059b3bbbabaabaa13b">criarServicoOrdensServico</a></div><div class="ttdeci">IServicoOrdensServico * criarServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="fabrica_8cpp_source.html#l00014">fabrica.cpp:14</a></div></div>
+<div class="ttc" id="afabrica_8h_html_a3486b1269216833f0b27a736103b21d3"><div class="ttname"><a href="fabrica_8h.html#a3486b1269216833f0b27a736103b21d3">criarServicoUsuarios</a></div><div class="ttdeci">IServicoUsuarios * criarServicoUsuarios()</div><div class="ttdef"><b>Definição</b> <a href="fabrica_8cpp_source.html#l00010">fabrica.cpp:10</a></div></div>
+<div class="ttc" id="afabrica_8h_html_a40844ad7b6ee160feb14cb5bde88581c"><div class="ttname"><a href="fabrica_8h.html#a40844ad7b6ee160feb14cb5bde88581c">criarRegraCapacidadeEquipe</a></div><div class="ttdeci">Regra&lt; DadosOcorrencia &gt; * criarRegraCapacidadeEquipe(int maxAtivas=5, int maxPesadosDia=1)</div><div class="ttdef"><b>Definição</b> <a href="fabrica_8cpp_source.html#l00016">fabrica.cpp:16</a></div></div>
+<div class="ttc" id="afabrica_8h_html_a71994899b8a1fddf9e8b024ab8d25b22"><div class="ttname"><a href="fabrica_8h.html#a71994899b8a1fddf9e8b024ab8d25b22">criarServicoOcorrencias</a></div><div class="ttdeci">IServicoOcorrencias * criarServicoOcorrencias()</div><div class="ttdef"><b>Definição</b> <a href="fabrica_8cpp_source.html#l00012">fabrica.cpp:12</a></div></div>
+<div class="ttc" id="ai__servico__ocorrencias_8h_html"><div class="ttname"><a href="i__servico__ocorrencias_8h.html">i_servico_ocorrencias.h</a></div></div>
+<div class="ttc" id="ai__servico__ordens__servico_8h_html"><div class="ttname"><a href="i__servico__ordens__servico_8h.html">i_servico_ordens_servico.h</a></div></div>
+<div class="ttc" id="ai__servico__usuarios_8h_html"><div class="ttname"><a href="i__servico__usuarios_8h.html">i_servico_usuarios.h</a></div></div>
+<div class="ttc" id="aregra_8h_html"><div class="ttname"><a href="regra_8h.html">regra.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="fabrica_8h.html">fabrica.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

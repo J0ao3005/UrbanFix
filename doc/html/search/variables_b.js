@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['ocorrencias_0',['ocorrencias',['../class_repositorio.html#a8bd4a66a893f7770df5e4db5ba3ac56b',1,'Repositorio']]]
+  ['nascimento_5f_0',['nascimento_',['../classDadosUsuario.html#a75885edda3cac6f356406b21a8e218a3',1,'DadosUsuario']]],
+  ['nome_5f_1',['nome_',['../classDadosUsuario.html#af2399532096fef950b0c5e40edefa357',1,'DadosUsuario']]]
 ];

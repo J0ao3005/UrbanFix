@@ -1,4 +1,4 @@
-# Análise de Design Patterns — UrbanFix (Sprint 5)
+# Análise de Design Patterns — UrbanFix (Sprints 5 e 6)
 
 Este documento descreve os padrões de projeto aplicados na arquitetura em camadas do **UrbanFix** (`core/` como DLL, `gui/` em Qt Widgets e `tests/` em QTest), detalhando a motivação arquitetural e as classes concretas do repositório.
 
@@ -40,6 +40,21 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
   * **Value Objects no domínio:** `DadosUsuario`, `DadosOcorrencia`, `Data`, `FiltroOcorrencia`, `FiltroHistorico` (`core/src/`).
 * **Motivação:** Trafegar dados simples (tipos primitivos e `std::string`/`std::vector`) entre a DLL e a GUI sem vazar regras internas ou referências mutáveis do núcleo.
 
+## 8. Separação Interface / Implementação e Fábrica (Sprint 6)
+* **Onde está aplicado:** interfaces `IServico`, `IServicoUsuarios`, `IServicoOcorrencias`,
+  `IServicoOrdensServico` e `IRepositorio` (`src/i_*.h`), implementadas por `Servico`, `ServicoUsuarios`,
+  `ServicoOcorrencias`, `ServicoOrdensServico` e `Repositorio`. A fábrica `src/fabrica.h`
+  (`criarServicoUsuarios()`, `criarServicoOcorrencias()`, `criarServicoOrdensServico()`,
+  `criarRegraCapacidadeEquipe()`) e a função global `repositorio()` são os únicos pontos que conhecem as
+  classes concretas.
+* **Motivação:** princípio da inversão de dependência (*programar para a interface*). `src/main.cpp`, os
+  testes funcionais e a fachada da DLL (`NucleoUrbanFixImpl`) só incluem interfaces; os serviços acessam o
+  armazenamento por `IRepositorio`. Trocar uma implementação (por exemplo, um repositório em banco de dados)
+  não altera nenhum cliente.
+* **Detalhe técnico:** as interfaces de serviço estendem `IServico` por **herança virtual**, e as classes
+  concretas herdam a guarda de sessões de `Servico`, que também estende `IServico` virtualmente. Assim há um
+  único subobjeto `IServico` e `Servico::add/remove` são os únicos sobrescritores.
+
 ---
 
 ## Resumo da Arquitetura em Camadas
@@ -48,5 +63,6 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
 | :--- | :--- | :--- | :--- |
 | **Apresentação (GUI)** | `gui/` (`UrbanFixGUI.exe`) | Telas Qt Designer, captura de entradas e exibição de tabelas/SLA | Observer (Signals/Slots) |
 | **Fronteira / Contrato** | `core/include/` | Interface abstrata e DTOs públicos | Facade, Factory Method, DTO |
+| **API do domínio** | `src/i_*.h` (e cópia em `core/src/`) | Interfaces dos serviços e do armazenamento | Interface/Implementação, Fábrica |
 | **Domínio e Serviços** | `core/src/` (`UrbanFixCore.dll`) | Regras de negócio, sessões, SLA e armazenamento | Singleton, Strategy/Specification, Iterator, Value Object |
 | **Qualidade / Automação** | `tests/` (`UrbanFixGuiTests.exe`) | Testes automatizados de DLL e GUI via `QTest` | Consome a mesma fronteira `INucleoUrbanFix` |

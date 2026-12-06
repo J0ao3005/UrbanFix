@@ -1,0 +1,143 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de src/utilitarios.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('utilitarios_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">utilitarios.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="utilitarios_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef URBANFIX_UTILITARIOS_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define URBANFIX_UTILITARIOS_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="data_8h.html">data.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment">// Funções de escopo global com as verificações de domínio que se repetiam nos</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// serviços e na interface de console (um único lugar para cada regra).</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>std::string <a class="code hl_function" href="utilitarios_8h.html#a464db3811e0d390f3c3df7c8af0a9ee8">aparar</a>(<span class="keyword">const</span> std::string&amp; texto);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keywordtype">bool</span> <a class="code hl_function" href="utilitarios_8h.html#afd9ff0c048b33c8424a9eb3f1f2a0132">textoParaData</a>(<span class="keyword">const</span> std::string&amp; texto, <a class="code hl_class" href="classData.html">Data</a>&amp; data);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keywordtype">bool</span> <a class="code hl_function" href="utilitarios_8h.html#aded9a9d3af008e0d90f3189f82f55dd0">dentroDoPeriodo</a>(<span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; data, <span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; inicio, <span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; fim);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="keywordtype">bool</span> <a class="code hl_function" href="utilitarios_8h.html#a41fe2e1440ea0fc30f6b81feda2043cf">visaoTotal</a>(<span class="keyword">const</span> std::string&amp; papel);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keywordtype">bool</span> <a class="code hl_function" href="utilitarios_8h.html#a26f576e89ed957c1fbceefc8439fd15b">papelCadastravel</a>(<span class="keyword">const</span> std::string&amp; papel);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="keywordtype">bool</span> <a class="code hl_function" href="utilitarios_8h.html#aef573b14276b2853c6498a64537c6a2c">papelComEquipe</a>(<span class="keyword">const</span> std::string&amp; papel);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="keywordtype">bool</span> <a class="code hl_function" href="utilitarios_8h.html#ab064e0fe8cbf6b0c13477feba2e4bb07">porteValido</a>(<span class="keyword">const</span> std::string&amp; porte);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="keywordtype">bool</span> <a class="code hl_function" href="utilitarios_8h.html#a6adbf30a21ad01e30eb3e8cb4680be9c">situacaoExecucaoValida</a>(<span class="keyword">const</span> std::string&amp; situacao);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="adata_8h_html"><div class="ttname"><a href="data_8h.html">data.h</a></div></div>
+<div class="ttc" id="autilitarios_8h_html_a26f576e89ed957c1fbceefc8439fd15b"><div class="ttname"><a href="utilitarios_8h.html#a26f576e89ed957c1fbceefc8439fd15b">papelCadastravel</a></div><div class="ttdeci">bool papelCadastravel(const std::string &amp;papel)</div><div class="ttdef"><b>Definição</b> <a href="utilitarios_8cpp_source.html#l00047">utilitarios.cpp:47</a></div></div>
+<div class="ttc" id="autilitarios_8h_html_a41fe2e1440ea0fc30f6b81feda2043cf"><div class="ttname"><a href="utilitarios_8h.html#a41fe2e1440ea0fc30f6b81feda2043cf">visaoTotal</a></div><div class="ttdeci">bool visaoTotal(const std::string &amp;papel)</div><div class="ttdef"><b>Definição</b> <a href="utilitarios_8cpp_source.html#l00043">utilitarios.cpp:43</a></div></div>
+<div class="ttc" id="autilitarios_8h_html_a464db3811e0d390f3c3df7c8af0a9ee8"><div class="ttname"><a href="utilitarios_8h.html#a464db3811e0d390f3c3df7c8af0a9ee8">aparar</a></div><div class="ttdeci">std::string aparar(const std::string &amp;texto)</div><div class="ttdef"><b>Definição</b> <a href="utilitarios_8cpp_source.html#l00008">utilitarios.cpp:8</a></div></div>
+<div class="ttc" id="autilitarios_8h_html_a6adbf30a21ad01e30eb3e8cb4680be9c"><div class="ttname"><a href="utilitarios_8h.html#a6adbf30a21ad01e30eb3e8cb4680be9c">situacaoExecucaoValida</a></div><div class="ttdeci">bool situacaoExecucaoValida(const std::string &amp;situacao)</div><div class="ttdef"><b>Definição</b> <a href="utilitarios_8cpp_source.html#l00057">utilitarios.cpp:57</a></div></div>
+<div class="ttc" id="autilitarios_8h_html_ab064e0fe8cbf6b0c13477feba2e4bb07"><div class="ttname"><a href="utilitarios_8h.html#ab064e0fe8cbf6b0c13477feba2e4bb07">porteValido</a></div><div class="ttdeci">bool porteValido(const std::string &amp;porte)</div><div class="ttdef"><b>Definição</b> <a href="utilitarios_8cpp_source.html#l00055">utilitarios.cpp:55</a></div></div>
+<div class="ttc" id="autilitarios_8h_html_aded9a9d3af008e0d90f3189f82f55dd0"><div class="ttname"><a href="utilitarios_8h.html#aded9a9d3af008e0d90f3189f82f55dd0">dentroDoPeriodo</a></div><div class="ttdeci">bool dentroDoPeriodo(const Data &amp;data, const Data &amp;inicio, const Data &amp;fim)</div><div class="ttdef"><b>Definição</b> <a href="utilitarios_8cpp_source.html#l00037">utilitarios.cpp:37</a></div></div>
+<div class="ttc" id="autilitarios_8h_html_aef573b14276b2853c6498a64537c6a2c"><div class="ttname"><a href="utilitarios_8h.html#aef573b14276b2853c6498a64537c6a2c">papelComEquipe</a></div><div class="ttdeci">bool papelComEquipe(const std::string &amp;papel)</div><div class="ttdef"><b>Definição</b> <a href="utilitarios_8cpp_source.html#l00051">utilitarios.cpp:51</a></div></div>
+<div class="ttc" id="autilitarios_8h_html_afd9ff0c048b33c8424a9eb3f1f2a0132"><div class="ttname"><a href="utilitarios_8h.html#afd9ff0c048b33c8424a9eb3f1f2a0132">textoParaData</a></div><div class="ttdeci">bool textoParaData(const std::string &amp;texto, Data &amp;data)</div><div class="ttdef"><b>Definição</b> <a href="utilitarios_8cpp_source.html#l00017">utilitarios.cpp:17</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="utilitarios_8h.html">utilitarios.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

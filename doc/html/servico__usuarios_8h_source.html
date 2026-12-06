@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Código-Fonte de src/servico_usuarios.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 4</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('servico__usuarios_8h_source.html','',''); });
+$(function(){initNavTree('servico__usuarios_8h_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -119,45 +98,50 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('servico__usuar
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="dados__usuario_8h.html">dados_usuario.h</a>&quot;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="regra_8h.html">regra.h</a>&quot;</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="servico_8h.html">servico.h</a>&quot;</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="usuario_8h.html">usuario.h</a>&quot;</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment">// Cadastro de usuários (somente Administrador). Cópia proibida.</span></div>
-<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="class_servico_usuarios.html">   12</a></span><span class="keyword">class </span><a class="code hl_function" href="class_servico_usuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a> : <span class="keyword">public</span> <a class="code hl_function" href="class_servico.html#ac09bc43f67d81b5c42f308acf8f7b81d">Servico</a> {</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <a class="code hl_function" href="class_servico_usuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a>();</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keyword">virtual</span> <a class="code hl_function" href="class_servico_usuarios.html#a488c28ced90b5051803018f839a63aea">~ServicoUsuarios</a>();</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keyword">using </span><a class="code hl_function" href="class_servico.html#ad696b82117a09e19143abecfbdbda65e">Servico::add</a>;  <span class="comment">// add(const Sessao&amp;): int</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_servico_usuarios.html#a0ce9f002f1289e7b75ccb2a0e8c0199b">registrar</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_dados_usuario.html">DadosUsuario</a>&amp; dados, <a class="code hl_class" href="class_usuario.html">Usuario</a>&amp; usuario, <span class="keywordtype">int</span> idSessao);</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span></div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_servico_usuarios.html#acea8a92c1c08e07c36e6815104eda035">add</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_regra.html">Regra&lt;DadosUsuario&gt;</a>&amp; regra);</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="class_servico_usuarios.html#afb44f32a940d1911d7be9dfc15a92158">   48</a></span>    <a class="code hl_function" href="class_servico_usuarios.html#afb44f32a940d1911d7be9dfc15a92158">ServicoUsuarios</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_servico_usuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a>&amp;);             <span class="comment">// cópia proibida</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="class_servico_usuarios.html#afd22f9ced893204511aeb7a1d0d6bf73">   49</a></span>    <a class="code hl_function" href="class_servico_usuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a>&amp; <a class="code hl_function" href="class_servico_usuarios.html#afd22f9ced893204511aeb7a1d0d6bf73">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_servico_usuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a>&amp;);  <span class="comment">// atribuição proibida</span></div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="class_servico_usuarios.html#ab719e70735f07a07581a1b79321c2a20">   51</a></span>    std::vector&lt;const Regra&lt;DadosUsuario&gt;*&gt; <a class="code hl_variable" href="class_servico_usuarios.html#ab719e70735f07a07581a1b79321c2a20">regras_</a>;</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>};</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="i__servico__usuarios_8h.html">i_servico_usuarios.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="regra_8h.html">regra.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="servico_8h.html">servico.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="usuario_8h.html">usuario.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment">// CLASSE CONCRETA da interface IServicoUsuarios: cadastro de usuários (somente</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// Administrador). Herda de Servico a guarda das sessões. Cópia proibida.</span></div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classServicoUsuarios.html">   14</a></span><span class="keyword">class </span><a class="code hl_function" href="classServicoUsuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a> : <span class="keyword">public</span> <a class="code hl_function" href="classIServicoUsuarios.html#a53905d1884d8a4417a160877cd2796fa">IServicoUsuarios</a>, <span class="keyword">public</span> <a class="code hl_function" href="classServico.html#ac09bc43f67d81b5c42f308acf8f7b81d">Servico</a> {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <a class="code hl_function" href="classServicoUsuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a>();</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classServicoUsuarios.html#adb20afc107bdf92ebd42c7ca5d855353">~ServicoUsuarios</a>();</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keyword">using </span><a class="code hl_function" href="classServico.html#ad696b82117a09e19143abecfbdbda65e">Servico::add</a>;  <span class="comment">// add(const Sessao&amp;): int</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classServicoUsuarios.html#a0ce9f002f1289e7b75ccb2a0e8c0199b">registrar</a>(<span class="keyword">const</span> <a class="code hl_class" href="classDadosUsuario.html">DadosUsuario</a>&amp; dados, <a class="code hl_class" href="classUsuario.html">Usuario</a>&amp; usuario, <span class="keywordtype">int</span> idSessao);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classServicoUsuarios.html#acea8a92c1c08e07c36e6815104eda035">add</a>(<span class="keyword">const</span> <a class="code hl_class" href="classRegra.html">Regra&lt;DadosUsuario&gt;</a>&amp; regra);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classServicoUsuarios.html#afb44f32a940d1911d7be9dfc15a92158">   50</a></span>    <a class="code hl_function" href="classServicoUsuarios.html#afb44f32a940d1911d7be9dfc15a92158">ServicoUsuarios</a>(<span class="keyword">const</span> <a class="code hl_function" href="classServicoUsuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a>&amp;);             <span class="comment">// cópia proibida</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classServicoUsuarios.html#afd22f9ced893204511aeb7a1d0d6bf73">   51</a></span>    <a class="code hl_function" href="classServicoUsuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a>&amp; <a class="code hl_function" href="classServicoUsuarios.html#afd22f9ced893204511aeb7a1d0d6bf73">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classServicoUsuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios</a>&amp;);  <span class="comment">// atribuição proibida</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="classServicoUsuarios.html#ab719e70735f07a07581a1b79321c2a20">   53</a></span>    std::vector&lt;const Regra&lt;DadosUsuario&gt;*&gt; <a class="code hl_variable" href="classServicoUsuarios.html#ab719e70735f07a07581a1b79321c2a20">regras_</a>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>};</div>
 </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="preprocessor">#endif</span></div>
-<div class="ttc" id="aclass_dados_usuario_html"><div class="ttname"><a href="class_dados_usuario.html">DadosUsuario</a></div><div class="ttdef"><b>Definição</b> <a href="dados__usuario_8h_source.html#l00009">dados_usuario.h:9</a></div></div>
-<div class="ttc" id="aclass_regra_html"><div class="ttname"><a href="class_regra.html">Regra</a></div><div class="ttdef"><b>Definição</b> <a href="regra_8h_source.html#l00009">regra.h:9</a></div></div>
-<div class="ttc" id="aclass_servico_html_ac09bc43f67d81b5c42f308acf8f7b81d"><div class="ttname"><a href="class_servico.html#ac09bc43f67d81b5c42f308acf8f7b81d">Servico::Servico</a></div><div class="ttdeci">Servico()</div><div class="ttdef"><b>Definição</b> <a href="servico_8cpp_source.html#l00006">servico.cpp:6</a></div></div>
-<div class="ttc" id="aclass_servico_html_ad696b82117a09e19143abecfbdbda65e"><div class="ttname"><a href="class_servico.html#ad696b82117a09e19143abecfbdbda65e">Servico::add</a></div><div class="ttdeci">int add(const Sessao &amp;sessao)</div><div class="ttdef"><b>Definição</b> <a href="servico_8cpp_source.html#l00012">servico.cpp:12</a></div></div>
-<div class="ttc" id="aclass_servico_usuarios_html_a0ce9f002f1289e7b75ccb2a0e8c0199b"><div class="ttname"><a href="class_servico_usuarios.html#a0ce9f002f1289e7b75ccb2a0e8c0199b">ServicoUsuarios::registrar</a></div><div class="ttdeci">bool registrar(const DadosUsuario &amp;dados, Usuario &amp;usuario, int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__usuarios_8cpp_source.html#l00016">servico_usuarios.cpp:16</a></div></div>
-<div class="ttc" id="aclass_servico_usuarios_html_a488c28ced90b5051803018f839a63aea"><div class="ttname"><a href="class_servico_usuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios::ServicoUsuarios</a></div><div class="ttdeci">ServicoUsuarios()</div><div class="ttdef"><b>Definição</b> <a href="servico__usuarios_8cpp_source.html#l00007">servico_usuarios.cpp:7</a></div></div>
-<div class="ttc" id="aclass_servico_usuarios_html_ab719e70735f07a07581a1b79321c2a20"><div class="ttname"><a href="class_servico_usuarios.html#ab719e70735f07a07581a1b79321c2a20">ServicoUsuarios::regras_</a></div><div class="ttdeci">std::vector&lt; const Regra&lt; DadosUsuario &gt; * &gt; regras_</div><div class="ttdef"><b>Definição</b> <a href="#l00051">servico_usuarios.h:51</a></div></div>
-<div class="ttc" id="aclass_servico_usuarios_html_acea8a92c1c08e07c36e6815104eda035"><div class="ttname"><a href="class_servico_usuarios.html#acea8a92c1c08e07c36e6815104eda035">ServicoUsuarios::add</a></div><div class="ttdeci">void add(const Regra&lt; DadosUsuario &gt; &amp;regra)</div><div class="ttdef"><b>Definição</b> <a href="servico__usuarios_8cpp_source.html#l00013">servico_usuarios.cpp:13</a></div></div>
-<div class="ttc" id="aclass_servico_usuarios_html_afb44f32a940d1911d7be9dfc15a92158"><div class="ttname"><a href="class_servico_usuarios.html#afb44f32a940d1911d7be9dfc15a92158">ServicoUsuarios::ServicoUsuarios</a></div><div class="ttdeci">ServicoUsuarios(const ServicoUsuarios &amp;)</div></div>
-<div class="ttc" id="aclass_servico_usuarios_html_afd22f9ced893204511aeb7a1d0d6bf73"><div class="ttname"><a href="class_servico_usuarios.html#afd22f9ced893204511aeb7a1d0d6bf73">ServicoUsuarios::operator=</a></div><div class="ttdeci">ServicoUsuarios &amp; operator=(const ServicoUsuarios &amp;)</div></div>
-<div class="ttc" id="aclass_usuario_html"><div class="ttname"><a href="class_usuario.html">Usuario</a></div><div class="ttdef"><b>Definição</b> <a href="usuario_8h_source.html#l00011">usuario.h:11</a></div></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclassDadosUsuario_html"><div class="ttname"><a href="classDadosUsuario.html">DadosUsuario</a></div><div class="ttdef"><b>Definição</b> <a href="dados__usuario_8h_source.html#l00009">dados_usuario.h:9</a></div></div>
+<div class="ttc" id="aclassIServicoUsuarios_html_a53905d1884d8a4417a160877cd2796fa"><div class="ttname"><a href="classIServicoUsuarios.html#a53905d1884d8a4417a160877cd2796fa">IServicoUsuarios::IServicoUsuarios</a></div><div class="ttdeci">IServicoUsuarios()</div><div class="ttdef"><b>Definição</b> <a href="i__servico__usuarios_8h_source.html#l00039">i_servico_usuarios.h:39</a></div></div>
+<div class="ttc" id="aclassRegra_html"><div class="ttname"><a href="classRegra.html">Regra</a></div><div class="ttdef"><b>Definição</b> <a href="regra_8h_source.html#l00009">regra.h:9</a></div></div>
+<div class="ttc" id="aclassServicoUsuarios_html_a0ce9f002f1289e7b75ccb2a0e8c0199b"><div class="ttname"><a href="classServicoUsuarios.html#a0ce9f002f1289e7b75ccb2a0e8c0199b">ServicoUsuarios::registrar</a></div><div class="ttdeci">virtual bool registrar(const DadosUsuario &amp;dados, Usuario &amp;usuario, int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__usuarios_8cpp_source.html#l00017">servico_usuarios.cpp:17</a></div></div>
+<div class="ttc" id="aclassServicoUsuarios_html_a488c28ced90b5051803018f839a63aea"><div class="ttname"><a href="classServicoUsuarios.html#a488c28ced90b5051803018f839a63aea">ServicoUsuarios::ServicoUsuarios</a></div><div class="ttdeci">ServicoUsuarios()</div><div class="ttdef"><b>Definição</b> <a href="servico__usuarios_8cpp_source.html#l00008">servico_usuarios.cpp:8</a></div></div>
+<div class="ttc" id="aclassServicoUsuarios_html_ab719e70735f07a07581a1b79321c2a20"><div class="ttname"><a href="classServicoUsuarios.html#ab719e70735f07a07581a1b79321c2a20">ServicoUsuarios::regras_</a></div><div class="ttdeci">std::vector&lt; const Regra&lt; DadosUsuario &gt; * &gt; regras_</div><div class="ttdef"><b>Definição</b> <a href="#l00053">servico_usuarios.h:53</a></div></div>
+<div class="ttc" id="aclassServicoUsuarios_html_acea8a92c1c08e07c36e6815104eda035"><div class="ttname"><a href="classServicoUsuarios.html#acea8a92c1c08e07c36e6815104eda035">ServicoUsuarios::add</a></div><div class="ttdeci">virtual void add(const Regra&lt; DadosUsuario &gt; &amp;regra)</div><div class="ttdef"><b>Definição</b> <a href="servico__usuarios_8cpp_source.html#l00014">servico_usuarios.cpp:14</a></div></div>
+<div class="ttc" id="aclassServicoUsuarios_html_adb20afc107bdf92ebd42c7ca5d855353"><div class="ttname"><a href="classServicoUsuarios.html#adb20afc107bdf92ebd42c7ca5d855353">ServicoUsuarios::~ServicoUsuarios</a></div><div class="ttdeci">virtual ~ServicoUsuarios()</div><div class="ttdef"><b>Definição</b> <a href="servico__usuarios_8cpp_source.html#l00011">servico_usuarios.cpp:11</a></div></div>
+<div class="ttc" id="aclassServicoUsuarios_html_afb44f32a940d1911d7be9dfc15a92158"><div class="ttname"><a href="classServicoUsuarios.html#afb44f32a940d1911d7be9dfc15a92158">ServicoUsuarios::ServicoUsuarios</a></div><div class="ttdeci">ServicoUsuarios(const ServicoUsuarios &amp;)</div></div>
+<div class="ttc" id="aclassServicoUsuarios_html_afd22f9ced893204511aeb7a1d0d6bf73"><div class="ttname"><a href="classServicoUsuarios.html#afd22f9ced893204511aeb7a1d0d6bf73">ServicoUsuarios::operator=</a></div><div class="ttdeci">ServicoUsuarios &amp; operator=(const ServicoUsuarios &amp;)</div></div>
+<div class="ttc" id="aclassServico_html_ac09bc43f67d81b5c42f308acf8f7b81d"><div class="ttname"><a href="classServico.html#ac09bc43f67d81b5c42f308acf8f7b81d">Servico::Servico</a></div><div class="ttdeci">Servico()</div><div class="ttdef"><b>Definição</b> <a href="servico_8cpp_source.html#l00006">servico.cpp:6</a></div></div>
+<div class="ttc" id="aclassServico_html_ad696b82117a09e19143abecfbdbda65e"><div class="ttname"><a href="classServico.html#ad696b82117a09e19143abecfbdbda65e">Servico::add</a></div><div class="ttdeci">virtual int add(const Sessao &amp;sessao)</div><div class="ttdef"><b>Definição</b> <a href="servico_8cpp_source.html#l00012">servico.cpp:12</a></div></div>
+<div class="ttc" id="aclassUsuario_html"><div class="ttname"><a href="classUsuario.html">Usuario</a></div><div class="ttdef"><b>Definição</b> <a href="usuario_8h_source.html#l00011">usuario.h:11</a></div></div>
 <div class="ttc" id="adados__usuario_8h_html"><div class="ttname"><a href="dados__usuario_8h.html">dados_usuario.h</a></div></div>
+<div class="ttc" id="ai__servico__usuarios_8h_html"><div class="ttname"><a href="i__servico__usuarios_8h.html">i_servico_usuarios.h</a></div></div>
 <div class="ttc" id="aregra_8h_html"><div class="ttname"><a href="regra_8h.html">regra.h</a></div></div>
 <div class="ttc" id="aservico_8h_html"><div class="ttname"><a href="servico_8h.html">servico.h</a></div></div>
 <div class="ttc" id="ausuario_8h_html"><div class="ttname"><a href="usuario_8h.html">usuario.h</a></div></div>
@@ -168,7 +152,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('servico__usuar
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="servico__usuarios_8h.html">servico_usuarios.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>
