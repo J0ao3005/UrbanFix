@@ -4,12 +4,14 @@
 #include <vector>
 
 #include "dados_usuario.h"
+#include "i_servico_usuarios.h"
 #include "regra.h"
 #include "servico.h"
 #include "usuario.h"
 
-// Cadastro de usuários (somente Administrador). Cópia proibida.
-class ServicoUsuarios : public Servico {
+// CLASSE CONCRETA da interface IServicoUsuarios: cadastro de usuários (somente
+// Administrador). Herda de Servico a guarda das sessões. Cópia proibida.
+class ServicoUsuarios : public IServicoUsuarios, public Servico {
 public:
     /** Construtor padrão. Entradas: nenhuma. Saída: serviço sem sessões e sem regras. */
     ServicoUsuarios();
@@ -35,14 +37,14 @@ public:
      * Saída: true se o usuário foi criado; false se alguma validação falhou
      *        (nada é gravado e 'usuario' não muda).
      */
-    bool registrar(const DadosUsuario& dados, Usuario& usuario, int idSessao);
+    virtual bool registrar(const DadosUsuario& dados, Usuario& usuario, int idSessao);
 
     /**
      * Pluga uma regra da prefeitura cliente.
      * Entrada: regra (só a referência é guardada; ela deve existir enquanto o serviço for usado).
      * Saída: nenhuma.
      */
-    void add(const Regra<DadosUsuario>& regra);
+    virtual void add(const Regra<DadosUsuario>& regra);
 
 private:
     ServicoUsuarios(const ServicoUsuarios&);             // cópia proibida

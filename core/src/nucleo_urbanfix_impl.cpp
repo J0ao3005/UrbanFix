@@ -1,6 +1,5 @@
 #include "../include/i_nucleo_urbanfix.h"
 
-#include <cstdio>
 #include <map>
 #include <memory>
 #include <string>
@@ -18,43 +17,27 @@
 #include "filtro_ocorrencia.h"
 #include "ocorrencia.h"
 #include "pendencia_sla.h"
-#include "regra_capacidade_equipe.h"
-#include "repositorio.h"
-#include "servico_ocorrencias.h"
-#include "servico_ordens_servico.h"
-#include "servico_usuarios.h"
+#include "fabrica.h"
+#include "i_repositorio.h"
+#include "i_servico_ocorrencias.h"
+#include "i_servico_ordens_servico.h"
+#include "i_servico_usuarios.h"
 #include "sessao.h"
 #include "usuario.h"
+#include "utilitarios.h"
 
 namespace {
 
-std::string trim(const std::string& s) {
-    const std::string espacos = " \t\r\n";
-    const std::size_t inicio = s.find_first_not_of(espacos);
-    if (inicio == std::string::npos) {
-        return "";
-    }
-    const std::size_t fim = s.find_last_not_of(espacos);
-    return s.substr(inicio, fim - inicio + 1);
-}
+std::string trim(const std::string& s) { return aparar(s); }
 
-// Aceita "dd/mm/aaaa" (padrao Data::toString) e "aaaa-mm-dd".
+// Aceita "dd/mm/aaaa" (padrao Data::toString) e "aaaa-mm-dd" (funcao global textoParaData).
 // Texto vazio retorna Data() (nula, usada em filtros sem limite).
-Data parseData(const std::string& textoOriginal) {
-    const std::string texto = trim(textoOriginal);
-    if (texto.empty()) {
-        return Data();
+Data parseData(const std::string& texto) {
+    Data data;
+    if (!textoParaData(texto, data)) {
+        return Data(1, 1, 1); // nao nula e invalida (rejeitada pela validacao)
     }
-
-    int p1 = 0, p2 = 0, p3 = 0;
-    char extra = '\0';
-    if (std::sscanf(texto.c_str(), "%d/%d/%d%c", &p1, &p2, &p3, &extra) == 3) {
-        return Data(p3, p2, p1);
-    }
-    if (std::sscanf(texto.c_str(), "%d-%d-%d%c", &p1, &p2, &p3, &extra) == 3) {
-        return Data(p1, p2, p3);
-    }
-    return Data(1, 1, 1); // nao nula e invalida (rejeitada pela validacao)
+    return data;
 }
 
 DtoUsuario toDto(const Usuario& u) {
@@ -101,7 +84,7 @@ DtoAlerta toDto(const Alerta& a, int indice) {
     dto.idPendencia = a.pendingSlaId();
     dto.idUsuario = a.recipientId();
 
-    const PendenciaSLA* pend = Repositorio::instance().findPendingSla(a.pendingSlaId());
+    const PendenciaSLA* pend = repositorio().findPendingSla(a.pendingSlaId());
     if (pend) {
         dto.protocoloOcorrencia = pend->occurrenceId();
         dto.descricao = "Pendencia SLA #" + std::to_string(pend->id()) +
@@ -126,10 +109,13 @@ struct SessaoHandles {
 class NucleoUrbanFixImpl final : public INucleoUrbanFix {
 public:
     NucleoUrbanFixImpl()
-        : regraCapacidade_(5, 1)
+        : regraCapacidade_(criarRegraCapacidadeEquipe(5, 1))
+        , servicoUsuarios_(criarServicoUsuarios())
+        , servicoOcorrencias_(criarServicoOcorrencias())
+        , servicoOrdens_(criarServicoOrdensServico())
         , proximoIdSessaoFachada_(1)
     {
-        servicoOcorrencias_.add(regraCapacidade_);
+        servicoOcorrencias_->add(*regraCapacidade_);
     }
 
     ~NucleoUrbanFixImpl() override {
@@ -137,47 +123,47 @@ public:
     }
 
     std::string versaoNucleo() const override {
-        const auto& repo = Repositorio::instance();
-        const int total = static_cast<int>(repo.ocorrencias.size());
-        return "UrbanFixCore DLL v1.0 | Usuarios: " +
-               std::to_string(repo.usuarios.size()) +
+        const IRepositorio& repo = repositorio();
+        const int total = static_cast<int>(repo.occurrences().size());
+        return "UrbanFixCore DLL v1.1 | Usuarios: " +
+               std::to_string(repo.users().size()) +
                " | Ocorrencias: " + std::to_string(total);
     }
 
     int totalOcorrencias() const override {
-        return static_cast<int>(Repositorio::instance().ocorrencias.size());
+        return static_cast<int>(repositorio().occurrences().size());
     }
 
     void inicializarDadosIniciais() override {
-        Repositorio& repo = Repositorio::instance();
-        if (!repo.usuarios.empty()) {
+        IRepositorio& repo = repositorio();
+        if (!repo.users().empty()) {
             return;
         }
 
-        repo.usuarios.push_back(Usuario(
+        repo.addUser(Usuario(
             repo.newId(),
             DadosUsuario("Administrador UrbanFix", Data(1990, 1, 1), "Prefeitura", Papel::ADMINISTRADOR, 0)));
-        repo.usuarios.push_back(Usuario(
+        repo.addUser(Usuario(
             repo.newId(),
             DadosUsuario("Sistema SLA", Data(2000, 1, 1), "Sistema", Papel::SISTEMA, 0)));
-        repo.usuarios.push_back(Usuario(
+        repo.addUser(Usuario(
             repo.newId(),
             DadosUsuario("Equipe Pavimentacao 01", Data(1988, 5, 10), "Prefeitura", Papel::EQUIPE_CAMPO, 1)));
-        repo.usuarios.push_back(Usuario(
+        repo.addUser(Usuario(
             repo.newId(),
             DadosUsuario("Gestor Infraestrutura", Data(1985, 3, 20), "Prefeitura", Papel::GESTOR, 1)));
-        repo.usuarios.push_back(Usuario(
+        repo.addUser(Usuario(
             repo.newId(),
             DadosUsuario("Joao Cidadao", Data(1998, 7, 15), "Comunidade", Papel::CIDADAO, 0)));
     }
 
     void resetarEstado() override {
         limparSessoes();
-        Repositorio::instance().clear();
+        repositorio().clear();
     }
 
     int abrirSessao(int idUsuario) override {
-        const Usuario* encontrado = Repositorio::instance().findUser(idUsuario);
+        const Usuario* encontrado = repositorio().findUser(idUsuario);
         if (!encontrado) {
             return 0;
         }
@@ -185,9 +171,9 @@ public:
         SessaoHandles h;
         h.usuario = std::make_unique<Usuario>(*encontrado);
         h.sessao = std::make_unique<Sessao>(*h.usuario);
-        h.idUsuarios = servicoUsuarios_.add(*h.sessao);
-        h.idOcorrencias = servicoOcorrencias_.add(*h.sessao);
-        h.idOrdens = servicoOrdens_.add(*h.sessao);
+        h.idUsuarios = servicoUsuarios_->add(*h.sessao);
+        h.idOcorrencias = servicoOcorrencias_->add(*h.sessao);
+        h.idOrdens = servicoOrdens_->add(*h.sessao);
 
         const int idFachada = proximoIdSessaoFachada_++;
         sessoes_.emplace(idFachada, std::move(h));
@@ -195,14 +181,14 @@ public:
     }
 
     int abrirSessaoSistema() override {
-        Repositorio& repo = Repositorio::instance();
-        for (const auto& u : repo.usuarios) {
+        IRepositorio& repo = repositorio();
+        for (const auto& u : repo.users()) {
             if (u.role() == Papel::SISTEMA) {
                 return abrirSessao(u.id());
             }
         }
         const int idSistema = repo.newId();
-        repo.usuarios.push_back(Usuario(
+        repo.addUser(Usuario(
             idSistema,
             DadosUsuario("Sistema SLA", Data(2000, 1, 1), "Sistema", Papel::SISTEMA, 0)));
         return abrirSessao(idSistema);
@@ -224,7 +210,7 @@ public:
             dados.idEquipe);
 
         Usuario novo;
-        if (!servicoUsuarios_.registrar(entrada, novo, it->second.idUsuarios)) {
+        if (!servicoUsuarios_->registrar(entrada, novo, it->second.idUsuarios)) {
             return false;
         }
 
@@ -234,7 +220,7 @@ public:
 
     std::vector<DtoUsuario> listarUsuarios() const override {
         std::vector<DtoUsuario> resultado;
-        const auto& usuarios = Repositorio::instance().usuarios;
+        const auto& usuarios = repositorio().users();
         resultado.reserve(usuarios.size());
         for (const auto& u : usuarios) {
             resultado.push_back(toDto(u));
@@ -261,7 +247,7 @@ public:
             dados.idEquipe);
 
         Ocorrencia nova;
-        if (!servicoOcorrencias_.registrar(entrada, nova, it->second.idOcorrencias)) {
+        if (!servicoOcorrencias_->registrar(entrada, nova, it->second.idOcorrencias)) {
             return false;
         }
 
@@ -286,7 +272,7 @@ public:
             trim(situacao),
             idEquipe);
 
-        Colecao<Ocorrencia> col = servicoOcorrencias_.query(filtro, it->second.idOcorrencias);
+        Colecao<Ocorrencia> col = servicoOcorrencias_->query(filtro, it->second.idOcorrencias);
         resultado.reserve(static_cast<std::size_t>(col.size()));
         for (int i = 0; i < col.size(); ++i) {
             resultado.push_back(toDto(col.at(i)));
@@ -302,7 +288,7 @@ public:
             return resultado;
         }
 
-        Colecao<Ocorrencia> col = servicoOrdens_.listPending(idEquipe, it->second.idOrdens);
+        Colecao<Ocorrencia> col = servicoOrdens_->listPending(idEquipe, it->second.idOrdens);
         resultado.reserve(static_cast<std::size_t>(col.size()));
         for (int i = 0; i < col.size(); ++i) {
             resultado.push_back(toDto(col.at(i)));
@@ -325,7 +311,7 @@ public:
             parseData(execucao.dataReparo),
             trim(execucao.horarioReparo));
 
-        return servicoOrdens_.record(protocoloOcorrencia, dom, it->second.idOrdens);
+        return servicoOrdens_->record(protocoloOcorrencia, dom, it->second.idOrdens);
     }
 
     bool tempoResolucaoMinutos(int protocoloOcorrencia,
@@ -335,7 +321,7 @@ public:
         if (it == sessoes_.end()) {
             return false;
         }
-        return servicoOrdens_.resolutionTime(protocoloOcorrencia, minutos, it->second.idOrdens);
+        return servicoOrdens_->resolutionTime(protocoloOcorrencia, minutos, it->second.idOrdens);
     }
 
     std::vector<DtoExecucaoOS> consultarHistoricoOS(const std::string& dataInicio,
@@ -355,7 +341,7 @@ public:
             idCidadao,
             idEquipe);
 
-        Colecao<ExecucaoOS> col = servicoOrdens_.query(filtro, it->second.idOrdens);
+        Colecao<ExecucaoOS> col = servicoOrdens_->query(filtro, it->second.idOrdens);
         resultado.reserve(static_cast<std::size_t>(col.size()));
         for (int i = 0; i < col.size(); ++i) {
             resultado.push_back(toDto(col.at(i)));
@@ -380,7 +366,7 @@ public:
             idCidadao,
             idEquipe);
 
-        return servicoOrdens_.slaPercentage(filtro, percentual, it->second.idOrdens);
+        return servicoOrdens_->slaPercentage(filtro, percentual, it->second.idOrdens);
     }
 
     bool gerarAlertasPendencia(int idSessaoSistema) override {
@@ -388,7 +374,7 @@ public:
         if (it == sessoes_.end()) {
             return false;
         }
-        return servicoOrdens_.generatePendingAlerts(it->second.idOrdens);
+        return servicoOrdens_->generatePendingAlerts(it->second.idOrdens);
     }
 
     std::vector<DtoAlerta> consultarAlertas(int idSessao) override {
@@ -399,7 +385,7 @@ public:
         }
 
         FiltroAlerta filtro;
-        Colecao<Alerta> col = servicoOrdens_.query(filtro, it->second.idOrdens);
+        Colecao<Alerta> col = servicoOrdens_->query(filtro, it->second.idOrdens);
         resultado.reserve(static_cast<std::size_t>(col.size()));
         for (int i = 0; i < col.size(); ++i) {
             resultado.push_back(toDto(col.at(i), i + 1));
@@ -410,17 +396,18 @@ public:
 private:
     void limparSessoes() {
         for (const auto& par : sessoes_) {
-            servicoUsuarios_.remove(par.second.idUsuarios);
-            servicoOcorrencias_.remove(par.second.idOcorrencias);
-            servicoOrdens_.remove(par.second.idOrdens);
+            servicoUsuarios_->remove(par.second.idUsuarios);
+            servicoOcorrencias_->remove(par.second.idOcorrencias);
+            servicoOrdens_->remove(par.second.idOrdens);
         }
         sessoes_.clear();
     }
 
-    RegraCapacidadeEquipe regraCapacidade_;
-    ServicoUsuarios servicoUsuarios_;
-    ServicoOcorrencias servicoOcorrencias_;
-    ServicoOrdensServico servicoOrdens_;
+    // Somente interfaces: as classes concretas são criadas pela fábrica (fabrica.h).
+    std::unique_ptr<Regra<DadosOcorrencia>> regraCapacidade_;
+    std::unique_ptr<IServicoUsuarios> servicoUsuarios_;
+    std::unique_ptr<IServicoOcorrencias> servicoOcorrencias_;
+    std::unique_ptr<IServicoOrdensServico> servicoOrdens_;
     std::map<int, SessaoHandles> sessoes_;
     int proximoIdSessaoFachada_;
 };

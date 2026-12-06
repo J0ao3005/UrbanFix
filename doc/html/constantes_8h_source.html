@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Código-Fonte de src/constantes.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 4</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('constantes_8h_source.html','',''); });
+$(function(){initNavTree('constantes_8h_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -121,74 +100,74 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('constantes_8h_
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">// Valores de domínio usados em todo o framework (um único lugar para cada texto).</span></div>
 <div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
 <div class="foldopen" id="foldopen00008" data-start="{" data-end="}">
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="namespace_papel.html">    8</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_papel.html">Papel</a> {</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="namespace_papel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">    9</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_papel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">CIDADAO</a> = <span class="stringliteral">&quot;Cidadao&quot;</span>;</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="namespace_papel.html#a13c82ad8bf8feb08bc3fac11146407d6">   10</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_papel.html#a13c82ad8bf8feb08bc3fac11146407d6">EQUIPE_CAMPO</a> = <span class="stringliteral">&quot;Equipe de Campo&quot;</span>;</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="namespace_papel.html#ac13cdc245d37a262748d15941885de03">   11</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_papel.html#ac13cdc245d37a262748d15941885de03">GESTOR</a> = <span class="stringliteral">&quot;Gestor Publico&quot;</span>;</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="namespace_papel.html#a554288f2f5e09e91a3a0b37c9d17275c">   12</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_papel.html#a554288f2f5e09e91a3a0b37c9d17275c">ADMINISTRADOR</a> = <span class="stringliteral">&quot;Administrador&quot;</span>;  <span class="comment">// criado na carga inicial</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="namespace_papel.html#a7556dac2133cf9993fe1d74c00c4f9f8">   13</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_papel.html#a7556dac2133cf9993fe1d74c00c4f9f8">SISTEMA</a> = <span class="stringliteral">&quot;Sistema&quot;</span>;              <span class="comment">// usuário interno das rotinas automáticas</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="namespacePapel.html">    8</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacePapel.html">Papel</a> {</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="namespacePapel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">    9</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespacePapel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">CIDADAO</a> = <span class="stringliteral">&quot;Cidadao&quot;</span>;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="namespacePapel.html#a13c82ad8bf8feb08bc3fac11146407d6">   10</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespacePapel.html#a13c82ad8bf8feb08bc3fac11146407d6">EQUIPE_CAMPO</a> = <span class="stringliteral">&quot;Equipe de Campo&quot;</span>;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="namespacePapel.html#ac13cdc245d37a262748d15941885de03">   11</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespacePapel.html#ac13cdc245d37a262748d15941885de03">GESTOR</a> = <span class="stringliteral">&quot;Gestor Publico&quot;</span>;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="namespacePapel.html#a554288f2f5e09e91a3a0b37c9d17275c">   12</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespacePapel.html#a554288f2f5e09e91a3a0b37c9d17275c">ADMINISTRADOR</a> = <span class="stringliteral">&quot;Administrador&quot;</span>;  <span class="comment">// criado na carga inicial</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="namespacePapel.html#a7556dac2133cf9993fe1d74c00c4f9f8">   13</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespacePapel.html#a7556dac2133cf9993fe1d74c00c4f9f8">SISTEMA</a> = <span class="stringliteral">&quot;Sistema&quot;</span>;              <span class="comment">// usuário interno das rotinas automáticas</span></div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>}</div>
 </div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
 <div class="foldopen" id="foldopen00016" data-start="{" data-end="}">
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="namespace_situacao_ocorrencia.html">   16</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_situacao_ocorrencia.html">SituacaoOcorrencia</a> {</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">   17</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">CONFIRMADA</a> = <span class="stringliteral">&quot;Confirmada&quot;</span>;  <span class="comment">// ativa: ocupa vaga na fila da equipe</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="namespace_situacao_ocorrencia.html#ae82dbe7cb1177c5993d6fa9366a6ac79">   18</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#ae82dbe7cb1177c5993d6fa9366a6ac79">REALIZADA</a> = <span class="stringliteral">&quot;Realizada&quot;</span>;    <span class="comment">// OS concluída (no prazo ou com atraso)</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="namespace_situacao_ocorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6">   19</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6">IMPEDIDA</a> = <span class="stringliteral">&quot;Impedida&quot;</span>;      <span class="comment">// OS registrada como impedida</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="namespaceSituacaoOcorrencia.html">   16</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceSituacaoOcorrencia.html">SituacaoOcorrencia</a> {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="namespaceSituacaoOcorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">   17</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespaceSituacaoOcorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">CONFIRMADA</a> = <span class="stringliteral">&quot;Confirmada&quot;</span>;  <span class="comment">// ativa: ocupa vaga na fila da equipe</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="namespaceSituacaoOcorrencia.html#ae82dbe7cb1177c5993d6fa9366a6ac79">   18</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespaceSituacaoOcorrencia.html#ae82dbe7cb1177c5993d6fa9366a6ac79">REALIZADA</a> = <span class="stringliteral">&quot;Realizada&quot;</span>;    <span class="comment">// OS concluída (no prazo ou com atraso)</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="namespaceSituacaoOcorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6">   19</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespaceSituacaoOcorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6">IMPEDIDA</a> = <span class="stringliteral">&quot;Impedida&quot;</span>;      <span class="comment">// OS registrada como impedida</span></div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>}</div>
 </div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
 <div class="foldopen" id="foldopen00022" data-start="{" data-end="}">
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="namespace_situacao_execucao.html">   22</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_situacao_execucao.html">SituacaoExecucao</a> {</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="namespace_situacao_execucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">   23</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_situacao_execucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">CONCLUIDA</a> = <span class="stringliteral">&quot;Concluida&quot;</span>;                <span class="comment">// dentro do SLA</span></div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespace_situacao_execucao.html#a8fe1fa0ac39c2a4b111cd34afb95c939">   24</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_situacao_execucao.html#a8fe1fa0ac39c2a4b111cd34afb95c939">CONCLUIDA_ATRASO</a> = <span class="stringliteral">&quot;Concluida com Atraso&quot;</span>;  <span class="comment">// fora do SLA</span></div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="namespace_situacao_execucao.html#ad6508558f35ce31e5dc0a10769ab2b9a">   25</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_situacao_execucao.html#ad6508558f35ce31e5dc0a10769ab2b9a">IMPEDIDA</a> = <span class="stringliteral">&quot;Impedida&quot;</span>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="namespaceSituacaoExecucao.html">   22</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceSituacaoExecucao.html">SituacaoExecucao</a> {</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="namespaceSituacaoExecucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">   23</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespaceSituacaoExecucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">CONCLUIDA</a> = <span class="stringliteral">&quot;Concluida&quot;</span>;                <span class="comment">// dentro do SLA</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="namespaceSituacaoExecucao.html#a8fe1fa0ac39c2a4b111cd34afb95c939">   24</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespaceSituacaoExecucao.html#a8fe1fa0ac39c2a4b111cd34afb95c939">CONCLUIDA_ATRASO</a> = <span class="stringliteral">&quot;Concluida com Atraso&quot;</span>;  <span class="comment">// fora do SLA</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="namespaceSituacaoExecucao.html#ad6508558f35ce31e5dc0a10769ab2b9a">   25</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespaceSituacaoExecucao.html#ad6508558f35ce31e5dc0a10769ab2b9a">IMPEDIDA</a> = <span class="stringliteral">&quot;Impedida&quot;</span>;</div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>}</div>
 </div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
 <div class="foldopen" id="foldopen00028" data-start="{" data-end="}">
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="namespace_porte.html">   28</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_porte.html">Porte</a> {</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="namespace_porte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">   29</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_porte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">LEVE</a> = <span class="stringliteral">&quot;Leve&quot;</span>;</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="namespace_porte.html#a08f9ca10fd9ce704e735b201211ed8cf">   30</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_porte.html#a08f9ca10fd9ce704e735b201211ed8cf">PESADO</a> = <span class="stringliteral">&quot;Pesado&quot;</span>;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="namespacePorte.html">   28</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacePorte.html">Porte</a> {</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">   29</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">LEVE</a> = <span class="stringliteral">&quot;Leve&quot;</span>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">   30</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">PESADO</a> = <span class="stringliteral">&quot;Pesado&quot;</span>;</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
 </div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="namespace_situacao_pendencia.html">   33</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_situacao_pendencia.html">SituacaoPendencia</a> {</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="namespace_situacao_pendencia.html#a6c628376289c88d2086bda5fc8688fe3">   34</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_situacao_pendencia.html#a6c628376289c88d2086bda5fc8688fe3">ABERTA</a> = <span class="stringliteral">&quot;Aberta&quot;</span>;</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="namespace_situacao_pendencia.html#a9d39c430c639a5608ec30d979a16415a">   35</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespace_situacao_pendencia.html#a9d39c430c639a5608ec30d979a16415a">TRATADA</a> = <span class="stringliteral">&quot;Tratada&quot;</span>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="namespaceSituacaoPendencia.html">   33</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceSituacaoPendencia.html">SituacaoPendencia</a> {</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="namespaceSituacaoPendencia.html#a6c628376289c88d2086bda5fc8688fe3">   34</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespaceSituacaoPendencia.html#a6c628376289c88d2086bda5fc8688fe3">ABERTA</a> = <span class="stringliteral">&quot;Aberta&quot;</span>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="namespaceSituacaoPendencia.html#a9d39c430c639a5608ec30d979a16415a">   35</a></span><span class="keyword">const</span> std::string <a class="code hl_variable" href="namespaceSituacaoPendencia.html#a9d39c430c639a5608ec30d979a16415a">TRATADA</a> = <span class="stringliteral">&quot;Tratada&quot;</span>;</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
 </div>
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
 <div class="foldopen" id="foldopen00038" data-start="{" data-end="}">
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="namespace_sla.html">   38</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_sla.html">Sla</a> {</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="namespace_sla.html#a9d607243edf8172e9ca6196f6f21dd34">   39</a></span><span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="namespace_sla.html#a9d607243edf8172e9ca6196f6f21dd34">HORAS</a> = 48;  <span class="comment">// KPI 3: resolução em até 48 h</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="namespaceSla.html">   38</a></span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceSla.html">Sla</a> {</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="namespaceSla.html#a9d607243edf8172e9ca6196f6f21dd34">   39</a></span><span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="namespaceSla.html#a9d607243edf8172e9ca6196f6f21dd34">HORAS</a> = 48;  <span class="comment">// KPI 3: resolução em até 48 h</span></div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}</div>
 </div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="preprocessor">#endif</span></div>
-<div class="ttc" id="anamespace_papel_html"><div class="ttname"><a href="namespace_papel.html">Papel</a></div><div class="ttdef"><b>Definição</b> <a href="#l00008">constantes.h:8</a></div></div>
-<div class="ttc" id="anamespace_papel_html_a13c82ad8bf8feb08bc3fac11146407d6"><div class="ttname"><a href="namespace_papel.html#a13c82ad8bf8feb08bc3fac11146407d6">Papel::EQUIPE_CAMPO</a></div><div class="ttdeci">const std::string EQUIPE_CAMPO</div><div class="ttdef"><b>Definição</b> <a href="#l00010">constantes.h:10</a></div></div>
-<div class="ttc" id="anamespace_papel_html_a554288f2f5e09e91a3a0b37c9d17275c"><div class="ttname"><a href="namespace_papel.html#a554288f2f5e09e91a3a0b37c9d17275c">Papel::ADMINISTRADOR</a></div><div class="ttdeci">const std::string ADMINISTRADOR</div><div class="ttdef"><b>Definição</b> <a href="#l00012">constantes.h:12</a></div></div>
-<div class="ttc" id="anamespace_papel_html_a7556dac2133cf9993fe1d74c00c4f9f8"><div class="ttname"><a href="namespace_papel.html#a7556dac2133cf9993fe1d74c00c4f9f8">Papel::SISTEMA</a></div><div class="ttdeci">const std::string SISTEMA</div><div class="ttdef"><b>Definição</b> <a href="#l00013">constantes.h:13</a></div></div>
-<div class="ttc" id="anamespace_papel_html_a76c64c11d5d93e7aa360e6d5a2b77fa2"><div class="ttname"><a href="namespace_papel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a></div><div class="ttdeci">const std::string CIDADAO</div><div class="ttdef"><b>Definição</b> <a href="#l00009">constantes.h:9</a></div></div>
-<div class="ttc" id="anamespace_papel_html_ac13cdc245d37a262748d15941885de03"><div class="ttname"><a href="namespace_papel.html#ac13cdc245d37a262748d15941885de03">Papel::GESTOR</a></div><div class="ttdeci">const std::string GESTOR</div><div class="ttdef"><b>Definição</b> <a href="#l00011">constantes.h:11</a></div></div>
-<div class="ttc" id="anamespace_porte_html"><div class="ttname"><a href="namespace_porte.html">Porte</a></div><div class="ttdef"><b>Definição</b> <a href="#l00028">constantes.h:28</a></div></div>
-<div class="ttc" id="anamespace_porte_html_a08f9ca10fd9ce704e735b201211ed8cf"><div class="ttname"><a href="namespace_porte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a></div><div class="ttdeci">const std::string PESADO</div><div class="ttdef"><b>Definição</b> <a href="#l00030">constantes.h:30</a></div></div>
-<div class="ttc" id="anamespace_porte_html_af720c9e0b8f64b4ee6ceb5cba3daefc4"><div class="ttname"><a href="namespace_porte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a></div><div class="ttdeci">const std::string LEVE</div><div class="ttdef"><b>Definição</b> <a href="#l00029">constantes.h:29</a></div></div>
-<div class="ttc" id="anamespace_situacao_execucao_html"><div class="ttname"><a href="namespace_situacao_execucao.html">SituacaoExecucao</a></div><div class="ttdef"><b>Definição</b> <a href="#l00022">constantes.h:22</a></div></div>
-<div class="ttc" id="anamespace_situacao_execucao_html_a8fe1fa0ac39c2a4b111cd34afb95c939"><div class="ttname"><a href="namespace_situacao_execucao.html#a8fe1fa0ac39c2a4b111cd34afb95c939">SituacaoExecucao::CONCLUIDA_ATRASO</a></div><div class="ttdeci">const std::string CONCLUIDA_ATRASO</div><div class="ttdef"><b>Definição</b> <a href="#l00024">constantes.h:24</a></div></div>
-<div class="ttc" id="anamespace_situacao_execucao_html_aa494cdc8804eb7e7fc4dce92afccdfbe"><div class="ttname"><a href="namespace_situacao_execucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">SituacaoExecucao::CONCLUIDA</a></div><div class="ttdeci">const std::string CONCLUIDA</div><div class="ttdef"><b>Definição</b> <a href="#l00023">constantes.h:23</a></div></div>
-<div class="ttc" id="anamespace_situacao_execucao_html_ad6508558f35ce31e5dc0a10769ab2b9a"><div class="ttname"><a href="namespace_situacao_execucao.html#ad6508558f35ce31e5dc0a10769ab2b9a">SituacaoExecucao::IMPEDIDA</a></div><div class="ttdeci">const std::string IMPEDIDA</div><div class="ttdef"><b>Definição</b> <a href="#l00025">constantes.h:25</a></div></div>
-<div class="ttc" id="anamespace_situacao_ocorrencia_html"><div class="ttname"><a href="namespace_situacao_ocorrencia.html">SituacaoOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="#l00016">constantes.h:16</a></div></div>
-<div class="ttc" id="anamespace_situacao_ocorrencia_html_a9bd9b82d3dc130ee523b6c85c117e947"><div class="ttname"><a href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a></div><div class="ttdeci">const std::string CONFIRMADA</div><div class="ttdef"><b>Definição</b> <a href="#l00017">constantes.h:17</a></div></div>
-<div class="ttc" id="anamespace_situacao_ocorrencia_html_ae11cf9982b5b62c3df1dea9cdb1f6fe6"><div class="ttname"><a href="namespace_situacao_ocorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6">SituacaoOcorrencia::IMPEDIDA</a></div><div class="ttdeci">const std::string IMPEDIDA</div><div class="ttdef"><b>Definição</b> <a href="#l00019">constantes.h:19</a></div></div>
-<div class="ttc" id="anamespace_situacao_ocorrencia_html_ae82dbe7cb1177c5993d6fa9366a6ac79"><div class="ttname"><a href="namespace_situacao_ocorrencia.html#ae82dbe7cb1177c5993d6fa9366a6ac79">SituacaoOcorrencia::REALIZADA</a></div><div class="ttdeci">const std::string REALIZADA</div><div class="ttdef"><b>Definição</b> <a href="#l00018">constantes.h:18</a></div></div>
-<div class="ttc" id="anamespace_situacao_pendencia_html"><div class="ttname"><a href="namespace_situacao_pendencia.html">SituacaoPendencia</a></div><div class="ttdef"><b>Definição</b> <a href="#l00033">constantes.h:33</a></div></div>
-<div class="ttc" id="anamespace_situacao_pendencia_html_a6c628376289c88d2086bda5fc8688fe3"><div class="ttname"><a href="namespace_situacao_pendencia.html#a6c628376289c88d2086bda5fc8688fe3">SituacaoPendencia::ABERTA</a></div><div class="ttdeci">const std::string ABERTA</div><div class="ttdef"><b>Definição</b> <a href="#l00034">constantes.h:34</a></div></div>
-<div class="ttc" id="anamespace_situacao_pendencia_html_a9d39c430c639a5608ec30d979a16415a"><div class="ttname"><a href="namespace_situacao_pendencia.html#a9d39c430c639a5608ec30d979a16415a">SituacaoPendencia::TRATADA</a></div><div class="ttdeci">const std::string TRATADA</div><div class="ttdef"><b>Definição</b> <a href="#l00035">constantes.h:35</a></div></div>
-<div class="ttc" id="anamespace_sla_html"><div class="ttname"><a href="namespace_sla.html">Sla</a></div><div class="ttdef"><b>Definição</b> <a href="#l00038">constantes.h:38</a></div></div>
-<div class="ttc" id="anamespace_sla_html_a9d607243edf8172e9ca6196f6f21dd34"><div class="ttname"><a href="namespace_sla.html#a9d607243edf8172e9ca6196f6f21dd34">Sla::HORAS</a></div><div class="ttdeci">const int HORAS</div><div class="ttdef"><b>Definição</b> <a href="#l00039">constantes.h:39</a></div></div>
+<div class="ttc" id="anamespacePapel_html"><div class="ttname"><a href="namespacePapel.html">Papel</a></div><div class="ttdef"><b>Definição</b> <a href="#l00008">constantes.h:8</a></div></div>
+<div class="ttc" id="anamespacePapel_html_a13c82ad8bf8feb08bc3fac11146407d6"><div class="ttname"><a href="namespacePapel.html#a13c82ad8bf8feb08bc3fac11146407d6">Papel::EQUIPE_CAMPO</a></div><div class="ttdeci">const std::string EQUIPE_CAMPO</div><div class="ttdef"><b>Definição</b> <a href="#l00010">constantes.h:10</a></div></div>
+<div class="ttc" id="anamespacePapel_html_a554288f2f5e09e91a3a0b37c9d17275c"><div class="ttname"><a href="namespacePapel.html#a554288f2f5e09e91a3a0b37c9d17275c">Papel::ADMINISTRADOR</a></div><div class="ttdeci">const std::string ADMINISTRADOR</div><div class="ttdef"><b>Definição</b> <a href="#l00012">constantes.h:12</a></div></div>
+<div class="ttc" id="anamespacePapel_html_a7556dac2133cf9993fe1d74c00c4f9f8"><div class="ttname"><a href="namespacePapel.html#a7556dac2133cf9993fe1d74c00c4f9f8">Papel::SISTEMA</a></div><div class="ttdeci">const std::string SISTEMA</div><div class="ttdef"><b>Definição</b> <a href="#l00013">constantes.h:13</a></div></div>
+<div class="ttc" id="anamespacePapel_html_a76c64c11d5d93e7aa360e6d5a2b77fa2"><div class="ttname"><a href="namespacePapel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a></div><div class="ttdeci">const std::string CIDADAO</div><div class="ttdef"><b>Definição</b> <a href="#l00009">constantes.h:9</a></div></div>
+<div class="ttc" id="anamespacePapel_html_ac13cdc245d37a262748d15941885de03"><div class="ttname"><a href="namespacePapel.html#ac13cdc245d37a262748d15941885de03">Papel::GESTOR</a></div><div class="ttdeci">const std::string GESTOR</div><div class="ttdef"><b>Definição</b> <a href="#l00011">constantes.h:11</a></div></div>
+<div class="ttc" id="anamespacePorte_html"><div class="ttname"><a href="namespacePorte.html">Porte</a></div><div class="ttdef"><b>Definição</b> <a href="#l00028">constantes.h:28</a></div></div>
+<div class="ttc" id="anamespacePorte_html_a08f9ca10fd9ce704e735b201211ed8cf"><div class="ttname"><a href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a></div><div class="ttdeci">const std::string PESADO</div><div class="ttdef"><b>Definição</b> <a href="#l00030">constantes.h:30</a></div></div>
+<div class="ttc" id="anamespacePorte_html_af720c9e0b8f64b4ee6ceb5cba3daefc4"><div class="ttname"><a href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a></div><div class="ttdeci">const std::string LEVE</div><div class="ttdef"><b>Definição</b> <a href="#l00029">constantes.h:29</a></div></div>
+<div class="ttc" id="anamespaceSituacaoExecucao_html"><div class="ttname"><a href="namespaceSituacaoExecucao.html">SituacaoExecucao</a></div><div class="ttdef"><b>Definição</b> <a href="#l00022">constantes.h:22</a></div></div>
+<div class="ttc" id="anamespaceSituacaoExecucao_html_a8fe1fa0ac39c2a4b111cd34afb95c939"><div class="ttname"><a href="namespaceSituacaoExecucao.html#a8fe1fa0ac39c2a4b111cd34afb95c939">SituacaoExecucao::CONCLUIDA_ATRASO</a></div><div class="ttdeci">const std::string CONCLUIDA_ATRASO</div><div class="ttdef"><b>Definição</b> <a href="#l00024">constantes.h:24</a></div></div>
+<div class="ttc" id="anamespaceSituacaoExecucao_html_aa494cdc8804eb7e7fc4dce92afccdfbe"><div class="ttname"><a href="namespaceSituacaoExecucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">SituacaoExecucao::CONCLUIDA</a></div><div class="ttdeci">const std::string CONCLUIDA</div><div class="ttdef"><b>Definição</b> <a href="#l00023">constantes.h:23</a></div></div>
+<div class="ttc" id="anamespaceSituacaoExecucao_html_ad6508558f35ce31e5dc0a10769ab2b9a"><div class="ttname"><a href="namespaceSituacaoExecucao.html#ad6508558f35ce31e5dc0a10769ab2b9a">SituacaoExecucao::IMPEDIDA</a></div><div class="ttdeci">const std::string IMPEDIDA</div><div class="ttdef"><b>Definição</b> <a href="#l00025">constantes.h:25</a></div></div>
+<div class="ttc" id="anamespaceSituacaoOcorrencia_html"><div class="ttname"><a href="namespaceSituacaoOcorrencia.html">SituacaoOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="#l00016">constantes.h:16</a></div></div>
+<div class="ttc" id="anamespaceSituacaoOcorrencia_html_a9bd9b82d3dc130ee523b6c85c117e947"><div class="ttname"><a href="namespaceSituacaoOcorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a></div><div class="ttdeci">const std::string CONFIRMADA</div><div class="ttdef"><b>Definição</b> <a href="#l00017">constantes.h:17</a></div></div>
+<div class="ttc" id="anamespaceSituacaoOcorrencia_html_ae11cf9982b5b62c3df1dea9cdb1f6fe6"><div class="ttname"><a href="namespaceSituacaoOcorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6">SituacaoOcorrencia::IMPEDIDA</a></div><div class="ttdeci">const std::string IMPEDIDA</div><div class="ttdef"><b>Definição</b> <a href="#l00019">constantes.h:19</a></div></div>
+<div class="ttc" id="anamespaceSituacaoOcorrencia_html_ae82dbe7cb1177c5993d6fa9366a6ac79"><div class="ttname"><a href="namespaceSituacaoOcorrencia.html#ae82dbe7cb1177c5993d6fa9366a6ac79">SituacaoOcorrencia::REALIZADA</a></div><div class="ttdeci">const std::string REALIZADA</div><div class="ttdef"><b>Definição</b> <a href="#l00018">constantes.h:18</a></div></div>
+<div class="ttc" id="anamespaceSituacaoPendencia_html"><div class="ttname"><a href="namespaceSituacaoPendencia.html">SituacaoPendencia</a></div><div class="ttdef"><b>Definição</b> <a href="#l00033">constantes.h:33</a></div></div>
+<div class="ttc" id="anamespaceSituacaoPendencia_html_a6c628376289c88d2086bda5fc8688fe3"><div class="ttname"><a href="namespaceSituacaoPendencia.html#a6c628376289c88d2086bda5fc8688fe3">SituacaoPendencia::ABERTA</a></div><div class="ttdeci">const std::string ABERTA</div><div class="ttdef"><b>Definição</b> <a href="#l00034">constantes.h:34</a></div></div>
+<div class="ttc" id="anamespaceSituacaoPendencia_html_a9d39c430c639a5608ec30d979a16415a"><div class="ttname"><a href="namespaceSituacaoPendencia.html#a9d39c430c639a5608ec30d979a16415a">SituacaoPendencia::TRATADA</a></div><div class="ttdeci">const std::string TRATADA</div><div class="ttdef"><b>Definição</b> <a href="#l00035">constantes.h:35</a></div></div>
+<div class="ttc" id="anamespaceSla_html"><div class="ttname"><a href="namespaceSla.html">Sla</a></div><div class="ttdef"><b>Definição</b> <a href="#l00038">constantes.h:38</a></div></div>
+<div class="ttc" id="anamespaceSla_html_a9d607243edf8172e9ca6196f6f21dd34"><div class="ttname"><a href="namespaceSla.html#a9d607243edf8172e9ca6196f6f21dd34">Sla::HORAS</a></div><div class="ttdeci">const int HORAS</div><div class="ttdef"><b>Definição</b> <a href="#l00039">constantes.h:39</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
@@ -196,7 +175,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('constantes_8h_
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="constantes_8h.html">constantes.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

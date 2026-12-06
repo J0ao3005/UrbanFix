@@ -3,15 +3,16 @@
 
 #include <vector>
 
-#include "consulta.h"
 #include "dados_ocorrencia.h"
 #include "filtro_ocorrencia.h"
+#include "i_servico_ocorrencias.h"
 #include "ocorrencia.h"
 #include "regra.h"
 #include "servico.h"
 
-// Cadastro e consulta de ocorrências urbanas. Cópia proibida.
-class ServicoOcorrencias : public Servico, public Consulta<Ocorrencia, FiltroOcorrencia> {
+// CLASSE CONCRETA da interface IServicoOcorrencias: cadastro e consulta de
+// ocorrências urbanas. Herda de Servico a guarda das sessões. Cópia proibida.
+class ServicoOcorrencias : public IServicoOcorrencias, public Servico {
 public:
     /** Construtor padrão. Entradas: nenhuma. Saída: serviço sem sessões e sem regras. */
     ServicoOcorrencias();
@@ -36,7 +37,7 @@ public:
      * Saída: true se a ocorrência foi criada na fila exclusiva da equipe; false se alguma
      *        validação falhou (nada é gravado e 'ocorrencia' não muda).
      */
-    bool registrar(const DadosOcorrencia& dados, Ocorrencia& ocorrencia, int idSessao);
+    virtual bool registrar(const DadosOcorrencia& dados, Ocorrencia& ocorrencia, int idSessao);
 
     /**
      * Consulta ocorrências.
@@ -55,7 +56,7 @@ public:
      * Entrada: regra (só a referência é guardada; ela deve existir enquanto o serviço for usado).
      * Saída: nenhuma.
      */
-    void add(const Regra<DadosOcorrencia>& r);
+    virtual void add(const Regra<DadosOcorrencia>& r);
 
 private:
     ServicoOcorrencias(const ServicoOcorrencias&);             // cópia proibida

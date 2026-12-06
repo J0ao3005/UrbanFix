@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Código-Fonte de src/servico_ordens_servico.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 4</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('servico__ordens__servico_8h_source.html','',''); });
+$(function(){initNavTree('servico__ordens__servico_8h_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -119,77 +98,77 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('servico__orden
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;ctime&gt;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="alerta_8h.html">alerta.h</a>&quot;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="consulta_8h.html">consulta.h</a>&quot;</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="execucao__os_8h.html">execucao_os.h</a>&quot;</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="filtro__alerta_8h.html">filtro_alerta.h</a>&quot;</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="filtro__historico_8h.html">filtro_historico.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="execucao__os_8h.html">execucao_os.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="filtro__alerta_8h.html">filtro_alerta.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="filtro__historico_8h.html">filtro_historico.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="i__servico__ordens__servico_8h.html">i_servico_ordens_servico.h</a>&quot;</span></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="ocorrencia_8h.html">ocorrencia.h</a>&quot;</span></div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="servico_8h.html">servico.h</a>&quot;</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// Execução de Ordens de Serviço, histórico, SLA e alertas. Implementa a</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">// interface Consulta duas vezes (histórico e alertas). Cópia proibida.</span></div>
-<div class="foldopen" id="foldopen00016" data-start="{" data-end="};">
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="class_servico_ordens_servico.html">   16</a></span><span class="keyword">class </span><a class="code hl_function" href="class_servico_ordens_servico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a> : <span class="keyword">public</span> <a class="code hl_function" href="class_servico.html#ac09bc43f67d81b5c42f308acf8f7b81d">Servico</a>,</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>                             <span class="keyword">public</span> <a class="code hl_function" href="class_consulta.html#a655e3edfe566a78991966dd9bbd18c36">Consulta</a>&lt;ExecucaoOS, FiltroHistorico&gt;,</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>                             <span class="keyword">public</span> <a class="code hl_function" href="class_consulta.html#a655e3edfe566a78991966dd9bbd18c36">Consulta</a>&lt;Alerta, FiltroAlerta&gt; {</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <a class="code hl_function" href="class_servico_ordens_servico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a>();</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">virtual</span> <a class="code hl_function" href="class_servico_ordens_servico.html#afd95a8cc1279ce0512ce11d12c06d580">~ServicoOrdensServico</a>();</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;Ocorrencia&gt;</a> <a class="code hl_function" href="class_servico_ordens_servico.html#aef504c613ce861236dd82994e43b98be">listPending</a>(<span class="keywordtype">int</span> idEquipe, <span class="keywordtype">int</span> idSessao) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_servico_ordens_servico.html#ac52b06586d37b0da917fd9c9cf61081f">record</a>(<span class="keywordtype">int</span> idOc, <span class="keyword">const</span> <a class="code hl_class" href="class_execucao_o_s.html">ExecucaoOS</a>&amp; exec, <span class="keywordtype">int</span> idSessao);</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_servico_ordens_servico.html#ac52b06586d37b0da917fd9c9cf61081f">record</a>(<span class="keywordtype">int</span> idEq, <span class="keyword">const</span> <a class="code hl_class" href="class_colecao.html">Colecao&lt;ExecucaoOS&gt;</a>&amp; lista, <span class="keywordtype">int</span> idSessao);</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_servico_ordens_servico.html#aac506bf6429fcb5baef917fa9acfc34f">resolutionTime</a>(<span class="keywordtype">int</span> idOc, <span class="keywordtype">int</span>&amp; minutos, <span class="keywordtype">int</span> idSessao) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span></div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keyword">virtual</span> <a class="code hl_class" href="class_colecao.html">Colecao&lt;ExecucaoOS&gt;</a> <a class="code hl_function" href="class_servico_ordens_servico.html#aae62f2fa9595f12655845fbc32b79c9d">query</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_filtro_historico.html">FiltroHistorico</a>&amp; f, <span class="keywordtype">int</span> idSessao);</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_servico_ordens_servico.html#a884928a8c010844a92efc261b73ef477">slaPercentage</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_filtro_historico.html">FiltroHistorico</a>&amp; f, <span class="keywordtype">double</span>&amp; perc, <span class="keywordtype">int</span> idSessao);</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span></div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_servico_ordens_servico.html#acd60adbbfb5fe540458a3d7169cdf80e">generatePendingAlerts</a>(<span class="keywordtype">int</span> idSessao);</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span></div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    <span class="keyword">virtual</span> <a class="code hl_class" href="class_colecao.html">Colecao&lt;Alerta&gt;</a> <a class="code hl_function" href="class_servico_ordens_servico.html#aae62f2fa9595f12655845fbc32b79c9d">query</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_filtro_alerta.html">FiltroAlerta</a>&amp; f, <span class="keywordtype">int</span> idSessao);</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="class_servico_ordens_servico.html#a7aa28556e2d3d7a09295b3826aabf811">  106</a></span>    <a class="code hl_function" href="class_servico_ordens_servico.html#a7aa28556e2d3d7a09295b3826aabf811">ServicoOrdensServico</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_servico_ordens_servico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a>&amp;);             <span class="comment">// cópia proibida</span></div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="class_servico_ordens_servico.html#a41f726e724bcfec8d1881303b7cb04ed">  107</a></span>    <a class="code hl_function" href="class_servico_ordens_servico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a>&amp; <a class="code hl_function" href="class_servico_ordens_servico.html#a41f726e724bcfec8d1881303b7cb04ed">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_servico_ordens_servico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a>&amp;);  <span class="comment">// atribuição proibida</span></div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span></div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_servico_ordens_servico.html#af5e8b44cfb3d5acc7714caa66ec743b5">prepare</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_usuario.html">Usuario</a>&amp; equipe, <span class="keywordtype">int</span> idOc, <span class="keyword">const</span> <a class="code hl_class" href="class_execucao_o_s.html">ExecucaoOS</a>&amp; exec, <a class="code hl_class" href="class_execucao_o_s.html">ExecucaoOS</a>&amp; pronta) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span></div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_servico_ordens_servico.html#a19e40a64bebe07971509f244a6fec185">commit</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_execucao_o_s.html">ExecucaoOS</a>&amp; pronta);</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span></div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;ExecucaoOS&gt;</a> <a class="code hl_function" href="class_servico_ordens_servico.html#a5481fe7e180c51c41df407e7a8b22d43">history</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_filtro_historico.html">FiltroHistorico</a>&amp; f, <span class="keywordtype">int</span> idSessao, <span class="keywordtype">bool</span>&amp; permitido) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>};</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// CLASSE CONCRETA da interface IServicoOrdensServico: execução de Ordens de</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">// Serviço, histórico, SLA e alertas (implementa o contrato Consulta duas vezes:</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// histórico e alertas). Herda de Servico a guarda das sessões. Cópia proibida.</span></div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="classServicoOrdensServico.html">   17</a></span><span class="keyword">class </span><a class="code hl_function" href="classServicoOrdensServico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a> : <span class="keyword">public</span> <a class="code hl_function" href="classIServicoOrdensServico.html#a53a0124b9abbb6d265fefdf93cc49b7f">IServicoOrdensServico</a>, <span class="keyword">public</span> <a class="code hl_function" href="classServico.html#ac09bc43f67d81b5c42f308acf8f7b81d">Servico</a> {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <a class="code hl_function" href="classServicoOrdensServico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a>();</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classServicoOrdensServico.html#afed8d6143ca667dd674fcd660f19c1bd">~ServicoOrdensServico</a>();</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classColecao.html">Colecao&lt;Ocorrencia&gt;</a> <a class="code hl_function" href="classServicoOrdensServico.html#aef504c613ce861236dd82994e43b98be">listPending</a>(<span class="keywordtype">int</span> idEquipe, <span class="keywordtype">int</span> idSessao) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classServicoOrdensServico.html#ac52b06586d37b0da917fd9c9cf61081f">record</a>(<span class="keywordtype">int</span> idOc, <span class="keyword">const</span> <a class="code hl_class" href="classExecucaoOS.html">ExecucaoOS</a>&amp; exec, <span class="keywordtype">int</span> idSessao);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classServicoOrdensServico.html#ac52b06586d37b0da917fd9c9cf61081f">record</a>(<span class="keywordtype">int</span> idEq, <span class="keyword">const</span> <a class="code hl_class" href="classColecao.html">Colecao&lt;ExecucaoOS&gt;</a>&amp; lista, <span class="keywordtype">int</span> idSessao);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classServicoOrdensServico.html#aac506bf6429fcb5baef917fa9acfc34f">resolutionTime</a>(<span class="keywordtype">int</span> idOc, <span class="keywordtype">int</span>&amp; minutos, <span class="keywordtype">int</span> idSessao) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span></div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classColecao.html">Colecao&lt;ExecucaoOS&gt;</a> <a class="code hl_function" href="classServicoOrdensServico.html#aae62f2fa9595f12655845fbc32b79c9d">query</a>(<span class="keyword">const</span> <a class="code hl_class" href="classFiltroHistorico.html">FiltroHistorico</a>&amp; f, <span class="keywordtype">int</span> idSessao);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classServicoOrdensServico.html#a884928a8c010844a92efc261b73ef477">slaPercentage</a>(<span class="keyword">const</span> <a class="code hl_class" href="classFiltroHistorico.html">FiltroHistorico</a>&amp; f, <span class="keywordtype">double</span>&amp; perc, <span class="keywordtype">int</span> idSessao);</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classServicoOrdensServico.html#acd60adbbfb5fe540458a3d7169cdf80e">generatePendingAlerts</a>(<span class="keywordtype">int</span> idSessao);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classColecao.html">Colecao&lt;Alerta&gt;</a> <a class="code hl_function" href="classServicoOrdensServico.html#aae62f2fa9595f12655845fbc32b79c9d">query</a>(<span class="keyword">const</span> <a class="code hl_class" href="classFiltroAlerta.html">FiltroAlerta</a>&amp; f, <span class="keywordtype">int</span> idSessao);</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="classServicoOrdensServico.html#a7aa28556e2d3d7a09295b3826aabf811">  105</a></span>    <a class="code hl_function" href="classServicoOrdensServico.html#a7aa28556e2d3d7a09295b3826aabf811">ServicoOrdensServico</a>(<span class="keyword">const</span> <a class="code hl_function" href="classServicoOrdensServico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a>&amp;);             <span class="comment">// cópia proibida</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="classServicoOrdensServico.html#a41f726e724bcfec8d1881303b7cb04ed">  106</a></span>    <a class="code hl_function" href="classServicoOrdensServico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a>&amp; <a class="code hl_function" href="classServicoOrdensServico.html#a41f726e724bcfec8d1881303b7cb04ed">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classServicoOrdensServico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico</a>&amp;);  <span class="comment">// atribuição proibida</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classServicoOrdensServico.html#af5e8b44cfb3d5acc7714caa66ec743b5">prepare</a>(<span class="keyword">const</span> <a class="code hl_class" href="classUsuario.html">Usuario</a>&amp; equipe, <span class="keywordtype">int</span> idOc, <span class="keyword">const</span> <a class="code hl_class" href="classExecucaoOS.html">ExecucaoOS</a>&amp; exec, <a class="code hl_class" href="classExecucaoOS.html">ExecucaoOS</a>&amp; pronta) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classServicoOrdensServico.html#a19e40a64bebe07971509f244a6fec185">commit</a>(<span class="keyword">const</span> <a class="code hl_class" href="classExecucaoOS.html">ExecucaoOS</a>&amp; pronta);</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    <a class="code hl_class" href="classColecao.html">Colecao&lt;ExecucaoOS&gt;</a> <a class="code hl_function" href="classServicoOrdensServico.html#a5481fe7e180c51c41df407e7a8b22d43">history</a>(<span class="keyword">const</span> <a class="code hl_class" href="classFiltroHistorico.html">FiltroHistorico</a>&amp; f, <span class="keywordtype">int</span> idSessao, <span class="keywordtype">bool</span>&amp; permitido) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>};</div>
 </div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span> </div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span> </div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aalerta_8h_html"><div class="ttname"><a href="alerta_8h.html">alerta.h</a></div></div>
-<div class="ttc" id="aclass_colecao_html"><div class="ttname"><a href="class_colecao.html">Colecao</a></div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00014">colecao.h:14</a></div></div>
-<div class="ttc" id="aclass_consulta_html_a655e3edfe566a78991966dd9bbd18c36"><div class="ttname"><a href="class_consulta.html#a655e3edfe566a78991966dd9bbd18c36">Consulta&lt; ExecucaoOS, FiltroHistorico &gt;::Consulta</a></div><div class="ttdeci">Consulta()</div><div class="ttdef"><b>Definição</b> <a href="consulta_8h_source.html#l00012">consulta.h:12</a></div></div>
-<div class="ttc" id="aclass_execucao_o_s_html"><div class="ttname"><a href="class_execucao_o_s.html">ExecucaoOS</a></div><div class="ttdef"><b>Definição</b> <a href="execucao__os_8h_source.html#l00012">execucao_os.h:12</a></div></div>
-<div class="ttc" id="aclass_filtro_alerta_html"><div class="ttname"><a href="class_filtro_alerta.html">FiltroAlerta</a></div><div class="ttdef"><b>Definição</b> <a href="filtro__alerta_8h_source.html#l00006">filtro_alerta.h:6</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html"><div class="ttname"><a href="class_filtro_historico.html">FiltroHistorico</a></div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8h_source.html#l00007">filtro_historico.h:7</a></div></div>
-<div class="ttc" id="aclass_servico_html_ac09bc43f67d81b5c42f308acf8f7b81d"><div class="ttname"><a href="class_servico.html#ac09bc43f67d81b5c42f308acf8f7b81d">Servico::Servico</a></div><div class="ttdeci">Servico()</div><div class="ttdef"><b>Definição</b> <a href="servico_8cpp_source.html#l00006">servico.cpp:6</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_a19e40a64bebe07971509f244a6fec185"><div class="ttname"><a href="class_servico_ordens_servico.html#a19e40a64bebe07971509f244a6fec185">ServicoOrdensServico::commit</a></div><div class="ttdeci">void commit(const ExecucaoOS &amp;pronta)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00078">servico_ordens_servico.cpp:78</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_a41f726e724bcfec8d1881303b7cb04ed"><div class="ttname"><a href="class_servico_ordens_servico.html#a41f726e724bcfec8d1881303b7cb04ed">ServicoOrdensServico::operator=</a></div><div class="ttdeci">ServicoOrdensServico &amp; operator=(const ServicoOrdensServico &amp;)</div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_a5481fe7e180c51c41df407e7a8b22d43"><div class="ttname"><a href="class_servico_ordens_servico.html#a5481fe7e180c51c41df407e7a8b22d43">ServicoOrdensServico::history</a></div><div class="ttdeci">Colecao&lt; ExecucaoOS &gt; history(const FiltroHistorico &amp;f, int idSessao, bool &amp;permitido) const</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00147">servico_ordens_servico.cpp:147</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_a7aa28556e2d3d7a09295b3826aabf811"><div class="ttname"><a href="class_servico_ordens_servico.html#a7aa28556e2d3d7a09295b3826aabf811">ServicoOrdensServico::ServicoOrdensServico</a></div><div class="ttdeci">ServicoOrdensServico(const ServicoOrdensServico &amp;)</div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_a884928a8c010844a92efc261b73ef477"><div class="ttname"><a href="class_servico_ordens_servico.html#a884928a8c010844a92efc261b73ef477">ServicoOrdensServico::slaPercentage</a></div><div class="ttdeci">bool slaPercentage(const FiltroHistorico &amp;f, double &amp;perc, int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00187">servico_ordens_servico.cpp:187</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_aac506bf6429fcb5baef917fa9acfc34f"><div class="ttname"><a href="class_servico_ordens_servico.html#aac506bf6429fcb5baef917fa9acfc34f">ServicoOrdensServico::resolutionTime</a></div><div class="ttdeci">bool resolutionTime(int idOc, int &amp;minutos, int idSessao) const</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00125">servico_ordens_servico.cpp:125</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_aae62f2fa9595f12655845fbc32b79c9d"><div class="ttname"><a href="class_servico_ordens_servico.html#aae62f2fa9595f12655845fbc32b79c9d">ServicoOrdensServico::query</a></div><div class="ttdeci">virtual Colecao&lt; ExecucaoOS &gt; query(const FiltroHistorico &amp;f, int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00181">servico_ordens_servico.cpp:181</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_ac52b06586d37b0da917fd9c9cf61081f"><div class="ttname"><a href="class_servico_ordens_servico.html#ac52b06586d37b0da917fd9c9cf61081f">ServicoOrdensServico::record</a></div><div class="ttdeci">bool record(int idOc, const ExecucaoOS &amp;exec, int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00094">servico_ordens_servico.cpp:94</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_acd60adbbfb5fe540458a3d7169cdf80e"><div class="ttname"><a href="class_servico_ordens_servico.html#acd60adbbfb5fe540458a3d7169cdf80e">ServicoOrdensServico::generatePendingAlerts</a></div><div class="ttdeci">bool generatePendingAlerts(int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00201">servico_ordens_servico.cpp:201</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_aef504c613ce861236dd82994e43b98be"><div class="ttname"><a href="class_servico_ordens_servico.html#aef504c613ce861236dd82994e43b98be">ServicoOrdensServico::listPending</a></div><div class="ttdeci">Colecao&lt; Ocorrencia &gt; listPending(int idEquipe, int idSessao) const</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00018">servico_ordens_servico.cpp:18</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_af5e8b44cfb3d5acc7714caa66ec743b5"><div class="ttname"><a href="class_servico_ordens_servico.html#af5e8b44cfb3d5acc7714caa66ec743b5">ServicoOrdensServico::prepare</a></div><div class="ttdeci">bool prepare(const Usuario &amp;equipe, int idOc, const ExecucaoOS &amp;exec, ExecucaoOS &amp;pronta) const</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00037">servico_ordens_servico.cpp:37</a></div></div>
-<div class="ttc" id="aclass_servico_ordens_servico_html_afd95a8cc1279ce0512ce11d12c06d580"><div class="ttname"><a href="class_servico_ordens_servico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico::ServicoOrdensServico</a></div><div class="ttdeci">ServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00009">servico_ordens_servico.cpp:9</a></div></div>
-<div class="ttc" id="aclass_usuario_html"><div class="ttname"><a href="class_usuario.html">Usuario</a></div><div class="ttdef"><b>Definição</b> <a href="usuario_8h_source.html#l00011">usuario.h:11</a></div></div>
-<div class="ttc" id="aconsulta_8h_html"><div class="ttname"><a href="consulta_8h.html">consulta.h</a></div></div>
+<div class="ttc" id="aclassColecao_html"><div class="ttname"><a href="classColecao.html">Colecao</a></div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00014">colecao.h:14</a></div></div>
+<div class="ttc" id="aclassExecucaoOS_html"><div class="ttname"><a href="classExecucaoOS.html">ExecucaoOS</a></div><div class="ttdef"><b>Definição</b> <a href="execucao__os_8h_source.html#l00012">execucao_os.h:12</a></div></div>
+<div class="ttc" id="aclassFiltroAlerta_html"><div class="ttname"><a href="classFiltroAlerta.html">FiltroAlerta</a></div><div class="ttdef"><b>Definição</b> <a href="filtro__alerta_8h_source.html#l00006">filtro_alerta.h:6</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html"><div class="ttname"><a href="classFiltroHistorico.html">FiltroHistorico</a></div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8h_source.html#l00007">filtro_historico.h:7</a></div></div>
+<div class="ttc" id="aclassIServicoOrdensServico_html_a53a0124b9abbb6d265fefdf93cc49b7f"><div class="ttname"><a href="classIServicoOrdensServico.html#a53a0124b9abbb6d265fefdf93cc49b7f">IServicoOrdensServico::IServicoOrdensServico</a></div><div class="ttdeci">IServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="i__servico__ordens__servico_8h_source.html#l00089">i_servico_ordens_servico.h:89</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_a19e40a64bebe07971509f244a6fec185"><div class="ttname"><a href="classServicoOrdensServico.html#a19e40a64bebe07971509f244a6fec185">ServicoOrdensServico::commit</a></div><div class="ttdeci">void commit(const ExecucaoOS &amp;pronta)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00076">servico_ordens_servico.cpp:76</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_a41f726e724bcfec8d1881303b7cb04ed"><div class="ttname"><a href="classServicoOrdensServico.html#a41f726e724bcfec8d1881303b7cb04ed">ServicoOrdensServico::operator=</a></div><div class="ttdeci">ServicoOrdensServico &amp; operator=(const ServicoOrdensServico &amp;)</div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_a5481fe7e180c51c41df407e7a8b22d43"><div class="ttname"><a href="classServicoOrdensServico.html#a5481fe7e180c51c41df407e7a8b22d43">ServicoOrdensServico::history</a></div><div class="ttdeci">Colecao&lt; ExecucaoOS &gt; history(const FiltroHistorico &amp;f, int idSessao, bool &amp;permitido) const</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00138">servico_ordens_servico.cpp:138</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_a7aa28556e2d3d7a09295b3826aabf811"><div class="ttname"><a href="classServicoOrdensServico.html#a7aa28556e2d3d7a09295b3826aabf811">ServicoOrdensServico::ServicoOrdensServico</a></div><div class="ttdeci">ServicoOrdensServico(const ServicoOrdensServico &amp;)</div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_a884928a8c010844a92efc261b73ef477"><div class="ttname"><a href="classServicoOrdensServico.html#a884928a8c010844a92efc261b73ef477">ServicoOrdensServico::slaPercentage</a></div><div class="ttdeci">virtual bool slaPercentage(const FiltroHistorico &amp;f, double &amp;perc, int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00176">servico_ordens_servico.cpp:176</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_aac506bf6429fcb5baef917fa9acfc34f"><div class="ttname"><a href="classServicoOrdensServico.html#aac506bf6429fcb5baef917fa9acfc34f">ServicoOrdensServico::resolutionTime</a></div><div class="ttdeci">virtual bool resolutionTime(int idOc, int &amp;minutos, int idSessao) const</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00117">servico_ordens_servico.cpp:117</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_aae62f2fa9595f12655845fbc32b79c9d"><div class="ttname"><a href="classServicoOrdensServico.html#aae62f2fa9595f12655845fbc32b79c9d">ServicoOrdensServico::query</a></div><div class="ttdeci">virtual Colecao&lt; ExecucaoOS &gt; query(const FiltroHistorico &amp;f, int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00170">servico_ordens_servico.cpp:170</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_ac52b06586d37b0da917fd9c9cf61081f"><div class="ttname"><a href="classServicoOrdensServico.html#ac52b06586d37b0da917fd9c9cf61081f">ServicoOrdensServico::record</a></div><div class="ttdeci">virtual bool record(int idOc, const ExecucaoOS &amp;exec, int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00086">servico_ordens_servico.cpp:86</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_acd60adbbfb5fe540458a3d7169cdf80e"><div class="ttname"><a href="classServicoOrdensServico.html#acd60adbbfb5fe540458a3d7169cdf80e">ServicoOrdensServico::generatePendingAlerts</a></div><div class="ttdeci">virtual bool generatePendingAlerts(int idSessao)</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00190">servico_ordens_servico.cpp:190</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_aef504c613ce861236dd82994e43b98be"><div class="ttname"><a href="classServicoOrdensServico.html#aef504c613ce861236dd82994e43b98be">ServicoOrdensServico::listPending</a></div><div class="ttdeci">virtual Colecao&lt; Ocorrencia &gt; listPending(int idEquipe, int idSessao) const</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00018">servico_ordens_servico.cpp:18</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_af5e8b44cfb3d5acc7714caa66ec743b5"><div class="ttname"><a href="classServicoOrdensServico.html#af5e8b44cfb3d5acc7714caa66ec743b5">ServicoOrdensServico::prepare</a></div><div class="ttdeci">bool prepare(const Usuario &amp;equipe, int idOc, const ExecucaoOS &amp;exec, ExecucaoOS &amp;pronta) const</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00036">servico_ordens_servico.cpp:36</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_afd95a8cc1279ce0512ce11d12c06d580"><div class="ttname"><a href="classServicoOrdensServico.html#afd95a8cc1279ce0512ce11d12c06d580">ServicoOrdensServico::ServicoOrdensServico</a></div><div class="ttdeci">ServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00010">servico_ordens_servico.cpp:10</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html_afed8d6143ca667dd674fcd660f19c1bd"><div class="ttname"><a href="classServicoOrdensServico.html#afed8d6143ca667dd674fcd660f19c1bd">ServicoOrdensServico::~ServicoOrdensServico</a></div><div class="ttdeci">virtual ~ServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8cpp_source.html#l00013">servico_ordens_servico.cpp:13</a></div></div>
+<div class="ttc" id="aclassServico_html_ac09bc43f67d81b5c42f308acf8f7b81d"><div class="ttname"><a href="classServico.html#ac09bc43f67d81b5c42f308acf8f7b81d">Servico::Servico</a></div><div class="ttdeci">Servico()</div><div class="ttdef"><b>Definição</b> <a href="servico_8cpp_source.html#l00006">servico.cpp:6</a></div></div>
+<div class="ttc" id="aclassUsuario_html"><div class="ttname"><a href="classUsuario.html">Usuario</a></div><div class="ttdef"><b>Definição</b> <a href="usuario_8h_source.html#l00011">usuario.h:11</a></div></div>
 <div class="ttc" id="aexecucao__os_8h_html"><div class="ttname"><a href="execucao__os_8h.html">execucao_os.h</a></div></div>
 <div class="ttc" id="afiltro__alerta_8h_html"><div class="ttname"><a href="filtro__alerta_8h.html">filtro_alerta.h</a></div></div>
 <div class="ttc" id="afiltro__historico_8h_html"><div class="ttname"><a href="filtro__historico_8h.html">filtro_historico.h</a></div></div>
+<div class="ttc" id="ai__servico__ordens__servico_8h_html"><div class="ttname"><a href="i__servico__ordens__servico_8h.html">i_servico_ordens_servico.h</a></div></div>
 <div class="ttc" id="aocorrencia_8h_html"><div class="ttname"><a href="ocorrencia_8h.html">ocorrencia.h</a></div></div>
 <div class="ttc" id="aservico_8h_html"><div class="ttname"><a href="servico_8h.html">servico.h</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
@@ -199,7 +178,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('servico__orden
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="servico__ordens__servico_8h.html">servico_ordens_servico.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

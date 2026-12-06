@@ -1,6 +1,8 @@
 // UrbanFix - aplicação de console (produto).
 // Reúne os atores num único menu: Administrador, Cidadão, Equipe de Campo,
 // Gestor Público e a rotina interna do Sistema.
+// A aplicação depende SOMENTE das interfaces da API (i_*.h, regra.h, consulta.h):
+// as classes concretas são criadas pela fábrica (fabrica.h).
 
 #include <cstdlib>
 #include <iostream>
@@ -9,11 +11,12 @@
 #include <string>
 
 #include "constantes.h"
-#include "regra_capacidade_equipe.h"
-#include "repositorio.h"
-#include "servico_ocorrencias.h"
-#include "servico_ordens_servico.h"
-#include "servico_usuarios.h"
+#include "fabrica.h"
+#include "i_repositorio.h"
+#include "i_servico_ocorrencias.h"
+#include "i_servico_ordens_servico.h"
+#include "i_servico_usuarios.h"
+#include "utilitarios.h"
 
 namespace {
 
@@ -37,12 +40,9 @@ int lerInt(const std::string& rotulo) {
 
 /** Lê uma data dd/mm/aaaa. Entrada: rótulo exibido. Saída: data digitada, ou Data() se vazio ou inválido. */
 Data lerData(const std::string& rotulo) {
-    std::string s = lerLinha(rotulo + " (dd/mm/aaaa, vazio = sem limite): ");
-    int d = 0, m = 0, a = 0;
-    char b1 = 0, b2 = 0;
-    std::istringstream in(s);
-    if (s.empty() || !(in >> d >> b1 >> m >> b2 >> a)) return Data();
-    return Data(a, m, d);
+    Data data;
+    if (!textoParaData(lerLinha(rotulo + " (dd/mm/aaaa, vazio = sem limite): "), data)) return Data();
+    return data;
 }
 
 /** Mostra o resultado. Entrada: true se a operação deu certo. Saída: nenhuma (imprime a mensagem). */
@@ -78,14 +78,28 @@ void listar(const Colecao<ExecucaoOS>& c) {
 
 // ------------------------------------------------------------------ aplicação
 
-// Aplicação de console: guarda os serviços, os usuários cadastrados e a regra da prefeitura.
+// Aplicação de console: guarda os serviços (pelas interfaces), os usuários
+// cadastrados e a regra da prefeitura. É dona dos objetos criados pela fábrica.
 class Aplicacao {
 public:
-    /** Construtor. Entradas: nenhuma. Saída: aplicação com Administrador e Sistema da carga inicial e a RegraCapacidadeEquipe plugada. */
+    /** Construtor. Entradas: nenhuma. Saída: aplicação com Administrador e Sistema da carga inicial e a regra de capacidade plugada. */
     Aplicacao()
-        : admin_(1, DadosUsuario("Administrador", Data(1975, 1, 1), "Prefeitura", Papel::ADMINISTRADOR)),
-          sistema_(2, DadosUsuario("Sistema", Data(1980, 1, 1), "Prefeitura", Papel::SISTEMA)) {
-        ocorrencias_.add(capacidade_);  // configuração da prefeitura: 5 ativas e 1 Pesado/dia
+        : cadastrados_(),
+          admin_(1, DadosUsuario("Administrador", Data(1975, 1, 1), "Prefeitura", Papel::ADMINISTRADOR)),
+          sistema_(2, DadosUsuario("Sistema", Data(1980, 1, 1), "Prefeitura", Papel::SISTEMA)),
+          usuarios_(criarServicoUsuarios()),
+          ocorrencias_(criarServicoOcorrencias()),
+          ordens_(criarServicoOrdensServico()),
+          capacidade_(criarRegraCapacidadeEquipe()) {
+        ocorrencias_->add(*capacidade_);  // configuração da prefeitura: 5 ativas e 1 Pesado/dia
+    }
+
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (libera os serviços e a regra criados pela fábrica). */
+    ~Aplicacao() {
+        delete ordens_;
+        delete ocorrencias_;
+        delete usuarios_;
+        delete capacidade_;
     }
 
     /** Laço do menu principal. Entradas: nenhuma (lê do teclado). Saída: nenhuma (termina na opção 0). */
@@ -112,10 +126,13 @@ private:
     std::list<Usuario> cadastrados_;
     Usuario admin_;
     Usuario sistema_;
-    ServicoUsuarios usuarios_;
-    ServicoOcorrencias ocorrencias_;
-    ServicoOrdensServico ordens_;
-    RegraCapacidadeEquipe capacidade_;
+    IServicoUsuarios* usuarios_;          // interfaces: a aplicação não conhece as classes concretas
+    IServicoOcorrencias* ocorrencias_;
+    IServicoOrdensServico* ordens_;
+    Regra<DadosOcorrencia>* capacidade_;
+
+    Aplicacao(const Aplicacao&);             // cópia proibida (dona dos ponteiros)
+    Aplicacao& operator=(const Aplicacao&);  // atribuição proibida
 
     struct Ids {
         int usuarios, ocorrencias, ordens;
@@ -124,23 +141,23 @@ private:
     /** Abre a sessão nos três serviços. Entrada: sessão (deve existir até fechar()). Saída: ids de sessão. */
     Ids abrir(const Sessao& s) {
         Ids ids;
-        ids.usuarios = usuarios_.add(s);
-        ids.ocorrencias = ocorrencias_.add(s);
-        ids.ordens = ordens_.add(s);
+        ids.usuarios = usuarios_->add(s);
+        ids.ocorrencias = ocorrencias_->add(s);
+        ids.ordens = ordens_->add(s);
         return ids;
     }
 
     /** Encerra a sessão nos três serviços. Entrada: ids devolvidos por abrir(). Saída: nenhuma. */
     void fechar(const Ids& ids) {
-        usuarios_.remove(ids.usuarios);
-        ocorrencias_.remove(ids.ocorrencias);
-        ordens_.remove(ids.ordens);
+        usuarios_->remove(ids.usuarios);
+        ocorrencias_->remove(ids.ocorrencias);
+        ordens_->remove(ids.ordens);
     }
 
     /** Cadastra um usuário e guarda a cópia. Entradas: dados e idSessao do Administrador. Saída: true se cadastrou. */
     bool cadastrar(const DadosUsuario& dados, int idSessaoAdmin) {
         Usuario novo;
-        if (!usuarios_.registrar(dados, novo, idSessaoAdmin)) return false;
+        if (!usuarios_->registrar(dados, novo, idSessaoAdmin)) return false;
         cadastrados_.push_back(novo);
         return true;
     }
@@ -168,9 +185,9 @@ private:
     /** Executa a rotina de alertas com a sessão do Sistema. Entradas: nenhuma. Saída: nenhuma (imprime o resultado). */
     void rotinaAlertas() {
         Sessao s(sistema_);
-        int id = ordens_.add(s);
-        resultado(ordens_.generatePendingAlerts(id));
-        ordens_.remove(id);
+        int id = ordens_->add(s);
+        resultado(ordens_->generatePendingAlerts(id));
+        ordens_->remove(id);
     }
 
     /** Abre a sessão do usuário e mostra o menu do papel. Entrada: usuário. Saída: nenhuma. */
@@ -193,7 +210,7 @@ private:
         Data fim = lerData("Fim");
         std::string sit = lerLinha("Situacao (Confirmada/Realizada/Impedida, vazio = todas): ");
         int equipe = perguntarEquipe ? lerInt("Equipe (0 = todas): ") : 0;
-        listar(ocorrencias_.query(FiltroOcorrencia(ini, fim, sit, equipe < 0 ? 0 : equipe), ids.ocorrencias));
+        listar(ocorrencias_->query(FiltroOcorrencia(ini, fim, sit, equipe < 0 ? 0 : equipe), ids.ocorrencias));
     }
 
     /** Pergunta os filtros, lista o histórico e mostra o SLA. Entradas: ids da sessão e se pergunta cidadão/equipe. Saída: nenhuma. */
@@ -206,9 +223,9 @@ private:
             equipe = lerInt("Equipe (0 = todas): ");
         }
         FiltroHistorico f(ini, fim, cidadao < 0 ? 0 : cidadao, equipe < 0 ? 0 : equipe);
-        listar(ordens_.query(f, ids.ordens));
+        listar(ordens_->query(f, ids.ordens));
         double perc = 0;
-        if (ordens_.slaPercentage(f, perc, ids.ordens))
+        if (ordens_->slaPercentage(f, perc, ids.ordens))
             std::cout << "  Cumprimento de SLA: " << perc << "%\n";
         else
             std::cout << "  Cumprimento de SLA: sem execucoes no periodo\n";
@@ -257,7 +274,7 @@ private:
                 std::string porte = lerLinha("Porte (Leve/Pesado): ");
                 int equipe = lerInt("Equipe responsavel: ");
                 Ocorrencia nova;
-                bool ok = ocorrencias_.registrar(
+                bool ok = ocorrencias_->registrar(
                     DadosOcorrencia(titulo, data, hora, endereco, foto, categoria, porte, equipe),
                     nova, ids.ocorrencias);
                 resultado(ok);
@@ -278,7 +295,7 @@ private:
             int op = lerInt("Opcao: ");
             if (op == 0) return;
             if (op == 1) {
-                listar(ordens_.listPending(equipe, ids.ordens));
+                listar(ordens_->listPending(equipe, ids.ordens));
             } else if (op == 2) {
                 int id = lerInt("Protocolo da ocorrencia: ");
                 std::cout << "Situacao: 1. Concluida  2. Impedida\n";
@@ -287,11 +304,11 @@ private:
                 std::string foto = lerLinha("Foto de comprovacao: ");
                 Data data = lerData("Data do reparo (vazio = agora)");
                 std::string hora = data.isNull() ? "" : lerLinha("Horario do reparo (HH:MM): ");
-                resultado(ordens_.record(id, ExecucaoOS(id, sit, foto, data, hora), ids.ordens));
+                resultado(ordens_->record(id, ExecucaoOS(id, sit, foto, data, hora), ids.ordens));
             } else if (op == 3) {
                 int id = lerInt("Protocolo da ocorrencia: ");
                 int minutos = 0;
-                if (ordens_.resolutionTime(id, minutos, ids.ordens))
+                if (ordens_->resolutionTime(id, minutos, ids.ordens))
                     std::cout << "  Resolvida em " << minutos / 60 << " h " << minutos % 60 << " min\n";
                 else
                     std::cout << "  Sem tempo de resolucao para essa ocorrencia.\n";
@@ -312,10 +329,10 @@ private:
             } else if (op == 2) {
                 consultarHistorico(ids, true);
             } else if (op == 3) {
-                Colecao<Alerta> alertas = ordens_.query(FiltroAlerta(), ids.ordens);
+                Colecao<Alerta> alertas = ordens_->query(FiltroAlerta(), ids.ordens);
                 if (alertas.empty()) std::cout << "  (nenhum alerta)\n";
                 for (Iterador<Alerta> it = alertas.iterator(); it.hasNext();) {
-                    const PendenciaSLA* p = Repositorio::instance().findPendingSla(it.next().pendingSlaId());
+                    const PendenciaSLA* p = repositorio().findPendingSla(it.next().pendingSlaId());
                     if (p) std::cout << "  SLA pendente na ocorrencia #" << p->occurrenceId()
                                      << " (equipe " << p->teamId() << ")\n";
                 }
@@ -326,11 +343,11 @@ private:
     /** Cadastra Carlos, Marina e João para demonstração. Entradas: nenhuma. Saída: nenhuma. */
     void demonstracao() {
         Sessao s(admin_);
-        int id = usuarios_.add(s);
+        int id = usuarios_->add(s);
         bool ok = cadastrar(DadosUsuario("Carlos Mendes", Data(1992, 7, 15), "Prefeitura", Papel::EQUIPE_CAMPO, 2), id);
         ok = cadastrar(DadosUsuario("Marina Costa", Data(1985, 4, 10), "Prefeitura", Papel::GESTOR, 2), id) && ok;
         ok = cadastrar(DadosUsuario("Joao Silva", Data(1998, 5, 20), "Comunidade", Papel::CIDADAO), id) && ok;
-        usuarios_.remove(id);
+        usuarios_->remove(id);
         std::cout << (ok ? "Cadastrados: Carlos (Equipe 2), Marina (Gestora 2) e Joao (Cidadao).\n"
                          : "Dados de demonstracao ja carregados.\n");
     }

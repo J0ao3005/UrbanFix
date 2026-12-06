@@ -1,3 +1,4 @@
+#undef NDEBUG
 #include "funcional_tests.h"
 
 #include <cassert>
@@ -6,13 +7,33 @@
 #include <iostream>
 
 #include "../../src/constantes.h"
-#include "../../src/regra_capacidade_equipe.h"
-#include "../../src/repositorio.h"
-#include "../../src/servico_ocorrencias.h"
-#include "../../src/servico_ordens_servico.h"
-#include "../../src/servico_usuarios.h"
+#include "../../src/fabrica.h"
+#include "../../src/i_repositorio.h"
+#include "../../src/i_servico_ocorrencias.h"
+#include "../../src/i_servico_ordens_servico.h"
+#include "../../src/i_servico_usuarios.h"
+
+// Os testes funcionais usam SOMENTE a API pública: interfaces (i_*.h, regra.h,
+// consulta.h) e a fábrica. Nenhuma classe concreta é incluída aqui.
 
 namespace {
+
+/**
+ * Dono de um objeto criado pela fábrica: libera com delete ao sair do escopo.
+ * Entrada (construtor): ponteiro devolvido por criar...(). Saída (operator*): o objeto pela interface.
+ */
+template <class T>
+class Dono {
+public:
+    explicit Dono(T* p) : p_(p) {}
+    ~Dono() { delete p_; }
+    T& operator*() const { return *p_; }
+
+private:
+    Dono(const Dono&);
+    Dono& operator=(const Dono&);
+    T* p_;
+};
 
 /** Imprime a verificação aprovada. Entrada: descrição do passo. Saída: nenhuma. */
 void ok(const char* passo) { std::cout << "    [ok] " << passo << std::endl; }
@@ -33,7 +54,7 @@ DadosOcorrencia ocorrencia(const std::string& local, const Data& data, const std
 }
 
 /** Entrada: protocolo. Saída: situação atual da ocorrência no Repositorio. */
-std::string situacao(int idOc) { return Repositorio::instance().findOccurrence(idOc)->status(); }
+std::string situacao(int idOc) { return repositorio().findOccurrence(idOc)->status(); }
 
 /** Regra de exemplo de outra prefeitura: só aceita três categorias. */
 class RegraCategoriasPermitidas : public Regra<DadosOcorrencia> {
@@ -52,12 +73,13 @@ public:
 // =====================================================================
 void cadastroFuncionalTest() {
     std::cout << "cadastroFuncionalTest" << std::endl;
-    Repositorio::instance().clear();
+    repositorio().clear();
 
     // carga inicial
     Usuario admin(1, DadosUsuario("Admin", Data(1975, 1, 1), "Prefeitura", Papel::ADMINISTRADOR));
     Sessao sessaoAdmin(admin);
-    ServicoUsuarios usuarios;
+    Dono<IServicoUsuarios> donoUsuarios(criarServicoUsuarios());
+    IServicoUsuarios& usuarios = *donoUsuarios;
     int idAdmin = usuarios.add(sessaoAdmin);
     assert(idAdmin > 0);
 
@@ -90,8 +112,10 @@ void cadastroFuncionalTest() {
     ok("Somente o Administrador cadastra usuarios");
 
     // --- Cadastrar ocorrência urbana (com a regra de capacidade da prefeitura) ---
-    ServicoOcorrencias ocorrencias;
-    RegraCapacidadeEquipe capacidade;  // 5 ativas e 1 Pesado por dia
+    Dono<IServicoOcorrencias> donoOcorrencias(criarServicoOcorrencias());
+    IServicoOcorrencias& ocorrencias = *donoOcorrencias;
+    Dono<Regra<DadosOcorrencia> > donoCapacidade(criarRegraCapacidadeEquipe());  // 5 ativas e 1 Pesado por dia
+    Regra<DadosOcorrencia>& capacidade = *donoCapacidade;
     ocorrencias.add(capacidade);
     int idJoao = ocorrencias.add(sessaoJoao);
 
@@ -122,7 +146,7 @@ void cadastroFuncionalTest() {
     assert(ocorrencias.registrar(ocorrencia("Rua Tres, 1", Data(2026, 10, 15), Porte::LEVE, 2), outra, idJoao));
     assert(ocorrencias.registrar(ocorrencia("Rua Quatro, 2", Data(2026, 10, 16), Porte::LEVE, 2), outra, idJoao));
     assert(ocorrencias.registrar(ocorrencia("Rua Cinco, 3", Data(2026, 10, 17), Porte::LEVE, 2), outra, idJoao));
-    assert(Repositorio::instance().countActiveByTeam(2) == 5);
+    assert(repositorio().countActiveByTeam(2) == 5);
     assert(!ocorrencias.registrar(ocorrencia("Rua Seis, 4", Data(2026, 10, 18), Porte::LEVE, 2), outra, idJoao));
     ok("CT-02 capacidade: a 6a ocorrencia ativa da equipe 2 e recusada");
 
@@ -156,11 +180,12 @@ void cadastroFuncionalTest() {
 // =====================================================================
 void atendimentoFuncionalTest() {
     std::cout << "atendimentoFuncionalTest" << std::endl;
-    Repositorio::instance().clear();
+    repositorio().clear();
 
     Usuario admin(1, DadosUsuario("Admin", Data(1975, 1, 1), "Prefeitura", Papel::ADMINISTRADOR));
     Sessao sessaoAdmin(admin);
-    ServicoUsuarios usuarios;
+    Dono<IServicoUsuarios> donoUsuarios(criarServicoUsuarios());
+    IServicoUsuarios& usuarios = *donoUsuarios;
     int idAdmin = usuarios.add(sessaoAdmin);
 
     Usuario carlos, pedro, joao, maria, marina;
@@ -172,8 +197,10 @@ void atendimentoFuncionalTest() {
     Sessao sessaoCarlos(carlos), sessaoPedro(pedro), sessaoJoao(joao), sessaoMaria(maria), sessaoMarina(marina);
 
     // João abre 4 ocorrências da equipe 2 e Maria abre 1
-    ServicoOcorrencias ocorrencias;
-    RegraCapacidadeEquipe capacidade;
+    Dono<IServicoOcorrencias> donoOcorrencias(criarServicoOcorrencias());
+    IServicoOcorrencias& ocorrencias = *donoOcorrencias;
+    Dono<Regra<DadosOcorrencia> > donoCapacidade(criarRegraCapacidadeEquipe());  // 5 ativas e 1 Pesado por dia
+    Regra<DadosOcorrencia>& capacidade = *donoCapacidade;
     ocorrencias.add(capacidade);
     int idJoaoOc = ocorrencias.add(sessaoJoao);
     int idMariaOc = ocorrencias.add(sessaoMaria);
@@ -185,7 +212,8 @@ void atendimentoFuncionalTest() {
     assert(ocorrencias.registrar(ocorrencia("Rua E, 5", Data(2026, 10, 9), Porte::LEVE, 2, "Iluminacao"), o5, idMariaOc));
 
     // --- fila da equipe ---
-    ServicoOrdensServico ordens;
+    Dono<IServicoOrdensServico> donoOrdens(criarServicoOrdensServico());
+    IServicoOrdensServico& ordens = *donoOrdens;
     int idCarlos = ordens.add(sessaoCarlos);
     int idPedro = ordens.add(sessaoPedro);
     assert(ordens.listPending(2, idCarlos).size() == 5);
@@ -215,7 +243,7 @@ void atendimentoFuncionalTest() {
     assert(ordens.record(o2.id(), ExecucaoOS(o2.id(), SituacaoExecucao::CONCLUIDA, "r2.jpg", Data(2026, 10, 6), "20:15"), idCarlos));   // 10 h
     assert(ordens.record(o3.id(), ExecucaoOS(o3.id(), SituacaoExecucao::CONCLUIDA, "r3.jpg", Data(2026, 10, 8), "16:15"), idCarlos));   // 30 h
     assert(ordens.record(o4.id(), ExecucaoOS(o4.id(), SituacaoExecucao::CONCLUIDA, "r4.jpg", Data(2026, 10, 10), "22:15"), idCarlos));  // 60 h
-    assert(Repositorio::instance().findExecution(o4.id())->status() == SituacaoExecucao::CONCLUIDA_ATRASO);
+    assert(repositorio().findExecution(o4.id())->status() == SituacaoExecucao::CONCLUIDA_ATRASO);
     ok("Reparo apos 60 h vira 'Concluida com Atraso' (decidido pelo servico)");
 
     // --- Consultar histórico de OS e SLA ---
@@ -224,7 +252,7 @@ void atendimentoFuncionalTest() {
     Colecao<ExecucaoOS> meu = ordens.query(outubro, idJoao);
     assert(meu.size() == 4);
     for (Iterador<ExecucaoOS> it = meu.iterator(); it.hasNext();)
-        assert(Repositorio::instance().findOccurrence(it.next().occurrenceId())->citizenId() == joao.id());
+        assert(repositorio().findOccurrence(it.next().occurrenceId())->citizenId() == joao.id());
     double perc = -1;
     assert(ordens.slaPercentage(outubro, perc, idJoao) && igual(perc, 75.0));
     ok("CT-01 Joao ve so os seus 4 registros; slaPercentage = 75,0");
@@ -240,7 +268,7 @@ void atendimentoFuncionalTest() {
     lote.add(ExecucaoOS(o5.id(), SituacaoExecucao::IMPEDIDA, "poste.jpg", Data(2026, 10, 9), "11:00"));
     lote.add(ExecucaoOS(o1.id(), SituacaoExecucao::CONCLUIDA, "x.jpg"));  // já executada
     assert(!ordens.record(2, lote, idCarlos));
-    assert(Repositorio::instance().findExecution(o5.id()) == 0);
+    assert(repositorio().findExecution(o5.id()) == 0);
     Colecao<ExecucaoOS> loteValido;
     loteValido.add(ExecucaoOS(o5.id(), SituacaoExecucao::IMPEDIDA, "poste.jpg", Data(2026, 10, 9), "11:00"));
     assert(!ordens.record(3, loteValido, idCarlos));  // equipe diferente da sessão
@@ -260,7 +288,7 @@ void atendimentoFuncionalTest() {
     assert(!ordens.resolutionTime(o3.id(), minutos, idJoao));
     ok("Equipe 2: 5 execucoes e SLA 60%; Gestor ve qualquer cidadao e o tempo de resolucao");
 
-    assert(Repositorio::instance().countActiveByTeam(2) == 0);
+    assert(repositorio().countActiveByTeam(2) == 0);
     assert(ordens.listPending(2, idCarlos).empty());
     ok("Execucoes liberaram toda a capacidade ativa da equipe 2");
 }
@@ -270,16 +298,19 @@ void atendimentoFuncionalTest() {
 // =====================================================================
 void complexFuncionalTest() {
     std::cout << "complexFuncionalTest" << std::endl;
-    Repositorio& repo = Repositorio::instance();
+    IRepositorio& repo = repositorio();
     repo.clear();
 
     Usuario admin(1, DadosUsuario("Admin", Data(1975, 1, 1), "Prefeitura", Papel::ADMINISTRADOR));
     Usuario sistema(2, DadosUsuario("Sistema", Data(1980, 1, 1), "Prefeitura", Papel::SISTEMA));
     Sessao sessaoAdmin(admin), sessaoSistema(sistema);
 
-    ServicoUsuarios usuarios;
-    ServicoOcorrencias ocorrencias;
-    ServicoOrdensServico ordens;
+    Dono<IServicoUsuarios> donoUsuarios(criarServicoUsuarios());
+    IServicoUsuarios& usuarios = *donoUsuarios;
+    Dono<IServicoOcorrencias> donoOcorrencias(criarServicoOcorrencias());
+    IServicoOcorrencias& ocorrencias = *donoOcorrencias;
+    Dono<IServicoOrdensServico> donoOrdens(criarServicoOrdensServico());
+    IServicoOrdensServico& ordens = *donoOrdens;
     int idAdmin = usuarios.add(sessaoAdmin);
 
     Usuario carlos, pedro, marina, rafael, joao, maria;
@@ -294,7 +325,8 @@ void complexFuncionalTest() {
     ok("Administrador cadastra 2 equipes, 2 gestores e 2 cidadaos");
 
     // duas regras plugadas pela prefeitura cliente
-    RegraCapacidadeEquipe capacidade;
+    Dono<Regra<DadosOcorrencia> > donoCapacidade(criarRegraCapacidadeEquipe());  // 5 ativas e 1 Pesado por dia
+    Regra<DadosOcorrencia>& capacidade = *donoCapacidade;
     RegraCategoriasPermitidas categorias;
     ocorrencias.add(capacidade);
     ocorrencias.add(categorias);
@@ -328,11 +360,11 @@ void complexFuncionalTest() {
 
     assert(ordens.generatePendingAlerts(idSistema));
     assert(ordens.query(FiltroAlerta(), idMarina).size() == 1);
-    assert(repo.pendenciasSLA.size() == 2);
+    assert(repo.pendingSlas().size() == 2);
     ok("CT-02 rodar a rotina de novo nao duplica pendencias nem alertas");
 
     // pendência registrada por um sistema externo (fora desta API)
-    repo.pendenciasSLA.push_back(PendenciaSLA(repo.newId(), c.id(), c.teamId()));
+    repo.addPendingSla(PendenciaSLA(repo.newId(), c.id(), c.teamId()));
     assert(ordens.generatePendingAlerts(idSistema));
     assert(ordens.query(FiltroAlerta(), idMarina).size() == 2);
     ok("Pendencia externa da ocorrencia C gera o 2o alerta da Marina");

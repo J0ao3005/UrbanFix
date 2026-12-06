@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['usuario_5f_0',['usuario_',['../class_sessao.html#af8ddc806dad1af2b3fbe10a9260ed65f',1,'Sessao']]],
-  ['usuarios_1',['usuarios',['../class_repositorio.html#ae8bd7b0a6212cbc415155732dfc58eea',1,'Repositorio']]]
+  ['titulo_5f_0',['titulo_',['../classDadosOcorrencia.html#a57dd19f570f763dea2eeaa1eb29a23f2',1,'DadosOcorrencia']]],
+  ['tratada_1',['TRATADA',['../namespaceSituacaoPendencia.html#a9d39c430c639a5608ec30d979a16415a',1,'SituacaoPendencia']]]
 ];

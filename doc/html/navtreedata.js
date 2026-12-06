@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "UrbanFix", "index.html", [
-    [ "UrbanFix — Sprints 3 e 4", "index.html", "index" ],
+    [ "UrbanFix — Sprints 3 a 6", "index.html", "index" ],
     [ "Namespaces", "namespaces.html", [
       [ "Lista de namespaces", "namespaces.html", "namespaces_dup" ],
       [ "Membros do namespace", "namespacemembers.html", [
@@ -46,8 +46,8 @@ var NAVTREE =
     [ "Ficheiros", "files.html", [
       [ "Lista de ficheiros", "files.html", "files_dup" ],
       [ "Membros dos Ficheiros", "globals.html", [
-        [ "Tudo", "globals.html", null ],
-        [ "Funções", "globals_func.html", null ],
+        [ "Tudo", "globals.html", "globals_dup" ],
+        [ "Funções", "globals_func.html", "globals_func" ],
         [ "Macros", "globals_defs.html", null ]
       ] ]
     ] ]
@@ -57,10 +57,13 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "alerta_8cpp.html",
-"class_servico_ordens_servico.html#a19e40a64bebe07971509f244a6fec185",
-"unit__tests_8cpp.html#ae067188eee3c23f25a2b9e17b6a05b61"
+"classPendenciaSLA.html#a727f2354fbcf83a0c15c17f1d4e03135",
+"globals_func_r.html",
+"unit__Data_8cpp.html#a202f0d9fd19c52291218f2bfb9a5e226",
+"unit__IServico_8cpp.html#ab8b168e93f4c1eade4723329bc6bc15a",
+"unit__Sessao_8h.html#a37e8584e90618edf63526263d8ead6ba"
 ];
 
-const SYNCONMSG = 'clique para desativar a sincronização do painel';
-const SYNCOFFMSG = 'clique para ativar a sincronização do painel';
-const LISTOFALLMEMBERS = 'Mostrar lista completa dos membros';
+var SYNCONMSG = 'clique para desativar a sincronização do painel';
+var SYNCOFFMSG = 'clique para ativar a sincronização do painel';
+var LISTOFALLMEMBERS = 'Mostrar lista completa dos membros';

@@ -1,4 +1,7 @@
-# UrbanFix — Sprints 3, 4 e 5
+# UrbanFix — Sprints 3 a 6
+
+**Sprint 6:** API definida por **interfaces separadas das classes concretas** (`src/i_*.h` + fábrica em
+`src/fabrica.h`) e **testes unitários por classe e por método** (`test/unit/unit_<Classe>.h/.cpp`).
 
 Arquitetura em camadas com **DLL (`UrbanFixCore.dll`)**, **interface gráfica em Qt Widgets (`UrbanFixGUI.exe`)**, **testes automatizados com `QTest` (`UrbanFixGuiTests.exe`)** e **documentação de Design Patterns**, além das classes concretas na **forma canônica**, **testes funcionais** e **documentação em Doxygen** do núcleo do UrbanFix (Sistema Integrado de Logística para Reparos Públicos).
 
@@ -24,22 +27,99 @@ UrbanFix/
 │   ├── tst_urbanfix.h/.cpp      casos de teste da DLL e interação de GUI
 │   └── tests.pro                configuração qmake com testlib
 ├── doc/                         documentação HTML/Doxygen e design_patterns.md
-├── src/                         código-fonte original do núcleo (console / Sprints 3 e 4)
+├── src/                         núcleo do produto (console); main.cpp do produto
+│   ├── i_*.h                    INTERFACES da API (Sprint 6)
+│   ├── fabrica.h/.cpp           fábrica: único ponto que instancia as classes concretas
+│   ├── utilitarios.h/.cpp       funções de escopo global (verificações de domínio)
+│   └── *.h/.cpp                 classes concretas e objetos de valor
 ├── test/
 │   ├── funcional/               main.cpp, funcional_tests.h, funcional_tests.cpp
-│   └── unit/                    main.cpp, unit_tests.h, unit_tests.cpp
-├── Doxyfile                     configuração do Doxygen e Graphviz (Sprint 4)
-└── Makefile
+│   └── unit/                    main.cpp, unit_tests.h/.cpp (funções globais),
+│                                unit_<Classe>.h/.cpp (uma dupla por classe), cenario_teste.h/.cpp
+├── Doxyfile                     configuração do Doxygen e Graphviz
+└── Makefile                     compila o produto e os testes de console em bin/
 ```
+
+## Sprint 6 — API definida por interfaces
+
+Cada parte da API com comportamento tem uma **interface** (classe abstrata, só métodos virtuais puros, cópia
+proibida) separada da **classe concreta** que a implementa. Os clientes — `src/main.cpp`, os testes funcionais
+e a fachada da DLL (`NucleoUrbanFixImpl`) — incluem **somente as interfaces** e obtêm os objetos pela fábrica.
+
+| Interface (contrato) | Classe concreta | Como o cliente obtém |
+|---|---|---|
+| `IServico` (`i_servico.h`) | `Servico` (`servico.h`) | base das implementações abaixo |
+| `IServicoUsuarios` (`i_servico_usuarios.h`) | `ServicoUsuarios` | `criarServicoUsuarios()` |
+| `IServicoOcorrencias` (`i_servico_ocorrencias.h`) | `ServicoOcorrencias` | `criarServicoOcorrencias()` |
+| `IServicoOrdensServico` (`i_servico_ordens_servico.h`) | `ServicoOrdensServico` | `criarServicoOrdensServico()` |
+| `IRepositorio` (`i_repositorio.h`) | `Repositorio` (singleton) | `repositorio()` |
+| `Regra<T>` (`regra.h`) | `RegraCapacidadeEquipe` | `criarRegraCapacidadeEquipe()` |
+| `Consulta<T, F>` (`consulta.h`) | os três serviços (`query`) | pela interface do serviço |
+
+* As interfaces de serviço estendem `IServico` por **herança virtual**; cada classe concreta herda a guarda de
+  sessões de `Servico`. Assim `add(Sessao)`/`remove` têm uma única implementação.
+* `IRepositorio` **encapsula os dados**: os vetores do `Repositorio` passaram a ser privados; leitura por
+  `users()`, `occurrences()`, `executions()`, `pendingSlas()`, `alerts()` (referências constantes) e escrita só por
+  `addUser`, `addOccurrence`, `updateOccurrenceStatus`, `addExecution`, `addPendingSla`, `updatePendingSlaStatus`
+  e `addAlert` (que não duplica alertas). Os serviços e a regra de capacidade dependem só de `IRepositorio`.
+* **Objetos de valor continuam concretos** (`Data`, `DadosUsuario`, `Usuario`, `Sessao`, `DadosOcorrencia`,
+  `Ocorrencia`, `ExecucaoOS`, `PendenciaSLA`, `Alerta`, filtros, `Colecao<T>`, `Iterador<T>`), conforme a tabela
+  3.3 do Projeto da API: são copiados por valor e devolvidos dentro de `Colecao<T>`, o que uma classe abstrata
+  não permite.
+* As verificações repetidas nos serviços viraram **funções globais** em `utilitarios.h` (`dentroDoPeriodo`,
+  `visaoTotal`, `papelCadastravel`, `papelComEquipe`, `porteValido`, `situacaoExecucaoValida`, `aparar`,
+  `textoParaData`), usadas pelos serviços, pelo console e pela DLL.
+
+## Testes unitários (Sprint 6)
+
+Convenção do enunciado, seguida à risca:
+
+* **Uma dupla de arquivos por classe** do produto: `test/unit/unit_<Classe>.h` e `unit_<Classe>.cpp`.
+* **Uma função por método**: `void unit_<Classe>_<metodo>(void)` — inclusive construtor, construtor de cópia
+  (`copyConstructor`), atribuição (`operatorAssign`), destrutor e operadores. Métodos sobrecarregados têm um
+  sufixo (`recordLote`, `queryHistorico`, `queryAlertas`).
+* **Uma função que roda todos os testes da classe**: `void run_unit_tests_<Classe>(void)`.
+* **Funções de escopo global** em `unit_tests.h/.cpp`: `void unit_<funcao>(void)` e `run_unit_tests_globals()`.
+* `test/unit/main.cpp` inclui todos os `.h` e chama cada `run_unit_tests_...()`.
+* As interfaces também têm arquivo de teste: verificam o contrato (classe abstrata, destrutor virtual,
+  herança) e chamam cada operação **só pela interface**; `Regra` e `Consulta` usam implementações de teste.
+* Os casos de teste usam os **dados dos CT-01/CT-02** do Projeto da API (Carlos Mendes 15/07/1992, "Buraco na
+  via" 13/10/2026 10:15, reparo às 14:15 = 240 min, SLA de 75,0%, alerta da pendência para a Gestora Marina...).
+
+| Grupo | Arquivos `unit_*.cpp` | Testes |
+|---|---|---|
+| Funções globais | `unit_tests` | 13 |
+| Objetos de valor | `Data` (22), `DadosUsuario` (9), `Usuario` (9), `Sessao` (6), `DadosOcorrencia` (14), `Ocorrencia` (10), `ExecucaoOS` (12), `PendenciaSLA` (9), `Alerta` (6), `FiltroOcorrencia` (8), `FiltroHistorico` (8), `FiltroAlerta` (4), `Colecao` (10), `Iterador` (6) | 133 |
+| Interfaces | `Regra` (3), `Consulta` (3), `IRepositorio` (25), `IServico` (4), `IServicoUsuarios` (4), `IServicoOcorrencias` (5), `IServicoOrdensServico` (10) | 54 |
+| Classes concretas | `RegraCapacidadeEquipe` (5), `Repositorio` (26), `Servico` (6), `ServicoUsuarios` (4), `ServicoOcorrencias` (5), `ServicoOrdensServico` (10) | 56 |
+| **Total** | 27 classes + funções globais | **256** |
+
+Os métodos privados (`ServicoOrdensServico::prepare`, `commit` e `history`) são cobertos pelos testes dos
+métodos públicos que os chamam; os protegidos de `Servico` (`session`, `user`) são testados por uma subclasse
+de teste. Cada `.cpp` de teste começa com `#undef NDEBUG`, para que os `assert` nunca sejam desligados.
 
 ## Como compilar e rodar
 
-### Arquitetura Qt / DLL (Sprint 5 — Windows / MinGW)
+### Núcleo, produto e testes de console (Linux ou Windows/MinGW)
+
+```bash
+make                   # compila os três executáveis em bin/   (Windows: mingw32-make)
+make unit              # roda os testes unitários
+make funcional         # roda os testes funcionais
+make test              # roda os dois
+./bin/urbanfix         # aplicação (opção 4 carrega usuários de demonstração)
+make clean             # apaga os executáveis
+```
+
+### Arquitetura Qt / DLL (Windows / MinGW)
+
+O qmake gera o Makefile com outro nome (`Makefile.qt`, ignorado pelo Git), para não sobrescrever o
+`Makefile` do núcleo:
 
 ```powershell
-# Na raiz do repositório (D:\ENG1\UrbanFix)
-qmake Urbanfix.pro
-mingw32-make
+# Na raiz do repositório
+qmake -o Makefile.qt Urbanfix.pro
+mingw32-make -f Makefile.qt
 
 # Copiar a DLL gerada para as pastas de execução da GUI e dos testes
 Copy-Item "core\release\UrbanFixCore.dll" "gui\release\"
@@ -52,24 +132,14 @@ Copy-Item "core\release\UrbanFixCore.dll" "tests\release\"
 .\gui\release\UrbanFixGUI.exe
 ```
 
-### Núcleo e testes de console (Sprints 3 e 4 — Linux)
+O núcleo e os testes compilam sem avisos em C++98, C++11 e C++17 (g++ e clang++, `-Wall -Wextra -pedantic`)
+e passam limpos com AddressSanitizer/UBSan.
 
-```bash
-make                   # compila os três executáveis em bin/
-./bin/funcional_tests  # testes funcionais (entrega da Sprint 3)
-./bin/unit_tests       # testes unitários
-make test              # roda os dois
-./bin/urbanfix         # aplicação (opção 4 carrega usuários de demonstração)
-make clean             # apaga os executáveis
-```
-
-O núcleo compila sem avisos em C++98, C++11 e C++17 (g++ e clang++, `-Wall -Wextra -pedantic`)
-e passa limpo com AddressSanitizer/UBSan.
-
-## Design Patterns (Sprint 5)
+## Design Patterns (Sprints 5 e 6)
 
 A análise detalhada está em `doc/design_patterns.md`. Os principais padrões aplicados são:
 
+* **Interface / Implementação + Fábrica (Sprint 6):** `src/i_*.h`, `src/fabrica.h` e `repositorio()`.
 * **Singleton:** `Repositorio` (`core/src/repositorio.*`) como fonte única dos dados em memória.
 * **Facade:** `INucleoUrbanFix` (`core/include/i_nucleo_urbanfix.h`) e `NucleoUrbanFixImpl` (`core/src/nucleo_urbanfix_impl.cpp`) orquestrando os serviços sem vazar tipos internos para a `gui/` ou `tests/`.
 * **Factory Method:** `criarNucleoUrbanFix()` e `destruirNucleoUrbanFix(...)` exportados com `extern "C"` na fronteira da DLL.
@@ -78,7 +148,7 @@ A análise detalhada está em `doc/design_patterns.md`. Os principais padrões a
 * **Observer:** sinais e slots do Qt conectando controles do `mainwindow.ui` aos slots da `MainWindow`.
 * **DTO e Value Object:** structs `Dto*` na fronteira da DLL e objetos de valor imutáveis/copiáveis no domínio (`DadosUsuario`, `DadosOcorrencia`, `Data`, filtros).
 
-## Documentação de código (Doxygen — Sprint 4)
+## Documentação de código (Doxygen)
 
 A documentação HTML com os gráficos de dependência de arquivos (`#include` / dependentes),
 hierarquia/herança de classes, colaboração e chamadas é gerada com **Doxygen** e **Graphviz (`dot`)**:
@@ -101,8 +171,9 @@ comentário e os passos das validações estão numerados.
 | UML | Implementação |
 |---|---|
 | `Servico` com `sessoes: map<int, const Sessao*>` | Agregação: guarda só o ponteiro; `remove` não destrói a Sessao |
+| `IServico`, `IServicoUsuarios`, `IServicoOcorrencias`, `IServicoOrdensServico`, `IRepositorio` | Interfaces da API (Sprint 6), implementadas pelas classes concretas de mesmo nome sem o `I` |
 | `Sessao` com `usuario: const Usuario*` | Cópia rasa |
-| `Repositorio` singleton com `vector<T>` por valor | Composição: `clear()` exclui tudo em cascata; cópia proibida |
+| `Repositorio` singleton com `vector<T>` por valor | Composição (vetores privados): `clear()` exclui tudo em cascata; cópia proibida |
 | `RegraCapacidadeEquipe : Regra<DadosOcorrencia>` | Regra do cliente que consulta `countActiveByTeam` e `countHeavyByTeamAndDate` |
 | `DadosOcorrencia::limitTime(sla, lim&)` | Calcula o prazo (abertura + SLA); `limitTime(0, …)` dá a abertura |
 | `ExecucaoOS::attach(idEq, quando)`, `recordedAt: time_t` | Chamado pelo serviço ao gravar |
@@ -118,6 +189,7 @@ comentário e os passos das validações estão numerados.
 | Sessao, Iterador<T> | Rasa | Apenas apontam para o Usuario / a Colecao |
 | Servico e serviços, Repositorio | Proibida (privada) | Guardam sessões, regras e dados únicos |
 | Regra<T>, Consulta<T, F>, RegraCapacidadeEquipe | Proibida | Contratos polimórficos, só por referência |
+| IServico, IServicoUsuarios, IServicoOcorrencias, IServicoOrdensServico, IRepositorio | Proibida | Interfaces: só por referência ou ponteiro; construtor protegido |
 
 ## Testes funcionais e automatizados
 
@@ -138,11 +210,11 @@ comentário e os passos das validações estão numerados.
 - **Uma execução por ocorrência** (CT-02). Concluída → `Realizada`; Impedida → `Impedida`;
   ambas liberam a vaga da equipe.
 - **Pendências de SLA**: a rotina `generatePendingAlerts` cria pendências para ocorrências vencidas;
-  sistemas externos podem acrescentar em `Repositorio::pendenciasSLA`. Pendência de ocorrência
+  sistemas externos podem acrescentar com `repositorio().addPendingSla(...)`. Pendência de ocorrência
   atendida vira `Tratada`.
 - **Sessões por referência**: a `Sessao` passada a `add()` precisa continuar existindo enquanto
   estiver aberta (não passe um objeto temporário).
-- **Auxiliares além do UML** (só leitura, no Repositorio): `findExecution`, `teamExists`,
-  `hasActiveService`, `hasOpenPending`.
+- **Auxiliares além do UML** (no Repositorio): `findExecution`, `teamExists`, `hasActiveService`,
+  `hasOpenPending` e as operações de gravação da interface `IRepositorio`.
 - Data/hora do reparo são parâmetros opcionais de `ExecucaoOS` (vazios = agora), o que torna o tempo
   de resolução testável. Os `main` de teste devolvem `0` (sucesso).

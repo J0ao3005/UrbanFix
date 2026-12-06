@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['windows_20mingw_0',['Windows MinGW',['../index.html#autotoc_md6',1,'Arquitetura Qt / DLL (Windows / MinGW)'],['../index.html#autotoc_md5',1,'Núcleo, produto e testes de console (Linux ou Windows/MinGW)']]]
+];

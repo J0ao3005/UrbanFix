@@ -4,18 +4,17 @@
 #include <ctime>
 
 #include "alerta.h"
-#include "consulta.h"
 #include "execucao_os.h"
 #include "filtro_alerta.h"
 #include "filtro_historico.h"
+#include "i_servico_ordens_servico.h"
 #include "ocorrencia.h"
 #include "servico.h"
 
-// Execução de Ordens de Serviço, histórico, SLA e alertas. Implementa a
-// interface Consulta duas vezes (histórico e alertas). Cópia proibida.
-class ServicoOrdensServico : public Servico,
-                             public Consulta<ExecucaoOS, FiltroHistorico>,
-                             public Consulta<Alerta, FiltroAlerta> {
+// CLASSE CONCRETA da interface IServicoOrdensServico: execução de Ordens de
+// Serviço, histórico, SLA e alertas (implementa o contrato Consulta duas vezes:
+// histórico e alertas). Herda de Servico a guarda das sessões. Cópia proibida.
+class ServicoOrdensServico : public IServicoOrdensServico, public Servico {
 public:
     /** Construtor padrão. Entradas: nenhuma. Saída: serviço sem sessões. */
     ServicoOrdensServico();
@@ -29,7 +28,7 @@ public:
      * Saída: Colecao<Ocorrencia> com as ocorrências "Confirmada" da equipe. Equipe de Campo
      *        só vê a própria; Gestor e Administrador, qualquer equipe; outros papéis: vazia.
      */
-    Colecao<Ocorrencia> listPending(int idEquipe, int idSessao) const;
+    virtual Colecao<Ocorrencia> listPending(int idEquipe, int idSessao) const;
 
     /**
      * Registra a execução da OS de uma ocorrência.
@@ -44,7 +43,7 @@ public:
      * atualiza a ocorrência para "Realizada" ou "Impedida", liberando a vaga da equipe.
      * Saída: true se gravou; false se alguma validação falhou (nada muda).
      */
-    bool record(int idOc, const ExecucaoOS& exec, int idSessao);
+    virtual bool record(int idOc, const ExecucaoOS& exec, int idSessao);
 
     /**
      * Registra um lote de execuções da equipe (tudo ou nada).
@@ -52,7 +51,7 @@ public:
      * Saída: true se todas eram válidas e foram gravadas; false se alguma falhou
      *        (nesse caso nenhuma é gravada).
      */
-    bool record(int idEq, const Colecao<ExecucaoOS>& lista, int idSessao);
+    virtual bool record(int idEq, const Colecao<ExecucaoOS>& lista, int idSessao);
 
     /**
      * Calcula o tempo de resolução.
@@ -63,7 +62,7 @@ public:
      * Saída: true se a ocorrência foi concluída e o pedido está no escopo; false caso
      *        contrário (nesse caso 'minutos' não muda).
      */
-    bool resolutionTime(int idOc, int& minutos, int idSessao) const;
+    virtual bool resolutionTime(int idOc, int& minutos, int idSessao) const;
 
     /**
      * Consulta o histórico de execuções.
@@ -83,7 +82,7 @@ public:
      * Saída: true se calculou; false se o pedido está fora do escopo ou não há execuções
      *        (nesse caso 'perc' não muda).
      */
-    bool slaPercentage(const FiltroHistorico& f, double& perc, int idSessao);
+    virtual bool slaPercentage(const FiltroHistorico& f, double& perc, int idSessao);
 
     /**
      * Rotina interna de alertas (somente a sessão do Sistema).
@@ -93,7 +92,7 @@ public:
      *          3) cria um alerta por Gestor da equipe de cada pendência aberta, sem duplicar.
      * Saída: true se a rotina rodou; false se a sessão não for do Sistema.
      */
-    bool generatePendingAlerts(int idSessao);
+    virtual bool generatePendingAlerts(int idSessao);
 
     /**
      * Consulta os alertas do usuário em sessão.

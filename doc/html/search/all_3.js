@@ -1,5 +1,28 @@
 var searchData=
 [
-  ['birth_0',['birth',['../class_dados_usuario.html#a3fd4ee3d6da023838ebd5262a1155e7e',1,'DadosUsuario']]],
-  ['bond_1',['bond',['../class_dados_usuario.html#a7c78031ac536acb3d2b1959c39b68264',1,'DadosUsuario']]]
+  ['a_206_0',['UrbanFix — Sprints 3 a 6',['../index.html',1,'']]],
+  ['aberta_1',['ABERTA',['../namespaceSituacaoPendencia.html#a6c628376289c88d2086bda5fc8688fe3',1,'SituacaoPendencia']]],
+  ['add_2',['add',['../classColecao.html#a47f3df618798f7af27380d773bdd8dc1',1,'Colecao::add()'],['../classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4',1,'IServico::add()'],['../classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821',1,'IServicoOcorrencias::add()'],['../classIServicoUsuarios.html#af59e0347a429b93d081db96a987dd3f1',1,'IServicoUsuarios::add()'],['../classServico.html#ad696b82117a09e19143abecfbdbda65e',1,'Servico::add()'],['../classServicoOcorrencias.html#ac32e1c6e5a5f46a149b9b0f453c7a339',1,'ServicoOcorrencias::add()'],['../classServicoUsuarios.html#acea8a92c1c08e07c36e6815104eda035',1,'ServicoUsuarios::add()'],['../classIServicoOcorrencias.html#a0cc734acf89e3e1fae54bca12f074ee4',1,'IServicoOcorrencias::add()'],['../classIServicoUsuarios.html#a0cc734acf89e3e1fae54bca12f074ee4',1,'IServicoUsuarios::add()'],['../classServicoOcorrencias.html#ad696b82117a09e19143abecfbdbda65e',1,'ServicoOcorrencias::add()'],['../classServicoUsuarios.html#ad696b82117a09e19143abecfbdbda65e',1,'ServicoUsuarios::add()']]],
+  ['addalert_3',['addAlert',['../classIRepositorio.html#aabad926580107f3111f2d7431fcf51c0',1,'IRepositorio::addAlert()'],['../classRepositorio.html#a574a443a511578ce0d0a6fd6e2bd5059',1,'Repositorio::addAlert()']]],
+  ['addexecution_4',['addExecution',['../classIRepositorio.html#a8958b6cbba315630e459341760a8180b',1,'IRepositorio::addExecution()'],['../classRepositorio.html#a2142c226f461566490e83b029bd54900',1,'Repositorio::addExecution()']]],
+  ['addoccurrence_5',['addOccurrence',['../classIRepositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5',1,'IRepositorio::addOccurrence()'],['../classRepositorio.html#a79349109b65f51de14a77db9bdfcd3b1',1,'Repositorio::addOccurrence()']]],
+  ['addpendingsla_6',['addPendingSla',['../classIRepositorio.html#a983e22060673f037f16625b32f9100b7',1,'IRepositorio::addPendingSla()'],['../classRepositorio.html#ae5f7403ed931d20f555fb6228604ac2d',1,'Repositorio::addPendingSla()']]],
+  ['adduser_7',['addUser',['../classIRepositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6',1,'IRepositorio::addUser()'],['../classRepositorio.html#a93b56e5bb205ee919cc06d104108c48b',1,'Repositorio::addUser()']]],
+  ['admin_8',['admin',['../structCenarioTeste.html#a094bd7a2b16890b1c4c2405472035f9f',1,'CenarioTeste']]],
+  ['administrador_9',['ADMINISTRADOR',['../namespacePapel.html#a554288f2f5e09e91a3a0b37c9d17275c',1,'Papel']]],
+  ['alerta_10',['Alerta',['../classAlerta.html',1,'Alerta'],['../classAlerta.html#ade974ec5b0ec01fe8871f715384da3b8',1,'Alerta::Alerta(int idDestinatario=0, int idPendenciaSLA=0)'],['../classAlerta.html#afdfde2730e6f40b875a5e53215e5284b',1,'Alerta::Alerta(const Alerta &amp;outro)']]],
+  ['alerta_2ecpp_11',['alerta.cpp',['../alerta_8cpp.html',1,'']]],
+  ['alerta_2eh_12',['alerta.h',['../alerta_8h.html',1,'']]],
+  ['alertas_5f_13',['alertas_',['../classRepositorio.html#aacda35d41f36428347467f8e571520c7',1,'Repositorio']]],
+  ['alerts_14',['alerts',['../classIRepositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9',1,'IRepositorio::alerts()'],['../classRepositorio.html#acff2ca6865e94b3e749a51a764d52f63',1,'Repositorio::alerts()']]],
+  ['allows_15',['allows',['../classRegra.html#ab824a0f94e8ef8d57e44369d38b0ca1e',1,'Regra::allows()'],['../classRegraCapacidadeEquipe.html#a3ef6610485a645e21ccf3ec147debb54',1,'RegraCapacidadeEquipe::allows()']]],
+  ['ano_5f_16',['ano_',['../classData.html#a0428c4b183c771500fbee1f3d5ec8d37',1,'Data']]],
+  ['aparar_17',['aparar',['../utilitarios_8cpp.html#a464db3811e0d390f3c3df7c8af0a9ee8',1,'aparar(const std::string &amp;texto):&#160;utilitarios.cpp'],['../utilitarios_8h.html#a464db3811e0d390f3c3df7c8af0a9ee8',1,'aparar(const std::string &amp;texto):&#160;utilitarios.cpp']]],
+  ['api_20definida_20por_20interfaces_18',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md2',1,'']]],
+  ['aprovado_19',['aprovado',['../cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85',1,'aprovado(const char *classe, int testes):&#160;cenario_teste.cpp'],['../cenario__teste_8h.html#a978660f065e26a8d4ba0d39bb17add85',1,'aprovado(const char *classe, int testes):&#160;cenario_teste.cpp']]],
+  ['arquitetura_20qt_20dll_20windows_20mingw_20',['Arquitetura Qt / DLL (Windows / MinGW)',['../index.html#autotoc_md6',1,'']]],
+  ['at_21',['at',['../classColecao.html#a884f7c64157cc691d381c05d7ba0bdc1',1,'Colecao']]],
+  ['atendimentofuncionaltest_22',['atendimentoFuncionalTest',['../funcional__tests_8cpp.html#a3f887e05559943672cd243f53744cd30',1,'atendimentoFuncionalTest():&#160;funcional_tests.cpp'],['../funcional__tests_8h.html#a3f887e05559943672cd243f53744cd30',1,'atendimentoFuncionalTest():&#160;funcional_tests.cpp']]],
+  ['attach_23',['attach',['../classExecucaoOS.html#a11320ff614379c3877912e41c02d800a',1,'ExecucaoOS']]],
+  ['automatizados_24',['Testes funcionais e automatizados',['../index.html#autotoc_md12',1,'']]]
 ];

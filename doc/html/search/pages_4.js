@@ -1,12 +1,11 @@
 var searchData=
 [
-  ['da_20api_0',['Testes funcionais (mapa para os CTs do Projeto da API)',['../index.html#autotoc_md7',1,'']]],
-  ['das_20funções_1',['Comentários das funções',['../index.html#autotoc_md4',1,'']]],
-  ['de_20código_20doxygen_20—_20sprint_204_2',['Documentação de código (Doxygen — Sprint 4)',['../index.html#autotoc_md3',1,'']]],
-  ['de_20implementação_3',['Decisões de implementação',['../index.html#autotoc_md8',1,'']]],
-  ['decisões_20de_20implementação_4',['Decisões de implementação',['../index.html#autotoc_md8',1,'']]],
-  ['do_20projeto_20da_20api_5',['Testes funcionais (mapa para os CTs do Projeto da API)',['../index.html#autotoc_md7',1,'']]],
-  ['do_20repositório_6',['Estrutura do repositório',['../index.html#autotoc_md1',1,'']]],
-  ['documentação_20de_20código_20doxygen_20—_20sprint_204_7',['Documentação de código (Doxygen — Sprint 4)',['../index.html#autotoc_md3',1,'']]],
-  ['doxygen_20—_20sprint_204_8',['Documentação de código (Doxygen — Sprint 4)',['../index.html#autotoc_md3',1,'']]]
+  ['código_20doxygen_0',['Documentação de código (Doxygen)',['../index.html#autotoc_md8',1,'']]],
+  ['canônica_1',['Forma canônica',['../index.html#autotoc_md11',1,'']]],
+  ['com_20o_20uml_20revisado_2',['Correspondência com o UML revisado',['../index.html#autotoc_md10',1,'']]],
+  ['comentários_20das_20funções_3',['Comentários das funções',['../index.html#autotoc_md9',1,'']]],
+  ['como_20compilar_20e_20rodar_4',['Como compilar e rodar',['../index.html#autotoc_md4',1,'']]],
+  ['compilar_20e_20rodar_5',['Como compilar e rodar',['../index.html#autotoc_md4',1,'']]],
+  ['console_20linux_20ou_20windows_20mingw_6',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md5',1,'']]],
+  ['correspondência_20com_20o_20uml_20revisado_7',['Correspondência com o UML revisado',['../index.html#autotoc_md10',1,'']]]
 ];

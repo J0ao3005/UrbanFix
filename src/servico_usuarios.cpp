@@ -1,10 +1,11 @@
 #include "servico_usuarios.h"
 
 #include "constantes.h"
-#include "repositorio.h"
+#include "i_repositorio.h"
+#include "utilitarios.h"
 
 // Construtor padrão.
-ServicoUsuarios::ServicoUsuarios() : Servico(), regras_() {}
+ServicoUsuarios::ServicoUsuarios() : IServico(), IServicoUsuarios(), Servico(), regras_() {}
 
 // Destrutor: as regras pertencem à aplicação.
 ServicoUsuarios::~ServicoUsuarios() {}
@@ -23,18 +24,18 @@ bool ServicoUsuarios::registrar(const DadosUsuario& dados, Usuario& usuario, int
     if (!dados.birth().valid() || Data::today() < dados.birth()) return false;
 
     // 3) papel permitido
-    const std::string papel = dados.role();
-    bool temEquipe = (papel == Papel::EQUIPE_CAMPO || papel == Papel::GESTOR);
-    if (!temEquipe && papel != Papel::CIDADAO) return false;
+    if (!papelCadastravel(dados.role())) return false;
 
     // 4) vínculo de equipe
+    bool temEquipe = papelComEquipe(dados.role());
     if (temEquipe && dados.teamId() <= 0) return false;
     if (!temEquipe && dados.teamId() != 0) return false;
 
     // 5) duplicidade (nome + data de nascimento)
-    Repositorio& repo = Repositorio::instance();
-    for (size_t i = 0; i < repo.usuarios.size(); ++i)
-        if (repo.usuarios[i].name() == dados.name() && repo.usuarios[i].details().birth() == dados.birth())
+    IRepositorio& repo = repositorio();
+    const std::vector<Usuario>& cadastrados = repo.users();
+    for (size_t i = 0; i < cadastrados.size(); ++i)
+        if (cadastrados[i].name() == dados.name() && cadastrados[i].details().birth() == dados.birth())
             return false;
 
     // 6) regras do cliente
@@ -43,7 +44,7 @@ bool ServicoUsuarios::registrar(const DadosUsuario& dados, Usuario& usuario, int
 
     // grava e devolve o usuário criado
     Usuario novo(repo.newId(), dados);
-    repo.usuarios.push_back(novo);
+    repo.addUser(novo);
     usuario = novo;
     return true;
 }

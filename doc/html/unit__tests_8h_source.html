@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Código-Fonte de test/unit/unit_tests.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 4</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('unit__tests_8h_source.html','',''); });
+$(function(){initNavTree('unit__tests_8h_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -113,52 +92,47 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('unit__tests_8h
   <div class="headertitle"><div class="title">unit_tests.h</div></div>
 </div><!--header-->
 <div class="contents">
-<a href="unit__tests_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef UNIT_TESTS_H</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define UNIT_TESTS_H</span></div>
+<a href="unit__tests_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef UNIT_TESTS</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define UNIT_TESTS</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment">// Testes unitários: cada função verifica uma classe isoladamente, incluindo os</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment">// membros da forma canônica (construtor padrão, construtor de cópia, operador de</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">// atribuição e destrutor).</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment">// Todas as funções têm a mesma interface:</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment">//   Entradas: nenhuma.</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">//   Saída: nenhuma. Imprimem &quot;[ok] &lt;classe&gt;&quot; se todas as verificações passarem;</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">//          se alguma falhar, o assert interrompe o programa indicando arquivo e linha.</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a52050d5a05ab1b05fa050494bfd02eb0">unitData</a>();</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a5f05bf6080c89bd863033edc2f75c7a7">unitDadosUsuario</a>();</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a25041d319af7bc9aa3b2b940af9a4796">unitUsuario</a>();</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a727ce35682e9140806208cbdfba14fc7">unitSessao</a>();</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a78854625614c1872bc6da57b4c3aa8fd">unitDadosOcorrencia</a>();</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a065d4c64683526055156fbd3c9fa14d9">unitOcorrencia</a>();</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a08ffb1cdbdf2ae41b84ba7bdd958f42b">unitExecucaoOS</a>();</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#ae067188eee3c23f25a2b9e17b6a05b61">unitPendenciaSLA</a>();</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#abe4803227ab685a3a547caeb44335535">unitAlerta</a>();</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#ac7e181e5b9cce8fc1d01ec1f94bad9c3">unitFiltros</a>();</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a6d4adb0a97faf22b1c6d20f5300c209c">unitColecao</a>();</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#a6cdf7806a47a1600770d7a60983cafd9">unitIterador</a>();</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#ae75ba832106551a9edadea92fb2d87b8">unitRepositorio</a>();</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#ad4f721a7f23dd743df0656e45b8c081d">unitServico</a>();</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#aea71b224ae08108ac84a2341a75f68bc">unitRegraCapacidadeEquipe</a>();</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8cpp.html#adc55d66d01b104380f72a64f36c4cb9d">runUnitTests</a>();</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="preprocessor">#endif</span></div>
-<div class="ttc" id="aunit__tests_8cpp_html_a065d4c64683526055156fbd3c9fa14d9"><div class="ttname"><a href="unit__tests_8cpp.html#a065d4c64683526055156fbd3c9fa14d9">unitOcorrencia</a></div><div class="ttdeci">void unitOcorrencia()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00121">unit_tests.cpp:121</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_a08ffb1cdbdf2ae41b84ba7bdd958f42b"><div class="ttname"><a href="unit__tests_8cpp.html#a08ffb1cdbdf2ae41b84ba7bdd958f42b">unitExecucaoOS</a></div><div class="ttdeci">void unitExecucaoOS()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00135">unit_tests.cpp:135</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_a25041d319af7bc9aa3b2b940af9a4796"><div class="ttname"><a href="unit__tests_8cpp.html#a25041d319af7bc9aa3b2b940af9a4796">unitUsuario</a></div><div class="ttdeci">void unitUsuario()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00073">unit_tests.cpp:73</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_a52050d5a05ab1b05fa050494bfd02eb0"><div class="ttname"><a href="unit__tests_8cpp.html#a52050d5a05ab1b05fa050494bfd02eb0">unitData</a></div><div class="ttdeci">void unitData()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00033">unit_tests.cpp:33</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_a5f05bf6080c89bd863033edc2f75c7a7"><div class="ttname"><a href="unit__tests_8cpp.html#a5f05bf6080c89bd863033edc2f75c7a7">unitDadosUsuario</a></div><div class="ttdeci">void unitDadosUsuario()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00060">unit_tests.cpp:60</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_a6cdf7806a47a1600770d7a60983cafd9"><div class="ttname"><a href="unit__tests_8cpp.html#a6cdf7806a47a1600770d7a60983cafd9">unitIterador</a></div><div class="ttdeci">void unitIterador()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00228">unit_tests.cpp:228</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_a6d4adb0a97faf22b1c6d20f5300c209c"><div class="ttname"><a href="unit__tests_8cpp.html#a6d4adb0a97faf22b1c6d20f5300c209c">unitColecao</a></div><div class="ttdeci">void unitColecao()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00197">unit_tests.cpp:197</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_a727ce35682e9140806208cbdfba14fc7"><div class="ttname"><a href="unit__tests_8cpp.html#a727ce35682e9140806208cbdfba14fc7">unitSessao</a></div><div class="ttdeci">void unitSessao()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00087">unit_tests.cpp:87</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_a78854625614c1872bc6da57b4c3aa8fd"><div class="ttname"><a href="unit__tests_8cpp.html#a78854625614c1872bc6da57b4c3aa8fd">unitDadosOcorrencia</a></div><div class="ttdeci">void unitDadosOcorrencia()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00100">unit_tests.cpp:100</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_abe4803227ab685a3a547caeb44335535"><div class="ttname"><a href="unit__tests_8cpp.html#abe4803227ab685a3a547caeb44335535">unitAlerta</a></div><div class="ttdeci">void unitAlerta()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00164">unit_tests.cpp:164</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_ac7e181e5b9cce8fc1d01ec1f94bad9c3"><div class="ttname"><a href="unit__tests_8cpp.html#ac7e181e5b9cce8fc1d01ec1f94bad9c3">unitFiltros</a></div><div class="ttdeci">void unitFiltros()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00176">unit_tests.cpp:176</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_ad4f721a7f23dd743df0656e45b8c081d"><div class="ttname"><a href="unit__tests_8cpp.html#ad4f721a7f23dd743df0656e45b8c081d">unitServico</a></div><div class="ttdeci">void unitServico()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00274">unit_tests.cpp:274</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_adc55d66d01b104380f72a64f36c4cb9d"><div class="ttname"><a href="unit__tests_8cpp.html#adc55d66d01b104380f72a64f36c4cb9d">runUnitTests</a></div><div class="ttdeci">void runUnitTests()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00308">unit_tests.cpp:308</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_ae067188eee3c23f25a2b9e17b6a05b61"><div class="ttname"><a href="unit__tests_8cpp.html#ae067188eee3c23f25a2b9e17b6a05b61">unitPendenciaSLA</a></div><div class="ttdeci">void unitPendenciaSLA()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00150">unit_tests.cpp:150</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_ae75ba832106551a9edadea92fb2d87b8"><div class="ttname"><a href="unit__tests_8cpp.html#ae75ba832106551a9edadea92fb2d87b8">unitRepositorio</a></div><div class="ttdeci">void unitRepositorio()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00248">unit_tests.cpp:248</a></div></div>
-<div class="ttc" id="aunit__tests_8cpp_html_aea71b224ae08108ac84a2341a75f68bc"><div class="ttname"><a href="unit__tests_8cpp.html#aea71b224ae08108ac84a2341a75f68bc">unitRegraCapacidadeEquipe</a></div><div class="ttdeci">void unitRegraCapacidadeEquipe()</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00290">unit_tests.cpp:290</a></div></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment">// Testes unitários das funções de ESCOPO GLOBAL do produto:</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment">//   src/utilitarios.h  - verificações de domínio compartilhadas</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">//   src/fabrica.h      - criação das classes concretas pelas interfaces</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="comment">//   src/i_repositorio.h - repositorio(), acesso ao armazenamento</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment">// Cada função de teste tem o nome &quot;unit_&quot; + nome da função testada.</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a9eb9d51fcdabd4af98ea959deb05cf4d">unit_aparar</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a33e07a0ba8cff37c9a00d111a3c17159">unit_textoParaData</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a88a3edbb47b360ec10320980da3867a9">unit_dentroDoPeriodo</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#acfdc2d34ae5bf1dfcee2f4830de88bc5">unit_visaoTotal</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a8bf2849af479ce7d48f81c7799044b1a">unit_papelCadastravel</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#ad531cd6dc55092b7a970939f9c49bbe7">unit_papelComEquipe</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a241c98ee4e4a92d9015593e9997f8707">unit_porteValido</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#aabfcbbb7ed01b09056195bed5b2a417a">unit_situacaoExecucaoValida</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a122ea70727950d0aa6cb0ec3188ac474">unit_repositorio</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a382ba67e7b414128cd3080ab037e35ac">unit_criarServicoUsuarios</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a491bfb940cbafb815bcb2bbe96fbe6fe">unit_criarServicoOcorrencias</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a3632f8be137fdbee5585a9ef997b231b">unit_criarServicoOrdensServico</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a8649a0b113f0d42e758bc4680218dd48">unit_criarRegraCapacidadeEquipe</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__tests_8h.html#a3c0e95dc2c0e773fe7c7e0a2c06b2aa1">run_unit_tests_globals</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aunit__tests_8h_html_a122ea70727950d0aa6cb0ec3188ac474"><div class="ttname"><a href="unit__tests_8h.html#a122ea70727950d0aa6cb0ec3188ac474">unit_repositorio</a></div><div class="ttdeci">void unit_repositorio(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00076">unit_tests.cpp:76</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a241c98ee4e4a92d9015593e9997f8707"><div class="ttname"><a href="unit__tests_8h.html#a241c98ee4e4a92d9015593e9997f8707">unit_porteValido</a></div><div class="ttdeci">void unit_porteValido(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00063">unit_tests.cpp:63</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a33e07a0ba8cff37c9a00d111a3c17159"><div class="ttname"><a href="unit__tests_8h.html#a33e07a0ba8cff37c9a00d111a3c17159">unit_textoParaData</a></div><div class="ttdeci">void unit_textoParaData(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00023">unit_tests.cpp:23</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a3632f8be137fdbee5585a9ef997b231b"><div class="ttname"><a href="unit__tests_8h.html#a3632f8be137fdbee5585a9ef997b231b">unit_criarServicoOrdensServico</a></div><div class="ttdeci">void unit_criarServicoOrdensServico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00102">unit_tests.cpp:102</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a382ba67e7b414128cd3080ab037e35ac"><div class="ttname"><a href="unit__tests_8h.html#a382ba67e7b414128cd3080ab037e35ac">unit_criarServicoUsuarios</a></div><div class="ttdeci">void unit_criarServicoUsuarios(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00087">unit_tests.cpp:87</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a3c0e95dc2c0e773fe7c7e0a2c06b2aa1"><div class="ttname"><a href="unit__tests_8h.html#a3c0e95dc2c0e773fe7c7e0a2c06b2aa1">run_unit_tests_globals</a></div><div class="ttdeci">void run_unit_tests_globals(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00119">unit_tests.cpp:119</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a491bfb940cbafb815bcb2bbe96fbe6fe"><div class="ttname"><a href="unit__tests_8h.html#a491bfb940cbafb815bcb2bbe96fbe6fe">unit_criarServicoOcorrencias</a></div><div class="ttdeci">void unit_criarServicoOcorrencias(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00096">unit_tests.cpp:96</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a8649a0b113f0d42e758bc4680218dd48"><div class="ttname"><a href="unit__tests_8h.html#a8649a0b113f0d42e758bc4680218dd48">unit_criarRegraCapacidadeEquipe</a></div><div class="ttdeci">void unit_criarRegraCapacidadeEquipe(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00108">unit_tests.cpp:108</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a88a3edbb47b360ec10320980da3867a9"><div class="ttname"><a href="unit__tests_8h.html#a88a3edbb47b360ec10320980da3867a9">unit_dentroDoPeriodo</a></div><div class="ttdeci">void unit_dentroDoPeriodo(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00035">unit_tests.cpp:35</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a8bf2849af479ce7d48f81c7799044b1a"><div class="ttname"><a href="unit__tests_8h.html#a8bf2849af479ce7d48f81c7799044b1a">unit_papelCadastravel</a></div><div class="ttdeci">void unit_papelCadastravel(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00051">unit_tests.cpp:51</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_a9eb9d51fcdabd4af98ea959deb05cf4d"><div class="ttname"><a href="unit__tests_8h.html#a9eb9d51fcdabd4af98ea959deb05cf4d">unit_aparar</a></div><div class="ttdeci">void unit_aparar(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00016">unit_tests.cpp:16</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_aabfcbbb7ed01b09056195bed5b2a417a"><div class="ttname"><a href="unit__tests_8h.html#aabfcbbb7ed01b09056195bed5b2a417a">unit_situacaoExecucaoValida</a></div><div class="ttdeci">void unit_situacaoExecucaoValida(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00068">unit_tests.cpp:68</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_acfdc2d34ae5bf1dfcee2f4830de88bc5"><div class="ttname"><a href="unit__tests_8h.html#acfdc2d34ae5bf1dfcee2f4830de88bc5">unit_visaoTotal</a></div><div class="ttdeci">void unit_visaoTotal(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00045">unit_tests.cpp:45</a></div></div>
+<div class="ttc" id="aunit__tests_8h_html_ad531cd6dc55092b7a970939f9c49bbe7"><div class="ttname"><a href="unit__tests_8h.html#ad531cd6dc55092b7a970939f9c49bbe7">unit_papelComEquipe</a></div><div class="ttdeci">void unit_papelComEquipe(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00058">unit_tests.cpp:58</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
@@ -166,7 +140,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('unit__tests_8h
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit__tests_8h.html">unit_tests.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>
