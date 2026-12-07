@@ -1,6 +1,9 @@
 var searchData=
 [
-  ['forma_20canônica_0',['Forma canônica',['../index.html#autotoc_md11',1,'']]],
-  ['funções_1',['Comentários das funções',['../index.html#autotoc_md9',1,'']]],
-  ['funcionais_20e_20automatizados_2',['Testes funcionais e automatizados',['../index.html#autotoc_md12',1,'']]]
+  ['e_207_0',['Testes unitários (Sprints 6 e 7)',['../index.html#autotoc_md7',1,'']]],
+  ['e_20automatizados_1',['Testes funcionais e automatizados',['../index.html#autotoc_md16',1,'']]],
+  ['e_20rodar_2',['Como compilar e rodar',['../index.html#autotoc_md8',1,'']]],
+  ['e_20testes_20de_20console_20linux_20ou_20windows_20mingw_3',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md9',1,'']]],
+  ['em_20camadas_3a_20componentização_20fábricas_4',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md2',1,'']]],
+  ['estrutura_20do_20repositório_5',['Estrutura do repositório',['../index.html#autotoc_md1',1,'']]]
 ];

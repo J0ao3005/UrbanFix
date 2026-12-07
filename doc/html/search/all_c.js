@@ -1,4 +1,31 @@
 var searchData=
 [
-  ['joao_0',['joao',['../struct_cenario_teste.html#ade1414fb609f0deb1d992e5fb822215d',1,'CenarioTeste']]]
+  ['i_5ffabrica_5furbanfix_2eh_0',['i_fabrica_urbanfix.h',['../i__fabrica__urbanfix_8h.html',1,'']]],
+  ['i_5frepositorio_2eh_1',['i_repositorio.h',['../i__repositorio_8h.html',1,'']]],
+  ['i_5fservico_2eh_2',['i_servico.h',['../i__servico_8h.html',1,'']]],
+  ['i_5fservico_5focorrencias_2eh_3',['i_servico_ocorrencias.h',['../i__servico__ocorrencias_8h.html',1,'']]],
+  ['i_5fservico_5fordens_5fservico_2eh_4',['i_servico_ordens_servico.h',['../i__servico__ordens__servico_8h.html',1,'']]],
+  ['i_5fservico_5fusuarios_2eh_5',['i_servico_usuarios.h',['../i__servico__usuarios_8h.html',1,'']]],
+  ['id_6',['id',['../classOcorrencia.html#a565dc50988f1d32c53d2f4e454f1a94a',1,'Ocorrencia::id()'],['../classPendenciaSLA.html#ab7ca0f7bc6fe70c5d6b6a638024fb3cf',1,'PendenciaSLA::id()'],['../classUsuario.html#aa3db8780ad0a938fb32198eef4202445',1,'Usuario::id()']]],
+  ['id_5f_7',['id_',['../classOcorrencia.html#a3c4ed65d6540329dd11bec55ca3b21d2',1,'Ocorrencia::id_'],['../classPendenciaSLA.html#a43f0b8e0a62b93cd45084e2c0b2a1c2c',1,'PendenciaSLA::id_'],['../classUsuario.html#af37032f6b39a3dbafd8dff749af3bc7f',1,'Usuario::id_']]],
+  ['idcidadao_5f_8',['idCidadao_',['../classFiltroHistorico.html#a46f66c4e408362bfcb5105720d7f7f33',1,'FiltroHistorico::idCidadao_'],['../classOcorrencia.html#aefaf63c086e4485cb2b685c0bc3e9320',1,'Ocorrencia::idCidadao_']]],
+  ['iddest_5f_9',['idDest_',['../classAlerta.html#a1a9ba5e2c77b1453480547e5c30f4945',1,'Alerta']]],
+  ['idequipe_5f_10',['idEquipe_',['../classDadosOcorrencia.html#aa54360802d6fe288947663e9d0c10f62',1,'DadosOcorrencia::idEquipe_'],['../classDadosUsuario.html#a64457d86265942cb31042e91160bd503',1,'DadosUsuario::idEquipe_'],['../classExecucaoOS.html#ac7f08e3c13b5684f1ee160dbc52b9ec5',1,'ExecucaoOS::idEquipe_'],['../classFiltroHistorico.html#a7a614979954b263fe35da2d7e10a168e',1,'FiltroHistorico::idEquipe_'],['../classFiltroOcorrencia.html#a7b16bc9a56d19032189caecb63acb492',1,'FiltroOcorrencia::idEquipe_'],['../classOcorrencia.html#aadb63904a5570312abef80d93ffb6681',1,'Ocorrencia::idEquipe_'],['../classPendenciaSLA.html#a88e3b127d6055d45d19a874cdd6b8a79',1,'PendenciaSLA::idEquipe_']]],
+  ['idocorrencia_5f_11',['idOcorrencia_',['../classExecucaoOS.html#a284d864a516a4300b94d409bd645bf1d',1,'ExecucaoOS::idOcorrencia_'],['../classPendenciaSLA.html#a7f94fc74781b99b22e4c85a1dc38e595',1,'PendenciaSLA::idOcorrencia_']]],
+  ['idpendsla_5f_12',['idPendSLA_',['../classAlerta.html#a9fda9a8b6a7fa547b446d133d9e1cc85',1,'Alerta']]],
+  ['ifabricaurbanfix_13',['IFabricaUrbanFix',['../classIFabricaUrbanFix.html',1,'IFabricaUrbanFix'],['../classIFabricaUrbanFix.html#a96ddff499d16b1a5a16cf4832a7e802b',1,'IFabricaUrbanFix::IFabricaUrbanFix()'],['../classIFabricaUrbanFix.html#a062c42a74bd6b83ec5aa693f0e386410',1,'IFabricaUrbanFix::IFabricaUrbanFix(const IFabricaUrbanFix &amp;)']]],
+  ['impedida_14',['IMPEDIDA',['../namespaceSituacaoOcorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6',1,'SituacaoOcorrencia::IMPEDIDA'],['../namespaceSituacaoExecucao.html#ad6508558f35ce31e5dc0a10769ab2b9a',1,'SituacaoExecucao::IMPEDIDA']]],
+  ['implementação_15',['Decisões de implementação',['../index.html#autotoc_md17',1,'']]],
+  ['inicio_5f_16',['inicio_',['../classFiltroHistorico.html#abe420f759774ab4411c044107032d0e4',1,'FiltroHistorico::inicio_'],['../classFiltroOcorrencia.html#a61b33151bedf28ceb21938cabddf8f9a',1,'FiltroOcorrencia::inicio_']]],
+  ['instance_17',['instance',['../classRepositorio.html#adc8e01428835e665881863eb9fd9add4',1,'Repositorio']]],
+  ['interfaces_18',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md6',1,'']]],
+  ['irepositorio_19',['IRepositorio',['../classIRepositorio.html',1,'IRepositorio'],['../classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9',1,'IRepositorio::IRepositorio()'],['../classIRepositorio.html#a3c8b52ae6e06d0cf4eb9c325388c1f46',1,'IRepositorio::IRepositorio(const IRepositorio &amp;)']]],
+  ['iservico_20',['IServico',['../classIServico.html',1,'IServico'],['../classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1',1,'IServico::IServico()'],['../classIServico.html#a1d8faa537e5d989019066ae386203098',1,'IServico::IServico(const IServico &amp;)']]],
+  ['iservicoocorrencias_21',['IServicoOcorrencias',['../classIServicoOcorrencias.html',1,'IServicoOcorrencias'],['../classIServicoOcorrencias.html#aa780b3ad35d9fb4a9a702600a0bbefd2',1,'IServicoOcorrencias::IServicoOcorrencias()']]],
+  ['iservicoordensservico_22',['IServicoOrdensServico',['../classIServicoOrdensServico.html',1,'IServicoOrdensServico'],['../classIServicoOrdensServico.html#a53a0124b9abbb6d265fefdf93cc49b7f',1,'IServicoOrdensServico::IServicoOrdensServico()']]],
+  ['iservicousuarios_23',['IServicoUsuarios',['../classIServicoUsuarios.html',1,'IServicoUsuarios'],['../classIServicoUsuarios.html#a53905d1884d8a4417a160877cd2796fa',1,'IServicoUsuarios::IServicoUsuarios()']]],
+  ['isnull_24',['isNull',['../classData.html#af0c867ee0a1b0916ce50e9966cd252ef',1,'Data']]],
+  ['itens_5f_25',['itens_',['../classColecao.html#afeabe88c2d5bf4ea2ef4c46afc9da702',1,'Colecao']]],
+  ['iterador_26',['Iterador',['../classIterador.html',1,'Iterador&lt; T &gt;'],['../classIterador.html#a95667696efab8089c63826a5fe3d23bc',1,'Iterador::Iterador()'],['../classIterador.html#a174d0f1498b7c079539d75b825242bcd',1,'Iterador::Iterador(const Colecao&lt; T &gt; *colecao)'],['../classIterador.html#a2221b579c736476d8fe6b92603c3425f',1,'Iterador::Iterador(const Iterador &amp;outro)']]],
+  ['iterator_27',['iterator',['../classColecao.html#a76308abe31b3e2830e7ce774887b89e5',1,'Colecao']]]
 ];

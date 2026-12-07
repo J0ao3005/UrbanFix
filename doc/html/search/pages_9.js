@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['linux_20ou_20windows_20mingw_0',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md5',1,'']]]
+  ['implementação_0',['Decisões de implementação',['../index.html#autotoc_md17',1,'']]],
+  ['interfaces_1',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md6',1,'']]]
 ];

@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>UrbanFix: Referência ao ficheiro src/repositorio.cpp</title>
+<title>UrbanFix: Referência ao ficheiro src/persistencia/repositorio.cpp</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('repositorio_8cpp.html','',''); });
+$(function(){initNavTree('repositorio_8cpp.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -125,7 +104,7 @@ Diagrama de dependências de inclusão para repositorio.cpp:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Funções</h2></td></tr>
-<tr class="memitem:aec1a8408721134b98f4be92ff398816f" id="r_aec1a8408721134b98f4be92ff398816f"><td class="memItemLeft"><a class="el" href="class_i_repositorio.html">IRepositorio</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#aec1a8408721134b98f4be92ff398816f">repositorio</a> ()</td></tr>
+<tr class="memitem:aec1a8408721134b98f4be92ff398816f" id="r_aec1a8408721134b98f4be92ff398816f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classIRepositorio.html">IRepositorio</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec1a8408721134b98f4be92ff398816f">repositorio</a> ()</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
 <a id="aec1a8408721134b98f4be92ff398816f" name="aec1a8408721134b98f4be92ff398816f"></a>
@@ -135,20 +114,20 @@ Funções</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="class_i_repositorio.html">IRepositorio</a> &amp; repositorio </td>
+          <td class="memname"><a class="el" href="classIRepositorio.html">IRepositorio</a> &amp; repositorio </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Função global de acesso ao armazenamento. Entradas: nenhuma. Saída: referência à interface do único <a class="el" href="class_repositorio.html">Repositorio</a> (singleton) do programa. </p>
+<p>Função global de acesso ao armazenamento. Entradas: nenhuma. Saída: referência à interface do único <a class="el" href="classRepositorio.html">Repositorio</a> (singleton) do programa. </p>
 
 <p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00020">20</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00014">Repositorio::instance()</a> e <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a>.</p>
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00014">Repositorio::instance()</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="regra__capacidade__equipe_8cpp_source.html#l00014">RegraCapacidadeEquipe::allows()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00074">cadastroFuncionalTest()</a>, <a class="el" href="cenario__teste_8cpp_source.html#l00011">CenarioTeste::CenarioTeste()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00076">ServicoOrdensServico::commit()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00299">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00190">ServicoOrdensServico::generatePendingAlerts()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00138">ServicoOrdensServico::history()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00018">ServicoOrdensServico::listPending()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00036">ServicoOrdensServico::prepare()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00050">ServicoOcorrencias::query()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00228">ServicoOrdensServico::query()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00017">ServicoOcorrencias::registrar()</a>, <a class="el" href="servico__usuarios_8cpp_source.html#l00017">ServicoUsuarios::registrar()</a>, <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00117">ServicoOrdensServico::resolutionTime()</a>, <a class="el" href="unit___i_repositorio_8cpp_source.html#l00026">unit_IRepositorio_constructor()</a>, <a class="el" href="unit___i_servico_ordens_servico_8cpp_source.html#l00111">unit_IServicoOrdensServico_generatePendingAlerts()</a>, <a class="el" href="unit___i_servico_usuarios_8cpp_source.html#l00064">unit_IServicoUsuarios_add()</a>, <a class="el" href="unit___i_servico_usuarios_8cpp_source.html#l00049">unit_IServicoUsuarios_registrar()</a>, <a class="el" href="unit___regra_capacidade_equipe_8cpp_source.html#l00030">unit_RegraCapacidadeEquipe_allows()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00076">unit_repositorio()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00042">unit_Repositorio_instance()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00049">unit_ServicoOcorrencias_registrar()</a>, <a class="el" href="unit___servico_ordens_servico_8cpp_source.html#l00214">unit_ServicoOrdensServico_generatePendingAlerts()</a>, <a class="el" href="unit___servico_ordens_servico_8cpp_source.html#l00057">unit_ServicoOrdensServico_listPending()</a>, <a class="el" href="unit___servico_ordens_servico_8cpp_source.html#l00243">unit_ServicoOrdensServico_queryAlertas()</a>, <a class="el" href="unit___servico_ordens_servico_8cpp_source.html#l00071">unit_ServicoOrdensServico_record()</a>, <a class="el" href="unit___servico_ordens_servico_8cpp_source.html#l00116">unit_ServicoOrdensServico_recordLote()</a>, <a class="el" href="unit___servico_usuarios_8cpp_source.html#l00047">unit_ServicoUsuarios_add()</a>, <a class="el" href="unit___servico_usuarios_8cpp_source.html#l00029">unit_ServicoUsuarios_constructor()</a>, <a class="el" href="unit___servico_usuarios_8cpp_source.html#l00061">unit_ServicoUsuarios_registrar()</a> e <a class="el" href="cenario__teste_8cpp_source.html#l00027">CenarioTeste::~CenarioTeste()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="regra__capacidade__equipe_8cpp_source.html#l00014">RegraCapacidadeEquipe::allows()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00076">cadastroFuncionalTest()</a>, <a class="el" href="cenario__teste_8cpp_source.html#l00011">CenarioTeste::CenarioTeste()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00076">ServicoOrdensServico::commit()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00190">ServicoOrdensServico::generatePendingAlerts()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00138">ServicoOrdensServico::history()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00018">ServicoOrdensServico::listPending()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00243">ServicoOrdensServico::pendingSla()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00036">ServicoOrdensServico::prepare()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00050">ServicoOcorrencias::query()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00228">ServicoOrdensServico::query()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00017">ServicoOcorrencias::registrar()</a>, <a class="el" href="servico__usuarios_8cpp_source.html#l00017">ServicoUsuarios::registrar()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00117">ServicoOrdensServico::resolutionTime()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00026">unit_IRepositorio_constructor()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00111">unit_IServicoOrdensServico_generatePendingAlerts()</a>, <a class="el" href="unit__IServicoUsuarios_8cpp_source.html#l00064">unit_IServicoUsuarios_add()</a>, <a class="el" href="unit__IServicoUsuarios_8cpp_source.html#l00049">unit_IServicoUsuarios_registrar()</a>, <a class="el" href="unit__RegraCapacidadeEquipe_8cpp_source.html#l00030">unit_RegraCapacidadeEquipe_allows()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00078">unit_repositorio()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00042">unit_Repositorio_instance()</a>, <a class="el" href="unit__ServicoOcorrencias_8cpp_source.html#l00049">unit_ServicoOcorrencias_registrar()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00214">unit_ServicoOrdensServico_generatePendingAlerts()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00057">unit_ServicoOrdensServico_listPending()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00243">unit_ServicoOrdensServico_queryAlertas()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00071">unit_ServicoOrdensServico_record()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00116">unit_ServicoOrdensServico_recordLote()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00047">unit_ServicoUsuarios_add()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00029">unit_ServicoUsuarios_constructor()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00061">unit_ServicoUsuarios_registrar()</a> e <a class="el" href="cenario__teste_8cpp_source.html#l00027">CenarioTeste::~CenarioTeste()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -175,8 +154,8 @@ Este é o diagrama das funções que utilizam esta função:</div>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="repositorio_8cpp.html">repositorio.cpp</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_b3fb8c7210201f67a5e2e8278a664531.html">persistencia</a></li><li class="navelem"><a href="repositorio_8cpp.html">repositorio.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

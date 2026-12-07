@@ -1,0 +1,216 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_RegraCapacidadeEquipe.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('unit__RegraCapacidadeEquipe_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_RegraCapacidadeEquipe.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit__RegraCapacidadeEquipe_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="unit__RegraCapacidadeEquipe_8h.html">unit_RegraCapacidadeEquipe.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="cenario__teste_8h.html">cenario_teste.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="constantes_8h.html">constantes.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="i__repositorio_8h.html">i_repositorio.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="regra__capacidade__equipe_8h.html">regra_capacidade_equipe.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keywordtype">void</span> ativa(<span class="keyword">const</span> std::string&amp; local, <span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; data, <span class="keyword">const</span> std::string&amp; porte) {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <a class="code hl_class" href="classIRepositorio.html">IRepositorio</a>&amp; r = <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>();</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    r.<a class="code hl_function" href="classIRepositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<a class="code hl_class" href="classOcorrencia.html">Ocorrencia</a>(r.<a class="code hl_function" href="classIRepositorio.html#a113263df2eaad169e13ecf71db3f7103">newId</a>(), 7, <a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(local, data, porte, 2), <a class="code hl_variable" href="namespaceSituacaoOcorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>));</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>}</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>}  <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="}">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="unit__RegraCapacidadeEquipe_8cpp.html#a283700895525aa7e639da3aa4275ab11">   18</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a283700895525aa7e639da3aa4275ab11">unit_RegraCapacidadeEquipe_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a> padrao;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    assert(padrao.<a class="code hl_function" href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">maxActive</a>() == 5 &amp;&amp; padrao.<a class="code hl_function" href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438">maxHeavyPerDay</a>() == 1);  <span class="comment">// valores da seção 3.2</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a> outra(3, 2);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    assert(outra.<a class="code hl_function" href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">maxActive</a>() == 3 &amp;&amp; outra.<a class="code hl_function" href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438">maxHeavyPerDay</a>() == 2);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>}</div>
+</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="foldopen" id="foldopen00025" data-start="{" data-end="}">
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="unit__RegraCapacidadeEquipe_8cpp.html#a02c14c3654385f522609eef3cb828a56">   25</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a02c14c3654385f522609eef3cb828a56">unit_RegraCapacidadeEquipe_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_class" href="classRegra.html">Regra&lt;DadosOcorrencia&gt;</a>* r = <span class="keyword">new</span> <a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keyword">delete</span> r;  <span class="comment">// pela interface Regra (destrutor virtual)</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>}</div>
+</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="foldopen" id="foldopen00030" data-start="{" data-end="}">
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="unit__RegraCapacidadeEquipe_8cpp.html#a30989aab6d89f211ce3069f97c71d4d9">   30</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a30989aab6d89f211ce3069f97c71d4d9">unit_RegraCapacidadeEquipe_allows</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a> regra;  <span class="comment">// 5 ativas, 1 Pesado por dia</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">const</span> <a class="code hl_class" href="classRegra.html">Regra&lt;DadosOcorrencia&gt;</a>&amp; r = regra;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_class" href="classData.html">Data</a> dia(2026, 10, 13);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    assert(r.<a class="code hl_function" href="classRegra.html#ab824a0f94e8ef8d57e44369d38b0ca1e">allows</a>(<a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Rua Treze, 23&quot;</span>, dia, <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>, 2)));</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="comment">// CT-02: a equipe 2 já tem 1 Pesado no dia</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    ativa(<span class="stringliteral">&quot;Rua Treze, 23&quot;</span>, dia, <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    assert(!r.<a class="code hl_function" href="classRegra.html#ab824a0f94e8ef8d57e44369d38b0ca1e">allows</a>(<a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Av. JK, 105&quot;</span>, dia, <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>, 2)));</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    assert(r.<a class="code hl_function" href="classRegra.html#ab824a0f94e8ef8d57e44369d38b0ca1e">allows</a>(<a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Av. JK, 105&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 14), <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>, 2)));  <span class="comment">// outro dia</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    assert(r.<a class="code hl_function" href="classRegra.html#ab824a0f94e8ef8d57e44369d38b0ca1e">allows</a>(<a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Av. JK, 105&quot;</span>, dia, <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, 2)));                   <span class="comment">// Leve passa</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    assert(r.<a class="code hl_function" href="classRegra.html#ab824a0f94e8ef8d57e44369d38b0ca1e">allows</a>(<a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Av. JK, 105&quot;</span>, dia, <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>, 3)));                 <span class="comment">// outra equipe</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="comment">// limite de 5 ativas</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    ativa(<span class="stringliteral">&quot;R1&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 15), <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    ativa(<span class="stringliteral">&quot;R2&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 16), <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    ativa(<span class="stringliteral">&quot;R3&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 17), <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    assert(r.<a class="code hl_function" href="classRegra.html#ab824a0f94e8ef8d57e44369d38b0ca1e">allows</a>(<a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;R5&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 18), <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, 2)));  <span class="comment">// 4 ativas</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    ativa(<span class="stringliteral">&quot;R4&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 18), <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    assert(!r.<a class="code hl_function" href="classRegra.html#ab824a0f94e8ef8d57e44369d38b0ca1e">allows</a>(<a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;R6&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 19), <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, 2)));  <span class="comment">// 5 ativas = limite</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
+</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="foldopen" id="foldopen00054" data-start="{" data-end="}">
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="unit__RegraCapacidadeEquipe_8cpp.html#a2f69c48a93eb3c403ffe3a4ead290777">   54</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a2f69c48a93eb3c403ffe3a4ead290777">unit_RegraCapacidadeEquipe_maxActive</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    assert(<a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>().maxActive() == 5);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    assert(<a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>(2).maxActive() == 2);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>}</div>
+</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="foldopen" id="foldopen00059" data-start="{" data-end="}">
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="unit__RegraCapacidadeEquipe_8cpp.html#af92534598c429d62a519b0ac7bbcd698">   59</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#af92534598c429d62a519b0ac7bbcd698">unit_RegraCapacidadeEquipe_maxHeavyPerDay</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    assert(<a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>().maxHeavyPerDay() == 1);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    assert(<a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>(5, 3).maxHeavyPerDay() == 3);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>}</div>
+</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
+<div class="foldopen" id="foldopen00064" data-start="{" data-end="}">
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="unit__RegraCapacidadeEquipe_8cpp.html#a956b3b1d6b1cc87a61e68bbf6b63f1cd">   64</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a956b3b1d6b1cc87a61e68bbf6b63f1cd">run_unit_tests_RegraCapacidadeEquipe</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a283700895525aa7e639da3aa4275ab11">unit_RegraCapacidadeEquipe_constructor</a>();</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a02c14c3654385f522609eef3cb828a56">unit_RegraCapacidadeEquipe_destructor</a>();</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a30989aab6d89f211ce3069f97c71d4d9">unit_RegraCapacidadeEquipe_allows</a>();</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a2f69c48a93eb3c403ffe3a4ead290777">unit_RegraCapacidadeEquipe_maxActive</a>();</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#af92534598c429d62a519b0ac7bbcd698">unit_RegraCapacidadeEquipe_maxHeavyPerDay</a>();</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <a class="code hl_function" href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="stringliteral">&quot;RegraCapacidadeEquipe&quot;</span>, 5);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>}</div>
+</div>
+<div class="ttc" id="acenario__teste_8cpp_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
+<div class="ttc" id="acenario__teste_8cpp_html_ab0b0dc3ebbece911058c56e6704a0adb"><div class="ttname"><a href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a></div><div class="ttdeci">DadosOcorrencia dadosOcorrencia(const std::string &amp;local, const Data &amp;data, const std::string &amp;porte, int equipe, const std::string &amp;categoria, const std::string &amp;foto, const std::string &amp;horario)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00029">cenario_teste.cpp:29</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html"><div class="ttname"><a href="cenario__teste_8h.html">cenario_teste.h</a></div></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html"><div class="ttname"><a href="classIRepositorio.html">IRepositorio</a></div><div class="ttdef"><b>Definição</b> <a href="i__repositorio_8h_source.html#l00019">i_repositorio.h:19</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html_a113263df2eaad169e13ecf71db3f7103"><div class="ttname"><a href="classIRepositorio.html#a113263df2eaad169e13ecf71db3f7103">IRepositorio::newId</a></div><div class="ttdeci">virtual int newId()=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a60d027ea0129006fdc2036baf0ff5ada"><div class="ttname"><a href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear</a></div><div class="ttdeci">virtual void clear()=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_abd3a4707c7f1a2e3a18c4e365fe298d5"><div class="ttname"><a href="classIRepositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">IRepositorio::addOccurrence</a></div><div class="ttdeci">virtual void addOccurrence(const Ocorrencia &amp;ocorrencia)=0</div></div>
+<div class="ttc" id="aclassOcorrencia_html"><div class="ttname"><a href="classOcorrencia.html">Ocorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8h_source.html#l00011">ocorrencia.h:11</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html"><div class="ttname"><a href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a></div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8h_source.html#l00010">regra_capacidade_equipe.h:10</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_a4e62721dab294fa5f8a211a5ea0a03ff"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">RegraCapacidadeEquipe::maxActive</a></div><div class="ttdeci">int maxActive() const</div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8cpp_source.html#l00023">regra_capacidade_equipe.cpp:23</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_ac59250ad69236c7eb49f8bdb004cc438"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438">RegraCapacidadeEquipe::maxHeavyPerDay</a></div><div class="ttdeci">int maxHeavyPerDay() const</div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8cpp_source.html#l00024">regra_capacidade_equipe.cpp:24</a></div></div>
+<div class="ttc" id="aclassRegra_html"><div class="ttname"><a href="classRegra.html">Regra</a></div><div class="ttdef"><b>Definição</b> <a href="regra_8h_source.html#l00009">regra.h:9</a></div></div>
+<div class="ttc" id="aclassRegra_html_ab824a0f94e8ef8d57e44369d38b0ca1e"><div class="ttname"><a href="classRegra.html#ab824a0f94e8ef8d57e44369d38b0ca1e">Regra::allows</a></div><div class="ttdeci">virtual bool allows(const T &amp;dados) const =0</div></div>
+<div class="ttc" id="aconstantes_8h_html"><div class="ttname"><a href="constantes_8h.html">constantes.h</a></div></div>
+<div class="ttc" id="ai__repositorio_8h_html"><div class="ttname"><a href="i__repositorio_8h.html">i_repositorio.h</a></div></div>
+<div class="ttc" id="ai__repositorio_8h_html_aec1a8408721134b98f4be92ff398816f"><div class="ttname"><a href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a></div><div class="ttdeci">IRepositorio &amp; repositorio()</div><div class="ttdef"><b>Definição</b> <a href="repositorio_8cpp_source.html#l00020">repositorio.cpp:20</a></div></div>
+<div class="ttc" id="anamespacePorte_html_a08f9ca10fd9ce704e735b201211ed8cf"><div class="ttname"><a href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a></div><div class="ttdeci">const std::string PESADO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00030">constantes.h:30</a></div></div>
+<div class="ttc" id="anamespacePorte_html_af720c9e0b8f64b4ee6ceb5cba3daefc4"><div class="ttname"><a href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a></div><div class="ttdeci">const std::string LEVE</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00029">constantes.h:29</a></div></div>
+<div class="ttc" id="anamespaceSituacaoOcorrencia_html_a9bd9b82d3dc130ee523b6c85c117e947"><div class="ttname"><a href="namespaceSituacaoOcorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a></div><div class="ttdeci">const std::string CONFIRMADA</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00017">constantes.h:17</a></div></div>
+<div class="ttc" id="aregra__capacidade__equipe_8h_html"><div class="ttname"><a href="regra__capacidade__equipe_8h.html">regra_capacidade_equipe.h</a></div></div>
+<div class="ttc" id="aunit__RegraCapacidadeEquipe_8cpp_html_a02c14c3654385f522609eef3cb828a56"><div class="ttname"><a href="unit__RegraCapacidadeEquipe_8cpp.html#a02c14c3654385f522609eef3cb828a56">unit_RegraCapacidadeEquipe_destructor</a></div><div class="ttdeci">void unit_RegraCapacidadeEquipe_destructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00025">unit_RegraCapacidadeEquipe.cpp:25</a></div></div>
+<div class="ttc" id="aunit__RegraCapacidadeEquipe_8cpp_html_a283700895525aa7e639da3aa4275ab11"><div class="ttname"><a href="unit__RegraCapacidadeEquipe_8cpp.html#a283700895525aa7e639da3aa4275ab11">unit_RegraCapacidadeEquipe_constructor</a></div><div class="ttdeci">void unit_RegraCapacidadeEquipe_constructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00018">unit_RegraCapacidadeEquipe.cpp:18</a></div></div>
+<div class="ttc" id="aunit__RegraCapacidadeEquipe_8cpp_html_a2f69c48a93eb3c403ffe3a4ead290777"><div class="ttname"><a href="unit__RegraCapacidadeEquipe_8cpp.html#a2f69c48a93eb3c403ffe3a4ead290777">unit_RegraCapacidadeEquipe_maxActive</a></div><div class="ttdeci">void unit_RegraCapacidadeEquipe_maxActive(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00054">unit_RegraCapacidadeEquipe.cpp:54</a></div></div>
+<div class="ttc" id="aunit__RegraCapacidadeEquipe_8cpp_html_a30989aab6d89f211ce3069f97c71d4d9"><div class="ttname"><a href="unit__RegraCapacidadeEquipe_8cpp.html#a30989aab6d89f211ce3069f97c71d4d9">unit_RegraCapacidadeEquipe_allows</a></div><div class="ttdeci">void unit_RegraCapacidadeEquipe_allows(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00030">unit_RegraCapacidadeEquipe.cpp:30</a></div></div>
+<div class="ttc" id="aunit__RegraCapacidadeEquipe_8cpp_html_a956b3b1d6b1cc87a61e68bbf6b63f1cd"><div class="ttname"><a href="unit__RegraCapacidadeEquipe_8cpp.html#a956b3b1d6b1cc87a61e68bbf6b63f1cd">run_unit_tests_RegraCapacidadeEquipe</a></div><div class="ttdeci">void run_unit_tests_RegraCapacidadeEquipe(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00064">unit_RegraCapacidadeEquipe.cpp:64</a></div></div>
+<div class="ttc" id="aunit__RegraCapacidadeEquipe_8cpp_html_af92534598c429d62a519b0ac7bbcd698"><div class="ttname"><a href="unit__RegraCapacidadeEquipe_8cpp.html#af92534598c429d62a519b0ac7bbcd698">unit_RegraCapacidadeEquipe_maxHeavyPerDay</a></div><div class="ttdeci">void unit_RegraCapacidadeEquipe_maxHeavyPerDay(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00059">unit_RegraCapacidadeEquipe.cpp:59</a></div></div>
+<div class="ttc" id="aunit__RegraCapacidadeEquipe_8h_html"><div class="ttname"><a href="unit__RegraCapacidadeEquipe_8h.html">unit_RegraCapacidadeEquipe.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit__RegraCapacidadeEquipe_8cpp.html">unit_RegraCapacidadeEquipe.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

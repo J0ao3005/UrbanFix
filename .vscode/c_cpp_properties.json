@@ -10,7 +10,11 @@
                 "D:/Qt/6.12.1/mingw_64/include/QtTest",
                 "${workspaceFolder}/core/include",
                 "${workspaceFolder}/gui",
-                "${workspaceFolder}/gui/release"
+                "${workspaceFolder}/gui/release",
+                "${workspaceFolder}/src/api",
+                "${workspaceFolder}/src/dominio",
+                "${workspaceFolder}/src/servicos",
+                "${workspaceFolder}/src/persistencia"
             ],
             "defines": [
                 "_DEBUG",

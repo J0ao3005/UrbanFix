@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['mingw_0',['MinGW',['../index.html#autotoc_md6',1,'Arquitetura Qt / DLL (Windows / MinGW)'],['../index.html#autotoc_md5',1,'Núcleo, produto e testes de console (Linux ou Windows/MinGW)']]]
+  ['linux_20ou_20windows_20mingw_0',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md9',1,'']]]
 ];

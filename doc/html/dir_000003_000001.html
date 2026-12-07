@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>UrbanFix: Relação test/unit -&gt; src</title>
+<title>UrbanFix: Relação src/persistencia -&gt; dominio</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('dir_6a07fdbc4b50e86806a88566ca8f66e4.html','',''); });
+$(function(){initNavTree('dir_b3fb8c7210201f67a5e2e8278a664531.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -110,7 +89,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dir_6a07fdbc4b
 </div>
 
 <div class="contents">
-<h3>Relação unit &rarr; src</h3><table class="dirtab"><tr class="dirtab"><th class="dirtab">Ficheiro em test/unit</th><th class="dirtab">Inclui ficheiro em src</th></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="cenario__teste_8cpp.html">cenario_teste.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="cenario__teste_8cpp.html">cenario_teste.cpp</a></td><td class="dirtab"><a class="el" href="dados__usuario_8h.html">dados_usuario.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="cenario__teste_8cpp.html">cenario_teste.cpp</a></td><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="cenario__teste_8cpp.html">cenario_teste.cpp</a></td><td class="dirtab"><a class="el" href="servico__usuarios_8h.html">servico_usuarios.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="cenario__teste_8h.html">cenario_teste.h</a></td><td class="dirtab"><a class="el" href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="cenario__teste_8h.html">cenario_teste.h</a></td><td class="dirtab"><a class="el" href="data_8h.html">data.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="cenario__teste_8h.html">cenario_teste.h</a></td><td class="dirtab"><a class="el" href="sessao_8h.html">sessao.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="cenario__teste_8h.html">cenario_teste.h</a></td><td class="dirtab"><a class="el" href="usuario_8h.html">usuario.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___alerta_8cpp.html">unit_Alerta.cpp</a></td><td class="dirtab"><a class="el" href="alerta_8h.html">alerta.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___colecao_8cpp.html">unit_Colecao.cpp</a></td><td class="dirtab"><a class="el" href="colecao_8h.html">colecao.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___colecao_8cpp.html">unit_Colecao.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___colecao_8cpp.html">unit_Colecao.cpp</a></td><td class="dirtab"><a class="el" href="ocorrencia_8h.html">ocorrencia.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___consulta_8cpp.html">unit_Consulta.cpp</a></td><td class="dirtab"><a class="el" href="consulta_8h.html">consulta.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___dados_ocorrencia_8cpp.html">unit_DadosOcorrencia.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___dados_ocorrencia_8cpp.html">unit_DadosOcorrencia.cpp</a></td><td class="dirtab"><a class="el" href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___dados_usuario_8cpp.html">unit_DadosUsuario.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___dados_usuario_8cpp.html">unit_DadosUsuario.cpp</a></td><td class="dirtab"><a class="el" href="dados__usuario_8h.html">dados_usuario.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___data_8cpp.html">unit_Data.cpp</a></td><td class="dirtab"><a class="el" href="data_8h.html">data.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___execucao_o_s_8cpp.html">unit_ExecucaoOS.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___execucao_o_s_8cpp.html">unit_ExecucaoOS.cpp</a></td><td class="dirtab"><a class="el" href="execucao__os_8h.html">execucao_os.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___filtro_alerta_8cpp.html">unit_FiltroAlerta.cpp</a></td><td class="dirtab"><a class="el" href="filtro__alerta_8h.html">filtro_alerta.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___filtro_historico_8cpp.html">unit_FiltroHistorico.cpp</a></td><td class="dirtab"><a class="el" href="filtro__historico_8h.html">filtro_historico.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___filtro_ocorrencia_8cpp.html">unit_FiltroOcorrencia.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___filtro_ocorrencia_8cpp.html">unit_FiltroOcorrencia.cpp</a></td><td class="dirtab"><a class="el" href="filtro__ocorrencia_8h.html">filtro_ocorrencia.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_repositorio_8cpp.html">unit_IRepositorio.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_repositorio_8cpp.html">unit_IRepositorio.cpp</a></td><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_repositorio_8cpp.html">unit_IRepositorio.cpp</a></td><td class="dirtab"><a class="el" href="repositorio_8h.html">repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_8cpp.html">unit_IServico.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_8cpp.html">unit_IServico.cpp</a></td><td class="dirtab"><a class="el" href="i__servico_8h.html">i_servico.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_8cpp.html">unit_IServico.cpp</a></td><td class="dirtab"><a class="el" href="servico_8h.html">servico.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_ocorrencias_8cpp.html">unit_IServicoOcorrencias.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_ocorrencias_8cpp.html">unit_IServicoOcorrencias.cpp</a></td><td class="dirtab"><a class="el" href="fabrica_8h.html">fabrica.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_ocorrencias_8cpp.html">unit_IServicoOcorrencias.cpp</a></td><td class="dirtab"><a class="el" href="servico__ocorrencias_8h.html">servico_ocorrencias.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_ordens_servico_8cpp.html">unit_IServicoOrdensServico.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_ordens_servico_8cpp.html">unit_IServicoOrdensServico.cpp</a></td><td class="dirtab"><a class="el" href="fabrica_8h.html">fabrica.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_ordens_servico_8cpp.html">unit_IServicoOrdensServico.cpp</a></td><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_ordens_servico_8cpp.html">unit_IServicoOrdensServico.cpp</a></td><td class="dirtab"><a class="el" href="servico__ordens__servico_8h.html">servico_ordens_servico.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_usuarios_8cpp.html">unit_IServicoUsuarios.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_usuarios_8cpp.html">unit_IServicoUsuarios.cpp</a></td><td class="dirtab"><a class="el" href="fabrica_8h.html">fabrica.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_usuarios_8cpp.html">unit_IServicoUsuarios.cpp</a></td><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___i_servico_usuarios_8cpp.html">unit_IServicoUsuarios.cpp</a></td><td class="dirtab"><a class="el" href="servico__usuarios_8h.html">servico_usuarios.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___iterador_8cpp.html">unit_Iterador.cpp</a></td><td class="dirtab"><a class="el" href="colecao_8h.html">colecao.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___ocorrencia_8cpp.html">unit_Ocorrencia.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___ocorrencia_8cpp.html">unit_Ocorrencia.cpp</a></td><td class="dirtab"><a class="el" href="ocorrencia_8h.html">ocorrencia.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___pendencia_s_l_a_8cpp.html">unit_PendenciaSLA.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___pendencia_s_l_a_8cpp.html">unit_PendenciaSLA.cpp</a></td><td class="dirtab"><a class="el" href="pendencia__sla_8h.html">pendencia_sla.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___regra_8cpp.html">unit_Regra.cpp</a></td><td class="dirtab"><a class="el" href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___regra_8cpp.html">unit_Regra.cpp</a></td><td class="dirtab"><a class="el" href="regra_8h.html">regra.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___regra_capacidade_equipe_8cpp.html">unit_RegraCapacidadeEquipe.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___regra_capacidade_equipe_8cpp.html">unit_RegraCapacidadeEquipe.cpp</a></td><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___regra_capacidade_equipe_8cpp.html">unit_RegraCapacidadeEquipe.cpp</a></td><td class="dirtab"><a class="el" href="regra__capacidade__equipe_8h.html">regra_capacidade_equipe.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___repositorio_8cpp.html">unit_Repositorio.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___repositorio_8cpp.html">unit_Repositorio.cpp</a></td><td class="dirtab"><a class="el" href="repositorio_8h.html">repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_8cpp.html">unit_Servico.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_8cpp.html">unit_Servico.cpp</a></td><td class="dirtab"><a class="el" href="servico_8h.html">servico.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_ocorrencias_8cpp.html">unit_ServicoOcorrencias.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_ocorrencias_8cpp.html">unit_ServicoOcorrencias.cpp</a></td><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_ocorrencias_8cpp.html">unit_ServicoOcorrencias.cpp</a></td><td class="dirtab"><a class="el" href="regra__capacidade__equipe_8h.html">regra_capacidade_equipe.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_ocorrencias_8cpp.html">unit_ServicoOcorrencias.cpp</a></td><td class="dirtab"><a class="el" href="servico__ocorrencias_8h.html">servico_ocorrencias.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_ordens_servico_8cpp.html">unit_ServicoOrdensServico.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_ordens_servico_8cpp.html">unit_ServicoOrdensServico.cpp</a></td><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_ordens_servico_8cpp.html">unit_ServicoOrdensServico.cpp</a></td><td class="dirtab"><a class="el" href="servico__ordens__servico_8h.html">servico_ordens_servico.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_usuarios_8cpp.html">unit_ServicoUsuarios.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_usuarios_8cpp.html">unit_ServicoUsuarios.cpp</a></td><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___servico_usuarios_8cpp.html">unit_ServicoUsuarios.cpp</a></td><td class="dirtab"><a class="el" href="servico__usuarios_8h.html">servico_usuarios.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___sessao_8cpp.html">unit_Sessao.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___sessao_8cpp.html">unit_Sessao.cpp</a></td><td class="dirtab"><a class="el" href="sessao_8h.html">sessao.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td><td class="dirtab"><a class="el" href="fabrica_8h.html">fabrica.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td><td class="dirtab"><a class="el" href="regra__capacidade__equipe_8h.html">regra_capacidade_equipe.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td><td class="dirtab"><a class="el" href="repositorio_8h.html">repositorio.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td><td class="dirtab"><a class="el" href="servico__ocorrencias_8h.html">servico_ocorrencias.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td><td class="dirtab"><a class="el" href="servico__ordens__servico_8h.html">servico_ordens_servico.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td><td class="dirtab"><a class="el" href="servico__usuarios_8h.html">servico_usuarios.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit__tests_8cpp.html">unit_tests.cpp</a></td><td class="dirtab"><a class="el" href="utilitarios_8h.html">utilitarios.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___usuario_8cpp.html">unit_Usuario.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="unit___usuario_8cpp.html">unit_Usuario.cpp</a></td><td class="dirtab"><a class="el" href="usuario_8h.html">usuario.h</a></td></tr></table></div><!-- contents -->
+<h3>Relação persistencia &rarr; dominio</h3><table class="dirtab"><tr class="dirtab"><th class="dirtab">Ficheiro em src/persistencia</th><th class="dirtab">Inclui ficheiro em src/dominio</th></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td><td class="dirtab"><a class="el" href="alerta_8h.html">alerta.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td><td class="dirtab"><a class="el" href="data_8h.html">data.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td><td class="dirtab"><a class="el" href="execucao__os_8h.html">execucao_os.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td><td class="dirtab"><a class="el" href="ocorrencia_8h.html">ocorrencia.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td><td class="dirtab"><a class="el" href="pendencia__sla_8h.html">pendencia_sla.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="i__repositorio_8h.html">i_repositorio.h</a></td><td class="dirtab"><a class="el" href="usuario_8h.html">usuario.h</a></td></tr><tr class="dirtab"><td class="dirtab"><a class="el" href="repositorio_8cpp.html">repositorio.cpp</a></td><td class="dirtab"><a class="el" href="constantes_8h.html">constantes.h</a></td></tr></table></div><!-- contents -->
 </div><!-- doc-content -->
 <div id="page-nav" class="page-nav-panel">
 <div id="page-nav-resize-handle"></div>
@@ -123,8 +102,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('dir_6a07fdbc4b
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_b3fb8c7210201f67a5e2e8278a664531.html">persistencia</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

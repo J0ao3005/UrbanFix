@@ -1,31 +1,4 @@
 var searchData=
 [
-  ['_7ealerta_0',['~Alerta',['../class_alerta.html#aedac84d7ca034df0ba45c0afbe8211fb',1,'Alerta']]],
-  ['_7ecenarioteste_1',['~CenarioTeste',['../struct_cenario_teste.html#aa64ebf56422eaf6561ea5a8ee8b4214d',1,'CenarioTeste']]],
-  ['_7ecolecao_2',['~Colecao',['../class_colecao.html#a60b0c134e35b3cbea1ab177035675819',1,'Colecao']]],
-  ['_7econsulta_3',['~Consulta',['../class_consulta.html#ae2cee6e1f8e86c4c7ffe589adafd66c0',1,'Consulta']]],
-  ['_7edadosocorrencia_4',['~DadosOcorrencia',['../class_dados_ocorrencia.html#afa6ba2c00b38ee8b68d62ea6d3ba789a',1,'DadosOcorrencia']]],
-  ['_7edadosusuario_5',['~DadosUsuario',['../class_dados_usuario.html#af1565370c990132ec48fea1054232243',1,'DadosUsuario']]],
-  ['_7edata_6',['~Data',['../class_data.html#aab31956423290f0d62dcca47ab4d16dd',1,'Data']]],
-  ['_7eexecucaoos_7',['~ExecucaoOS',['../class_execucao_o_s.html#ad6c2aff004f27b7fa01917911715c0cb',1,'ExecucaoOS']]],
-  ['_7efiltroalerta_8',['~FiltroAlerta',['../class_filtro_alerta.html#a283bb039915c550c1c66e27e6e4b1f51',1,'FiltroAlerta']]],
-  ['_7efiltrohistorico_9',['~FiltroHistorico',['../class_filtro_historico.html#a4f3aa26e505a74194d1430885ab00708',1,'FiltroHistorico']]],
-  ['_7efiltroocorrencia_10',['~FiltroOcorrencia',['../class_filtro_ocorrencia.html#acd63b6057da3255bb80dcc8bbe003097',1,'FiltroOcorrencia']]],
-  ['_7eirepositorio_11',['~IRepositorio',['../class_i_repositorio.html#a727803652c3a47e903e55f86b8d71d6d',1,'IRepositorio']]],
-  ['_7eiservico_12',['~IServico',['../class_i_servico.html#adc95f3e52c3d5dc60e7adc9dfd120143',1,'IServico']]],
-  ['_7eiservicoocorrencias_13',['~IServicoOcorrencias',['../class_i_servico_ocorrencias.html#afc74917967c5e2682f3889fee64ce9f5',1,'IServicoOcorrencias']]],
-  ['_7eiservicoordensservico_14',['~IServicoOrdensServico',['../class_i_servico_ordens_servico.html#a9ea37434c78cb895276bcb4e347f7d3a',1,'IServicoOrdensServico']]],
-  ['_7eiservicousuarios_15',['~IServicoUsuarios',['../class_i_servico_usuarios.html#acbab5c21d8ebe89375df5dfc4710e347',1,'IServicoUsuarios']]],
-  ['_7eiterador_16',['~Iterador',['../class_iterador.html#adea8930f6b9ed3c8d503ca6544e78370',1,'Iterador']]],
-  ['_7eocorrencia_17',['~Ocorrencia',['../class_ocorrencia.html#a424031e608b8341ac8805b5ab75089cf',1,'Ocorrencia']]],
-  ['_7ependenciasla_18',['~PendenciaSLA',['../class_pendencia_s_l_a.html#a305b7c466a17f2767f1a007a7d72837c',1,'PendenciaSLA']]],
-  ['_7eregra_19',['~Regra',['../class_regra.html#a867e8b689812df5b8bd598db0d4bdb63',1,'Regra']]],
-  ['_7eregracapacidadeequipe_20',['~RegraCapacidadeEquipe',['../class_regra_capacidade_equipe.html#ae0bc7515fdd440d0067a1d167276cf4e',1,'RegraCapacidadeEquipe']]],
-  ['_7erepositorio_21',['~Repositorio',['../class_repositorio.html#a8a53fbb2f1bea0102da99156bd227322',1,'Repositorio']]],
-  ['_7eservico_22',['~Servico',['../class_servico.html#a9513451a5e2d05eb975f5317b338f1d3',1,'Servico']]],
-  ['_7eservicoocorrencias_23',['~ServicoOcorrencias',['../class_servico_ocorrencias.html#a0542ff3424bae03fe9661de63f857789',1,'ServicoOcorrencias']]],
-  ['_7eservicoordensservico_24',['~ServicoOrdensServico',['../class_servico_ordens_servico.html#afed8d6143ca667dd674fcd660f19c1bd',1,'ServicoOrdensServico']]],
-  ['_7eservicousuarios_25',['~ServicoUsuarios',['../class_servico_usuarios.html#adb20afc107bdf92ebd42c7ca5d855353',1,'ServicoUsuarios']]],
-  ['_7esessao_26',['~Sessao',['../class_sessao.html#af74dde32ac81620274eca5c3cca207c2',1,'Sessao']]],
-  ['_7eusuario_27',['~Usuario',['../class_usuario.html#ab4096b0b8300ecb47b10c555fb09c997',1,'Usuario']]]
+  ['year_0',['year',['../classData.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64',1,'Data']]]
 ];
