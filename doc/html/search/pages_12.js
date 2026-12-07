@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['uml_20revisado_0',['Correspondência com o UML revisado',['../index.html#autotoc_md10',1,'']]],
-  ['unitários_20sprint_206_1',['Testes unitários (Sprint 6)',['../index.html#autotoc_md3',1,'']]],
-  ['urbanfix_20—_20sprints_203_20a_206_2',['UrbanFix — Sprints 3 a 6',['../index.html',1,'']]]
+  ['testes_20de_20console_20linux_20ou_20windows_20mingw_0',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md9',1,'']]],
+  ['testes_20funcionais_20e_20automatizados_1',['Testes funcionais e automatizados',['../index.html#autotoc_md16',1,'']]],
+  ['testes_20unitários_20sprints_206_20e_207_2',['Testes unitários (Sprints 6 e 7)',['../index.html#autotoc_md7',1,'']]]
 ];

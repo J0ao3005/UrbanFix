@@ -2,6 +2,7 @@ var unit__tests_8h =
 [
     [ "run_unit_tests_globals", "unit__tests_8h.html#a3c0e95dc2c0e773fe7c7e0a2c06b2aa1", null ],
     [ "unit_aparar", "unit__tests_8h.html#a9eb9d51fcdabd4af98ea959deb05cf4d", null ],
+    [ "unit_criarFabricaUrbanFix", "unit__tests_8h.html#aa1fc41d876c01c5f86de5fd0a1106b57", null ],
     [ "unit_criarRegraCapacidadeEquipe", "unit__tests_8h.html#a8649a0b113f0d42e758bc4680218dd48", null ],
     [ "unit_criarServicoOcorrencias", "unit__tests_8h.html#a491bfb940cbafb815bcb2bbe96fbe6fe", null ],
     [ "unit_criarServicoOrdensServico", "unit__tests_8h.html#a3632f8be137fdbee5585a9ef997b231b", null ],

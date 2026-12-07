@@ -1,7 +1,7 @@
 #ifndef UNIT_REGRA
 #define UNIT_REGRA
 
-// Testes unitários da classe Regra (src/regra.h, interface).
+// Testes unitários da classe Regra (src/api/regra.h, interface).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_Regra_constructor(void);

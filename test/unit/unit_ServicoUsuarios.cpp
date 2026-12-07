@@ -3,9 +3,9 @@
 
 #include "unit_ServicoUsuarios.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/servico_usuarios.h"
+#include "constantes.h"
+#include "i_repositorio.h"
+#include "servico_usuarios.h"
 
 namespace {
 

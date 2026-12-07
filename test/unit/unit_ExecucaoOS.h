@@ -1,7 +1,7 @@
 #ifndef UNIT_EXECUCAO_O_S
 #define UNIT_EXECUCAO_O_S
 
-// Testes unitários da classe ExecucaoOS (src/execucao_os.h).
+// Testes unitários da classe ExecucaoOS (src/dominio/execucao_os.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_ExecucaoOS_constructor(void);

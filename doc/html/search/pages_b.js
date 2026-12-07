@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['núcleo_20produto_20e_20testes_20de_20console_20linux_20ou_20windows_20mingw_0',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md5',1,'']]]
+  ['mingw_0',['MinGW',['../index.html#autotoc_md10',1,'Arquitetura Qt / DLL (Windows / MinGW)'],['../index.html#autotoc_md9',1,'Núcleo, produto e testes de console (Linux ou Windows/MinGW)']]]
 ];

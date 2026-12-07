@@ -6,9 +6,9 @@
 
 #include "unit_IServico.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/i_servico.h"
-#include "../../src/servico.h"
+#include "constantes.h"
+#include "i_servico.h"
+#include "servico.h"
 
 // Testes da INTERFACE IServico. Além da classe concreta Servico, uma implementação
 // de teste mostra que qualquer classe pode cumprir o contrato e ser usada por quem

@@ -1,7 +1,7 @@
 #ifndef UNIT_COLECAO
 #define UNIT_COLECAO
 
-// Testes unitários da classe Colecao (src/colecao.h).
+// Testes unitários da classe Colecao (src/dominio/colecao.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_Colecao_constructor(void);

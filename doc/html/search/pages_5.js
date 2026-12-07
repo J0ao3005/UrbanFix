@@ -1,14 +1,15 @@
 var searchData=
 [
-  ['das_20funções_0',['Comentários das funções',['../index.html#autotoc_md9',1,'']]],
-  ['de_20código_20doxygen_1',['Documentação de código (Doxygen)',['../index.html#autotoc_md8',1,'']]],
-  ['de_20console_20linux_20ou_20windows_20mingw_2',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md5',1,'']]],
-  ['de_20implementação_3',['Decisões de implementação',['../index.html#autotoc_md13',1,'']]],
-  ['decisões_20de_20implementação_4',['Decisões de implementação',['../index.html#autotoc_md13',1,'']]],
-  ['definida_20por_20interfaces_5',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md2',1,'']]],
-  ['design_20patterns_20sprints_205_20e_206_6',['Design Patterns (Sprints 5 e 6)',['../index.html#autotoc_md7',1,'']]],
-  ['dll_20windows_20mingw_7',['Arquitetura Qt / DLL (Windows / MinGW)',['../index.html#autotoc_md6',1,'']]],
-  ['do_20repositório_8',['Estrutura do repositório',['../index.html#autotoc_md1',1,'']]],
-  ['documentação_20de_20código_20doxygen_9',['Documentação de código (Doxygen)',['../index.html#autotoc_md8',1,'']]],
-  ['doxygen_10',['Documentação de código (Doxygen)',['../index.html#autotoc_md8',1,'']]]
+  ['código_20doxygen_0',['Documentação de código (Doxygen)',['../index.html#autotoc_md12',1,'']]],
+  ['camadas_1',['Camadas',['../index.html#autotoc_md3',1,'']]],
+  ['camadas_3a_20componentização_20fábricas_2',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md2',1,'']]],
+  ['canônica_3',['Forma canônica',['../index.html#autotoc_md15',1,'']]],
+  ['com_20o_20uml_20revisado_4',['Correspondência com o UML revisado',['../index.html#autotoc_md14',1,'']]],
+  ['comentários_20das_20funções_5',['Comentários das funções',['../index.html#autotoc_md13',1,'']]],
+  ['como_20compilar_20e_20rodar_6',['Como compilar e rodar',['../index.html#autotoc_md8',1,'']]],
+  ['compilar_20e_20rodar_7',['Como compilar e rodar',['../index.html#autotoc_md8',1,'']]],
+  ['componente_8',['Componente',['../index.html#autotoc_md4',1,'']]],
+  ['componentização_20fábricas_9',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md2',1,'']]],
+  ['console_20linux_20ou_20windows_20mingw_10',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md9',1,'']]],
+  ['correspondência_20com_20o_20uml_20revisado_11',['Correspondência com o UML revisado',['../index.html#autotoc_md14',1,'']]]
 ];

@@ -4,9 +4,9 @@
 
 #include "unit_ServicoOrdensServico.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/servico_ordens_servico.h"
+#include "constantes.h"
+#include "i_repositorio.h"
+#include "servico_ordens_servico.h"
 
 // As ocorrências são gravadas direto no Repositorio (sem passar pelo
 // ServicoOcorrencias), para testar o ServicoOrdensServico isoladamente.
@@ -260,6 +260,28 @@ void unit_ServicoOrdensServico_queryAlertas(void) {
     assert(s.query(FiltroAlerta(), 999999).empty());
 }
 
+void unit_ServicoOrdensServico_pendingSla(void) {
+    CenarioTeste c;
+    ServicoOrdensServico s;
+    int idSistema = s.add(c.sSistema), idMarina = s.add(c.sMarina), idCarlos = s.add(c.sCarlos);
+    int idPedro = s.add(c.sPedro), idJoao = s.add(c.sJoao), idAdmin = s.add(c.sAdmin);
+    int vencida = abrir(c.joao, "Rua Treze, 23", Data(2026, 1, 2), "10:15", 2);
+    s.generatePendingAlerts(idSistema);
+    int idPend = s.query(FiltroAlerta(), idMarina).at(0).pendingSlaId();
+
+    PendenciaSLA p;
+    assert(s.pendingSla(idPend, p, idMarina));  // Gestor: o detalhe do alerta
+    assert(p.id() == idPend && p.occurrenceId() == vencida && p.teamId() == 2);
+    PendenciaSLA q;
+    assert(s.pendingSla(idPend, q, idAdmin) && q.id() == idPend);    // Administrador
+    assert(s.pendingSla(idPend, q, idCarlos) && q.teamId() == 2);    // Equipe 2: a própria
+    PendenciaSLA intacta(7, 7, 7);
+    assert(!s.pendingSla(idPend, intacta, idPedro) && intacta.id() == 7);  // outra equipe: não muda
+    assert(!s.pendingSla(idPend, intacta, idJoao) && intacta.id() == 7);   // Cidadão
+    assert(!s.pendingSla(999999, intacta, idMarina) && intacta.id() == 7); // inexistente
+    assert(!s.pendingSla(idPend, intacta, 999999));                        // sessão inexistente
+}
+
 void run_unit_tests_ServicoOrdensServico(void) {
     unit_ServicoOrdensServico_constructor();
     unit_ServicoOrdensServico_destructor();
@@ -271,5 +293,6 @@ void run_unit_tests_ServicoOrdensServico(void) {
     unit_ServicoOrdensServico_slaPercentage();
     unit_ServicoOrdensServico_generatePendingAlerts();
     unit_ServicoOrdensServico_queryAlertas();
-    aprovado("ServicoOrdensServico", 10);
+    unit_ServicoOrdensServico_pendingSla();
+    aprovado("ServicoOrdensServico", 11);
 }

@@ -1,11 +1,8 @@
 var searchData=
 [
-  ['código_20doxygen_0',['Documentação de código (Doxygen)',['../index.html#autotoc_md8',1,'']]],
-  ['canônica_1',['Forma canônica',['../index.html#autotoc_md11',1,'']]],
-  ['com_20o_20uml_20revisado_2',['Correspondência com o UML revisado',['../index.html#autotoc_md10',1,'']]],
-  ['comentários_20das_20funções_3',['Comentários das funções',['../index.html#autotoc_md9',1,'']]],
-  ['como_20compilar_20e_20rodar_4',['Como compilar e rodar',['../index.html#autotoc_md4',1,'']]],
-  ['compilar_20e_20rodar_5',['Como compilar e rodar',['../index.html#autotoc_md4',1,'']]],
-  ['console_20linux_20ou_20windows_20mingw_6',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md5',1,'']]],
-  ['correspondência_20com_20o_20uml_20revisado_7',['Correspondência com o UML revisado',['../index.html#autotoc_md10',1,'']]]
+  ['a_207_0',['a 7',['../index.html#autotoc_md11',1,'Design Patterns (Sprints 5 a 7)'],['../index.html',1,'UrbanFix — Sprints 3 a 7']]],
+  ['api_20definida_20por_20interfaces_1',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md6',1,'']]],
+  ['arquitetura_20em_20camadas_3a_20componentização_20fábricas_2',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md2',1,'']]],
+  ['arquitetura_20qt_20dll_20windows_20mingw_3',['Arquitetura Qt / DLL (Windows / MinGW)',['../index.html#autotoc_md10',1,'']]],
+  ['automatizados_4',['Testes funcionais e automatizados',['../index.html#autotoc_md16',1,'']]]
 ];

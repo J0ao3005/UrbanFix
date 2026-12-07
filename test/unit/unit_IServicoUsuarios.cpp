@@ -6,10 +6,10 @@
 
 #include "unit_IServicoUsuarios.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/fabrica.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/servico_usuarios.h"
+#include "constantes.h"
+#include "fabrica.h"
+#include "i_repositorio.h"
+#include "servico_usuarios.h"
 
 // Testes da INTERFACE IServicoUsuarios: o serviço é criado pela fábrica e usado
 // SOMENTE pela interface, como a aplicação faz.

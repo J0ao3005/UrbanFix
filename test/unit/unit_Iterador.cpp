@@ -5,7 +5,7 @@
 
 #include "unit_Iterador.h"
 #include "cenario_teste.h"
-#include "../../src/colecao.h"
+#include "colecao.h"
 
 namespace {
 /** Saída: coleção com "a" e "b". */

@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Referência ao ficheiro test/funcional/funcional_tests.cpp</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('funcional__tests_8cpp.html','',''); });
+$(function(){initNavTree('funcional__tests_8cpp.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -118,12 +97,12 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('funcional__tes
 <code>#include &lt;cmath&gt;</code><br />
 <code>#include &lt;ctime&gt;</code><br />
 <code>#include &lt;iostream&gt;</code><br />
-<code>#include &quot;<a class="el" href="constantes_8h_source.html">../../src/constantes.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="fabrica_8h_source.html">../../src/fabrica.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="i__repositorio_8h_source.html">../../src/i_repositorio.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="i__servico__ocorrencias_8h_source.html">../../src/i_servico_ocorrencias.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="i__servico__ordens__servico_8h_source.html">../../src/i_servico_ordens_servico.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="i__servico__usuarios_8h_source.html">../../src/i_servico_usuarios.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="constantes_8h_source.html">constantes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="i__fabrica__urbanfix_8h_source.html">i_fabrica_urbanfix.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="i__repositorio_8h_source.html">i_repositorio.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="i__servico__ocorrencias_8h_source.html">i_servico_ocorrencias.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="i__servico__ordens__servico_8h_source.html">i_servico_ordens_servico.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="i__servico__usuarios_8h_source.html">i_servico_usuarios.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Diagrama de dependências de inclusão para funcional_tests.cpp:</div>
 <div class="dyncontent">
@@ -134,9 +113,9 @@ Diagrama de dependências de inclusão para funcional_tests.cpp:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Funções</h2></td></tr>
-<tr class="memitem:a47e2ce32d2fc7af4caa57996a3b6063a" id="r_a47e2ce32d2fc7af4caa57996a3b6063a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a47e2ce32d2fc7af4caa57996a3b6063a">cadastroFuncionalTest</a> ()</td></tr>
-<tr class="memitem:a3f887e05559943672cd243f53744cd30" id="r_a3f887e05559943672cd243f53744cd30"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3f887e05559943672cd243f53744cd30">atendimentoFuncionalTest</a> ()</td></tr>
-<tr class="memitem:a943dfe0c597a01c9760c140715fed527" id="r_a943dfe0c597a01c9760c140715fed527"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a943dfe0c597a01c9760c140715fed527">complexFuncionalTest</a> ()</td></tr>
+<tr class="memitem:a47e2ce32d2fc7af4caa57996a3b6063a" id="r_a47e2ce32d2fc7af4caa57996a3b6063a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47e2ce32d2fc7af4caa57996a3b6063a">cadastroFuncionalTest</a> ()</td></tr>
+<tr class="memitem:a3f887e05559943672cd243f53744cd30" id="r_a3f887e05559943672cd243f53744cd30"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f887e05559943672cd243f53744cd30">atendimentoFuncionalTest</a> ()</td></tr>
+<tr class="memitem:a943dfe0c597a01c9760c140715fed527" id="r_a943dfe0c597a01c9760c140715fed527"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a943dfe0c597a01c9760c140715fed527">complexFuncionalTest</a> ()</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
 <a id="a3f887e05559943672cd243f53744cd30" name="a3f887e05559943672cd243f53744cd30"></a>
@@ -158,9 +137,9 @@ cumprimento de SLA" (75,0% do CT-01; outro cidadão no CT-02). Entradas: nenhuma
 
 <p class="definition">Definido na linha <a class="el" href="funcional__tests_8cpp_source.html#l00181">181</a> do ficheiro <a class="el" href="funcional__tests_8cpp_source.html">funcional_tests.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="colecao_8h_source.html#l00116">Colecao&lt; T &gt;::add()</a>, <a class="el" href="class_i_servico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add()</a>, <a class="el" href="class_i_servico_ocorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add()</a>, <a class="el" href="class_i_servico_usuarios.html#af59e0347a429b93d081db96a987dd3f1">IServicoUsuarios::add()</a>, <a class="el" href="constantes_8h_source.html#l00012">Papel::ADMINISTRADOR</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a>, <a class="el" href="constantes_8h_source.html#l00009">Papel::CIDADAO</a>, <a class="el" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear()</a>, <a class="el" href="constantes_8h_source.html#l00023">SituacaoExecucao::CONCLUIDA</a>, <a class="el" href="constantes_8h_source.html#l00024">SituacaoExecucao::CONCLUIDA_ATRASO</a>, <a class="el" href="fabrica_8cpp_source.html#l00016">criarRegraCapacidadeEquipe()</a>, <a class="el" href="fabrica_8cpp_source.html#l00012">criarServicoOcorrencias()</a>, <a class="el" href="fabrica_8cpp_source.html#l00014">criarServicoOrdensServico()</a>, <a class="el" href="fabrica_8cpp_source.html#l00010">criarServicoUsuarios()</a>, <a class="el" href="dados__usuario_8cpp_source.html#l00004">DadosUsuario::DadosUsuario()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="constantes_8h_source.html#l00010">Papel::EQUIPE_CAMPO</a>, <a class="el" href="execucao__os_8cpp_source.html#l00004">ExecucaoOS::ExecucaoOS()</a>, <a class="el" href="constantes_8h_source.html#l00011">Papel::GESTOR</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00031">Ocorrencia::id()</a>, <a class="el" href="usuario_8cpp_source.html#l00024">Usuario::id()</a>, <a class="el" href="constantes_8h_source.html#l00025">SituacaoExecucao::IMPEDIDA</a>, <a class="el" href="constantes_8h_source.html#l00019">SituacaoOcorrencia::IMPEDIDA</a>, <a class="el" href="colecao_8h_source.html#l00131">Colecao&lt; T &gt;::iterator()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="class_i_servico_ordens_servico.html#a36255a104b64adf85ad3d2d583bb3f04">IServicoOrdensServico::listPending()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="class_i_servico_ordens_servico.html#ad3aa74340b49d06120e63fcec190300b">IServicoOrdensServico::query()</a>, <a class="el" href="constantes_8h_source.html#l00018">SituacaoOcorrencia::REALIZADA</a>, <a class="el" href="class_i_servico_ordens_servico.html#aec7d0f69932132d9d344b6bebc33b5bf">IServicoOrdensServico::record()</a>, <a class="el" href="class_i_servico_ocorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">IServicoOcorrencias::registrar()</a>, <a class="el" href="class_i_servico_usuarios.html#a0ecca80ebee2e194d5a984384bd157e7">IServicoUsuarios::registrar()</a>, <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a>, <a class="el" href="class_i_servico_ordens_servico.html#a1912ee5f0e51de8a7475c1d0bb33358f">IServicoOrdensServico::resolutionTime()</a>, <a class="el" href="colecao_8h_source.html#l00134">Colecao&lt; T &gt;::size()</a> e <a class="el" href="class_i_servico_ordens_servico.html#af87b0d57001fcd8d50e07b252e081087">IServicoOrdensServico::slaPercentage()</a>.</p>
+<p class="reference">Referências <a class="el" href="colecao_8h_source.html#l00116">Colecao&lt; T &gt;::add()</a>, <a class="el" href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add()</a>, <a class="el" href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add()</a>, <a class="el" href="classIServicoUsuarios.html#af59e0347a429b93d081db96a987dd3f1">IServicoUsuarios::add()</a>, <a class="el" href="constantes_8h_source.html#l00012">Papel::ADMINISTRADOR</a>, <a class="el" href="constantes_8h_source.html#l00009">Papel::CIDADAO</a>, <a class="el" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear()</a>, <a class="el" href="constantes_8h_source.html#l00023">SituacaoExecucao::CONCLUIDA</a>, <a class="el" href="constantes_8h_source.html#l00024">SituacaoExecucao::CONCLUIDA_ATRASO</a>, <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00048">criarFabricaUrbanFix()</a>, <a class="el" href="constantes_8h_source.html#l00010">Papel::EQUIPE_CAMPO</a>, <a class="el" href="constantes_8h_source.html#l00011">Papel::GESTOR</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00031">Ocorrencia::id()</a>, <a class="el" href="usuario_8cpp_source.html#l00024">Usuario::id()</a>, <a class="el" href="constantes_8h_source.html#l00025">SituacaoExecucao::IMPEDIDA</a>, <a class="el" href="constantes_8h_source.html#l00019">SituacaoOcorrencia::IMPEDIDA</a>, <a class="el" href="colecao_8h_source.html#l00131">Colecao&lt; T &gt;::iterator()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="classIServicoOrdensServico.html#a36255a104b64adf85ad3d2d583bb3f04">IServicoOrdensServico::listPending()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="classIServicoOrdensServico.html#ad3aa74340b49d06120e63fcec190300b">IServicoOrdensServico::query()</a>, <a class="el" href="constantes_8h_source.html#l00018">SituacaoOcorrencia::REALIZADA</a>, <a class="el" href="classIServicoOrdensServico.html#aec7d0f69932132d9d344b6bebc33b5bf">IServicoOrdensServico::record()</a>, <a class="el" href="classIServicoOcorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">IServicoOcorrencias::registrar()</a>, <a class="el" href="classIServicoUsuarios.html#a0ecca80ebee2e194d5a984384bd157e7">IServicoUsuarios::registrar()</a>, <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a>, <a class="el" href="classIServicoOrdensServico.html#a1912ee5f0e51de8a7475c1d0bb33358f">IServicoOrdensServico::resolutionTime()</a>, <a class="el" href="colecao_8h_source.html#l00134">Colecao&lt; T &gt;::size()</a> e <a class="el" href="classIServicoOrdensServico.html#af87b0d57001fcd8d50e07b252e081087">IServicoOrdensServico::slaPercentage()</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a> e <a class="el" href="test_2funcional_2main_8cpp_source.html#l00013">main()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="test_2funcional_2main_8cpp_source.html#l00013">main()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -169,7 +148,7 @@ Grafo de chamadas desta função:</div>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="funcional__tests_8cpp_a3f887e05559943672cd243f53744cd30_icgraph.svg" width="282" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="funcional__tests_8cpp_a3f887e05559943672cd243f53744cd30_icgraph.svg" width="306" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -188,13 +167,13 @@ Este é o diagrama das funções que utilizam esta função:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Teste 1 - Administrador e Cidadão: cadastro de usuários e de ocorrências. Cobre os CT-01/CT-02 de "Cadastrar usuário", "Cadastrar ocorrência urbana" (exclusividade e <a class="el" href="class_regra_capacidade_equipe.html">RegraCapacidadeEquipe</a>: 5 ativas, 1 Pesado/dia) e "Consultar ocorrência urbana" (escopo por papel). Entradas: nenhuma (o cenário é criado dentro da função; o <a class="el" href="class_repositorio.html">Repositorio</a> é limpo no início). Saída: nenhuma. Imprime "[ok]" a cada verificação; se alguma falhar, o assert interrompe o programa indicando arquivo e linha. </p>
+<p>Teste 1 - Administrador e Cidadão: cadastro de usuários e de ocorrências. Cobre os CT-01/CT-02 de "Cadastrar usuário", "Cadastrar ocorrência urbana" (exclusividade e <a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>: 5 ativas, 1 Pesado/dia) e "Consultar ocorrência urbana" (escopo por papel). Entradas: nenhuma (o cenário é criado dentro da função; o <a class="el" href="classRepositorio.html">Repositorio</a> é limpo no início). Saída: nenhuma. Imprime "[ok]" a cada verificação; se alguma falhar, o assert interrompe o programa indicando arquivo e linha. </p>
 
-<p class="definition">Definido na linha <a class="el" href="funcional__tests_8cpp_source.html#l00074">74</a> do ficheiro <a class="el" href="funcional__tests_8cpp_source.html">funcional_tests.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="funcional__tests_8cpp_source.html#l00076">76</a> do ficheiro <a class="el" href="funcional__tests_8cpp_source.html">funcional_tests.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="class_i_servico_ocorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add()</a>, <a class="el" href="class_i_servico_usuarios.html#af59e0347a429b93d081db96a987dd3f1">IServicoUsuarios::add()</a>, <a class="el" href="constantes_8h_source.html#l00012">Papel::ADMINISTRADOR</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00074">cadastroFuncionalTest()</a>, <a class="el" href="constantes_8h_source.html#l00009">Papel::CIDADAO</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00032">Ocorrencia::citizenId()</a>, <a class="el" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear()</a>, <a class="el" href="constantes_8h_source.html#l00017">SituacaoOcorrencia::CONFIRMADA</a>, <a class="el" href="fabrica_8cpp_source.html#l00016">criarRegraCapacidadeEquipe()</a>, <a class="el" href="fabrica_8cpp_source.html#l00012">criarServicoOcorrencias()</a>, <a class="el" href="fabrica_8cpp_source.html#l00010">criarServicoUsuarios()</a>, <a class="el" href="dados__usuario_8cpp_source.html#l00004">DadosUsuario::DadosUsuario()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00034">Ocorrencia::details()</a>, <a class="el" href="constantes_8h_source.html#l00010">Papel::EQUIPE_CAMPO</a>, <a class="el" href="filtro__ocorrencia_8cpp_source.html#l00004">FiltroOcorrencia::FiltroOcorrencia()</a>, <a class="el" href="constantes_8h_source.html#l00011">Papel::GESTOR</a>, <a class="el" href="colecao_8h_source.html#l00164">Iterador&lt; T &gt;::hasNext()</a>, <a class="el" href="constantes_8h_source.html#l00039">Sla::HORAS</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00031">Ocorrencia::id()</a>, <a class="el" href="usuario_8cpp_source.html#l00024">Usuario::id()</a>, <a class="el" href="colecao_8h_source.html#l00131">Colecao&lt; T &gt;::iterator()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00051">DadosOcorrencia::limitTime()</a>, <a class="el" href="colecao_8h_source.html#l00167">Iterador&lt; T &gt;::next()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="class_i_servico_ocorrencias.html#a9873546cbd4679301ea49d55c6b789af">IServicoOcorrencias::query()</a>, <a class="el" href="class_i_servico_ocorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">IServicoOcorrencias::registrar()</a>, <a class="el" href="class_i_servico_usuarios.html#a0ecca80ebee2e194d5a984384bd157e7">IServicoUsuarios::registrar()</a>, <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a>, <a class="el" href="usuario_8cpp_source.html#l00027">Usuario::role()</a>, <a class="el" href="colecao_8h_source.html#l00134">Colecao&lt; T &gt;::size()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00036">Ocorrencia::status()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00033">Ocorrencia::teamId()</a>, <a class="el" href="usuario_8cpp_source.html#l00028">Usuario::teamId()</a> e <a class="el" href="ocorrencia_8cpp_source.html#l00035">Ocorrencia::weight()</a>.</p>
+<p class="reference">Referências <a class="el" href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add()</a>, <a class="el" href="classIServicoUsuarios.html#af59e0347a429b93d081db96a987dd3f1">IServicoUsuarios::add()</a>, <a class="el" href="constantes_8h_source.html#l00012">Papel::ADMINISTRADOR</a>, <a class="el" href="constantes_8h_source.html#l00009">Papel::CIDADAO</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00032">Ocorrencia::citizenId()</a>, <a class="el" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear()</a>, <a class="el" href="constantes_8h_source.html#l00017">SituacaoOcorrencia::CONFIRMADA</a>, <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00048">criarFabricaUrbanFix()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00034">Ocorrencia::details()</a>, <a class="el" href="constantes_8h_source.html#l00010">Papel::EQUIPE_CAMPO</a>, <a class="el" href="constantes_8h_source.html#l00011">Papel::GESTOR</a>, <a class="el" href="colecao_8h_source.html#l00164">Iterador&lt; T &gt;::hasNext()</a>, <a class="el" href="constantes_8h_source.html#l00039">Sla::HORAS</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00031">Ocorrencia::id()</a>, <a class="el" href="usuario_8cpp_source.html#l00024">Usuario::id()</a>, <a class="el" href="colecao_8h_source.html#l00131">Colecao&lt; T &gt;::iterator()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00051">DadosOcorrencia::limitTime()</a>, <a class="el" href="colecao_8h_source.html#l00167">Iterador&lt; T &gt;::next()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="classIServicoOcorrencias.html#a9873546cbd4679301ea49d55c6b789af">IServicoOcorrencias::query()</a>, <a class="el" href="classIServicoOcorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">IServicoOcorrencias::registrar()</a>, <a class="el" href="classIServicoUsuarios.html#a0ecca80ebee2e194d5a984384bd157e7">IServicoUsuarios::registrar()</a>, <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a>, <a class="el" href="usuario_8cpp_source.html#l00027">Usuario::role()</a>, <a class="el" href="colecao_8h_source.html#l00134">Colecao&lt; T &gt;::size()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00036">Ocorrencia::status()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00033">Ocorrencia::teamId()</a>, <a class="el" href="usuario_8cpp_source.html#l00028">Usuario::teamId()</a> e <a class="el" href="ocorrencia_8cpp_source.html#l00035">Ocorrencia::weight()</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00074">cadastroFuncionalTest()</a> e <a class="el" href="test_2funcional_2main_8cpp_source.html#l00013">main()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="test_2funcional_2main_8cpp_source.html#l00013">main()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -203,7 +182,7 @@ Grafo de chamadas desta função:</div>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="funcional__tests_8cpp_a47e2ce32d2fc7af4caa57996a3b6063a_icgraph.svg" width="260" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="funcional__tests_8cpp_a47e2ce32d2fc7af4caa57996a3b6063a_icgraph.svg" width="279" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -224,11 +203,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </div><div class="memdoc">
 <p>Teste 3 - Fluxo completo com todos os atores. Cobre os CT-01/CT-02 de "Alertar sobre pendência de SLA", regras plugadas pela prefeitura, duas equipes e dois gestores, pendência registrada por sistema externo, tratamento das pendências e encerramento de sessões. Entradas: nenhuma (o cenário é criado dentro da função). Saída: nenhuma. Imprime "[ok]" a cada verificação; assert interrompe se falhar. </p>
 
-<p class="definition">Definido na linha <a class="el" href="funcional__tests_8cpp_source.html#l00299">299</a> do ficheiro <a class="el" href="funcional__tests_8cpp_source.html">funcional_tests.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="funcional__tests_8cpp_source.html#l00296">296</a> do ficheiro <a class="el" href="funcional__tests_8cpp_source.html">funcional_tests.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="class_i_servico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add()</a>, <a class="el" href="class_i_servico_ocorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add()</a>, <a class="el" href="class_i_servico_usuarios.html#af59e0347a429b93d081db96a987dd3f1">IServicoUsuarios::add()</a>, <a class="el" href="class_i_repositorio.html#a983e22060673f037f16625b32f9100b7">IRepositorio::addPendingSla()</a>, <a class="el" href="constantes_8h_source.html#l00012">Papel::ADMINISTRADOR</a>, <a class="el" href="colecao_8h_source.html#l00125">Colecao&lt; T &gt;::at()</a>, <a class="el" href="constantes_8h_source.html#l00009">Papel::CIDADAO</a>, <a class="el" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00299">complexFuncionalTest()</a>, <a class="el" href="constantes_8h_source.html#l00023">SituacaoExecucao::CONCLUIDA</a>, <a class="el" href="constantes_8h_source.html#l00017">SituacaoOcorrencia::CONFIRMADA</a>, <a class="el" href="fabrica_8cpp_source.html#l00016">criarRegraCapacidadeEquipe()</a>, <a class="el" href="fabrica_8cpp_source.html#l00012">criarServicoOcorrencias()</a>, <a class="el" href="fabrica_8cpp_source.html#l00014">criarServicoOrdensServico()</a>, <a class="el" href="fabrica_8cpp_source.html#l00010">criarServicoUsuarios()</a>, <a class="el" href="dados__usuario_8cpp_source.html#l00004">DadosUsuario::DadosUsuario()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="constantes_8h_source.html#l00010">Papel::EQUIPE_CAMPO</a>, <a class="el" href="filtro__alerta_8cpp_source.html#l00004">FiltroAlerta::FiltroAlerta()</a>, <a class="el" href="class_i_repositorio.html#a3f8e763a1c2a989ca744806cf09efc72">IRepositorio::findPendingSla()</a>, <a class="el" href="class_i_servico_ordens_servico.html#ad8835445f5ac48d3c7d46dda6cb85520">IServicoOrdensServico::generatePendingAlerts()</a>, <a class="el" href="constantes_8h_source.html#l00011">Papel::GESTOR</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00031">Ocorrencia::id()</a>, <a class="el" href="constantes_8h_source.html#l00025">SituacaoExecucao::IMPEDIDA</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="class_i_servico_ordens_servico.html#a36255a104b64adf85ad3d2d583bb3f04">IServicoOrdensServico::listPending()</a>, <a class="el" href="class_i_repositorio.html#a113263df2eaad169e13ecf71db3f7103">IRepositorio::newId()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00027">PendenciaSLA::occurrenceId()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00004">PendenciaSLA::PendenciaSLA()</a>, <a class="el" href="class_i_repositorio.html#a7a504e9d1db26fecb307905f41b82b22">IRepositorio::pendingSlas()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="class_i_servico_ocorrencias.html#a9873546cbd4679301ea49d55c6b789af">IServicoOcorrencias::query()</a>, <a class="el" href="class_i_servico_ordens_servico.html#ad3aa74340b49d06120e63fcec190300b">IServicoOrdensServico::query()</a>, <a class="el" href="class_i_servico_ordens_servico.html#aec7d0f69932132d9d344b6bebc33b5bf">IServicoOrdensServico::record()</a>, <a class="el" href="class_i_servico_ocorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">IServicoOcorrencias::registrar()</a>, <a class="el" href="class_i_servico_usuarios.html#a0ecca80ebee2e194d5a984384bd157e7">IServicoUsuarios::registrar()</a>, <a class="el" href="class_i_servico.html#a77a66682f18084647b88321de260f7a4">IServico::remove()</a>, <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a>, <a class="el" href="constantes_8h_source.html#l00013">Papel::SISTEMA</a>, <a class="el" href="colecao_8h_source.html#l00134">Colecao&lt; T &gt;::size()</a>, <a class="el" href="class_i_servico_ordens_servico.html#af87b0d57001fcd8d50e07b252e081087">IServicoOrdensServico::slaPercentage()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00029">PendenciaSLA::status()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00033">Ocorrencia::teamId()</a> e <a class="el" href="constantes_8h_source.html#l00035">SituacaoPendencia::TRATADA</a>.</p>
+<p class="reference">Referências <a class="el" href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add()</a>, <a class="el" href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add()</a>, <a class="el" href="classIServicoUsuarios.html#af59e0347a429b93d081db96a987dd3f1">IServicoUsuarios::add()</a>, <a class="el" href="classIRepositorio.html#a983e22060673f037f16625b32f9100b7">IRepositorio::addPendingSla()</a>, <a class="el" href="constantes_8h_source.html#l00012">Papel::ADMINISTRADOR</a>, <a class="el" href="colecao_8h_source.html#l00125">Colecao&lt; T &gt;::at()</a>, <a class="el" href="constantes_8h_source.html#l00009">Papel::CIDADAO</a>, <a class="el" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear()</a>, <a class="el" href="constantes_8h_source.html#l00023">SituacaoExecucao::CONCLUIDA</a>, <a class="el" href="constantes_8h_source.html#l00017">SituacaoOcorrencia::CONFIRMADA</a>, <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00048">criarFabricaUrbanFix()</a>, <a class="el" href="constantes_8h_source.html#l00010">Papel::EQUIPE_CAMPO</a>, <a class="el" href="classIRepositorio.html#a3f8e763a1c2a989ca744806cf09efc72">IRepositorio::findPendingSla()</a>, <a class="el" href="classIServicoOrdensServico.html#ad8835445f5ac48d3c7d46dda6cb85520">IServicoOrdensServico::generatePendingAlerts()</a>, <a class="el" href="constantes_8h_source.html#l00011">Papel::GESTOR</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00031">Ocorrencia::id()</a>, <a class="el" href="constantes_8h_source.html#l00025">SituacaoExecucao::IMPEDIDA</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="classIServicoOrdensServico.html#a36255a104b64adf85ad3d2d583bb3f04">IServicoOrdensServico::listPending()</a>, <a class="el" href="classIRepositorio.html#a113263df2eaad169e13ecf71db3f7103">IRepositorio::newId()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00027">PendenciaSLA::occurrenceId()</a>, <a class="el" href="classIRepositorio.html#a7a504e9d1db26fecb307905f41b82b22">IRepositorio::pendingSlas()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="classIServicoOcorrencias.html#a9873546cbd4679301ea49d55c6b789af">IServicoOcorrencias::query()</a>, <a class="el" href="classIServicoOrdensServico.html#ad3aa74340b49d06120e63fcec190300b">IServicoOrdensServico::query()</a>, <a class="el" href="classIServicoOrdensServico.html#aec7d0f69932132d9d344b6bebc33b5bf">IServicoOrdensServico::record()</a>, <a class="el" href="classIServicoOcorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">IServicoOcorrencias::registrar()</a>, <a class="el" href="classIServicoUsuarios.html#a0ecca80ebee2e194d5a984384bd157e7">IServicoUsuarios::registrar()</a>, <a class="el" href="classIServico.html#a77a66682f18084647b88321de260f7a4">IServico::remove()</a>, <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a>, <a class="el" href="constantes_8h_source.html#l00013">Papel::SISTEMA</a>, <a class="el" href="colecao_8h_source.html#l00134">Colecao&lt; T &gt;::size()</a>, <a class="el" href="classIServicoOrdensServico.html#af87b0d57001fcd8d50e07b252e081087">IServicoOrdensServico::slaPercentage()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00029">PendenciaSLA::status()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00033">Ocorrencia::teamId()</a> e <a class="el" href="constantes_8h_source.html#l00035">SituacaoPendencia::TRATADA</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00299">complexFuncionalTest()</a> e <a class="el" href="test_2funcional_2main_8cpp_source.html#l00013">main()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="test_2funcional_2main_8cpp_source.html#l00013">main()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -237,7 +216,7 @@ Grafo de chamadas desta função:</div>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="funcional__tests_8cpp_a943dfe0c597a01c9760c140715fed527_icgraph.svg" width="260" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="funcional__tests_8cpp_a943dfe0c597a01c9760c140715fed527_icgraph.svg" width="279" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -256,7 +235,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_fbd0e864acb36f363f615ea3aef4272b.html">funcional</a></li><li class="navelem"><a href="funcional__tests_8cpp.html">funcional_tests.cpp</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

@@ -4,8 +4,8 @@
 
 #include "unit_Regra.h"
 #include "cenario_teste.h"
-#include "../../src/dados_ocorrencia.h"
-#include "../../src/regra.h"
+#include "dados_ocorrencia.h"
+#include "regra.h"
 
 // Regra<T> é uma INTERFACE (ponto de extensão da prefeitura cliente). Ela é testada
 // com uma implementação de teste: se um cliente consegue implementá-la e o código

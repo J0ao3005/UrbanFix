@@ -1,4 +1,4 @@
-// UrbanFix - testes unitários (Sprint 6).
+// UrbanFix - testes unitários (Sprints 6 e 7).
 // Inclui o cabeçalho de testes de cada classe do produto e o das funções globais e
 // invoca o "run_unit_tests_..." de cada um. Se um assert falhar, o programa é
 // interrompido indicando o arquivo e a linha do teste.
@@ -31,6 +31,7 @@
 #include "unit_IServicoUsuarios.h"
 #include "unit_IServicoOcorrencias.h"
 #include "unit_IServicoOrdensServico.h"
+#include "unit_IFabricaUrbanFix.h"
 
 // classes concretas
 #include "unit_RegraCapacidadeEquipe.h"
@@ -39,6 +40,7 @@
 #include "unit_ServicoUsuarios.h"
 #include "unit_ServicoOcorrencias.h"
 #include "unit_ServicoOrdensServico.h"
+#include "unit_FabricaUrbanFix.h"
 
 /**
  * Executa todos os testes unitários.
@@ -72,6 +74,7 @@ int main() {
     run_unit_tests_IServicoUsuarios();
     run_unit_tests_IServicoOcorrencias();
     run_unit_tests_IServicoOrdensServico();
+    run_unit_tests_IFabricaUrbanFix();
 
     run_unit_tests_RegraCapacidadeEquipe();
     run_unit_tests_Repositorio();
@@ -79,6 +82,7 @@ int main() {
     run_unit_tests_ServicoUsuarios();
     run_unit_tests_ServicoOcorrencias();
     run_unit_tests_ServicoOrdensServico();
+    run_unit_tests_FabricaUrbanFix();
 
     std::cout << "\nTodos os testes unitarios passaram." << std::endl;
     return 0;

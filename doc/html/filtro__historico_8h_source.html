@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>UrbanFix: Código-Fonte de src/filtro_historico.h</title>
+<title>UrbanFix: Código-Fonte de src/dominio/filtro_historico.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('filtro__historico_8h_source.html','',''); });
+$(function(){initNavTree('filtro__historico_8h_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -120,47 +99,47 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('filtro__histor
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">// Filtro do histórico de OS e do percentual de SLA (cópia profunda).</span></div>
 <div class="foldopen" id="foldopen00007" data-start="{" data-end="};">
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="class_filtro_historico.html">    7</a></span><span class="keyword">class </span><a class="code hl_function" href="class_filtro_historico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a> {</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="classFiltroHistorico.html">    7</a></span><span class="keyword">class </span><a class="code hl_function" href="classFiltroHistorico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a> {</div>
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <span class="comment">// ---------------- forma canônica ----------------</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_filtro_historico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_data.html">Data</a>&amp; inicio = <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(), <span class="keyword">const</span> <a class="code hl_class" href="class_data.html">Data</a>&amp; fim = <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(),</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keyword">explicit</span> <a class="code hl_function" href="classFiltroHistorico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>(<span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; inicio = <a class="code hl_class" href="classData.html">Data</a>(), <span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; fim = <a class="code hl_class" href="classData.html">Data</a>(),</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>                             <span class="keywordtype">int</span> idCidadao = 0, <span class="keywordtype">int</span> idEquipe = 0);</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_function" href="class_filtro_historico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_filtro_historico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>&amp; outro);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_function" href="classFiltroHistorico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>(<span class="keyword">const</span> <a class="code hl_function" href="classFiltroHistorico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>&amp; outro);</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_function" href="class_filtro_historico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>&amp; <a class="code hl_function" href="class_filtro_historico.html#aa7d2f716663bffc5980171533dc7cdf7">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_filtro_historico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>&amp; outro);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_function" href="classFiltroHistorico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>&amp; <a class="code hl_function" href="classFiltroHistorico.html#aa7d2f716663bffc5980171533dc7cdf7">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classFiltroHistorico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico</a>&amp; outro);</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keyword">virtual</span> <a class="code hl_function" href="class_filtro_historico.html#acce7330a3d8d598c06e365f158b726f3">~FiltroHistorico</a>();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classFiltroHistorico.html#a4f3aa26e505a74194d1430885ab00708">~FiltroHistorico</a>();</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="comment">// ---------------- consultas ----------------</span></div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_class" href="class_data.html">Data</a> <a class="code hl_function" href="class_filtro_historico.html#a1ae2a775d23028a1a5381538008a3c83">start</a>() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <a class="code hl_class" href="class_data.html">Data</a> <a class="code hl_function" href="class_filtro_historico.html#a6b011b729cd5d45486eb7e32b6f18082">end</a>() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_filtro_historico.html#a8484091a00f9cf2d83d2cabf78d7d2bf">citizenId</a>() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_filtro_historico.html#ac6c727d4125bc89c9a7cd63f5d45b74d">teamId</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <a class="code hl_class" href="classData.html">Data</a> <a class="code hl_function" href="classFiltroHistorico.html#a1ae2a775d23028a1a5381538008a3c83">start</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <a class="code hl_class" href="classData.html">Data</a> <a class="code hl_function" href="classFiltroHistorico.html#a6b011b729cd5d45486eb7e32b6f18082">end</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classFiltroHistorico.html#a8484091a00f9cf2d83d2cabf78d7d2bf">citizenId</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classFiltroHistorico.html#ac6c727d4125bc89c9a7cd63f5d45b74d">teamId</a>() <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="class_filtro_historico.html#abe420f759774ab4411c044107032d0e4">   43</a></span>    <a class="code hl_class" href="class_data.html">Data</a> <a class="code hl_variable" href="class_filtro_historico.html#abe420f759774ab4411c044107032d0e4">inicio_</a>;</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="class_filtro_historico.html#a7f5eb96ccb7cb42a227c4be625a080ee">   44</a></span>    <a class="code hl_class" href="class_data.html">Data</a> <a class="code hl_variable" href="class_filtro_historico.html#a7f5eb96ccb7cb42a227c4be625a080ee">fim_</a>;</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="class_filtro_historico.html#a46f66c4e408362bfcb5105720d7f7f33">   45</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_filtro_historico.html#a46f66c4e408362bfcb5105720d7f7f33">idCidadao_</a>;</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="class_filtro_historico.html#a7a614979954b263fe35da2d7e10a168e">   46</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_filtro_historico.html#a7a614979954b263fe35da2d7e10a168e">idEquipe_</a>;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classFiltroHistorico.html#abe420f759774ab4411c044107032d0e4">   43</a></span>    <a class="code hl_class" href="classData.html">Data</a> <a class="code hl_variable" href="classFiltroHistorico.html#abe420f759774ab4411c044107032d0e4">inicio_</a>;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="classFiltroHistorico.html#a7f5eb96ccb7cb42a227c4be625a080ee">   44</a></span>    <a class="code hl_class" href="classData.html">Data</a> <a class="code hl_variable" href="classFiltroHistorico.html#a7f5eb96ccb7cb42a227c4be625a080ee">fim_</a>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="classFiltroHistorico.html#a46f66c4e408362bfcb5105720d7f7f33">   45</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classFiltroHistorico.html#a46f66c4e408362bfcb5105720d7f7f33">idCidadao_</a>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="classFiltroHistorico.html#a7a614979954b263fe35da2d7e10a168e">   46</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classFiltroHistorico.html#a7a614979954b263fe35da2d7e10a168e">idEquipe_</a>;</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>};</div>
 </div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="preprocessor">#endif</span></div>
-<div class="ttc" id="aclass_data_html"><div class="ttname"><a href="class_data.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
-<div class="ttc" id="aclass_data_html_af11f741cb7f587e2e495452a8905a22a"><div class="ttname"><a href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data::Data</a></div><div class="ttdeci">Data()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00006">data.cpp:6</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_a1ae2a775d23028a1a5381538008a3c83"><div class="ttname"><a href="class_filtro_historico.html#a1ae2a775d23028a1a5381538008a3c83">FiltroHistorico::start</a></div><div class="ttdeci">Data start() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00026">filtro_historico.cpp:26</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_a46f66c4e408362bfcb5105720d7f7f33"><div class="ttname"><a href="class_filtro_historico.html#a46f66c4e408362bfcb5105720d7f7f33">FiltroHistorico::idCidadao_</a></div><div class="ttdeci">int idCidadao_</div><div class="ttdef"><b>Definição</b> <a href="#l00045">filtro_historico.h:45</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_a6b011b729cd5d45486eb7e32b6f18082"><div class="ttname"><a href="class_filtro_historico.html#a6b011b729cd5d45486eb7e32b6f18082">FiltroHistorico::end</a></div><div class="ttdeci">Data end() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00027">filtro_historico.cpp:27</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_a7a614979954b263fe35da2d7e10a168e"><div class="ttname"><a href="class_filtro_historico.html#a7a614979954b263fe35da2d7e10a168e">FiltroHistorico::idEquipe_</a></div><div class="ttdeci">int idEquipe_</div><div class="ttdef"><b>Definição</b> <a href="#l00046">filtro_historico.h:46</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_a7f5eb96ccb7cb42a227c4be625a080ee"><div class="ttname"><a href="class_filtro_historico.html#a7f5eb96ccb7cb42a227c4be625a080ee">FiltroHistorico::fim_</a></div><div class="ttdeci">Data fim_</div><div class="ttdef"><b>Definição</b> <a href="#l00044">filtro_historico.h:44</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_a8484091a00f9cf2d83d2cabf78d7d2bf"><div class="ttname"><a href="class_filtro_historico.html#a8484091a00f9cf2d83d2cabf78d7d2bf">FiltroHistorico::citizenId</a></div><div class="ttdeci">int citizenId() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00028">filtro_historico.cpp:28</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_aa7d2f716663bffc5980171533dc7cdf7"><div class="ttname"><a href="class_filtro_historico.html#aa7d2f716663bffc5980171533dc7cdf7">FiltroHistorico::operator=</a></div><div class="ttdeci">FiltroHistorico &amp; operator=(const FiltroHistorico &amp;outro)</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00013">filtro_historico.cpp:13</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_abe420f759774ab4411c044107032d0e4"><div class="ttname"><a href="class_filtro_historico.html#abe420f759774ab4411c044107032d0e4">FiltroHistorico::inicio_</a></div><div class="ttdeci">Data inicio_</div><div class="ttdef"><b>Definição</b> <a href="#l00043">filtro_historico.h:43</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_ac6c727d4125bc89c9a7cd63f5d45b74d"><div class="ttname"><a href="class_filtro_historico.html#ac6c727d4125bc89c9a7cd63f5d45b74d">FiltroHistorico::teamId</a></div><div class="ttdeci">int teamId() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00029">filtro_historico.cpp:29</a></div></div>
-<div class="ttc" id="aclass_filtro_historico_html_acce7330a3d8d598c06e365f158b726f3"><div class="ttname"><a href="class_filtro_historico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico::FiltroHistorico</a></div><div class="ttdeci">FiltroHistorico(const Data &amp;inicio=Data(), const Data &amp;fim=Data(), int idCidadao=0, int idEquipe=0)</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00004">filtro_historico.cpp:4</a></div></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_a1ae2a775d23028a1a5381538008a3c83"><div class="ttname"><a href="classFiltroHistorico.html#a1ae2a775d23028a1a5381538008a3c83">FiltroHistorico::start</a></div><div class="ttdeci">Data start() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00026">filtro_historico.cpp:26</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_a46f66c4e408362bfcb5105720d7f7f33"><div class="ttname"><a href="classFiltroHistorico.html#a46f66c4e408362bfcb5105720d7f7f33">FiltroHistorico::idCidadao_</a></div><div class="ttdeci">int idCidadao_</div><div class="ttdef"><b>Definição</b> <a href="#l00045">filtro_historico.h:45</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_a4f3aa26e505a74194d1430885ab00708"><div class="ttname"><a href="classFiltroHistorico.html#a4f3aa26e505a74194d1430885ab00708">FiltroHistorico::~FiltroHistorico</a></div><div class="ttdeci">virtual ~FiltroHistorico()</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00024">filtro_historico.cpp:24</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_a6b011b729cd5d45486eb7e32b6f18082"><div class="ttname"><a href="classFiltroHistorico.html#a6b011b729cd5d45486eb7e32b6f18082">FiltroHistorico::end</a></div><div class="ttdeci">Data end() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00027">filtro_historico.cpp:27</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_a7a614979954b263fe35da2d7e10a168e"><div class="ttname"><a href="classFiltroHistorico.html#a7a614979954b263fe35da2d7e10a168e">FiltroHistorico::idEquipe_</a></div><div class="ttdeci">int idEquipe_</div><div class="ttdef"><b>Definição</b> <a href="#l00046">filtro_historico.h:46</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_a7f5eb96ccb7cb42a227c4be625a080ee"><div class="ttname"><a href="classFiltroHistorico.html#a7f5eb96ccb7cb42a227c4be625a080ee">FiltroHistorico::fim_</a></div><div class="ttdeci">Data fim_</div><div class="ttdef"><b>Definição</b> <a href="#l00044">filtro_historico.h:44</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_a8484091a00f9cf2d83d2cabf78d7d2bf"><div class="ttname"><a href="classFiltroHistorico.html#a8484091a00f9cf2d83d2cabf78d7d2bf">FiltroHistorico::citizenId</a></div><div class="ttdeci">int citizenId() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00028">filtro_historico.cpp:28</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_aa7d2f716663bffc5980171533dc7cdf7"><div class="ttname"><a href="classFiltroHistorico.html#aa7d2f716663bffc5980171533dc7cdf7">FiltroHistorico::operator=</a></div><div class="ttdeci">FiltroHistorico &amp; operator=(const FiltroHistorico &amp;outro)</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00013">filtro_historico.cpp:13</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_abe420f759774ab4411c044107032d0e4"><div class="ttname"><a href="classFiltroHistorico.html#abe420f759774ab4411c044107032d0e4">FiltroHistorico::inicio_</a></div><div class="ttdeci">Data inicio_</div><div class="ttdef"><b>Definição</b> <a href="#l00043">filtro_historico.h:43</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_ac6c727d4125bc89c9a7cd63f5d45b74d"><div class="ttname"><a href="classFiltroHistorico.html#ac6c727d4125bc89c9a7cd63f5d45b74d">FiltroHistorico::teamId</a></div><div class="ttdeci">int teamId() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00029">filtro_historico.cpp:29</a></div></div>
+<div class="ttc" id="aclassFiltroHistorico_html_acce7330a3d8d598c06e365f158b726f3"><div class="ttname"><a href="classFiltroHistorico.html#acce7330a3d8d598c06e365f158b726f3">FiltroHistorico::FiltroHistorico</a></div><div class="ttdeci">FiltroHistorico(const Data &amp;inicio=Data(), const Data &amp;fim=Data(), int idCidadao=0, int idEquipe=0)</div><div class="ttdef"><b>Definição</b> <a href="filtro__historico_8cpp_source.html#l00004">filtro_historico.cpp:4</a></div></div>
 <div class="ttc" id="adata_8h_html"><div class="ttname"><a href="data_8h.html">data.h</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
@@ -168,8 +147,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('filtro__histor
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="filtro__historico_8h.html">filtro_historico.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_99e8efb7985db3832d54cf06274403f7.html">dominio</a></li><li class="navelem"><a href="filtro__historico_8h.html">filtro_historico.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

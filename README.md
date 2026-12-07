@@ -1,7 +1,12 @@
-# UrbanFix — Sprints 3 a 6
+# UrbanFix — Sprints 3 a 7
 
-**Sprint 6:** API definida por **interfaces separadas das classes concretas** (`src/i_*.h` + fábrica em
-`src/fabrica.h`) e **testes unitários por classe e por método** (`test/unit/unit_<Classe>.h/.cpp`).
+**Sprint 7:** **arquitetura em camadas** (`src/api`, `src/dominio`, `src/servicos`, `src/persistencia` e a
+apresentação em `src/main.cpp`), **componentização** (o núcleo é compilado uma vez na biblioteca
+`bin/libUrbanFix.a` e na DLL `UrbanFixCore`, a partir do mesmo código) e **fábricas** (fábrica abstrata
+`IFabricaUrbanFix`, dona de todos os serviços que cria).
+
+**Sprint 6:** API definida por **interfaces separadas das classes concretas** (`src/api/i_*.h` + fábrica em
+`src/servicos/fabrica.h`) e **testes unitários por classe e por método** (`test/unit/unit_<Classe>.h/.cpp`).
 
 Arquitetura em camadas com **DLL (`UrbanFixCore.dll`)**, **interface gráfica em Qt Widgets (`UrbanFixGUI.exe`)**, **testes automatizados com `QTest` (`UrbanFixGuiTests.exe`)** e **documentação de Design Patterns**, além das classes concretas na **forma canônica**, **testes funcionais** e **documentação em Doxygen** do núcleo do UrbanFix (Sistema Integrado de Logística para Reparos Públicos).
 
@@ -13,11 +18,11 @@ Luiza Oliveira Magalhães de Souza, Lourrane Lindsay Alves Evaristo.
 ```text
 UrbanFix/
 ├── Urbanfix.pro                 projeto unificado qmake (TEMPLATE = subdirs: core, gui, tests)
-├── bin/                         executáveis gerados do núcleo (urbanfix, funcional_tests, unit_tests)
+├── bin/                         componente libUrbanFix.a e executáveis (urbanfix, funcional_tests, unit_tests)
 ├── core/                        módulo de núcleo (gera UrbanFixCore.dll e libUrbanFixCore.a)
 │   ├── include/                 interface pública desacoplada (i_nucleo_urbanfix.h, urbanfix_global.h)
-│   ├── src/                     implementação da fachada (nucleo_urbanfix_impl.cpp) e domínio
-│   └── core.pro                 configuração qmake da biblioteca dinâmica
+│   ├── src/                     só a fachada da DLL (nucleo_urbanfix_impl.cpp)
+│   └── core.pro                 qmake da DLL: inclui ../src/urbanfix.pri (camadas, sem cópia)
 ├── gui/                         módulo de interface gráfica em Qt Widgets (UrbanFixGUI.exe)
 │   ├── mainwindow.ui            telas em abas criadas no Qt Designer
 │   ├── mainwindow.h/.cpp        conexão de sinais/slots e atualização de tabelas/SLA/alertas
@@ -27,17 +32,66 @@ UrbanFix/
 │   ├── tst_urbanfix.h/.cpp      casos de teste da DLL e interação de GUI
 │   └── tests.pro                configuração qmake com testlib
 ├── doc/                         documentação HTML/Doxygen e design_patterns.md
-├── src/                         núcleo do produto (console); main.cpp do produto
-│   ├── i_*.h                    INTERFACES da API (Sprint 6)
-│   ├── fabrica.h/.cpp           fábrica: único ponto que instancia as classes concretas
-│   ├── utilitarios.h/.cpp       funções de escopo global (verificações de domínio)
-│   └── *.h/.cpp                 classes concretas e objetos de valor
+├── src/                         núcleo do produto, organizado em CAMADAS (Sprint 7)
+│   ├── main.cpp                 apresentação: aplicação de console (só vê api e dominio)
+│   ├── api/                     interfaces dos serviços, Regra, Consulta e a fábrica abstrata IFabricaUrbanFix
+│   ├── dominio/                 objetos de valor (Data, Usuario, Ocorrencia...), Colecao e utilitarios
+│   ├── servicos/                classes concretas dos serviços, regra de capacidade e fábricas concretas
+│   ├── persistencia/            IRepositorio e o singleton Repositorio
+│   └── urbanfix.pri             lista única dos arquivos do componente (usada pelo core.pro)
 ├── test/
 │   ├── funcional/               main.cpp, funcional_tests.h, funcional_tests.cpp
 │   └── unit/                    main.cpp, unit_tests.h/.cpp (funções globais),
 │                                unit_<Classe>.h/.cpp (uma dupla por classe), cenario_teste.h/.cpp
 ├── Doxyfile                     configuração do Doxygen e Graphviz
-└── Makefile                     compila o produto e os testes de console em bin/
+└── Makefile                     compila o componente bin/libUrbanFix.a e liga o produto e os testes a ele
+```
+
+## Sprint 7 — Arquitetura em camadas: componentização + fábricas
+
+### Camadas
+
+| Camada | Pasta | Conteúdo | Pode incluir |
+|---|---|---|---|
+| Apresentação | `src/main.cpp` (console), `gui/` (Qt) | menus, telas | API + domínio |
+| API | `src/api` | `IServico*`, `Regra<T>`, `Consulta<T, F>`, `IFabricaUrbanFix` | domínio |
+| Serviços | `src/servicos` | `Servico*`, `RegraCapacidadeEquipe`, `FabricaUrbanFix`, `fabrica.h` | API + domínio + persistência |
+| Persistência | `src/persistencia` | `IRepositorio`, `Repositorio` | domínio |
+| Domínio | `src/dominio` | `Data`, `Usuario`, `Ocorrencia`, filtros, `Colecao<T>`, `utilitarios` | domínio |
+
+As dependências só descem. O `Makefile` compila **cada camada só com os caminhos de include permitidos**:
+se a apresentação tentar incluir `servico_usuarios.h` ou `repositorio.h`, a compilação falha. Para isso, o
+console deixou de consultar o repositório: o detalhe de um alerta agora vem da API, pelo novo método
+`IServicoOrdensServico::pendingSla(idPendencia, pendencia, idSessao)`.
+
+### Componente
+
+* As camadas de domínio, persistência e serviços formam o **componente** do núcleo. O `Makefile` o compila
+  **uma única vez** na biblioteca **`bin/libUrbanFix.a`**; `bin/urbanfix`, `bin/funcional_tests` e
+  `bin/unit_tests` apenas fazem a ligação com ela (`-Lbin -lUrbanFix`).
+* O módulo Qt `core/` gera a DLL **`UrbanFixCore`** a partir **do mesmo código**: `core/core.pro` inclui
+  `src/urbanfix.pri`, que lista os arquivos das camadas. A cópia de `src/` que existia em `core/src/` foi
+  removida; lá ficou só a fachada `nucleo_urbanfix_impl.cpp`.
+
+### Fábricas
+
+| Fábrica | Onde | Papel |
+|---|---|---|
+| `IFabricaUrbanFix` / `FabricaUrbanFix` | `src/api` / `src/servicos` | **Fábrica abstrata** do componente. Cria serviços e regras, devolve **referências** e é a **dona** deles: `delete` na fábrica destrói tudo o que ela criou. |
+| `criarFabricaUrbanFix()` | `src/api/i_fabrica_urbanfix.h` | Ponto de entrada do componente (a única função que a apresentação chama). |
+| `criarServicoUsuarios()`, `criarServicoOcorrencias()`, `criarServicoOrdensServico()`, `criarRegraCapacidadeEquipe()` | `src/servicos/fabrica.h` | Funções de fabricação **internas** da camada de serviços, usadas pela `FabricaUrbanFix`. |
+| `repositorio()` | `src/persistencia/i_repositorio.h` | Acesso ao singleton da camada de persistência. |
+| `criarNucleoUrbanFix()` | `core/include/i_nucleo_urbanfix.h` | Fábrica da fachada exportada pela DLL; por dentro usa `IFabricaUrbanFix`. |
+
+Uso pela camada de apresentação (`src/main.cpp`):
+
+```cpp
+IFabricaUrbanFix* fabrica = criarFabricaUrbanFix();
+IServicoUsuarios& usuarios = fabrica->criarServicoUsuarios();
+IServicoOcorrencias& ocorrencias = fabrica->criarServicoOcorrencias();
+ocorrencias.add(fabrica->criarRegraCapacidadeEquipe(5, 1));
+// ... usa os serviços pelas interfaces ...
+delete fabrica;   // destrói os serviços e a regra
 ```
 
 ## Sprint 6 — API definida por interfaces
@@ -49,11 +103,12 @@ e a fachada da DLL (`NucleoUrbanFixImpl`) — incluem **somente as interfaces** 
 | Interface (contrato) | Classe concreta | Como o cliente obtém |
 |---|---|---|
 | `IServico` (`i_servico.h`) | `Servico` (`servico.h`) | base das implementações abaixo |
-| `IServicoUsuarios` (`i_servico_usuarios.h`) | `ServicoUsuarios` | `criarServicoUsuarios()` |
-| `IServicoOcorrencias` (`i_servico_ocorrencias.h`) | `ServicoOcorrencias` | `criarServicoOcorrencias()` |
-| `IServicoOrdensServico` (`i_servico_ordens_servico.h`) | `ServicoOrdensServico` | `criarServicoOrdensServico()` |
+| `IServicoUsuarios` (`i_servico_usuarios.h`) | `ServicoUsuarios` | `IFabricaUrbanFix::criarServicoUsuarios()` |
+| `IServicoOcorrencias` (`i_servico_ocorrencias.h`) | `ServicoOcorrencias` | `IFabricaUrbanFix::criarServicoOcorrencias()` |
+| `IServicoOrdensServico` (`i_servico_ordens_servico.h`) | `ServicoOrdensServico` | `IFabricaUrbanFix::criarServicoOrdensServico()` |
 | `IRepositorio` (`i_repositorio.h`) | `Repositorio` (singleton) | `repositorio()` |
-| `Regra<T>` (`regra.h`) | `RegraCapacidadeEquipe` | `criarRegraCapacidadeEquipe()` |
+| `Regra<T>` (`regra.h`) | `RegraCapacidadeEquipe` | `IFabricaUrbanFix::criarRegraCapacidadeEquipe()` |
+| `IFabricaUrbanFix` (`i_fabrica_urbanfix.h`, Sprint 7) | `FabricaUrbanFix` | `criarFabricaUrbanFix()` |
 | `Consulta<T, F>` (`consulta.h`) | os três serviços (`query`) | pela interface do serviço |
 
 * As interfaces de serviço estendem `IServico` por **herança virtual**; cada classe concreta herda a guarda de
@@ -70,7 +125,7 @@ e a fachada da DLL (`NucleoUrbanFixImpl`) — incluem **somente as interfaces** 
   `visaoTotal`, `papelCadastravel`, `papelComEquipe`, `porteValido`, `situacaoExecucaoValida`, `aparar`,
   `textoParaData`), usadas pelos serviços, pelo console e pela DLL.
 
-## Testes unitários (Sprint 6)
+## Testes unitários (Sprints 6 e 7)
 
 Convenção do enunciado, seguida à risca:
 
@@ -88,11 +143,11 @@ Convenção do enunciado, seguida à risca:
 
 | Grupo | Arquivos `unit_*.cpp` | Testes |
 |---|---|---|
-| Funções globais | `unit_tests` | 13 |
+| Funções globais | `unit_tests` | 14 |
 | Objetos de valor | `Data` (22), `DadosUsuario` (9), `Usuario` (9), `Sessao` (6), `DadosOcorrencia` (14), `Ocorrencia` (10), `ExecucaoOS` (12), `PendenciaSLA` (9), `Alerta` (6), `FiltroOcorrencia` (8), `FiltroHistorico` (8), `FiltroAlerta` (4), `Colecao` (10), `Iterador` (6) | 133 |
-| Interfaces | `Regra` (3), `Consulta` (3), `IRepositorio` (25), `IServico` (4), `IServicoUsuarios` (4), `IServicoOcorrencias` (5), `IServicoOrdensServico` (10) | 54 |
-| Classes concretas | `RegraCapacidadeEquipe` (5), `Repositorio` (26), `Servico` (6), `ServicoUsuarios` (4), `ServicoOcorrencias` (5), `ServicoOrdensServico` (10) | 56 |
-| **Total** | 27 classes + funções globais | **256** |
+| Interfaces | `Regra` (3), `Consulta` (3), `IRepositorio` (25), `IServico` (4), `IServicoUsuarios` (4), `IServicoOcorrencias` (5), `IServicoOrdensServico` (11), `IFabricaUrbanFix` (7) | 62 |
+| Classes concretas | `RegraCapacidadeEquipe` (5), `Repositorio` (26), `Servico` (6), `ServicoUsuarios` (4), `ServicoOcorrencias` (5), `ServicoOrdensServico` (11), `FabricaUrbanFix` (7) | 64 |
+| **Total** | 29 classes + funções globais | **273** |
 
 Os métodos privados (`ServicoOrdensServico::prepare`, `commit` e `history`) são cobertos pelos testes dos
 métodos públicos que os chamam; os protegidos de `Servico` (`session`, `user`) são testados por uma subclasse
@@ -103,7 +158,8 @@ de teste. Cada `.cpp` de teste começa com `#undef NDEBUG`, para que os `assert`
 ### Núcleo, produto e testes de console (Linux ou Windows/MinGW)
 
 ```bash
-make                   # compila os três executáveis em bin/   (Windows: mingw32-make)
+make                   # compila o componente bin/libUrbanFix.a e os três executáveis   (Windows: mingw32-make)
+make lib               # compila só o componente
 make unit              # roda os testes unitários
 make funcional         # roda os testes funcionais
 make test              # roda os dois
@@ -135,16 +191,17 @@ Copy-Item "core\release\UrbanFixCore.dll" "tests\release\"
 O núcleo e os testes compilam sem avisos em C++98, C++11 e C++17 (g++ e clang++, `-Wall -Wextra -pedantic`)
 e passam limpos com AddressSanitizer/UBSan.
 
-## Design Patterns (Sprints 5 e 6)
+## Design Patterns (Sprints 5 a 7)
 
 A análise detalhada está em `doc/design_patterns.md`. Os principais padrões aplicados são:
 
-* **Interface / Implementação + Fábrica (Sprint 6):** `src/i_*.h`, `src/fabrica.h` e `repositorio()`.
-* **Singleton:** `Repositorio` (`core/src/repositorio.*`) como fonte única dos dados em memória.
+* **Camadas (Layers) e Abstract Factory (Sprint 7):** `src/api`, `src/dominio`, `src/servicos`, `src/persistencia`; `IFabricaUrbanFix` / `FabricaUrbanFix`.
+* **Interface / Implementação + Fábrica (Sprint 6):** `src/api/i_*.h`, `src/servicos/fabrica.h` e `repositorio()`.
+* **Singleton:** `Repositorio` (`src/persistencia/repositorio.*`) como fonte única dos dados em memória.
 * **Facade:** `INucleoUrbanFix` (`core/include/i_nucleo_urbanfix.h`) e `NucleoUrbanFixImpl` (`core/src/nucleo_urbanfix_impl.cpp`) orquestrando os serviços sem vazar tipos internos para a `gui/` ou `tests/`.
 * **Factory Method:** `criarNucleoUrbanFix()` e `destruirNucleoUrbanFix(...)` exportados com `extern "C"` na fronteira da DLL.
-* **Strategy / Specification:** `Regra<T>` e `RegraCapacidadeEquipe` (`core/src/regra_capacidade_equipe.*`), plugada em `ServicoOcorrencias`.
-* **Iterator:** `Colecao<T>` e `Iterador<T>` (`core/src/colecao.h`) sobre os resultados de `Consulta<T, F>`.
+* **Strategy / Specification:** `Regra<T>` e `RegraCapacidadeEquipe` (`src/servicos/regra_capacidade_equipe.*`), plugada em `ServicoOcorrencias`.
+* **Iterator:** `Colecao<T>` e `Iterador<T>` (`src/dominio/colecao.h`) sobre os resultados de `Consulta<T, F>`.
 * **Observer:** sinais e slots do Qt conectando controles do `mainwindow.ui` aos slots da `MainWindow`.
 * **DTO e Value Object:** structs `Dto*` na fronteira da DLL e objetos de valor imutáveis/copiáveis no domínio (`DadosUsuario`, `DadosOcorrencia`, `Data`, filtros).
 
@@ -172,6 +229,7 @@ comentário e os passos das validações estão numerados.
 |---|---|
 | `Servico` com `sessoes: map<int, const Sessao*>` | Agregação: guarda só o ponteiro; `remove` não destrói a Sessao |
 | `IServico`, `IServicoUsuarios`, `IServicoOcorrencias`, `IServicoOrdensServico`, `IRepositorio` | Interfaces da API (Sprint 6), implementadas pelas classes concretas de mesmo nome sem o `I` |
+| `IFabricaUrbanFix` / `FabricaUrbanFix` | Fábrica abstrata do componente (Sprint 7): composição, destrói tudo o que criou |
 | `Sessao` com `usuario: const Usuario*` | Cópia rasa |
 | `Repositorio` singleton com `vector<T>` por valor | Composição (vetores privados): `clear()` exclui tudo em cascata; cópia proibida |
 | `RegraCapacidadeEquipe : Regra<DadosOcorrencia>` | Regra do cliente que consulta `countActiveByTeam` e `countHeavyByTeamAndDate` |
@@ -190,6 +248,7 @@ comentário e os passos das validações estão numerados.
 | Servico e serviços, Repositorio | Proibida (privada) | Guardam sessões, regras e dados únicos |
 | Regra<T>, Consulta<T, F>, RegraCapacidadeEquipe | Proibida | Contratos polimórficos, só por referência |
 | IServico, IServicoUsuarios, IServicoOcorrencias, IServicoOrdensServico, IRepositorio | Proibida | Interfaces: só por referência ou ponteiro; construtor protegido |
+| IFabricaUrbanFix, FabricaUrbanFix | Proibida | Dona dos objetos criados: copiar a fábrica duplicaria a posse |
 
 ## Testes funcionais e automatizados
 

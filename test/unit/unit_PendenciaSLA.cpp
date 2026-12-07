@@ -3,8 +3,8 @@
 
 #include "unit_PendenciaSLA.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/pendencia_sla.h"
+#include "constantes.h"
+#include "pendencia_sla.h"
 
 void unit_PendenciaSLA_constructor(void) {
     PendenciaSLA vazia;

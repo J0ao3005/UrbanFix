@@ -1,0 +1,257 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_DadosOcorrencia.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('unit__DadosOcorrencia_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_DadosOcorrencia.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit__DadosOcorrencia_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;ctime&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="unit__DadosOcorrencia_8h.html">unit_DadosOcorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="cenario__teste_8h.html">cenario_teste.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="constantes_8h.html">constantes.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> buraco() {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <span class="keywordflow">return</span> <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>(<span class="stringliteral">&quot;Buraco na via&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13), <span class="stringliteral">&quot;10:15&quot;</span>, <span class="stringliteral">&quot;Rua Treze, 23 (-20.3982, -43.5137)&quot;</span>,</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>                           <span class="stringliteral">&quot;buraco.jpg&quot;</span>, <span class="stringliteral">&quot;Pavimentacao&quot;</span>, <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>, 2);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>}</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>}  <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="}">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#addaf3727494909f42f68dfc528fd98d7">   18</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#addaf3727494909f42f68dfc528fd98d7">unit_DadosOcorrencia_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> vazio;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    assert(vazio.<a class="code hl_function" href="classDadosOcorrencia.html#a10cf1c97c4436943821b7c9f9bfcffe5">title</a>().empty() &amp;&amp; vazio.<a class="code hl_function" href="classDadosOcorrencia.html#a3cfd860be942ce46480e80216c390a88">date</a>().<a class="code hl_function" href="classData.html#af0c867ee0a1b0916ce50e9966cd252ef">isNull</a>() &amp;&amp; vazio.<a class="code hl_function" href="classDadosOcorrencia.html#ae73b771b98a7a99d9b6bf6d720aab59a">startTime</a>().empty());</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    assert(vazio.<a class="code hl_function" href="classDadosOcorrencia.html#a4cec2bf4e0b86dfca1926b3ab4b784b6">place</a>().empty() &amp;&amp; vazio.<a class="code hl_function" href="classDadosOcorrencia.html#af00bab9153b60ec9a24c85356abe6f1e">photo</a>().empty() &amp;&amp; vazio.<a class="code hl_function" href="classDadosOcorrencia.html#aea2fa1903444a30005dc9aad2667b805">category</a>().empty());</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    assert(vazio.<a class="code hl_function" href="classDadosOcorrencia.html#aefdee6c1a9ee45aba433874690514c06">weight</a>().empty() &amp;&amp; vazio.<a class="code hl_function" href="classDadosOcorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">teamId</a>() == 0);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> d = buraco();</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    assert(d.<a class="code hl_function" href="classDadosOcorrencia.html#a10cf1c97c4436943821b7c9f9bfcffe5">title</a>() == <span class="stringliteral">&quot;Buraco na via&quot;</span> &amp;&amp; d.<a class="code hl_function" href="classDadosOcorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">teamId</a>() == 2);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>}</div>
+</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="}">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#acc9365f7272a2e3ab97d446a6dd2ed2e">   27</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#acc9365f7272a2e3ab97d446a6dd2ed2e">unit_DadosOcorrencia_copyConstructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> original = buraco();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> copia(original);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    assert(copia.<a class="code hl_function" href="classDadosOcorrencia.html#a10cf1c97c4436943821b7c9f9bfcffe5">title</a>() == original.<a class="code hl_function" href="classDadosOcorrencia.html#a10cf1c97c4436943821b7c9f9bfcffe5">title</a>() &amp;&amp; copia.<a class="code hl_function" href="classDadosOcorrencia.html#a3cfd860be942ce46480e80216c390a88">date</a>() == original.<a class="code hl_function" href="classDadosOcorrencia.html#a3cfd860be942ce46480e80216c390a88">date</a>() &amp;&amp;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>           copia.<a class="code hl_function" href="classDadosOcorrencia.html#ae73b771b98a7a99d9b6bf6d720aab59a">startTime</a>() == original.<a class="code hl_function" href="classDadosOcorrencia.html#ae73b771b98a7a99d9b6bf6d720aab59a">startTime</a>() &amp;&amp; copia.<a class="code hl_function" href="classDadosOcorrencia.html#a4cec2bf4e0b86dfca1926b3ab4b784b6">place</a>() == original.<a class="code hl_function" href="classDadosOcorrencia.html#a4cec2bf4e0b86dfca1926b3ab4b784b6">place</a>() &amp;&amp;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>           copia.<a class="code hl_function" href="classDadosOcorrencia.html#af00bab9153b60ec9a24c85356abe6f1e">photo</a>() == original.<a class="code hl_function" href="classDadosOcorrencia.html#af00bab9153b60ec9a24c85356abe6f1e">photo</a>() &amp;&amp; copia.<a class="code hl_function" href="classDadosOcorrencia.html#aea2fa1903444a30005dc9aad2667b805">category</a>() == original.<a class="code hl_function" href="classDadosOcorrencia.html#aea2fa1903444a30005dc9aad2667b805">category</a>() &amp;&amp;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>           copia.<a class="code hl_function" href="classDadosOcorrencia.html#aefdee6c1a9ee45aba433874690514c06">weight</a>() == original.<a class="code hl_function" href="classDadosOcorrencia.html#aefdee6c1a9ee45aba433874690514c06">weight</a>() &amp;&amp; copia.<a class="code hl_function" href="classDadosOcorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">teamId</a>() == original.<a class="code hl_function" href="classDadosOcorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">teamId</a>());</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    original = <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>();</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    assert(copia.<a class="code hl_function" href="classDadosOcorrencia.html#af00bab9153b60ec9a24c85356abe6f1e">photo</a>() == <span class="stringliteral">&quot;buraco.jpg&quot;</span>);  <span class="comment">// cópia profunda</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
+</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="foldopen" id="foldopen00038" data-start="{" data-end="}">
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#a75223cfee31dd160f18500ad0ecbffd0">   38</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a75223cfee31dd160f18500ad0ecbffd0">unit_DadosOcorrencia_operatorAssign</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> a;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    a = buraco();</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    assert(a.<a class="code hl_function" href="classDadosOcorrencia.html#a4cec2bf4e0b86dfca1926b3ab4b784b6">place</a>() == <span class="stringliteral">&quot;Rua Treze, 23 (-20.3982, -43.5137)&quot;</span>);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>&amp; mesma = a;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    a = mesma;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    assert(a.<a class="code hl_function" href="classDadosOcorrencia.html#aefdee6c1a9ee45aba433874690514c06">weight</a>() == <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>}</div>
+</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#ad9229afffdec2a0c2691d2aefd51d6cb">   47</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#ad9229afffdec2a0c2691d2aefd51d6cb">unit_DadosOcorrencia_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>* d = <span class="keyword">new</span> <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>(buraco());</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keyword">delete</span> d;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
+</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#af86eeb6f510ab09b12d54fdeeb2b60a6">   52</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#af86eeb6f510ab09b12d54fdeeb2b60a6">unit_DadosOcorrencia_title</a>(<span class="keywordtype">void</span>) { assert(buraco().title() == <span class="stringliteral">&quot;Buraco na via&quot;</span>); }</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#a75621701c5762fa7b3ac5b193e054af8">   54</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a75621701c5762fa7b3ac5b193e054af8">unit_DadosOcorrencia_date</a>(<span class="keywordtype">void</span>) { assert(buraco().date() == <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13)); }</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#afc7e58001198955a60c86c9f241163fd">   56</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#afc7e58001198955a60c86c9f241163fd">unit_DadosOcorrencia_startTime</a>(<span class="keywordtype">void</span>) { assert(buraco().startTime() == <span class="stringliteral">&quot;10:15&quot;</span>); }</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#ab6c9f597707ed34576a87a4b58df6cff">   58</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#ab6c9f597707ed34576a87a4b58df6cff">unit_DadosOcorrencia_place</a>(<span class="keywordtype">void</span>) { assert(buraco().place() == <span class="stringliteral">&quot;Rua Treze, 23 (-20.3982, -43.5137)&quot;</span>); }</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#a6e30bbc43bbee688244047c8c74e7240">   60</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a6e30bbc43bbee688244047c8c74e7240">unit_DadosOcorrencia_photo</a>(<span class="keywordtype">void</span>) { assert(buraco().photo() == <span class="stringliteral">&quot;buraco.jpg&quot;</span>); }</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#a443a888e801f742cae0eb2c6914ce937">   62</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a443a888e801f742cae0eb2c6914ce937">unit_DadosOcorrencia_category</a>(<span class="keywordtype">void</span>) { assert(buraco().category() == <span class="stringliteral">&quot;Pavimentacao&quot;</span>); }</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#a506716fa658a861b1760d80cf21c14d3">   64</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a506716fa658a861b1760d80cf21c14d3">unit_DadosOcorrencia_weight</a>(<span class="keywordtype">void</span>) { assert(buraco().weight() == <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>); }</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#a75ffed171c2f608661f10ba765cdb787">   66</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a75ffed171c2f608661f10ba765cdb787">unit_DadosOcorrencia_teamId</a>(<span class="keywordtype">void</span>) { assert(buraco().teamId() == 2); }</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="foldopen" id="foldopen00068" data-start="{" data-end="}">
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#ac8427997ef1beaa076884015907b1f99">   68</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#ac8427997ef1beaa076884015907b1f99">unit_DadosOcorrencia_validStartTime</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    assert(buraco().validStartTime());</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> invalida(<span class="stringliteral">&quot;T&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13), <span class="stringliteral">&quot;25:00&quot;</span>, <span class="stringliteral">&quot;R&quot;</span>, <span class="stringliteral">&quot;f.jpg&quot;</span>, <span class="stringliteral">&quot;Limpeza&quot;</span>, <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, 2);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    assert(!invalida.<a class="code hl_function" href="classDadosOcorrencia.html#a9d4701ef7977302922cc60eeb3d9533e">validStartTime</a>());</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    assert(!<a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>().validStartTime());</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>}</div>
+</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
+<div class="foldopen" id="foldopen00075" data-start="{" data-end="}">
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#ae3c432a0c2ff8221fdcdff6bf3d20237">   75</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#ae3c432a0c2ff8221fdcdff6bf3d20237">unit_DadosOcorrencia_limitTime</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> d = buraco();</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    std::time_t abertura = 0, prazo = 0;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    assert(d.<a class="code hl_function" href="classDadosOcorrencia.html#a56687e1bb994f743b3e7ac098c907295">limitTime</a>(0, abertura) &amp;&amp; abertura == <a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a>(<a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13), <span class="stringliteral">&quot;10:15&quot;</span>));</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    assert(d.<a class="code hl_function" href="classDadosOcorrencia.html#a56687e1bb994f743b3e7ac098c907295">limitTime</a>(<a class="code hl_variable" href="namespaceSla.html#a9d607243edf8172e9ca6196f6f21dd34">Sla::HORAS</a>, prazo) &amp;&amp; prazo - abertura == 48 * 3600);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    std::time_t intacto = 123;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    assert(!d.<a class="code hl_function" href="classDadosOcorrencia.html#a56687e1bb994f743b3e7ac098c907295">limitTime</a>(-1, intacto) &amp;&amp; intacto == 123);                   <span class="comment">// sla negativo</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    assert(!<a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>().limitTime(48, intacto) &amp;&amp; intacto == 123);   <span class="comment">// data/horário inválidos</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>}</div>
+</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="foldopen" id="foldopen00085" data-start="{" data-end="}">
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="unit__DadosOcorrencia_8cpp.html#a1b09f9dad4433304d6630a3ba08111ab">   85</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a1b09f9dad4433304d6630a3ba08111ab">run_unit_tests_DadosOcorrencia</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#addaf3727494909f42f68dfc528fd98d7">unit_DadosOcorrencia_constructor</a>();</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#acc9365f7272a2e3ab97d446a6dd2ed2e">unit_DadosOcorrencia_copyConstructor</a>();</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a75223cfee31dd160f18500ad0ecbffd0">unit_DadosOcorrencia_operatorAssign</a>();</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#ad9229afffdec2a0c2691d2aefd51d6cb">unit_DadosOcorrencia_destructor</a>();</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#af86eeb6f510ab09b12d54fdeeb2b60a6">unit_DadosOcorrencia_title</a>();</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a75621701c5762fa7b3ac5b193e054af8">unit_DadosOcorrencia_date</a>();</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#afc7e58001198955a60c86c9f241163fd">unit_DadosOcorrencia_startTime</a>();</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#ab6c9f597707ed34576a87a4b58df6cff">unit_DadosOcorrencia_place</a>();</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a6e30bbc43bbee688244047c8c74e7240">unit_DadosOcorrencia_photo</a>();</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a443a888e801f742cae0eb2c6914ce937">unit_DadosOcorrencia_category</a>();</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a506716fa658a861b1760d80cf21c14d3">unit_DadosOcorrencia_weight</a>();</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a75ffed171c2f608661f10ba765cdb787">unit_DadosOcorrencia_teamId</a>();</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#ac8427997ef1beaa076884015907b1f99">unit_DadosOcorrencia_validStartTime</a>();</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#ae3c432a0c2ff8221fdcdff6bf3d20237">unit_DadosOcorrencia_limitTime</a>();</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <a class="code hl_function" href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="stringliteral">&quot;DadosOcorrencia&quot;</span>, 14);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>}</div>
+</div>
+<div class="ttc" id="acenario__teste_8cpp_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html"><div class="ttname"><a href="cenario__teste_8h.html">cenario_teste.h</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html"><div class="ttname"><a href="classDadosOcorrencia.html">DadosOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8h_source.html#l00011">dados_ocorrencia.h:11</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_a10cf1c97c4436943821b7c9f9bfcffe5"><div class="ttname"><a href="classDadosOcorrencia.html#a10cf1c97c4436943821b7c9f9bfcffe5">DadosOcorrencia::title</a></div><div class="ttdeci">std::string title() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00039">dados_ocorrencia.cpp:39</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_a3cfd860be942ce46480e80216c390a88"><div class="ttname"><a href="classDadosOcorrencia.html#a3cfd860be942ce46480e80216c390a88">DadosOcorrencia::date</a></div><div class="ttdeci">Data date() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00040">dados_ocorrencia.cpp:40</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_a4cec2bf4e0b86dfca1926b3ab4b784b6"><div class="ttname"><a href="classDadosOcorrencia.html#a4cec2bf4e0b86dfca1926b3ab4b784b6">DadosOcorrencia::place</a></div><div class="ttdeci">std::string place() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00042">dados_ocorrencia.cpp:42</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_a56687e1bb994f743b3e7ac098c907295"><div class="ttname"><a href="classDadosOcorrencia.html#a56687e1bb994f743b3e7ac098c907295">DadosOcorrencia::limitTime</a></div><div class="ttdeci">bool limitTime(int sla, std::time_t &amp;limite) const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00051">dados_ocorrencia.cpp:51</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_a9d4701ef7977302922cc60eeb3d9533e"><div class="ttname"><a href="classDadosOcorrencia.html#a9d4701ef7977302922cc60eeb3d9533e">DadosOcorrencia::validStartTime</a></div><div class="ttdeci">bool validStartTime() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00048">dados_ocorrencia.cpp:48</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_aafe94969ceb7f4fbf41f2aa551278f8e"><div class="ttname"><a href="classDadosOcorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">DadosOcorrencia::teamId</a></div><div class="ttdeci">int teamId() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00046">dados_ocorrencia.cpp:46</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_ae73b771b98a7a99d9b6bf6d720aab59a"><div class="ttname"><a href="classDadosOcorrencia.html#ae73b771b98a7a99d9b6bf6d720aab59a">DadosOcorrencia::startTime</a></div><div class="ttdeci">std::string startTime() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00041">dados_ocorrencia.cpp:41</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_aea2fa1903444a30005dc9aad2667b805"><div class="ttname"><a href="classDadosOcorrencia.html#aea2fa1903444a30005dc9aad2667b805">DadosOcorrencia::category</a></div><div class="ttdeci">std::string category() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00044">dados_ocorrencia.cpp:44</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_aefdee6c1a9ee45aba433874690514c06"><div class="ttname"><a href="classDadosOcorrencia.html#aefdee6c1a9ee45aba433874690514c06">DadosOcorrencia::weight</a></div><div class="ttdeci">std::string weight() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00045">dados_ocorrencia.cpp:45</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_af00bab9153b60ec9a24c85356abe6f1e"><div class="ttname"><a href="classDadosOcorrencia.html#af00bab9153b60ec9a24c85356abe6f1e">DadosOcorrencia::photo</a></div><div class="ttdeci">std::string photo() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00043">dados_ocorrencia.cpp:43</a></div></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="aclassData_html_a359fb7ccbb1ddab8150b12ef9a765813"><div class="ttname"><a href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a></div><div class="ttdeci">static std::time_t timestamp(const Data &amp;data, const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00100">data.cpp:100</a></div></div>
+<div class="ttc" id="aclassData_html_af0c867ee0a1b0916ce50e9966cd252ef"><div class="ttname"><a href="classData.html#af0c867ee0a1b0916ce50e9966cd252ef">Data::isNull</a></div><div class="ttdeci">bool isNull() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00049">data.cpp:49</a></div></div>
+<div class="ttc" id="aconstantes_8h_html"><div class="ttname"><a href="constantes_8h.html">constantes.h</a></div></div>
+<div class="ttc" id="adados__ocorrencia_8h_html"><div class="ttname"><a href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a></div></div>
+<div class="ttc" id="anamespacePorte_html_a08f9ca10fd9ce704e735b201211ed8cf"><div class="ttname"><a href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a></div><div class="ttdeci">const std::string PESADO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00030">constantes.h:30</a></div></div>
+<div class="ttc" id="anamespacePorte_html_af720c9e0b8f64b4ee6ceb5cba3daefc4"><div class="ttname"><a href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a></div><div class="ttdeci">const std::string LEVE</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00029">constantes.h:29</a></div></div>
+<div class="ttc" id="anamespaceSla_html_a9d607243edf8172e9ca6196f6f21dd34"><div class="ttname"><a href="namespaceSla.html#a9d607243edf8172e9ca6196f6f21dd34">Sla::HORAS</a></div><div class="ttdeci">const int HORAS</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00039">constantes.h:39</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_a1b09f9dad4433304d6630a3ba08111ab"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#a1b09f9dad4433304d6630a3ba08111ab">run_unit_tests_DadosOcorrencia</a></div><div class="ttdeci">void run_unit_tests_DadosOcorrencia(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00085">unit_DadosOcorrencia.cpp:85</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_a443a888e801f742cae0eb2c6914ce937"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#a443a888e801f742cae0eb2c6914ce937">unit_DadosOcorrencia_category</a></div><div class="ttdeci">void unit_DadosOcorrencia_category(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00062">unit_DadosOcorrencia.cpp:62</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_a506716fa658a861b1760d80cf21c14d3"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#a506716fa658a861b1760d80cf21c14d3">unit_DadosOcorrencia_weight</a></div><div class="ttdeci">void unit_DadosOcorrencia_weight(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00064">unit_DadosOcorrencia.cpp:64</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_a6e30bbc43bbee688244047c8c74e7240"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#a6e30bbc43bbee688244047c8c74e7240">unit_DadosOcorrencia_photo</a></div><div class="ttdeci">void unit_DadosOcorrencia_photo(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00060">unit_DadosOcorrencia.cpp:60</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_a75223cfee31dd160f18500ad0ecbffd0"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#a75223cfee31dd160f18500ad0ecbffd0">unit_DadosOcorrencia_operatorAssign</a></div><div class="ttdeci">void unit_DadosOcorrencia_operatorAssign(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00038">unit_DadosOcorrencia.cpp:38</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_a75621701c5762fa7b3ac5b193e054af8"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#a75621701c5762fa7b3ac5b193e054af8">unit_DadosOcorrencia_date</a></div><div class="ttdeci">void unit_DadosOcorrencia_date(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00054">unit_DadosOcorrencia.cpp:54</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_a75ffed171c2f608661f10ba765cdb787"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#a75ffed171c2f608661f10ba765cdb787">unit_DadosOcorrencia_teamId</a></div><div class="ttdeci">void unit_DadosOcorrencia_teamId(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00066">unit_DadosOcorrencia.cpp:66</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_ab6c9f597707ed34576a87a4b58df6cff"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#ab6c9f597707ed34576a87a4b58df6cff">unit_DadosOcorrencia_place</a></div><div class="ttdeci">void unit_DadosOcorrencia_place(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00058">unit_DadosOcorrencia.cpp:58</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_ac8427997ef1beaa076884015907b1f99"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#ac8427997ef1beaa076884015907b1f99">unit_DadosOcorrencia_validStartTime</a></div><div class="ttdeci">void unit_DadosOcorrencia_validStartTime(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00068">unit_DadosOcorrencia.cpp:68</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_acc9365f7272a2e3ab97d446a6dd2ed2e"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#acc9365f7272a2e3ab97d446a6dd2ed2e">unit_DadosOcorrencia_copyConstructor</a></div><div class="ttdeci">void unit_DadosOcorrencia_copyConstructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00027">unit_DadosOcorrencia.cpp:27</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_ad9229afffdec2a0c2691d2aefd51d6cb"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#ad9229afffdec2a0c2691d2aefd51d6cb">unit_DadosOcorrencia_destructor</a></div><div class="ttdeci">void unit_DadosOcorrencia_destructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00047">unit_DadosOcorrencia.cpp:47</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_addaf3727494909f42f68dfc528fd98d7"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#addaf3727494909f42f68dfc528fd98d7">unit_DadosOcorrencia_constructor</a></div><div class="ttdeci">void unit_DadosOcorrencia_constructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00018">unit_DadosOcorrencia.cpp:18</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_ae3c432a0c2ff8221fdcdff6bf3d20237"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#ae3c432a0c2ff8221fdcdff6bf3d20237">unit_DadosOcorrencia_limitTime</a></div><div class="ttdeci">void unit_DadosOcorrencia_limitTime(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00075">unit_DadosOcorrencia.cpp:75</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_af86eeb6f510ab09b12d54fdeeb2b60a6"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#af86eeb6f510ab09b12d54fdeeb2b60a6">unit_DadosOcorrencia_title</a></div><div class="ttdeci">void unit_DadosOcorrencia_title(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00052">unit_DadosOcorrencia.cpp:52</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_afc7e58001198955a60c86c9f241163fd"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#afc7e58001198955a60c86c9f241163fd">unit_DadosOcorrencia_startTime</a></div><div class="ttdeci">void unit_DadosOcorrencia_startTime(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00056">unit_DadosOcorrencia.cpp:56</a></div></div>
+<div class="ttc" id="aunit__DadosOcorrencia_8h_html"><div class="ttname"><a href="unit__DadosOcorrencia_8h.html">unit_DadosOcorrencia.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit__DadosOcorrencia_8cpp.html">unit_DadosOcorrencia.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

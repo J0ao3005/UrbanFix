@@ -1,7 +1,7 @@
 #ifndef UNIT_SERVICO_USUARIOS
 #define UNIT_SERVICO_USUARIOS
 
-// Testes unitários da classe ServicoUsuarios (src/servico_usuarios.h).
+// Testes unitários da classe ServicoUsuarios (src/servicos/servico_usuarios.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_ServicoUsuarios_constructor(void);

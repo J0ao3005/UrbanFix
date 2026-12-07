@@ -6,9 +6,9 @@
 
 #include "unit_IRepositorio.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/repositorio.h"
+#include "constantes.h"
+#include "i_repositorio.h"
+#include "repositorio.h"
 
 // Testes da INTERFACE IRepositorio: cada operação é chamada SOMENTE pela interface
 // (IRepositorio&, obtida pela função global repositorio()), verificando o contrato

@@ -1,7 +1,7 @@
 #ifndef UNIT_DADOS_OCORRENCIA
 #define UNIT_DADOS_OCORRENCIA
 
-// Testes unitários da classe DadosOcorrencia (src/dados_ocorrencia.h).
+// Testes unitários da classe DadosOcorrencia (src/dominio/dados_ocorrencia.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_DadosOcorrencia_constructor(void);

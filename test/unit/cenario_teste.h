@@ -3,10 +3,10 @@
 
 #include <string>
 
-#include "../../src/dados_ocorrencia.h"
-#include "../../src/data.h"
-#include "../../src/sessao.h"
-#include "../../src/usuario.h"
+#include "dados_ocorrencia.h"
+#include "data.h"
+#include "sessao.h"
+#include "usuario.h"
 
 // Apoio aos testes unitários dos serviços: monta, com o Repositorio limpo, o
 // mesmo elenco dos casos de uso do Projeto da API.

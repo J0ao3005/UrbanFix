@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['ocorrencia_0',['Ocorrencia',['../class_ocorrencia.html',1,'']]]
+  ['objeto_0',['Objeto',['../structFabricaUrbanFix_1_1Objeto.html',1,'FabricaUrbanFix']]],
+  ['ocorrencia_1',['Ocorrencia',['../classOcorrencia.html',1,'']]]
 ];

@@ -1,7 +1,7 @@
 #ifndef UNIT_FILTRO_OCORRENCIA
 #define UNIT_FILTRO_OCORRENCIA
 
-// Testes unitários da classe FiltroOcorrencia (src/filtro_ocorrencia.h).
+// Testes unitários da classe FiltroOcorrencia (src/dominio/filtro_ocorrencia.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_FiltroOcorrencia_constructor(void);

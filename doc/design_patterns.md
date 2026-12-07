@@ -1,4 +1,4 @@
-# Análise de Design Patterns — UrbanFix (Sprints 5 e 6)
+# Análise de Design Patterns — UrbanFix (Sprints 5 a 7)
 
 Este documento descreve os padrões de projeto aplicados na arquitetura em camadas do **UrbanFix** (`core/` como DLL, `gui/` em Qt Widgets e `tests/` em QTest), detalhando a motivação arquitetural e as classes concretas do repositório.
 
@@ -55,6 +55,20 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
   concretas herdam a guarda de sessões de `Servico`, que também estende `IServico` virtualmente. Assim há um
   único subobjeto `IServico` e `Servico::add/remove` são os únicos sobrescritores.
 
+## 9. Arquitetura em Camadas e Abstract Factory (Sprint 7)
+* **Camadas (Layers):** `src/` foi dividida em `api` (interfaces e fábrica abstrata), `dominio` (objetos de
+  valor), `servicos` (regras de negócio), `persistencia` (Repositorio) e a apresentação (`src/main.cpp` e
+  `gui/`). As dependências só descem, e o `Makefile` compila cada camada apenas com os caminhos de include
+  permitidos, de modo que uma dependência proibida vira erro de compilação.
+* **Componentização:** as camadas internas formam um componente binário: `bin/libUrbanFix.a` no build de
+  console e `UrbanFixCore.dll` no build Qt, ambos gerados do mesmo código (`src/urbanfix.pri`).
+* **Abstract Factory:** `IFabricaUrbanFix` (API) declara a criação de todos os serviços e regras;
+  `FabricaUrbanFix` (serviços) é a fábrica concreta. A fábrica é **dona** dos objetos (composição): devolve
+  referências e os destrói no seu destrutor, na ordem inversa da criação. `criarFabricaUrbanFix()` é o
+  ponto de entrada do componente para a camada de apresentação.
+* **Motivação:** a apresentação passa a depender só da API; trocar a implementação de um serviço ou do
+  armazenamento exige mudar apenas a fábrica concreta, e o cliente não gerencia memória de serviços.
+
 ---
 
 ## Resumo da Arquitetura em Camadas
@@ -63,6 +77,7 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
 | :--- | :--- | :--- | :--- |
 | **Apresentação (GUI)** | `gui/` (`UrbanFixGUI.exe`) | Telas Qt Designer, captura de entradas e exibição de tabelas/SLA | Observer (Signals/Slots) |
 | **Fronteira / Contrato** | `core/include/` | Interface abstrata e DTOs públicos | Facade, Factory Method, DTO |
-| **API do domínio** | `src/i_*.h` (e cópia em `core/src/`) | Interfaces dos serviços e do armazenamento | Interface/Implementação, Fábrica |
+| **API do componente** | `src/api/` | Interfaces dos serviços e fábrica abstrata `IFabricaUrbanFix` | Interface/Implementação, Abstract Factory |
+| **Serviços / Persistência / Domínio** | `src/servicos/`, `src/persistencia/`, `src/dominio/` | Regras de negócio, armazenamento e objetos de valor (componente `libUrbanFix.a` / `UrbanFixCore.dll`) | Layers, Singleton, Strategy, Iterator, Value Object |
 | **Domínio e Serviços** | `core/src/` (`UrbanFixCore.dll`) | Regras de negócio, sessões, SLA e armazenamento | Singleton, Strategy/Specification, Iterator, Value Object |
 | **Qualidade / Automação** | `tests/` (`UrbanFixGuiTests.exe`) | Testes automatizados de DLL e GUI via `QTest` | Consome a mesma fronteira `INucleoUrbanFix` |

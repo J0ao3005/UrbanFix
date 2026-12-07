@@ -3,10 +3,10 @@
 
 #include "unit_ServicoOcorrencias.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/regra_capacidade_equipe.h"
-#include "../../src/servico_ocorrencias.h"
+#include "constantes.h"
+#include "i_repositorio.h"
+#include "regra_capacidade_equipe.h"
+#include "servico_ocorrencias.h"
 
 namespace {
 /** Regra de teste de outra prefeitura: só aceita três categorias. */

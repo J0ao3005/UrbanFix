@@ -1,7 +1,7 @@
 #ifndef UNIT_DATA
 #define UNIT_DATA
 
-// Testes unitários da classe Data (src/data.h).
+// Testes unitários da classe Data (src/dominio/data.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_Data_constructor(void);

@@ -3,8 +3,8 @@
 
 #include "unit_ExecucaoOS.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/execucao_os.h"
+#include "constantes.h"
+#include "execucao_os.h"
 
 namespace {
 /** Saída: a execução do CT-01 de "Registrar execução de OS" (ocorrência 12, 14:15). */

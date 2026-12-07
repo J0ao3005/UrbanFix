@@ -1,0 +1,270 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_FabricaUrbanFix.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('unit__FabricaUrbanFix_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_FabricaUrbanFix.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit__FabricaUrbanFix_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="unit__FabricaUrbanFix_8h.html">unit_FabricaUrbanFix.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="cenario__teste_8h.html">cenario_teste.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="constantes_8h.html">constantes.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="fabrica__urbanfix_8h.html">fabrica_urbanfix.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="regra__capacidade__equipe_8h.html">regra_capacidade_equipe.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="servico__ocorrencias_8h.html">servico_ocorrencias.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="servico__ordens__servico_8h.html">servico_ordens_servico.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="servico__usuarios_8h.html">servico_usuarios.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// A destruição dos objetos pela fábrica é conferida também pelo LeakSanitizer</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// (make com -fsanitize=address): nenhum objeto criado pela fábrica pode vazar.</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="foldopen" id="foldopen00016" data-start="{" data-end="}">
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="unit__FabricaUrbanFix_8cpp.html#aadc4b8e5362495ae1970ad9f02ea5601">   16</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#aadc4b8e5362495ae1970ad9f02ea5601">unit_FabricaUrbanFix_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <a class="code hl_class" href="classFabricaUrbanFix.html">FabricaUrbanFix</a> f;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    assert(f.<a class="code hl_function" href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">quantidadeObjetos</a>() == 0);  <span class="comment">// nasce vazia</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>}</div>
+</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="foldopen" id="foldopen00021" data-start="{" data-end="}">
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="unit__FabricaUrbanFix_8cpp.html#ae92f95f519dccc2d7a43dd5a4e28ff54">   21</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#ae92f95f519dccc2d7a43dd5a4e28ff54">unit_FabricaUrbanFix_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <a class="code hl_struct" href="structCenarioTeste.html">CenarioTeste</a> c;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_class" href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a>* f = <span class="keyword">new</span> <a class="code hl_class" href="classFabricaUrbanFix.html">FabricaUrbanFix</a>();</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <a class="code hl_class" href="classIServicoUsuarios.html">IServicoUsuarios</a>&amp; usuarios = f-&gt;<a class="code hl_function" href="classIFabricaUrbanFix.html#a32a20cd01e18f794d9ee6500659bc0e5">criarServicoUsuarios</a>();</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_class" href="classIServicoOcorrencias.html">IServicoOcorrencias</a>&amp; ocorrencias = f-&gt;<a class="code hl_function" href="classIFabricaUrbanFix.html#a11bab62f98d7acf5527bc4a94af42e81">criarServicoOcorrencias</a>();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_class" href="classRegra.html">Regra&lt;DadosOcorrencia&gt;</a>&amp; regra = f-&gt;<a class="code hl_function" href="classIFabricaUrbanFix.html#a61e38efba8f62463cbed5fa5a2d7818a">criarRegraCapacidadeEquipe</a>(5, 1);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    ocorrencias.<a class="code hl_function" href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">add</a>(regra);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    usuarios.<a class="code hl_function" href="classIServicoUsuarios.html#af59e0347a429b93d081db96a987dd3f1">add</a>(c.<a class="code hl_variable" href="structCenarioTeste.html#ad8a4eef6f2ab108d850feb24949506ea">sAdmin</a>);  <span class="comment">// os serviços guardam só referências às Sessoes</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    assert(f-&gt;<a class="code hl_function" href="classIFabricaUrbanFix.html#a68074ec85285d063791f750beb3593d4">quantidadeObjetos</a>() == 3);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keyword">delete</span> f;  <span class="comment">// destrói os 3 objetos (ordem inversa); as Sessoes continuam válidas</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    assert(c.<a class="code hl_variable" href="structCenarioTeste.html#ad8a4eef6f2ab108d850feb24949506ea">sAdmin</a>.<a class="code hl_function" href="classSessao.html#aa230be54704fe04c37a75c311263996c">valid</a>() &amp;&amp; c.<a class="code hl_variable" href="structCenarioTeste.html#a094bd7a2b16890b1c4c2405472035f9f">admin</a>.<a class="code hl_function" href="classUsuario.html#aa3db8780ad0a938fb32198eef4202445">id</a>() == 1);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>}</div>
+</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="}">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="unit__FabricaUrbanFix_8cpp.html#a5c43ff528202809d19b261d2e1518edc">   34</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#a5c43ff528202809d19b261d2e1518edc">unit_FabricaUrbanFix_criarServicoUsuarios</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <a class="code hl_struct" href="structCenarioTeste.html">CenarioTeste</a> c;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <a class="code hl_class" href="classFabricaUrbanFix.html">FabricaUrbanFix</a> f;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <a class="code hl_class" href="classIServicoUsuarios.html">IServicoUsuarios</a>&amp; a = f.<a class="code hl_function" href="classFabricaUrbanFix.html#aaefb9e60b92d42eca472e3846443fad1">criarServicoUsuarios</a>();</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <a class="code hl_class" href="classIServicoUsuarios.html">IServicoUsuarios</a>&amp; b = f.<a class="code hl_function" href="classFabricaUrbanFix.html#aaefb9e60b92d42eca472e3846443fad1">criarServicoUsuarios</a>();</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    assert(&amp;a != &amp;b &amp;&amp; f.<a class="code hl_function" href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">quantidadeObjetos</a>() == 2);  <span class="comment">// um objeto novo a cada chamada</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    assert(<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classServicoUsuarios.html">ServicoUsuarios</a>*<span class="keyword">&gt;</span>(&amp;a) != 0);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <a class="code hl_class" href="classUsuario.html">Usuario</a> u;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keywordtype">int</span> <span class="keywordtype">id</span> = a.<a class="code hl_function" href="classIServicoUsuarios.html#af59e0347a429b93d081db96a987dd3f1">add</a>(c.<a class="code hl_variable" href="structCenarioTeste.html#ad8a4eef6f2ab108d850feb24949506ea">sAdmin</a>);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    assert(a.<a class="code hl_function" href="classIServicoUsuarios.html#a0ecca80ebee2e194d5a984384bd157e7">registrar</a>(<a class="code hl_class" href="classDadosUsuario.html">DadosUsuario</a>(<span class="stringliteral">&quot;Ana Lima&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(1990, 3, 2), <span class="stringliteral">&quot;Comunidade&quot;</span>, <a class="code hl_variable" href="namespacePapel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a>), u, <span class="keywordtype">id</span>));</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>}</div>
+</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="foldopen" id="foldopen00046" data-start="{" data-end="}">
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="unit__FabricaUrbanFix_8cpp.html#a9e059055d217c524b9422127d959951d">   46</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#a9e059055d217c524b9422127d959951d">unit_FabricaUrbanFix_criarServicoOcorrencias</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <a class="code hl_struct" href="structCenarioTeste.html">CenarioTeste</a> c;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <a class="code hl_class" href="classFabricaUrbanFix.html">FabricaUrbanFix</a> f;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <a class="code hl_class" href="classIServicoOcorrencias.html">IServicoOcorrencias</a>&amp; s = f.<a class="code hl_function" href="classFabricaUrbanFix.html#ae57e1f8f530babca0778a5166a5d3a72">criarServicoOcorrencias</a>();</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    assert(<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classServicoOcorrencias.html">ServicoOcorrencias</a>*<span class="keyword">&gt;</span>(&amp;s) != 0 &amp;&amp; f.<a class="code hl_function" href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">quantidadeObjetos</a>() == 1);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_class" href="classOcorrencia.html">Ocorrencia</a> o;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    assert(s.<a class="code hl_function" href="classIServicoOcorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">registrar</a>(<a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Rua Treze, 23&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 10, 13), <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>, 2), o, s.<a class="code hl_function" href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">add</a>(c.<a class="code hl_variable" href="structCenarioTeste.html#a1ed72990ce6ac5e0334be29c8db9412b">sJoao</a>)));</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
+</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="foldopen" id="foldopen00055" data-start="{" data-end="}">
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="unit__FabricaUrbanFix_8cpp.html#a1048f08947bd9899a10c736b533ed166">   55</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#a1048f08947bd9899a10c736b533ed166">unit_FabricaUrbanFix_criarServicoOrdensServico</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <a class="code hl_struct" href="structCenarioTeste.html">CenarioTeste</a> c;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_class" href="classFabricaUrbanFix.html">FabricaUrbanFix</a> f;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_class" href="classIServicoOrdensServico.html">IServicoOrdensServico</a>&amp; s = f.<a class="code hl_function" href="classFabricaUrbanFix.html#ad0f568c8ccf6ae3eeebf46a9274439b8">criarServicoOrdensServico</a>();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    assert(<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classServicoOrdensServico.html">ServicoOrdensServico</a>*<span class="keyword">&gt;</span>(&amp;s) != 0 &amp;&amp; f.<a class="code hl_function" href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">quantidadeObjetos</a>() == 1);</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    assert(s.<a class="code hl_function" href="classIServicoOrdensServico.html#ad8835445f5ac48d3c7d46dda6cb85520">generatePendingAlerts</a>(s.<a class="code hl_function" href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">add</a>(c.<a class="code hl_variable" href="structCenarioTeste.html#ac1338bdf738a805c767450372b6553c5">sSistema</a>)));</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
+</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="foldopen" id="foldopen00063" data-start="{" data-end="}">
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="unit__FabricaUrbanFix_8cpp.html#ad58c46819172e1f0d531798fb87c3d07">   63</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#ad58c46819172e1f0d531798fb87c3d07">unit_FabricaUrbanFix_criarRegraCapacidadeEquipe</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <a class="code hl_class" href="classFabricaUrbanFix.html">FabricaUrbanFix</a> f;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_class" href="classRegra.html">Regra&lt;DadosOcorrencia&gt;</a>&amp; r = f.<a class="code hl_function" href="classFabricaUrbanFix.html#ad125ccc5c16799c90730a103169a8cc0">criarRegraCapacidadeEquipe</a>(3, 2);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>* concreta = <span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a>*<span class="keyword">&gt;</span>(&amp;r);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    assert(concreta != 0 &amp;&amp; concreta-&gt;<a class="code hl_function" href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">maxActive</a>() == 3 &amp;&amp; concreta-&gt;<a class="code hl_function" href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438">maxHeavyPerDay</a>() == 2);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    assert(f.<a class="code hl_function" href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">quantidadeObjetos</a>() == 1);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>}</div>
+</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="foldopen" id="foldopen00071" data-start="{" data-end="}">
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="unit__FabricaUrbanFix_8cpp.html#acee388f8f63df1195ec1289c1a51fa2c">   71</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#acee388f8f63df1195ec1289c1a51fa2c">unit_FabricaUrbanFix_quantidadeObjetos</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <a class="code hl_class" href="classFabricaUrbanFix.html">FabricaUrbanFix</a> f;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    assert(f.<a class="code hl_function" href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">quantidadeObjetos</a>() == 0);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    f.<a class="code hl_function" href="classFabricaUrbanFix.html#aaefb9e60b92d42eca472e3846443fad1">criarServicoUsuarios</a>();</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    f.<a class="code hl_function" href="classFabricaUrbanFix.html#ae57e1f8f530babca0778a5166a5d3a72">criarServicoOcorrencias</a>();</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    f.<a class="code hl_function" href="classFabricaUrbanFix.html#ad0f568c8ccf6ae3eeebf46a9274439b8">criarServicoOrdensServico</a>();</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    f.<a class="code hl_function" href="classFabricaUrbanFix.html#ad125ccc5c16799c90730a103169a8cc0">criarRegraCapacidadeEquipe</a>(5, 1);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    assert(f.<a class="code hl_function" href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">quantidadeObjetos</a>() == 4);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>}</div>
+</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
+<div class="foldopen" id="foldopen00081" data-start="{" data-end="}">
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="unit__FabricaUrbanFix_8cpp.html#ac1656e82868f0b129653f509824d0a90">   81</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#ac1656e82868f0b129653f509824d0a90">run_unit_tests_FabricaUrbanFix</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#aadc4b8e5362495ae1970ad9f02ea5601">unit_FabricaUrbanFix_constructor</a>();</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#ae92f95f519dccc2d7a43dd5a4e28ff54">unit_FabricaUrbanFix_destructor</a>();</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#a5c43ff528202809d19b261d2e1518edc">unit_FabricaUrbanFix_criarServicoUsuarios</a>();</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#a9e059055d217c524b9422127d959951d">unit_FabricaUrbanFix_criarServicoOcorrencias</a>();</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#a1048f08947bd9899a10c736b533ed166">unit_FabricaUrbanFix_criarServicoOrdensServico</a>();</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#ad58c46819172e1f0d531798fb87c3d07">unit_FabricaUrbanFix_criarRegraCapacidadeEquipe</a>();</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    <a class="code hl_function" href="unit__FabricaUrbanFix_8cpp.html#acee388f8f63df1195ec1289c1a51fa2c">unit_FabricaUrbanFix_quantidadeObjetos</a>();</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <a class="code hl_function" href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="stringliteral">&quot;FabricaUrbanFix&quot;</span>, 7);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>}</div>
+</div>
+<div class="ttc" id="acenario__teste_8cpp_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
+<div class="ttc" id="acenario__teste_8cpp_html_ab0b0dc3ebbece911058c56e6704a0adb"><div class="ttname"><a href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a></div><div class="ttdeci">DadosOcorrencia dadosOcorrencia(const std::string &amp;local, const Data &amp;data, const std::string &amp;porte, int equipe, const std::string &amp;categoria, const std::string &amp;foto, const std::string &amp;horario)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00029">cenario_teste.cpp:29</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html"><div class="ttname"><a href="cenario__teste_8h.html">cenario_teste.h</a></div></div>
+<div class="ttc" id="aclassDadosUsuario_html"><div class="ttname"><a href="classDadosUsuario.html">DadosUsuario</a></div><div class="ttdef"><b>Definição</b> <a href="dados__usuario_8h_source.html#l00009">dados_usuario.h:9</a></div></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html"><div class="ttname"><a href="classFabricaUrbanFix.html">FabricaUrbanFix</a></div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8h_source.html#l00013">fabrica_urbanfix.h:13</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html_aaefb9e60b92d42eca472e3846443fad1"><div class="ttname"><a href="classFabricaUrbanFix.html#aaefb9e60b92d42eca472e3846443fad1">FabricaUrbanFix::criarServicoUsuarios</a></div><div class="ttdeci">virtual IServicoUsuarios &amp; criarServicoUsuarios()</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00017">fabrica_urbanfix.cpp:17</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html_ad0f568c8ccf6ae3eeebf46a9274439b8"><div class="ttname"><a href="classFabricaUrbanFix.html#ad0f568c8ccf6ae3eeebf46a9274439b8">FabricaUrbanFix::criarServicoOrdensServico</a></div><div class="ttdeci">virtual IServicoOrdensServico &amp; criarServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00031">fabrica_urbanfix.cpp:31</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html_ad125ccc5c16799c90730a103169a8cc0"><div class="ttname"><a href="classFabricaUrbanFix.html#ad125ccc5c16799c90730a103169a8cc0">FabricaUrbanFix::criarRegraCapacidadeEquipe</a></div><div class="ttdeci">virtual Regra&lt; DadosOcorrencia &gt; &amp; criarRegraCapacidadeEquipe(int maxAtivas, int maxPesadosDia)</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00038">fabrica_urbanfix.cpp:38</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html_ae57e1f8f530babca0778a5166a5d3a72"><div class="ttname"><a href="classFabricaUrbanFix.html#ae57e1f8f530babca0778a5166a5d3a72">FabricaUrbanFix::criarServicoOcorrencias</a></div><div class="ttdeci">virtual IServicoOcorrencias &amp; criarServicoOcorrencias()</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00024">fabrica_urbanfix.cpp:24</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html_aebf95804abc2c600fdece1386a5c85dd"><div class="ttname"><a href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">FabricaUrbanFix::quantidadeObjetos</a></div><div class="ttdeci">virtual int quantidadeObjetos() const</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00045">fabrica_urbanfix.cpp:45</a></div></div>
+<div class="ttc" id="aclassIFabricaUrbanFix_html"><div class="ttname"><a href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a></div><div class="ttdef"><b>Definição</b> <a href="i__fabrica__urbanfix_8h_source.html#l00020">i_fabrica_urbanfix.h:20</a></div></div>
+<div class="ttc" id="aclassIFabricaUrbanFix_html_a11bab62f98d7acf5527bc4a94af42e81"><div class="ttname"><a href="classIFabricaUrbanFix.html#a11bab62f98d7acf5527bc4a94af42e81">IFabricaUrbanFix::criarServicoOcorrencias</a></div><div class="ttdeci">virtual IServicoOcorrencias &amp; criarServicoOcorrencias()=0</div></div>
+<div class="ttc" id="aclassIFabricaUrbanFix_html_a32a20cd01e18f794d9ee6500659bc0e5"><div class="ttname"><a href="classIFabricaUrbanFix.html#a32a20cd01e18f794d9ee6500659bc0e5">IFabricaUrbanFix::criarServicoUsuarios</a></div><div class="ttdeci">virtual IServicoUsuarios &amp; criarServicoUsuarios()=0</div></div>
+<div class="ttc" id="aclassIFabricaUrbanFix_html_a61e38efba8f62463cbed5fa5a2d7818a"><div class="ttname"><a href="classIFabricaUrbanFix.html#a61e38efba8f62463cbed5fa5a2d7818a">IFabricaUrbanFix::criarRegraCapacidadeEquipe</a></div><div class="ttdeci">virtual Regra&lt; DadosOcorrencia &gt; &amp; criarRegraCapacidadeEquipe(int maxAtivas, int maxPesadosDia)=0</div></div>
+<div class="ttc" id="aclassIFabricaUrbanFix_html_a68074ec85285d063791f750beb3593d4"><div class="ttname"><a href="classIFabricaUrbanFix.html#a68074ec85285d063791f750beb3593d4">IFabricaUrbanFix::quantidadeObjetos</a></div><div class="ttdeci">virtual int quantidadeObjetos() const =0</div></div>
+<div class="ttc" id="aclassIServicoOcorrencias_html"><div class="ttname"><a href="classIServicoOcorrencias.html">IServicoOcorrencias</a></div><div class="ttdef"><b>Definição</b> <a href="i__servico__ocorrencias_8h_source.html#l00015">i_servico_ocorrencias.h:16</a></div></div>
+<div class="ttc" id="aclassIServicoOcorrencias_html_a5675684b130736d6a4836c6e1c4b42ef"><div class="ttname"><a href="classIServicoOcorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">IServicoOcorrencias::registrar</a></div><div class="ttdeci">virtual bool registrar(const DadosOcorrencia &amp;dados, Ocorrencia &amp;ocorrencia, int idSessao)=0</div></div>
+<div class="ttc" id="aclassIServicoOcorrencias_html_ade7702fd2e75d256c8842931373b0821"><div class="ttname"><a href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add</a></div><div class="ttdeci">virtual void add(const Regra&lt; DadosOcorrencia &gt; &amp;regra)=0</div></div>
+<div class="ttc" id="aclassIServicoOrdensServico_html"><div class="ttname"><a href="classIServicoOrdensServico.html">IServicoOrdensServico</a></div><div class="ttdef"><b>Definição</b> <a href="i__servico__ordens__servico_8h_source.html#l00019">i_servico_ordens_servico.h:21</a></div></div>
+<div class="ttc" id="aclassIServicoOrdensServico_html_ad8835445f5ac48d3c7d46dda6cb85520"><div class="ttname"><a href="classIServicoOrdensServico.html#ad8835445f5ac48d3c7d46dda6cb85520">IServicoOrdensServico::generatePendingAlerts</a></div><div class="ttdeci">virtual bool generatePendingAlerts(int idSessao)=0</div></div>
+<div class="ttc" id="aclassIServicoUsuarios_html"><div class="ttname"><a href="classIServicoUsuarios.html">IServicoUsuarios</a></div><div class="ttdef"><b>Definição</b> <a href="i__servico__usuarios_8h_source.html#l00012">i_servico_usuarios.h:12</a></div></div>
+<div class="ttc" id="aclassIServicoUsuarios_html_a0ecca80ebee2e194d5a984384bd157e7"><div class="ttname"><a href="classIServicoUsuarios.html#a0ecca80ebee2e194d5a984384bd157e7">IServicoUsuarios::registrar</a></div><div class="ttdeci">virtual bool registrar(const DadosUsuario &amp;dados, Usuario &amp;usuario, int idSessao)=0</div></div>
+<div class="ttc" id="aclassIServicoUsuarios_html_af59e0347a429b93d081db96a987dd3f1"><div class="ttname"><a href="classIServicoUsuarios.html#af59e0347a429b93d081db96a987dd3f1">IServicoUsuarios::add</a></div><div class="ttdeci">virtual void add(const Regra&lt; DadosUsuario &gt; &amp;regra)=0</div></div>
+<div class="ttc" id="aclassIServico_html_a0cc734acf89e3e1fae54bca12f074ee4"><div class="ttname"><a href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add</a></div><div class="ttdeci">virtual int add(const Sessao &amp;sessao)=0</div></div>
+<div class="ttc" id="aclassOcorrencia_html"><div class="ttname"><a href="classOcorrencia.html">Ocorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8h_source.html#l00011">ocorrencia.h:11</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html"><div class="ttname"><a href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a></div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8h_source.html#l00010">regra_capacidade_equipe.h:10</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_a4e62721dab294fa5f8a211a5ea0a03ff"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">RegraCapacidadeEquipe::maxActive</a></div><div class="ttdeci">int maxActive() const</div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8cpp_source.html#l00023">regra_capacidade_equipe.cpp:23</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_ac59250ad69236c7eb49f8bdb004cc438"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438">RegraCapacidadeEquipe::maxHeavyPerDay</a></div><div class="ttdeci">int maxHeavyPerDay() const</div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8cpp_source.html#l00024">regra_capacidade_equipe.cpp:24</a></div></div>
+<div class="ttc" id="aclassRegra_html"><div class="ttname"><a href="classRegra.html">Regra</a></div><div class="ttdef"><b>Definição</b> <a href="regra_8h_source.html#l00009">regra.h:9</a></div></div>
+<div class="ttc" id="aclassServicoOcorrencias_html"><div class="ttname"><a href="classServicoOcorrencias.html">ServicoOcorrencias</a></div><div class="ttdef"><b>Definição</b> <a href="servico__ocorrencias_8h_source.html#l00015">servico_ocorrencias.h:15</a></div></div>
+<div class="ttc" id="aclassServicoOrdensServico_html"><div class="ttname"><a href="classServicoOrdensServico.html">ServicoOrdensServico</a></div><div class="ttdef"><b>Definição</b> <a href="servico__ordens__servico_8h_source.html#l00017">servico_ordens_servico.h:17</a></div></div>
+<div class="ttc" id="aclassServicoUsuarios_html"><div class="ttname"><a href="classServicoUsuarios.html">ServicoUsuarios</a></div><div class="ttdef"><b>Definição</b> <a href="servico__usuarios_8h_source.html#l00014">servico_usuarios.h:14</a></div></div>
+<div class="ttc" id="aclassSessao_html_aa230be54704fe04c37a75c311263996c"><div class="ttname"><a href="classSessao.html#aa230be54704fe04c37a75c311263996c">Sessao::valid</a></div><div class="ttdeci">bool valid() const</div><div class="ttdef"><b>Definição</b> <a href="sessao_8cpp_source.html#l00021">sessao.cpp:21</a></div></div>
+<div class="ttc" id="aclassUsuario_html"><div class="ttname"><a href="classUsuario.html">Usuario</a></div><div class="ttdef"><b>Definição</b> <a href="usuario_8h_source.html#l00011">usuario.h:11</a></div></div>
+<div class="ttc" id="aclassUsuario_html_aa3db8780ad0a938fb32198eef4202445"><div class="ttname"><a href="classUsuario.html#aa3db8780ad0a938fb32198eef4202445">Usuario::id</a></div><div class="ttdeci">int id() const</div><div class="ttdef"><b>Definição</b> <a href="usuario_8cpp_source.html#l00024">usuario.cpp:24</a></div></div>
+<div class="ttc" id="aconstantes_8h_html"><div class="ttname"><a href="constantes_8h.html">constantes.h</a></div></div>
+<div class="ttc" id="afabrica__urbanfix_8h_html"><div class="ttname"><a href="fabrica__urbanfix_8h.html">fabrica_urbanfix.h</a></div></div>
+<div class="ttc" id="anamespacePapel_html_a76c64c11d5d93e7aa360e6d5a2b77fa2"><div class="ttname"><a href="namespacePapel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a></div><div class="ttdeci">const std::string CIDADAO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00009">constantes.h:9</a></div></div>
+<div class="ttc" id="anamespacePorte_html_a08f9ca10fd9ce704e735b201211ed8cf"><div class="ttname"><a href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a></div><div class="ttdeci">const std::string PESADO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00030">constantes.h:30</a></div></div>
+<div class="ttc" id="aregra__capacidade__equipe_8h_html"><div class="ttname"><a href="regra__capacidade__equipe_8h.html">regra_capacidade_equipe.h</a></div></div>
+<div class="ttc" id="aservico__ocorrencias_8h_html"><div class="ttname"><a href="servico__ocorrencias_8h.html">servico_ocorrencias.h</a></div></div>
+<div class="ttc" id="aservico__ordens__servico_8h_html"><div class="ttname"><a href="servico__ordens__servico_8h.html">servico_ordens_servico.h</a></div></div>
+<div class="ttc" id="aservico__usuarios_8h_html"><div class="ttname"><a href="servico__usuarios_8h.html">servico_usuarios.h</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html"><div class="ttname"><a href="structCenarioTeste.html">CenarioTeste</a></div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8h_source.html#l00018">cenario_teste.h:18</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a094bd7a2b16890b1c4c2405472035f9f"><div class="ttname"><a href="structCenarioTeste.html#a094bd7a2b16890b1c4c2405472035f9f">CenarioTeste::admin</a></div><div class="ttdeci">Usuario admin</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8h_source.html#l00019">cenario_teste.h:19</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a1ed72990ce6ac5e0334be29c8db9412b"><div class="ttname"><a href="structCenarioTeste.html#a1ed72990ce6ac5e0334be29c8db9412b">CenarioTeste::sJoao</a></div><div class="ttdeci">Sessao sJoao</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8h_source.html#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_ac1338bdf738a805c767450372b6553c5"><div class="ttname"><a href="structCenarioTeste.html#ac1338bdf738a805c767450372b6553c5">CenarioTeste::sSistema</a></div><div class="ttdeci">Sessao sSistema</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8h_source.html#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_ad8a4eef6f2ab108d850feb24949506ea"><div class="ttname"><a href="structCenarioTeste.html#ad8a4eef6f2ab108d850feb24949506ea">CenarioTeste::sAdmin</a></div><div class="ttdeci">Sessao sAdmin</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8h_source.html#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="aunit__FabricaUrbanFix_8cpp_html_a1048f08947bd9899a10c736b533ed166"><div class="ttname"><a href="unit__FabricaUrbanFix_8cpp.html#a1048f08947bd9899a10c736b533ed166">unit_FabricaUrbanFix_criarServicoOrdensServico</a></div><div class="ttdeci">void unit_FabricaUrbanFix_criarServicoOrdensServico(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00055">unit_FabricaUrbanFix.cpp:55</a></div></div>
+<div class="ttc" id="aunit__FabricaUrbanFix_8cpp_html_a5c43ff528202809d19b261d2e1518edc"><div class="ttname"><a href="unit__FabricaUrbanFix_8cpp.html#a5c43ff528202809d19b261d2e1518edc">unit_FabricaUrbanFix_criarServicoUsuarios</a></div><div class="ttdeci">void unit_FabricaUrbanFix_criarServicoUsuarios(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00034">unit_FabricaUrbanFix.cpp:34</a></div></div>
+<div class="ttc" id="aunit__FabricaUrbanFix_8cpp_html_a9e059055d217c524b9422127d959951d"><div class="ttname"><a href="unit__FabricaUrbanFix_8cpp.html#a9e059055d217c524b9422127d959951d">unit_FabricaUrbanFix_criarServicoOcorrencias</a></div><div class="ttdeci">void unit_FabricaUrbanFix_criarServicoOcorrencias(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00046">unit_FabricaUrbanFix.cpp:46</a></div></div>
+<div class="ttc" id="aunit__FabricaUrbanFix_8cpp_html_aadc4b8e5362495ae1970ad9f02ea5601"><div class="ttname"><a href="unit__FabricaUrbanFix_8cpp.html#aadc4b8e5362495ae1970ad9f02ea5601">unit_FabricaUrbanFix_constructor</a></div><div class="ttdeci">void unit_FabricaUrbanFix_constructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00016">unit_FabricaUrbanFix.cpp:16</a></div></div>
+<div class="ttc" id="aunit__FabricaUrbanFix_8cpp_html_ac1656e82868f0b129653f509824d0a90"><div class="ttname"><a href="unit__FabricaUrbanFix_8cpp.html#ac1656e82868f0b129653f509824d0a90">run_unit_tests_FabricaUrbanFix</a></div><div class="ttdeci">void run_unit_tests_FabricaUrbanFix(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00081">unit_FabricaUrbanFix.cpp:81</a></div></div>
+<div class="ttc" id="aunit__FabricaUrbanFix_8cpp_html_acee388f8f63df1195ec1289c1a51fa2c"><div class="ttname"><a href="unit__FabricaUrbanFix_8cpp.html#acee388f8f63df1195ec1289c1a51fa2c">unit_FabricaUrbanFix_quantidadeObjetos</a></div><div class="ttdeci">void unit_FabricaUrbanFix_quantidadeObjetos(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00071">unit_FabricaUrbanFix.cpp:71</a></div></div>
+<div class="ttc" id="aunit__FabricaUrbanFix_8cpp_html_ad58c46819172e1f0d531798fb87c3d07"><div class="ttname"><a href="unit__FabricaUrbanFix_8cpp.html#ad58c46819172e1f0d531798fb87c3d07">unit_FabricaUrbanFix_criarRegraCapacidadeEquipe</a></div><div class="ttdeci">void unit_FabricaUrbanFix_criarRegraCapacidadeEquipe(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00063">unit_FabricaUrbanFix.cpp:63</a></div></div>
+<div class="ttc" id="aunit__FabricaUrbanFix_8cpp_html_ae92f95f519dccc2d7a43dd5a4e28ff54"><div class="ttname"><a href="unit__FabricaUrbanFix_8cpp.html#ae92f95f519dccc2d7a43dd5a4e28ff54">unit_FabricaUrbanFix_destructor</a></div><div class="ttdeci">void unit_FabricaUrbanFix_destructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00021">unit_FabricaUrbanFix.cpp:21</a></div></div>
+<div class="ttc" id="aunit__FabricaUrbanFix_8h_html"><div class="ttname"><a href="unit__FabricaUrbanFix_8h.html">unit_FabricaUrbanFix.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit__FabricaUrbanFix_8cpp.html">unit_FabricaUrbanFix.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

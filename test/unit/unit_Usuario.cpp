@@ -3,8 +3,8 @@
 
 #include "unit_Usuario.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/usuario.h"
+#include "constantes.h"
+#include "usuario.h"
 
 namespace {
 /** Saída: o Cidadão João Silva (id 7) dos casos de uso. */

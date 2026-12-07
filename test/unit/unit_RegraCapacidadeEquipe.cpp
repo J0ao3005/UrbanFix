@@ -3,9 +3,9 @@
 
 #include "unit_RegraCapacidadeEquipe.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/regra_capacidade_equipe.h"
+#include "constantes.h"
+#include "i_repositorio.h"
+#include "regra_capacidade_equipe.h"
 
 namespace {
 /** Grava direto no Repositorio uma ocorrência Confirmada da equipe 2. Entradas: endereço, data e porte. */

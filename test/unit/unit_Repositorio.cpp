@@ -3,8 +3,8 @@
 
 #include "unit_Repositorio.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/repositorio.h"
+#include "constantes.h"
+#include "repositorio.h"
 
 namespace {
 /** Saída: o Repositorio limpo (ids reiniciados em 100). */

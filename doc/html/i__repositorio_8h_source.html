@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>UrbanFix: Código-Fonte de src/i_repositorio.h</title>
+<title>UrbanFix: Código-Fonte de src/persistencia/i_repositorio.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('i__repositorio_8h_source.html','',''); });
+$(function(){initNavTree('i__repositorio_8h_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -132,103 +111,103 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('i__repositorio
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">// abaixo (não há acesso de escrita direto aos vetores).</span></div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">// Classe abstrata: só existe por referência; cópia proibida.</span></div>
 <div class="foldopen" id="foldopen00019" data-start="{" data-end="};">
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_i_repositorio.html">   19</a></span><span class="keyword">class </span><a class="code hl_function" href="class_i_repositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classIRepositorio.html">   19</a></span><span class="keyword">class </span><a class="code hl_function" href="classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a> {</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a727803652c3a47e903e55f86b8d71d6d">   22</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="class_i_repositorio.html#a727803652c3a47e903e55f86b8d71d6d">~IRepositorio</a>() {}</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a727803652c3a47e903e55f86b8d71d6d">   22</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classIRepositorio.html#a727803652c3a47e903e55f86b8d71d6d">~IRepositorio</a>() {}</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="comment">// ---------------- ciclo de vida ----------------</span></div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span></div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">   27</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>() = 0;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">   27</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>() = 0;</div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a113263df2eaad169e13ecf71db3f7103">   30</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_i_repositorio.html#a113263df2eaad169e13ecf71db3f7103">newId</a>() = 0;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a113263df2eaad169e13ecf71db3f7103">   30</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classIRepositorio.html#a113263df2eaad169e13ecf71db3f7103">newId</a>() = 0;</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="comment">// ---------------- leitura ----------------</span></div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">   35</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;Usuario&gt;&amp; <a class="code hl_function" href="class_i_repositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">users</a>() <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#ad8f7703e50bfdbdfa51664ac5125031b">   37</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;Ocorrencia&gt;&amp; <a class="code hl_function" href="class_i_repositorio.html#ad8f7703e50bfdbdfa51664ac5125031b">occurrences</a>() <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a97fc59ffdfa1a74342302ea427c747de">   39</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;ExecucaoOS&gt;&amp; <a class="code hl_function" href="class_i_repositorio.html#a97fc59ffdfa1a74342302ea427c747de">executions</a>() <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a7a504e9d1db26fecb307905f41b82b22">   41</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;PendenciaSLA&gt;&amp; <a class="code hl_function" href="class_i_repositorio.html#a7a504e9d1db26fecb307905f41b82b22">pendingSlas</a>() <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9">   43</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;Alerta&gt;&amp; <a class="code hl_function" href="class_i_repositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9">alerts</a>() <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">   35</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;Usuario&gt;&amp; <a class="code hl_function" href="classIRepositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">users</a>() <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classIRepositorio.html#ad8f7703e50bfdbdfa51664ac5125031b">   37</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;Ocorrencia&gt;&amp; <a class="code hl_function" href="classIRepositorio.html#ad8f7703e50bfdbdfa51664ac5125031b">occurrences</a>() <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a97fc59ffdfa1a74342302ea427c747de">   39</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;ExecucaoOS&gt;&amp; <a class="code hl_function" href="classIRepositorio.html#a97fc59ffdfa1a74342302ea427c747de">executions</a>() <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a7a504e9d1db26fecb307905f41b82b22">   41</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;PendenciaSLA&gt;&amp; <a class="code hl_function" href="classIRepositorio.html#a7a504e9d1db26fecb307905f41b82b22">pendingSlas</a>() <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classIRepositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9">   43</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> std::vector&lt;Alerta&gt;&amp; <a class="code hl_function" href="classIRepositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9">alerts</a>() <span class="keyword">const</span> = 0;</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="comment">// ---------------- gravação ----------------</span></div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">   48</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_repositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">addUser</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_usuario.html">Usuario</a>&amp; usuario) = 0;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">   48</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classIRepositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">addUser</a>(<span class="keyword">const</span> <a class="code hl_class" href="classUsuario.html">Usuario</a>&amp; usuario) = 0;</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span></div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">   51</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_ocorrencia.html">Ocorrencia</a>&amp; ocorrencia) = 0;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classIRepositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">   51</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classIRepositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<span class="keyword">const</span> <a class="code hl_class" href="classOcorrencia.html">Ocorrencia</a>&amp; ocorrencia) = 0;</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#ae59ecd3cabb35395ac60144afaa2567a">   58</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_repositorio.html#ae59ecd3cabb35395ac60144afaa2567a">updateOccurrenceStatus</a>(<span class="keywordtype">int</span> idOcorrencia, <span class="keyword">const</span> std::string&amp; situacao) = 0;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classIRepositorio.html#ae59ecd3cabb35395ac60144afaa2567a">   58</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIRepositorio.html#ae59ecd3cabb35395ac60144afaa2567a">updateOccurrenceStatus</a>(<span class="keywordtype">int</span> idOcorrencia, <span class="keyword">const</span> std::string&amp; situacao) = 0;</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span></div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a8958b6cbba315630e459341760a8180b">   61</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_repositorio.html#a8958b6cbba315630e459341760a8180b">addExecution</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_execucao_o_s.html">ExecucaoOS</a>&amp; execucao) = 0;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a8958b6cbba315630e459341760a8180b">   61</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classIRepositorio.html#a8958b6cbba315630e459341760a8180b">addExecution</a>(<span class="keyword">const</span> <a class="code hl_class" href="classExecucaoOS.html">ExecucaoOS</a>&amp; execucao) = 0;</div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span></div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a983e22060673f037f16625b32f9100b7">   67</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_repositorio.html#a983e22060673f037f16625b32f9100b7">addPendingSla</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_pendencia_s_l_a.html">PendenciaSLA</a>&amp; pendencia) = 0;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a983e22060673f037f16625b32f9100b7">   67</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classIRepositorio.html#a983e22060673f037f16625b32f9100b7">addPendingSla</a>(<span class="keyword">const</span> <a class="code hl_class" href="classPendenciaSLA.html">PendenciaSLA</a>&amp; pendencia) = 0;</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span></div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a456fcf48ceb7133992712220fe518d7c">   74</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_repositorio.html#a456fcf48ceb7133992712220fe518d7c">updatePendingSlaStatus</a>(<span class="keywordtype">int</span> idPendencia, <span class="keyword">const</span> std::string&amp; estado) = 0;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a456fcf48ceb7133992712220fe518d7c">   74</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIRepositorio.html#a456fcf48ceb7133992712220fe518d7c">updatePendingSlaStatus</a>(<span class="keywordtype">int</span> idPendencia, <span class="keyword">const</span> std::string&amp; estado) = 0;</div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span></div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#aabad926580107f3111f2d7431fcf51c0">   81</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_repositorio.html#aabad926580107f3111f2d7431fcf51c0">addAlert</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_alerta.html">Alerta</a>&amp; alerta) = 0;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="classIRepositorio.html#aabad926580107f3111f2d7431fcf51c0">   81</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIRepositorio.html#aabad926580107f3111f2d7431fcf51c0">addAlert</a>(<span class="keyword">const</span> <a class="code hl_class" href="classAlerta.html">Alerta</a>&amp; alerta) = 0;</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="comment">// ---------------- consultas usadas pelas regras ----------------</span></div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#ad518a358be2e6df8078b7894916494e8">   86</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_i_repositorio.html#ad518a358be2e6df8078b7894916494e8">countActiveByTeam</a>(<span class="keywordtype">int</span> idEquipe) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="classIRepositorio.html#ad518a358be2e6df8078b7894916494e8">   86</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classIRepositorio.html#ad518a358be2e6df8078b7894916494e8">countActiveByTeam</a>(<span class="keywordtype">int</span> idEquipe) <span class="keyword">const</span> = 0;</div>
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span></div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#af3d28f8dd2d98a1563519b81c16b924e">   89</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_i_repositorio.html#af3d28f8dd2d98a1563519b81c16b924e">countHeavyByTeamAndDate</a>(<span class="keywordtype">int</span> idEquipe, <span class="keyword">const</span> <a class="code hl_class" href="class_data.html">Data</a>&amp; data) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="classIRepositorio.html#af3d28f8dd2d98a1563519b81c16b924e">   89</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classIRepositorio.html#af3d28f8dd2d98a1563519b81c16b924e">countHeavyByTeamAndDate</a>(<span class="keywordtype">int</span> idEquipe, <span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; data) <span class="keyword">const</span> = 0;</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    <span class="comment">// ---------------- buscas ----------------</span></div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span></div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a049dc8d534c9ba5a7cdfdb684757e23d">   94</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="class_usuario.html">Usuario</a>* <a class="code hl_function" href="class_i_repositorio.html#a049dc8d534c9ba5a7cdfdb684757e23d">findUser</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">   96</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="class_ocorrencia.html">Ocorrencia</a>* <a class="code hl_function" href="class_i_repositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">findOccurrence</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a3f8e763a1c2a989ca744806cf09efc72">   98</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="class_pendencia_s_l_a.html">PendenciaSLA</a>* <a class="code hl_function" href="class_i_repositorio.html#a3f8e763a1c2a989ca744806cf09efc72">findPendingSla</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#af3663d2ace058d609f3c261de7391fe6">  100</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="class_execucao_o_s.html">ExecucaoOS</a>* <a class="code hl_function" href="class_i_repositorio.html#af3663d2ace058d609f3c261de7391fe6">findExecution</a>(<span class="keywordtype">int</span> idOcorrencia) <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a8cb9926d52187e6d5f841e872f57104e">  102</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_repositorio.html#a8cb9926d52187e6d5f841e872f57104e">teamExists</a>(<span class="keywordtype">int</span> idEquipe) <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a2c15e588956091a20680a1a0164fcdec">  104</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_repositorio.html#a2c15e588956091a20680a1a0164fcdec">hasActiveService</a>(<span class="keyword">const</span> std::string&amp; local, <span class="keyword">const</span> std::string&amp; categoria) <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#ab937855506a6c53e23da63a8b2f44025">  106</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_repositorio.html#ab937855506a6c53e23da63a8b2f44025">hasOpenPending</a>(<span class="keywordtype">int</span> idOcorrencia) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a049dc8d534c9ba5a7cdfdb684757e23d">   94</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="classUsuario.html">Usuario</a>* <a class="code hl_function" href="classIRepositorio.html#a049dc8d534c9ba5a7cdfdb684757e23d">findUser</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">   96</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="classOcorrencia.html">Ocorrencia</a>* <a class="code hl_function" href="classIRepositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">findOccurrence</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a3f8e763a1c2a989ca744806cf09efc72">   98</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="classPendenciaSLA.html">PendenciaSLA</a>* <a class="code hl_function" href="classIRepositorio.html#a3f8e763a1c2a989ca744806cf09efc72">findPendingSla</a>(<span class="keywordtype">int</span> <span class="keywordtype">id</span>) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="classIRepositorio.html#af3663d2ace058d609f3c261de7391fe6">  100</a></span>    <span class="keyword">virtual</span> <span class="keyword">const</span> <a class="code hl_class" href="classExecucaoOS.html">ExecucaoOS</a>* <a class="code hl_function" href="classIRepositorio.html#af3663d2ace058d609f3c261de7391fe6">findExecution</a>(<span class="keywordtype">int</span> idOcorrencia) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a8cb9926d52187e6d5f841e872f57104e">  102</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIRepositorio.html#a8cb9926d52187e6d5f841e872f57104e">teamExists</a>(<span class="keywordtype">int</span> idEquipe) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a2c15e588956091a20680a1a0164fcdec">  104</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIRepositorio.html#a2c15e588956091a20680a1a0164fcdec">hasActiveService</a>(<span class="keyword">const</span> std::string&amp; local, <span class="keyword">const</span> std::string&amp; categoria) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="classIRepositorio.html#ab937855506a6c53e23da63a8b2f44025">  106</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIRepositorio.html#ab937855506a6c53e23da63a8b2f44025">hasOpenPending</a>(<span class="keywordtype">int</span> idOcorrencia) <span class="keyword">const</span> = 0;</div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
 <div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a39f6710625f2073d870acfa95a085ff9">  110</a></span>    <a class="code hl_function" href="class_i_repositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a>() {}</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9">  110</a></span>    <a class="code hl_function" href="classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a>() {}</div>
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a3c8b52ae6e06d0cf4eb9c325388c1f46">  113</a></span>    <a class="code hl_function" href="class_i_repositorio.html#a3c8b52ae6e06d0cf4eb9c325388c1f46">IRepositorio</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_i_repositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a>&amp;);             <span class="comment">// cópia proibida</span></div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno"><a class="line" href="class_i_repositorio.html#a429dbdb60a64c03ffcdffff9766fb885">  114</a></span>    <a class="code hl_function" href="class_i_repositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a>&amp; <a class="code hl_function" href="class_i_repositorio.html#a429dbdb60a64c03ffcdffff9766fb885">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_i_repositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a>&amp;);  <span class="comment">// atribuição proibida</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a3c8b52ae6e06d0cf4eb9c325388c1f46">  113</a></span>    <a class="code hl_function" href="classIRepositorio.html#a3c8b52ae6e06d0cf4eb9c325388c1f46">IRepositorio</a>(<span class="keyword">const</span> <a class="code hl_function" href="classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a>&amp;);             <span class="comment">// cópia proibida</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno"><a class="line" href="classIRepositorio.html#a429dbdb60a64c03ffcdffff9766fb885">  114</a></span>    <a class="code hl_function" href="classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a>&amp; <a class="code hl_function" href="classIRepositorio.html#a429dbdb60a64c03ffcdffff9766fb885">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio</a>&amp;);  <span class="comment">// atribuição proibida</span></div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>};</div>
 </div>
 <div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span></div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span><a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>();</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span><a class="code hl_class" href="classIRepositorio.html">IRepositorio</a>&amp; <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>();</div>
 <div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
 <div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aalerta_8h_html"><div class="ttname"><a href="alerta_8h.html">alerta.h</a></div></div>
-<div class="ttc" id="aclass_alerta_html"><div class="ttname"><a href="class_alerta.html">Alerta</a></div><div class="ttdef"><b>Definição</b> <a href="alerta_8h_source.html#l00005">alerta.h:5</a></div></div>
-<div class="ttc" id="aclass_data_html"><div class="ttname"><a href="class_data.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
-<div class="ttc" id="aclass_execucao_o_s_html"><div class="ttname"><a href="class_execucao_o_s.html">ExecucaoOS</a></div><div class="ttdef"><b>Definição</b> <a href="execucao__os_8h_source.html#l00012">execucao_os.h:12</a></div></div>
-<div class="ttc" id="aclass_i_repositorio_html"><div class="ttname"><a href="class_i_repositorio.html">IRepositorio</a></div><div class="ttdef"><b>Definição</b> <a href="#l00019">i_repositorio.h:19</a></div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a049dc8d534c9ba5a7cdfdb684757e23d"><div class="ttname"><a href="class_i_repositorio.html#a049dc8d534c9ba5a7cdfdb684757e23d">IRepositorio::findUser</a></div><div class="ttdeci">virtual const Usuario * findUser(int id) const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a113263df2eaad169e13ecf71db3f7103"><div class="ttname"><a href="class_i_repositorio.html#a113263df2eaad169e13ecf71db3f7103">IRepositorio::newId</a></div><div class="ttdeci">virtual int newId()=0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a2c15e588956091a20680a1a0164fcdec"><div class="ttname"><a href="class_i_repositorio.html#a2c15e588956091a20680a1a0164fcdec">IRepositorio::hasActiveService</a></div><div class="ttdeci">virtual bool hasActiveService(const std::string &amp;local, const std::string &amp;categoria) const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a39f6710625f2073d870acfa95a085ff9"><div class="ttname"><a href="class_i_repositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio::IRepositorio</a></div><div class="ttdeci">IRepositorio()</div><div class="ttdef"><b>Definição</b> <a href="#l00110">i_repositorio.h:110</a></div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a3c8b52ae6e06d0cf4eb9c325388c1f46"><div class="ttname"><a href="class_i_repositorio.html#a3c8b52ae6e06d0cf4eb9c325388c1f46">IRepositorio::IRepositorio</a></div><div class="ttdeci">IRepositorio(const IRepositorio &amp;)</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a3f8e763a1c2a989ca744806cf09efc72"><div class="ttname"><a href="class_i_repositorio.html#a3f8e763a1c2a989ca744806cf09efc72">IRepositorio::findPendingSla</a></div><div class="ttdeci">virtual const PendenciaSLA * findPendingSla(int id) const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a429dbdb60a64c03ffcdffff9766fb885"><div class="ttname"><a href="class_i_repositorio.html#a429dbdb60a64c03ffcdffff9766fb885">IRepositorio::operator=</a></div><div class="ttdeci">IRepositorio &amp; operator=(const IRepositorio &amp;)</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a44b445fd9e82f814efa0569f9cbdebf5"><div class="ttname"><a href="class_i_repositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">IRepositorio::users</a></div><div class="ttdeci">virtual const std::vector&lt; Usuario &gt; &amp; users() const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a456fcf48ceb7133992712220fe518d7c"><div class="ttname"><a href="class_i_repositorio.html#a456fcf48ceb7133992712220fe518d7c">IRepositorio::updatePendingSlaStatus</a></div><div class="ttdeci">virtual bool updatePendingSlaStatus(int idPendencia, const std::string &amp;estado)=0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95"><div class="ttname"><a href="class_i_repositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">IRepositorio::findOccurrence</a></div><div class="ttdeci">virtual const Ocorrencia * findOccurrence(int id) const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a60d027ea0129006fdc2036baf0ff5ada"><div class="ttname"><a href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear</a></div><div class="ttdeci">virtual void clear()=0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a727803652c3a47e903e55f86b8d71d6d"><div class="ttname"><a href="class_i_repositorio.html#a727803652c3a47e903e55f86b8d71d6d">IRepositorio::~IRepositorio</a></div><div class="ttdeci">virtual ~IRepositorio()</div><div class="ttdef"><b>Definição</b> <a href="#l00022">i_repositorio.h:22</a></div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a7a504e9d1db26fecb307905f41b82b22"><div class="ttname"><a href="class_i_repositorio.html#a7a504e9d1db26fecb307905f41b82b22">IRepositorio::pendingSlas</a></div><div class="ttdeci">virtual const std::vector&lt; PendenciaSLA &gt; &amp; pendingSlas() const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a7ccf71dad3e00ccad8c9b9d2f844d4f6"><div class="ttname"><a href="class_i_repositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">IRepositorio::addUser</a></div><div class="ttdeci">virtual void addUser(const Usuario &amp;usuario)=0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a8958b6cbba315630e459341760a8180b"><div class="ttname"><a href="class_i_repositorio.html#a8958b6cbba315630e459341760a8180b">IRepositorio::addExecution</a></div><div class="ttdeci">virtual void addExecution(const ExecucaoOS &amp;execucao)=0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a8cb9926d52187e6d5f841e872f57104e"><div class="ttname"><a href="class_i_repositorio.html#a8cb9926d52187e6d5f841e872f57104e">IRepositorio::teamExists</a></div><div class="ttdeci">virtual bool teamExists(int idEquipe) const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a97fc59ffdfa1a74342302ea427c747de"><div class="ttname"><a href="class_i_repositorio.html#a97fc59ffdfa1a74342302ea427c747de">IRepositorio::executions</a></div><div class="ttdeci">virtual const std::vector&lt; ExecucaoOS &gt; &amp; executions() const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_a983e22060673f037f16625b32f9100b7"><div class="ttname"><a href="class_i_repositorio.html#a983e22060673f037f16625b32f9100b7">IRepositorio::addPendingSla</a></div><div class="ttdeci">virtual void addPendingSla(const PendenciaSLA &amp;pendencia)=0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_aabad926580107f3111f2d7431fcf51c0"><div class="ttname"><a href="class_i_repositorio.html#aabad926580107f3111f2d7431fcf51c0">IRepositorio::addAlert</a></div><div class="ttdeci">virtual bool addAlert(const Alerta &amp;alerta)=0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_ab937855506a6c53e23da63a8b2f44025"><div class="ttname"><a href="class_i_repositorio.html#ab937855506a6c53e23da63a8b2f44025">IRepositorio::hasOpenPending</a></div><div class="ttdeci">virtual bool hasOpenPending(int idOcorrencia) const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_abd3a4707c7f1a2e3a18c4e365fe298d5"><div class="ttname"><a href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">IRepositorio::addOccurrence</a></div><div class="ttdeci">virtual void addOccurrence(const Ocorrencia &amp;ocorrencia)=0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_ad518a358be2e6df8078b7894916494e8"><div class="ttname"><a href="class_i_repositorio.html#ad518a358be2e6df8078b7894916494e8">IRepositorio::countActiveByTeam</a></div><div class="ttdeci">virtual int countActiveByTeam(int idEquipe) const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_ad8d0e4ebe51092322a39c5788bb26bd9"><div class="ttname"><a href="class_i_repositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9">IRepositorio::alerts</a></div><div class="ttdeci">virtual const std::vector&lt; Alerta &gt; &amp; alerts() const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_ad8f7703e50bfdbdfa51664ac5125031b"><div class="ttname"><a href="class_i_repositorio.html#ad8f7703e50bfdbdfa51664ac5125031b">IRepositorio::occurrences</a></div><div class="ttdeci">virtual const std::vector&lt; Ocorrencia &gt; &amp; occurrences() const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_ae59ecd3cabb35395ac60144afaa2567a"><div class="ttname"><a href="class_i_repositorio.html#ae59ecd3cabb35395ac60144afaa2567a">IRepositorio::updateOccurrenceStatus</a></div><div class="ttdeci">virtual bool updateOccurrenceStatus(int idOcorrencia, const std::string &amp;situacao)=0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_af3663d2ace058d609f3c261de7391fe6"><div class="ttname"><a href="class_i_repositorio.html#af3663d2ace058d609f3c261de7391fe6">IRepositorio::findExecution</a></div><div class="ttdeci">virtual const ExecucaoOS * findExecution(int idOcorrencia) const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_af3d28f8dd2d98a1563519b81c16b924e"><div class="ttname"><a href="class_i_repositorio.html#af3d28f8dd2d98a1563519b81c16b924e">IRepositorio::countHeavyByTeamAndDate</a></div><div class="ttdeci">virtual int countHeavyByTeamAndDate(int idEquipe, const Data &amp;data) const =0</div></div>
-<div class="ttc" id="aclass_ocorrencia_html"><div class="ttname"><a href="class_ocorrencia.html">Ocorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8h_source.html#l00011">ocorrencia.h:11</a></div></div>
-<div class="ttc" id="aclass_pendencia_s_l_a_html"><div class="ttname"><a href="class_pendencia_s_l_a.html">PendenciaSLA</a></div><div class="ttdef"><b>Definição</b> <a href="pendencia__sla_8h_source.html#l00007">pendencia_sla.h:7</a></div></div>
-<div class="ttc" id="aclass_usuario_html"><div class="ttname"><a href="class_usuario.html">Usuario</a></div><div class="ttdef"><b>Definição</b> <a href="usuario_8h_source.html#l00011">usuario.h:11</a></div></div>
+<div class="ttc" id="aclassAlerta_html"><div class="ttname"><a href="classAlerta.html">Alerta</a></div><div class="ttdef"><b>Definição</b> <a href="alerta_8h_source.html#l00005">alerta.h:5</a></div></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="aclassExecucaoOS_html"><div class="ttname"><a href="classExecucaoOS.html">ExecucaoOS</a></div><div class="ttdef"><b>Definição</b> <a href="execucao__os_8h_source.html#l00012">execucao_os.h:12</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html"><div class="ttname"><a href="classIRepositorio.html">IRepositorio</a></div><div class="ttdef"><b>Definição</b> <a href="#l00019">i_repositorio.h:19</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html_a049dc8d534c9ba5a7cdfdb684757e23d"><div class="ttname"><a href="classIRepositorio.html#a049dc8d534c9ba5a7cdfdb684757e23d">IRepositorio::findUser</a></div><div class="ttdeci">virtual const Usuario * findUser(int id) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a113263df2eaad169e13ecf71db3f7103"><div class="ttname"><a href="classIRepositorio.html#a113263df2eaad169e13ecf71db3f7103">IRepositorio::newId</a></div><div class="ttdeci">virtual int newId()=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a2c15e588956091a20680a1a0164fcdec"><div class="ttname"><a href="classIRepositorio.html#a2c15e588956091a20680a1a0164fcdec">IRepositorio::hasActiveService</a></div><div class="ttdeci">virtual bool hasActiveService(const std::string &amp;local, const std::string &amp;categoria) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a39f6710625f2073d870acfa95a085ff9"><div class="ttname"><a href="classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9">IRepositorio::IRepositorio</a></div><div class="ttdeci">IRepositorio()</div><div class="ttdef"><b>Definição</b> <a href="#l00110">i_repositorio.h:110</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html_a3c8b52ae6e06d0cf4eb9c325388c1f46"><div class="ttname"><a href="classIRepositorio.html#a3c8b52ae6e06d0cf4eb9c325388c1f46">IRepositorio::IRepositorio</a></div><div class="ttdeci">IRepositorio(const IRepositorio &amp;)</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a3f8e763a1c2a989ca744806cf09efc72"><div class="ttname"><a href="classIRepositorio.html#a3f8e763a1c2a989ca744806cf09efc72">IRepositorio::findPendingSla</a></div><div class="ttdeci">virtual const PendenciaSLA * findPendingSla(int id) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a429dbdb60a64c03ffcdffff9766fb885"><div class="ttname"><a href="classIRepositorio.html#a429dbdb60a64c03ffcdffff9766fb885">IRepositorio::operator=</a></div><div class="ttdeci">IRepositorio &amp; operator=(const IRepositorio &amp;)</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a44b445fd9e82f814efa0569f9cbdebf5"><div class="ttname"><a href="classIRepositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">IRepositorio::users</a></div><div class="ttdeci">virtual const std::vector&lt; Usuario &gt; &amp; users() const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a456fcf48ceb7133992712220fe518d7c"><div class="ttname"><a href="classIRepositorio.html#a456fcf48ceb7133992712220fe518d7c">IRepositorio::updatePendingSlaStatus</a></div><div class="ttdeci">virtual bool updatePendingSlaStatus(int idPendencia, const std::string &amp;estado)=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95"><div class="ttname"><a href="classIRepositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">IRepositorio::findOccurrence</a></div><div class="ttdeci">virtual const Ocorrencia * findOccurrence(int id) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a60d027ea0129006fdc2036baf0ff5ada"><div class="ttname"><a href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear</a></div><div class="ttdeci">virtual void clear()=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a727803652c3a47e903e55f86b8d71d6d"><div class="ttname"><a href="classIRepositorio.html#a727803652c3a47e903e55f86b8d71d6d">IRepositorio::~IRepositorio</a></div><div class="ttdeci">virtual ~IRepositorio()</div><div class="ttdef"><b>Definição</b> <a href="#l00022">i_repositorio.h:22</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html_a7a504e9d1db26fecb307905f41b82b22"><div class="ttname"><a href="classIRepositorio.html#a7a504e9d1db26fecb307905f41b82b22">IRepositorio::pendingSlas</a></div><div class="ttdeci">virtual const std::vector&lt; PendenciaSLA &gt; &amp; pendingSlas() const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a7ccf71dad3e00ccad8c9b9d2f844d4f6"><div class="ttname"><a href="classIRepositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">IRepositorio::addUser</a></div><div class="ttdeci">virtual void addUser(const Usuario &amp;usuario)=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a8958b6cbba315630e459341760a8180b"><div class="ttname"><a href="classIRepositorio.html#a8958b6cbba315630e459341760a8180b">IRepositorio::addExecution</a></div><div class="ttdeci">virtual void addExecution(const ExecucaoOS &amp;execucao)=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a8cb9926d52187e6d5f841e872f57104e"><div class="ttname"><a href="classIRepositorio.html#a8cb9926d52187e6d5f841e872f57104e">IRepositorio::teamExists</a></div><div class="ttdeci">virtual bool teamExists(int idEquipe) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a97fc59ffdfa1a74342302ea427c747de"><div class="ttname"><a href="classIRepositorio.html#a97fc59ffdfa1a74342302ea427c747de">IRepositorio::executions</a></div><div class="ttdeci">virtual const std::vector&lt; ExecucaoOS &gt; &amp; executions() const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a983e22060673f037f16625b32f9100b7"><div class="ttname"><a href="classIRepositorio.html#a983e22060673f037f16625b32f9100b7">IRepositorio::addPendingSla</a></div><div class="ttdeci">virtual void addPendingSla(const PendenciaSLA &amp;pendencia)=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_aabad926580107f3111f2d7431fcf51c0"><div class="ttname"><a href="classIRepositorio.html#aabad926580107f3111f2d7431fcf51c0">IRepositorio::addAlert</a></div><div class="ttdeci">virtual bool addAlert(const Alerta &amp;alerta)=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_ab937855506a6c53e23da63a8b2f44025"><div class="ttname"><a href="classIRepositorio.html#ab937855506a6c53e23da63a8b2f44025">IRepositorio::hasOpenPending</a></div><div class="ttdeci">virtual bool hasOpenPending(int idOcorrencia) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_abd3a4707c7f1a2e3a18c4e365fe298d5"><div class="ttname"><a href="classIRepositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">IRepositorio::addOccurrence</a></div><div class="ttdeci">virtual void addOccurrence(const Ocorrencia &amp;ocorrencia)=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_ad518a358be2e6df8078b7894916494e8"><div class="ttname"><a href="classIRepositorio.html#ad518a358be2e6df8078b7894916494e8">IRepositorio::countActiveByTeam</a></div><div class="ttdeci">virtual int countActiveByTeam(int idEquipe) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_ad8d0e4ebe51092322a39c5788bb26bd9"><div class="ttname"><a href="classIRepositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9">IRepositorio::alerts</a></div><div class="ttdeci">virtual const std::vector&lt; Alerta &gt; &amp; alerts() const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_ad8f7703e50bfdbdfa51664ac5125031b"><div class="ttname"><a href="classIRepositorio.html#ad8f7703e50bfdbdfa51664ac5125031b">IRepositorio::occurrences</a></div><div class="ttdeci">virtual const std::vector&lt; Ocorrencia &gt; &amp; occurrences() const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_ae59ecd3cabb35395ac60144afaa2567a"><div class="ttname"><a href="classIRepositorio.html#ae59ecd3cabb35395ac60144afaa2567a">IRepositorio::updateOccurrenceStatus</a></div><div class="ttdeci">virtual bool updateOccurrenceStatus(int idOcorrencia, const std::string &amp;situacao)=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_af3663d2ace058d609f3c261de7391fe6"><div class="ttname"><a href="classIRepositorio.html#af3663d2ace058d609f3c261de7391fe6">IRepositorio::findExecution</a></div><div class="ttdeci">virtual const ExecucaoOS * findExecution(int idOcorrencia) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_af3d28f8dd2d98a1563519b81c16b924e"><div class="ttname"><a href="classIRepositorio.html#af3d28f8dd2d98a1563519b81c16b924e">IRepositorio::countHeavyByTeamAndDate</a></div><div class="ttdeci">virtual int countHeavyByTeamAndDate(int idEquipe, const Data &amp;data) const =0</div></div>
+<div class="ttc" id="aclassOcorrencia_html"><div class="ttname"><a href="classOcorrencia.html">Ocorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8h_source.html#l00011">ocorrencia.h:11</a></div></div>
+<div class="ttc" id="aclassPendenciaSLA_html"><div class="ttname"><a href="classPendenciaSLA.html">PendenciaSLA</a></div><div class="ttdef"><b>Definição</b> <a href="pendencia__sla_8h_source.html#l00007">pendencia_sla.h:7</a></div></div>
+<div class="ttc" id="aclassUsuario_html"><div class="ttname"><a href="classUsuario.html">Usuario</a></div><div class="ttdef"><b>Definição</b> <a href="usuario_8h_source.html#l00011">usuario.h:11</a></div></div>
 <div class="ttc" id="adata_8h_html"><div class="ttname"><a href="data_8h.html">data.h</a></div></div>
 <div class="ttc" id="aexecucao__os_8h_html"><div class="ttname"><a href="execucao__os_8h.html">execucao_os.h</a></div></div>
 <div class="ttc" id="ai__repositorio_8h_html_aec1a8408721134b98f4be92ff398816f"><div class="ttname"><a href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a></div><div class="ttdeci">IRepositorio &amp; repositorio()</div><div class="ttdef"><b>Definição</b> <a href="repositorio_8cpp_source.html#l00020">repositorio.cpp:20</a></div></div>
@@ -241,8 +220,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('i__repositorio
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="i__repositorio_8h.html">i_repositorio.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_b3fb8c7210201f67a5e2e8278a664531.html">persistencia</a></li><li class="navelem"><a href="i__repositorio_8h.html">i_repositorio.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

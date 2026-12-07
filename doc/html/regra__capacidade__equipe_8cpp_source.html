@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>UrbanFix: Código-Fonte de src/regra_capacidade_equipe.cpp</title>
+<title>UrbanFix: Código-Fonte de src/servicos/regra_capacidade_equipe.cpp</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('regra__capacidade__equipe_8cpp_source.html','',''); });
+$(function(){initNavTree('regra__capacidade__equipe_8cpp_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -120,46 +99,46 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('regra__capacid
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="comment">// Construtor com os limites da prefeitura.</span></div>
 <div class="foldopen" id="foldopen00007" data-start="{" data-end="}">
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="class_regra_capacidade_equipe.html#a39447017d92e6245971e716c896f71f1">    7</a></span><a class="code hl_function" href="class_regra_capacidade_equipe.html#a39447017d92e6245971e716c896f71f1">RegraCapacidadeEquipe::RegraCapacidadeEquipe</a>(<span class="keywordtype">int</span> maxAtivas, <span class="keywordtype">int</span> maxPesadosDia)</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>    : <a class="code hl_function" href="class_regra.html#a5e2a0075f4a3a91b453fa6f9a06bbb5f">Regra</a>&lt;<a class="code hl_class" href="class_dados_ocorrencia.html">DadosOcorrencia</a>&gt;(), <a class="code hl_variable" href="class_regra_capacidade_equipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">maxAtivas_</a>(maxAtivas), <a class="code hl_variable" href="class_regra_capacidade_equipe.html#a2983c12bb47ca43f1cc2db26c1596802">maxPesadosDia_</a>(maxPesadosDia) {}</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="classRegraCapacidadeEquipe.html#a39447017d92e6245971e716c896f71f1">    7</a></span><a class="code hl_function" href="classRegraCapacidadeEquipe.html#a39447017d92e6245971e716c896f71f1">RegraCapacidadeEquipe::RegraCapacidadeEquipe</a>(<span class="keywordtype">int</span> maxAtivas, <span class="keywordtype">int</span> maxPesadosDia)</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>    : <a class="code hl_function" href="classRegra.html#a5e2a0075f4a3a91b453fa6f9a06bbb5f">Regra</a>&lt;<a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>&gt;(), <a class="code hl_variable" href="classRegraCapacidadeEquipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">maxAtivas_</a>(maxAtivas), <a class="code hl_variable" href="classRegraCapacidadeEquipe.html#a2983c12bb47ca43f1cc2db26c1596802">maxPesadosDia_</a>(maxPesadosDia) {}</div>
 </div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">// Destrutor.</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="class_regra_capacidade_equipe.html#ae0bc7515fdd440d0067a1d167276cf4e">   11</a></span><a class="code hl_function" href="class_regra_capacidade_equipe.html#ae0bc7515fdd440d0067a1d167276cf4e">RegraCapacidadeEquipe::~RegraCapacidadeEquipe</a>() {}</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="classRegraCapacidadeEquipe.html#ae0bc7515fdd440d0067a1d167276cf4e">   11</a></span><a class="code hl_function" href="classRegraCapacidadeEquipe.html#ae0bc7515fdd440d0067a1d167276cf4e">RegraCapacidadeEquipe::~RegraCapacidadeEquipe</a>() {}</div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// Recusa se a equipe estiver sem capacidade.</span></div>
 <div class="foldopen" id="foldopen00014" data-start="{" data-end="}">
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_regra_capacidade_equipe.html#a3ef6610485a645e21ccf3ec147debb54">   14</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="class_regra_capacidade_equipe.html#a3ef6610485a645e21ccf3ec147debb54">RegraCapacidadeEquipe::allows</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_dados_ocorrencia.html">DadosOcorrencia</a>&amp; d)<span class="keyword"> const </span>{</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="keyword">const</span> <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; repo = <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>();</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordflow">if</span> (repo.<a class="code hl_function" href="class_i_repositorio.html#ad518a358be2e6df8078b7894916494e8">countActiveByTeam</a>(d.<a class="code hl_function" href="class_dados_ocorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">teamId</a>()) &gt;= <a class="code hl_variable" href="class_regra_capacidade_equipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">maxAtivas_</a>) <span class="keywordflow">return</span> <span class="keyword">false</span>;  <span class="comment">// limite de ativas</span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordflow">if</span> (d.<a class="code hl_function" href="class_dados_ocorrencia.html#aefdee6c1a9ee45aba433874690514c06">weight</a>() == <a class="code hl_variable" href="namespace_porte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a> &amp;&amp;</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        repo.<a class="code hl_function" href="class_i_repositorio.html#af3d28f8dd2d98a1563519b81c16b924e">countHeavyByTeamAndDate</a>(d.<a class="code hl_function" href="class_dados_ocorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">teamId</a>(), d.<a class="code hl_function" href="class_dados_ocorrencia.html#a3cfd860be942ce46480e80216c390a88">date</a>()) &gt;= <a class="code hl_variable" href="class_regra_capacidade_equipe.html#a2983c12bb47ca43f1cc2db26c1596802">maxPesadosDia_</a>)</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classRegraCapacidadeEquipe.html#a3ef6610485a645e21ccf3ec147debb54">   14</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classRegraCapacidadeEquipe.html#a3ef6610485a645e21ccf3ec147debb54">RegraCapacidadeEquipe::allows</a>(<span class="keyword">const</span> <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>&amp; d)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="keyword">const</span> <a class="code hl_class" href="classIRepositorio.html">IRepositorio</a>&amp; repo = <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>();</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordflow">if</span> (repo.<a class="code hl_function" href="classIRepositorio.html#ad518a358be2e6df8078b7894916494e8">countActiveByTeam</a>(d.<a class="code hl_function" href="classDadosOcorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">teamId</a>()) &gt;= <a class="code hl_variable" href="classRegraCapacidadeEquipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">maxAtivas_</a>) <span class="keywordflow">return</span> <span class="keyword">false</span>;  <span class="comment">// limite de ativas</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordflow">if</span> (d.<a class="code hl_function" href="classDadosOcorrencia.html#aefdee6c1a9ee45aba433874690514c06">weight</a>() == <a class="code hl_variable" href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a> &amp;&amp;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>        repo.<a class="code hl_function" href="classIRepositorio.html#af3d28f8dd2d98a1563519b81c16b924e">countHeavyByTeamAndDate</a>(d.<a class="code hl_function" href="classDadosOcorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">teamId</a>(), d.<a class="code hl_function" href="classDadosOcorrencia.html#a3cfd860be942ce46480e80216c390a88">date</a>()) &gt;= <a class="code hl_variable" href="classRegraCapacidadeEquipe.html#a2983c12bb47ca43f1cc2db26c1596802">maxPesadosDia_</a>)</div>
 <div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;  <span class="comment">// limite de pesados no dia</span></div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>}</div>
 </div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="class_regra_capacidade_equipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">   23</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_regra_capacidade_equipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">RegraCapacidadeEquipe::maxActive</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_regra_capacidade_equipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">maxAtivas_</a>; }</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_regra_capacidade_equipe.html#ac59250ad69236c7eb49f8bdb004cc438">   24</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="class_regra_capacidade_equipe.html#ac59250ad69236c7eb49f8bdb004cc438">RegraCapacidadeEquipe::maxHeavyPerDay</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="class_regra_capacidade_equipe.html#a2983c12bb47ca43f1cc2db26c1596802">maxPesadosDia_</a>; }</div>
-<div class="ttc" id="aclass_dados_ocorrencia_html"><div class="ttname"><a href="class_dados_ocorrencia.html">DadosOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8h_source.html#l00011">dados_ocorrencia.h:11</a></div></div>
-<div class="ttc" id="aclass_dados_ocorrencia_html_a3cfd860be942ce46480e80216c390a88"><div class="ttname"><a href="class_dados_ocorrencia.html#a3cfd860be942ce46480e80216c390a88">DadosOcorrencia::date</a></div><div class="ttdeci">Data date() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00040">dados_ocorrencia.cpp:40</a></div></div>
-<div class="ttc" id="aclass_dados_ocorrencia_html_aafe94969ceb7f4fbf41f2aa551278f8e"><div class="ttname"><a href="class_dados_ocorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">DadosOcorrencia::teamId</a></div><div class="ttdeci">int teamId() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00046">dados_ocorrencia.cpp:46</a></div></div>
-<div class="ttc" id="aclass_dados_ocorrencia_html_aefdee6c1a9ee45aba433874690514c06"><div class="ttname"><a href="class_dados_ocorrencia.html#aefdee6c1a9ee45aba433874690514c06">DadosOcorrencia::weight</a></div><div class="ttdeci">std::string weight() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00045">dados_ocorrencia.cpp:45</a></div></div>
-<div class="ttc" id="aclass_i_repositorio_html"><div class="ttname"><a href="class_i_repositorio.html">IRepositorio</a></div><div class="ttdef"><b>Definição</b> <a href="i__repositorio_8h_source.html#l00019">i_repositorio.h:19</a></div></div>
-<div class="ttc" id="aclass_i_repositorio_html_ad518a358be2e6df8078b7894916494e8"><div class="ttname"><a href="class_i_repositorio.html#ad518a358be2e6df8078b7894916494e8">IRepositorio::countActiveByTeam</a></div><div class="ttdeci">virtual int countActiveByTeam(int idEquipe) const =0</div></div>
-<div class="ttc" id="aclass_i_repositorio_html_af3d28f8dd2d98a1563519b81c16b924e"><div class="ttname"><a href="class_i_repositorio.html#af3d28f8dd2d98a1563519b81c16b924e">IRepositorio::countHeavyByTeamAndDate</a></div><div class="ttdeci">virtual int countHeavyByTeamAndDate(int idEquipe, const Data &amp;data) const =0</div></div>
-<div class="ttc" id="aclass_regra_capacidade_equipe_html_a2983c12bb47ca43f1cc2db26c1596802"><div class="ttname"><a href="class_regra_capacidade_equipe.html#a2983c12bb47ca43f1cc2db26c1596802">RegraCapacidadeEquipe::maxPesadosDia_</a></div><div class="ttdeci">int maxPesadosDia_</div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8h_source.html#l00037">regra_capacidade_equipe.h:37</a></div></div>
-<div class="ttc" id="aclass_regra_capacidade_equipe_html_a39447017d92e6245971e716c896f71f1"><div class="ttname"><a href="class_regra_capacidade_equipe.html#a39447017d92e6245971e716c896f71f1">RegraCapacidadeEquipe::RegraCapacidadeEquipe</a></div><div class="ttdeci">RegraCapacidadeEquipe(int maxAtivas=5, int maxPesadosDia=1)</div><div class="ttdef"><b>Definição</b> <a href="#l00007">regra_capacidade_equipe.cpp:7</a></div></div>
-<div class="ttc" id="aclass_regra_capacidade_equipe_html_a3ef6610485a645e21ccf3ec147debb54"><div class="ttname"><a href="class_regra_capacidade_equipe.html#a3ef6610485a645e21ccf3ec147debb54">RegraCapacidadeEquipe::allows</a></div><div class="ttdeci">virtual bool allows(const DadosOcorrencia &amp;d) const</div><div class="ttdef"><b>Definição</b> <a href="#l00014">regra_capacidade_equipe.cpp:14</a></div></div>
-<div class="ttc" id="aclass_regra_capacidade_equipe_html_a4e62721dab294fa5f8a211a5ea0a03ff"><div class="ttname"><a href="class_regra_capacidade_equipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">RegraCapacidadeEquipe::maxActive</a></div><div class="ttdeci">int maxActive() const</div><div class="ttdef"><b>Definição</b> <a href="#l00023">regra_capacidade_equipe.cpp:23</a></div></div>
-<div class="ttc" id="aclass_regra_capacidade_equipe_html_ac59250ad69236c7eb49f8bdb004cc438"><div class="ttname"><a href="class_regra_capacidade_equipe.html#ac59250ad69236c7eb49f8bdb004cc438">RegraCapacidadeEquipe::maxHeavyPerDay</a></div><div class="ttdeci">int maxHeavyPerDay() const</div><div class="ttdef"><b>Definição</b> <a href="#l00024">regra_capacidade_equipe.cpp:24</a></div></div>
-<div class="ttc" id="aclass_regra_capacidade_equipe_html_ae0bc7515fdd440d0067a1d167276cf4e"><div class="ttname"><a href="class_regra_capacidade_equipe.html#ae0bc7515fdd440d0067a1d167276cf4e">RegraCapacidadeEquipe::~RegraCapacidadeEquipe</a></div><div class="ttdeci">virtual ~RegraCapacidadeEquipe()</div><div class="ttdef"><b>Definição</b> <a href="#l00011">regra_capacidade_equipe.cpp:11</a></div></div>
-<div class="ttc" id="aclass_regra_capacidade_equipe_html_af53caf1f1b0fa02bd8811ef980e64ea2"><div class="ttname"><a href="class_regra_capacidade_equipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">RegraCapacidadeEquipe::maxAtivas_</a></div><div class="ttdeci">int maxAtivas_</div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8h_source.html#l00036">regra_capacidade_equipe.h:36</a></div></div>
-<div class="ttc" id="aclass_regra_html_a5e2a0075f4a3a91b453fa6f9a06bbb5f"><div class="ttname"><a href="class_regra.html#a5e2a0075f4a3a91b453fa6f9a06bbb5f">Regra&lt; DadosOcorrencia &gt;::Regra</a></div><div class="ttdeci">Regra()</div><div class="ttdef"><b>Definição</b> <a href="regra_8h_source.html#l00012">regra.h:12</a></div></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">   23</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">RegraCapacidadeEquipe::maxActive</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classRegraCapacidadeEquipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">maxAtivas_</a>; }</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438">   24</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438">RegraCapacidadeEquipe::maxHeavyPerDay</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classRegraCapacidadeEquipe.html#a2983c12bb47ca43f1cc2db26c1596802">maxPesadosDia_</a>; }</div>
+<div class="ttc" id="aclassDadosOcorrencia_html"><div class="ttname"><a href="classDadosOcorrencia.html">DadosOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8h_source.html#l00011">dados_ocorrencia.h:11</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_a3cfd860be942ce46480e80216c390a88"><div class="ttname"><a href="classDadosOcorrencia.html#a3cfd860be942ce46480e80216c390a88">DadosOcorrencia::date</a></div><div class="ttdeci">Data date() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00040">dados_ocorrencia.cpp:40</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_aafe94969ceb7f4fbf41f2aa551278f8e"><div class="ttname"><a href="classDadosOcorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e">DadosOcorrencia::teamId</a></div><div class="ttdeci">int teamId() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00046">dados_ocorrencia.cpp:46</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html_aefdee6c1a9ee45aba433874690514c06"><div class="ttname"><a href="classDadosOcorrencia.html#aefdee6c1a9ee45aba433874690514c06">DadosOcorrencia::weight</a></div><div class="ttdeci">std::string weight() const</div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8cpp_source.html#l00045">dados_ocorrencia.cpp:45</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html"><div class="ttname"><a href="classIRepositorio.html">IRepositorio</a></div><div class="ttdef"><b>Definição</b> <a href="i__repositorio_8h_source.html#l00019">i_repositorio.h:19</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html_ad518a358be2e6df8078b7894916494e8"><div class="ttname"><a href="classIRepositorio.html#ad518a358be2e6df8078b7894916494e8">IRepositorio::countActiveByTeam</a></div><div class="ttdeci">virtual int countActiveByTeam(int idEquipe) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_af3d28f8dd2d98a1563519b81c16b924e"><div class="ttname"><a href="classIRepositorio.html#af3d28f8dd2d98a1563519b81c16b924e">IRepositorio::countHeavyByTeamAndDate</a></div><div class="ttdeci">virtual int countHeavyByTeamAndDate(int idEquipe, const Data &amp;data) const =0</div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_a2983c12bb47ca43f1cc2db26c1596802"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#a2983c12bb47ca43f1cc2db26c1596802">RegraCapacidadeEquipe::maxPesadosDia_</a></div><div class="ttdeci">int maxPesadosDia_</div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8h_source.html#l00037">regra_capacidade_equipe.h:37</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_a39447017d92e6245971e716c896f71f1"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#a39447017d92e6245971e716c896f71f1">RegraCapacidadeEquipe::RegraCapacidadeEquipe</a></div><div class="ttdeci">RegraCapacidadeEquipe(int maxAtivas=5, int maxPesadosDia=1)</div><div class="ttdef"><b>Definição</b> <a href="#l00007">regra_capacidade_equipe.cpp:7</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_a3ef6610485a645e21ccf3ec147debb54"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#a3ef6610485a645e21ccf3ec147debb54">RegraCapacidadeEquipe::allows</a></div><div class="ttdeci">virtual bool allows(const DadosOcorrencia &amp;d) const</div><div class="ttdef"><b>Definição</b> <a href="#l00014">regra_capacidade_equipe.cpp:14</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_a4e62721dab294fa5f8a211a5ea0a03ff"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">RegraCapacidadeEquipe::maxActive</a></div><div class="ttdeci">int maxActive() const</div><div class="ttdef"><b>Definição</b> <a href="#l00023">regra_capacidade_equipe.cpp:23</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_ac59250ad69236c7eb49f8bdb004cc438"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438">RegraCapacidadeEquipe::maxHeavyPerDay</a></div><div class="ttdeci">int maxHeavyPerDay() const</div><div class="ttdef"><b>Definição</b> <a href="#l00024">regra_capacidade_equipe.cpp:24</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_ae0bc7515fdd440d0067a1d167276cf4e"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#ae0bc7515fdd440d0067a1d167276cf4e">RegraCapacidadeEquipe::~RegraCapacidadeEquipe</a></div><div class="ttdeci">virtual ~RegraCapacidadeEquipe()</div><div class="ttdef"><b>Definição</b> <a href="#l00011">regra_capacidade_equipe.cpp:11</a></div></div>
+<div class="ttc" id="aclassRegraCapacidadeEquipe_html_af53caf1f1b0fa02bd8811ef980e64ea2"><div class="ttname"><a href="classRegraCapacidadeEquipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">RegraCapacidadeEquipe::maxAtivas_</a></div><div class="ttdeci">int maxAtivas_</div><div class="ttdef"><b>Definição</b> <a href="regra__capacidade__equipe_8h_source.html#l00036">regra_capacidade_equipe.h:36</a></div></div>
+<div class="ttc" id="aclassRegra_html_a5e2a0075f4a3a91b453fa6f9a06bbb5f"><div class="ttname"><a href="classRegra.html#a5e2a0075f4a3a91b453fa6f9a06bbb5f">Regra&lt; DadosOcorrencia &gt;::Regra</a></div><div class="ttdeci">Regra()</div><div class="ttdef"><b>Definição</b> <a href="regra_8h_source.html#l00012">regra.h:12</a></div></div>
 <div class="ttc" id="aconstantes_8h_html"><div class="ttname"><a href="constantes_8h.html">constantes.h</a></div></div>
 <div class="ttc" id="ai__repositorio_8h_html"><div class="ttname"><a href="i__repositorio_8h.html">i_repositorio.h</a></div></div>
 <div class="ttc" id="ai__repositorio_8h_html_aec1a8408721134b98f4be92ff398816f"><div class="ttname"><a href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a></div><div class="ttdeci">IRepositorio &amp; repositorio()</div><div class="ttdef"><b>Definição</b> <a href="repositorio_8cpp_source.html#l00020">repositorio.cpp:20</a></div></div>
-<div class="ttc" id="anamespace_porte_html_a08f9ca10fd9ce704e735b201211ed8cf"><div class="ttname"><a href="namespace_porte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a></div><div class="ttdeci">const std::string PESADO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00030">constantes.h:30</a></div></div>
+<div class="ttc" id="anamespacePorte_html_a08f9ca10fd9ce704e735b201211ed8cf"><div class="ttname"><a href="namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a></div><div class="ttdeci">const std::string PESADO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00030">constantes.h:30</a></div></div>
 <div class="ttc" id="aregra__capacidade__equipe_8h_html"><div class="ttname"><a href="regra__capacidade__equipe_8h.html">regra_capacidade_equipe.h</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
@@ -167,8 +146,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('regra__capacid
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="regra__capacidade__equipe_8cpp.html">regra_capacidade_equipe.cpp</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_4daaa68401ba710d3cea2ea94efbecdd.html">servicos</a></li><li class="navelem"><a href="regra__capacidade__equipe_8cpp.html">regra_capacidade_equipe.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

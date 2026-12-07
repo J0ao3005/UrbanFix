@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>UrbanFix: Código-Fonte de src/i_servico_ocorrencias.h</title>
+<title>UrbanFix: Código-Fonte de src/api/i_servico_ocorrencias.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('i__servico__ocorrencias_8h_source.html','',''); });
+$(function(){initNavTree('i__servico__ocorrencias_8h_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -126,40 +105,40 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('i__servico__oc
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment">// INTERFACE da API: cadastro e consulta de ocorrências urbanas</span></div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment">// (&quot;Cadastrar ocorrência urbana&quot; e &quot;Consultar ocorrência urbana&quot;).</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// Classe concreta: ServicoOcorrencias (servico_ocorrencias.h). Instância:</span></div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// criarServicoOcorrencias() (fabrica.h). Classe abstrata; cópia proibida.</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// IFabricaUrbanFix::criarServicoOcorrencias(). Classe abstrata; cópia proibida.</span></div>
 <div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="class_i_servico_ocorrencias.html">   15</a></span><span class="keyword">class </span><a class="code hl_function" href="class_i_servico_ocorrencias.html#aa780b3ad35d9fb4a9a702600a0bbefd2">IServicoOcorrencias</a> : <span class="keyword">public</span> <span class="keyword">virtual</span> <a class="code hl_function" href="class_i_servico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico</a>,</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>                            <span class="keyword">public</span> <a class="code hl_function" href="class_consulta.html#a655e3edfe566a78991966dd9bbd18c36">Consulta</a>&lt;Ocorrencia, FiltroOcorrencia&gt; {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classIServicoOcorrencias.html">   15</a></span><span class="keyword">class </span><a class="code hl_function" href="classIServicoOcorrencias.html#aa780b3ad35d9fb4a9a702600a0bbefd2">IServicoOcorrencias</a> : <span class="keyword">public</span> <span class="keyword">virtual</span> <a class="code hl_function" href="classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico</a>,</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>                            <span class="keyword">public</span> <a class="code hl_function" href="classConsulta.html#a655e3edfe566a78991966dd9bbd18c36">Consulta</a>&lt;Ocorrencia, FiltroOcorrencia&gt; {</div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="class_i_servico_ocorrencias.html#afc74917967c5e2682f3889fee64ce9f5">   19</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="class_i_servico_ocorrencias.html#afc74917967c5e2682f3889fee64ce9f5">~IServicoOcorrencias</a>() {}</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="classIServicoOcorrencias.html#afc74917967c5e2682f3889fee64ce9f5">   19</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classIServicoOcorrencias.html#afc74917967c5e2682f3889fee64ce9f5">~IServicoOcorrencias</a>() {}</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keyword">using </span><a class="code hl_function" href="class_i_servico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add</a>;  <span class="comment">// add(const Sessao&amp;): int continua visível ao lado de add(Regra)</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keyword">using </span><a class="code hl_function" href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add</a>;  <span class="comment">// add(const Sessao&amp;): int continua visível ao lado de add(Regra)</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="class_i_servico_ocorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">   32</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_i_servico_ocorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">registrar</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_dados_ocorrencia.html">DadosOcorrencia</a>&amp; dados, <a class="code hl_class" href="class_ocorrencia.html">Ocorrencia</a>&amp; ocorrencia, <span class="keywordtype">int</span> idSessao) = 0;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="classIServicoOcorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">   32</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIServicoOcorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">registrar</a>(<span class="keyword">const</span> <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a>&amp; dados, <a class="code hl_class" href="classOcorrencia.html">Ocorrencia</a>&amp; ocorrencia, <span class="keywordtype">int</span> idSessao) = 0;</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="class_i_servico_ocorrencias.html#a9873546cbd4679301ea49d55c6b789af">   39</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="class_colecao.html">Colecao&lt;Ocorrencia&gt;</a> <a class="code hl_function" href="class_i_servico_ocorrencias.html#a9873546cbd4679301ea49d55c6b789af">query</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_filtro_ocorrencia.html">FiltroOcorrencia</a>&amp; filtro, <span class="keywordtype">int</span> idSessao) = 0;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classIServicoOcorrencias.html#a9873546cbd4679301ea49d55c6b789af">   39</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classColecao.html">Colecao&lt;Ocorrencia&gt;</a> <a class="code hl_function" href="classIServicoOcorrencias.html#a9873546cbd4679301ea49d55c6b789af">query</a>(<span class="keyword">const</span> <a class="code hl_class" href="classFiltroOcorrencia.html">FiltroOcorrencia</a>&amp; filtro, <span class="keywordtype">int</span> idSessao) = 0;</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span></div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="class_i_servico_ocorrencias.html#ade7702fd2e75d256c8842931373b0821">   46</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="class_i_servico_ocorrencias.html#ade7702fd2e75d256c8842931373b0821">add</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_regra.html">Regra&lt;DadosOcorrencia&gt;</a>&amp; regra) = 0;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">   46</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">add</a>(<span class="keyword">const</span> <a class="code hl_class" href="classRegra.html">Regra&lt;DadosOcorrencia&gt;</a>&amp; regra) = 0;</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="class_i_servico_ocorrencias.html#aa780b3ad35d9fb4a9a702600a0bbefd2">   50</a></span>    <a class="code hl_function" href="class_i_servico_ocorrencias.html#aa780b3ad35d9fb4a9a702600a0bbefd2">IServicoOcorrencias</a>() {}</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classIServicoOcorrencias.html#aa780b3ad35d9fb4a9a702600a0bbefd2">   50</a></span>    <a class="code hl_function" href="classIServicoOcorrencias.html#aa780b3ad35d9fb4a9a702600a0bbefd2">IServicoOcorrencias</a>() {}</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
 </div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="preprocessor">#endif</span></div>
-<div class="ttc" id="aclass_colecao_html"><div class="ttname"><a href="class_colecao.html">Colecao</a></div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00014">colecao.h:14</a></div></div>
-<div class="ttc" id="aclass_consulta_html_a655e3edfe566a78991966dd9bbd18c36"><div class="ttname"><a href="class_consulta.html#a655e3edfe566a78991966dd9bbd18c36">Consulta&lt; Ocorrencia, FiltroOcorrencia &gt;::Consulta</a></div><div class="ttdeci">Consulta()</div><div class="ttdef"><b>Definição</b> <a href="consulta_8h_source.html#l00012">consulta.h:12</a></div></div>
-<div class="ttc" id="aclass_dados_ocorrencia_html"><div class="ttname"><a href="class_dados_ocorrencia.html">DadosOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8h_source.html#l00011">dados_ocorrencia.h:11</a></div></div>
-<div class="ttc" id="aclass_filtro_ocorrencia_html"><div class="ttname"><a href="class_filtro_ocorrencia.html">FiltroOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="filtro__ocorrencia_8h_source.html#l00009">filtro_ocorrencia.h:9</a></div></div>
-<div class="ttc" id="aclass_i_servico_html_a0cc734acf89e3e1fae54bca12f074ee4"><div class="ttname"><a href="class_i_servico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add</a></div><div class="ttdeci">virtual int add(const Sessao &amp;sessao)=0</div></div>
-<div class="ttc" id="aclass_i_servico_html_a9dbad1a127fc74fe481d532fdc73d2c1"><div class="ttname"><a href="class_i_servico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico::IServico</a></div><div class="ttdeci">IServico()</div><div class="ttdef"><b>Definição</b> <a href="i__servico_8h_source.html#l00032">i_servico.h:32</a></div></div>
-<div class="ttc" id="aclass_i_servico_ocorrencias_html_a5675684b130736d6a4836c6e1c4b42ef"><div class="ttname"><a href="class_i_servico_ocorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">IServicoOcorrencias::registrar</a></div><div class="ttdeci">virtual bool registrar(const DadosOcorrencia &amp;dados, Ocorrencia &amp;ocorrencia, int idSessao)=0</div></div>
-<div class="ttc" id="aclass_i_servico_ocorrencias_html_a9873546cbd4679301ea49d55c6b789af"><div class="ttname"><a href="class_i_servico_ocorrencias.html#a9873546cbd4679301ea49d55c6b789af">IServicoOcorrencias::query</a></div><div class="ttdeci">virtual Colecao&lt; Ocorrencia &gt; query(const FiltroOcorrencia &amp;filtro, int idSessao)=0</div></div>
-<div class="ttc" id="aclass_i_servico_ocorrencias_html_aa780b3ad35d9fb4a9a702600a0bbefd2"><div class="ttname"><a href="class_i_servico_ocorrencias.html#aa780b3ad35d9fb4a9a702600a0bbefd2">IServicoOcorrencias::IServicoOcorrencias</a></div><div class="ttdeci">IServicoOcorrencias()</div><div class="ttdef"><b>Definição</b> <a href="#l00050">i_servico_ocorrencias.h:50</a></div></div>
-<div class="ttc" id="aclass_i_servico_ocorrencias_html_ade7702fd2e75d256c8842931373b0821"><div class="ttname"><a href="class_i_servico_ocorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add</a></div><div class="ttdeci">virtual void add(const Regra&lt; DadosOcorrencia &gt; &amp;regra)=0</div></div>
-<div class="ttc" id="aclass_i_servico_ocorrencias_html_afc74917967c5e2682f3889fee64ce9f5"><div class="ttname"><a href="class_i_servico_ocorrencias.html#afc74917967c5e2682f3889fee64ce9f5">IServicoOcorrencias::~IServicoOcorrencias</a></div><div class="ttdeci">virtual ~IServicoOcorrencias()</div><div class="ttdef"><b>Definição</b> <a href="#l00019">i_servico_ocorrencias.h:19</a></div></div>
-<div class="ttc" id="aclass_ocorrencia_html"><div class="ttname"><a href="class_ocorrencia.html">Ocorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8h_source.html#l00011">ocorrencia.h:11</a></div></div>
-<div class="ttc" id="aclass_regra_html"><div class="ttname"><a href="class_regra.html">Regra</a></div><div class="ttdef"><b>Definição</b> <a href="regra_8h_source.html#l00009">regra.h:9</a></div></div>
+<div class="ttc" id="aclassColecao_html"><div class="ttname"><a href="classColecao.html">Colecao</a></div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00014">colecao.h:14</a></div></div>
+<div class="ttc" id="aclassConsulta_html_a655e3edfe566a78991966dd9bbd18c36"><div class="ttname"><a href="classConsulta.html#a655e3edfe566a78991966dd9bbd18c36">Consulta&lt; Ocorrencia, FiltroOcorrencia &gt;::Consulta</a></div><div class="ttdeci">Consulta()</div><div class="ttdef"><b>Definição</b> <a href="consulta_8h_source.html#l00012">consulta.h:12</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html"><div class="ttname"><a href="classDadosOcorrencia.html">DadosOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8h_source.html#l00011">dados_ocorrencia.h:11</a></div></div>
+<div class="ttc" id="aclassFiltroOcorrencia_html"><div class="ttname"><a href="classFiltroOcorrencia.html">FiltroOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="filtro__ocorrencia_8h_source.html#l00009">filtro_ocorrencia.h:9</a></div></div>
+<div class="ttc" id="aclassIServicoOcorrencias_html_a5675684b130736d6a4836c6e1c4b42ef"><div class="ttname"><a href="classIServicoOcorrencias.html#a5675684b130736d6a4836c6e1c4b42ef">IServicoOcorrencias::registrar</a></div><div class="ttdeci">virtual bool registrar(const DadosOcorrencia &amp;dados, Ocorrencia &amp;ocorrencia, int idSessao)=0</div></div>
+<div class="ttc" id="aclassIServicoOcorrencias_html_a9873546cbd4679301ea49d55c6b789af"><div class="ttname"><a href="classIServicoOcorrencias.html#a9873546cbd4679301ea49d55c6b789af">IServicoOcorrencias::query</a></div><div class="ttdeci">virtual Colecao&lt; Ocorrencia &gt; query(const FiltroOcorrencia &amp;filtro, int idSessao)=0</div></div>
+<div class="ttc" id="aclassIServicoOcorrencias_html_aa780b3ad35d9fb4a9a702600a0bbefd2"><div class="ttname"><a href="classIServicoOcorrencias.html#aa780b3ad35d9fb4a9a702600a0bbefd2">IServicoOcorrencias::IServicoOcorrencias</a></div><div class="ttdeci">IServicoOcorrencias()</div><div class="ttdef"><b>Definição</b> <a href="#l00050">i_servico_ocorrencias.h:50</a></div></div>
+<div class="ttc" id="aclassIServicoOcorrencias_html_ade7702fd2e75d256c8842931373b0821"><div class="ttname"><a href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add</a></div><div class="ttdeci">virtual void add(const Regra&lt; DadosOcorrencia &gt; &amp;regra)=0</div></div>
+<div class="ttc" id="aclassIServicoOcorrencias_html_afc74917967c5e2682f3889fee64ce9f5"><div class="ttname"><a href="classIServicoOcorrencias.html#afc74917967c5e2682f3889fee64ce9f5">IServicoOcorrencias::~IServicoOcorrencias</a></div><div class="ttdeci">virtual ~IServicoOcorrencias()</div><div class="ttdef"><b>Definição</b> <a href="#l00019">i_servico_ocorrencias.h:19</a></div></div>
+<div class="ttc" id="aclassIServico_html_a0cc734acf89e3e1fae54bca12f074ee4"><div class="ttname"><a href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">IServico::add</a></div><div class="ttdeci">virtual int add(const Sessao &amp;sessao)=0</div></div>
+<div class="ttc" id="aclassIServico_html_a9dbad1a127fc74fe481d532fdc73d2c1"><div class="ttname"><a href="classIServico.html#a9dbad1a127fc74fe481d532fdc73d2c1">IServico::IServico</a></div><div class="ttdeci">IServico()</div><div class="ttdef"><b>Definição</b> <a href="i__servico_8h_source.html#l00032">i_servico.h:32</a></div></div>
+<div class="ttc" id="aclassOcorrencia_html"><div class="ttname"><a href="classOcorrencia.html">Ocorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8h_source.html#l00011">ocorrencia.h:11</a></div></div>
+<div class="ttc" id="aclassRegra_html"><div class="ttname"><a href="classRegra.html">Regra</a></div><div class="ttdef"><b>Definição</b> <a href="regra_8h_source.html#l00009">regra.h:9</a></div></div>
 <div class="ttc" id="aconsulta_8h_html"><div class="ttname"><a href="consulta_8h.html">consulta.h</a></div></div>
 <div class="ttc" id="adados__ocorrencia_8h_html"><div class="ttname"><a href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a></div></div>
 <div class="ttc" id="afiltro__ocorrencia_8h_html"><div class="ttname"><a href="filtro__ocorrencia_8h.html">filtro_ocorrencia.h</a></div></div>
@@ -172,8 +151,8 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('i__servico__oc
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="i__servico__ocorrencias_8h.html">i_servico_ocorrencias.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_da61e3e9a357748887e3ca8d7c5a0c16.html">api</a></li><li class="navelem"><a href="i__servico__ocorrencias_8h.html">i_servico_ocorrencias.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

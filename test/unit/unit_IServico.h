@@ -1,7 +1,7 @@
 #ifndef UNIT_I_SERVICO
 #define UNIT_I_SERVICO
 
-// Testes unitários da classe IServico (src/i_servico.h, interface).
+// Testes unitários da classe IServico (src/api/i_servico.h, interface).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_IServico_constructor(void);

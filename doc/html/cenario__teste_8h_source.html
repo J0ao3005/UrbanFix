@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Código-Fonte de test/unit/cenario_teste.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
-<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -35,47 +35,22 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.18.0 -->
+<!-- Gerado por Doxygen 1.15.0 -->
 <script type="text/javascript">
-let searchBox = new SearchBox("searchBox", "search/",'.html');
+var searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded', codefold.init);
-</script>
-<script type="application/json" id="doxygen-config">
-{
-  "relPath": "",
-  "generateTreeView": true,
-  "searchEngine": true,
-  "serverBasedSearch": false,
-  "disableIndex": false,
-  "dynamicMenus": true,
-  "fullSidebar": false
-}
+$(function() { codefold.init(); });
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<div id="main-nav-mobile">
-<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
-<label class="main-menu-btn" for="main-menu-state">
-<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
-<span id="searchBoxPos1"></span>
-</div>
-</div><!-- main-nav-mobile -->
-<div id="main-nav">
-  <ul class="sm sm-dox" id="main-menu">
-    <li id="searchBoxPos2">
-        <div id="MSearchBox" class="MSearchBoxInactive">
-        <span class="left">
-          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
-          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
-          </span><span class="right">
-            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
-          </span>
-        </div>
-    </li>
-  </ul>
-</div><!-- main-nav -->
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -83,16 +58,20 @@ document.addEventListener('DOMContentLoaded', codefold.init);
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" class="ui-resizable-handle">
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-document.addEventListener('DOMContentLoaded',() => { initNavTree('cenario__teste_8h_source.html','',''); });
+$(function(){initNavTree('cenario__teste_8h_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow">
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -118,10 +97,10 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('cenario__teste
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;string&gt;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="dados__ocorrencia_8h.html">../../src/dados_ocorrencia.h</a>&quot;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="data_8h.html">../../src/data.h</a>&quot;</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="sessao_8h.html">../../src/sessao.h</a>&quot;</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="usuario_8h.html">../../src/usuario.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="data_8h.html">data.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="sessao_8h.html">sessao.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="usuario_8h.html">usuario.h</a>&quot;</span></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="comment">// Apoio aos testes unitários dos serviços: monta, com o Repositorio limpo, o</span></div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="comment">// mesmo elenco dos casos de uso do Projeto da API.</span></div>
@@ -131,54 +110,55 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('cenario__teste
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// Cada usuário tem a sua Sessao, que o teste abre no serviço que estiver testando.</span></div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">// Cópia proibida: as Sessoes apontam para os Usuarios deste objeto.</span></div>
 <div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="struct_cenario_teste.html">   18</a></span><span class="keyword">struct </span><a class="code hl_function" href="struct_cenario_teste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a> {</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="struct_cenario_teste.html#a094bd7a2b16890b1c4c2405472035f9f">   19</a></span>    <a class="code hl_class" href="class_usuario.html">Usuario</a> <a class="code hl_variable" href="struct_cenario_teste.html#a094bd7a2b16890b1c4c2405472035f9f">admin</a>, <a class="code hl_variable" href="struct_cenario_teste.html#abeea0aa32fc4509bedf3fd8cfc04b659">sistema</a>, <a class="code hl_variable" href="struct_cenario_teste.html#ad5735c8d11d1ce2d4dd94b4b69e911c8">carlos</a>, <a class="code hl_variable" href="struct_cenario_teste.html#a83d7b245fa0896b2585fe2a54048a772">pedro</a>, <a class="code hl_variable" href="struct_cenario_teste.html#a9cc649a5113e9d4c926ced3918f3fe9a">marina</a>, <a class="code hl_variable" href="struct_cenario_teste.html#ade1414fb609f0deb1d992e5fb822215d">joao</a>, <a class="code hl_variable" href="struct_cenario_teste.html#a05ce861adfb6d07d0776e8b396692b99">maria</a>;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="struct_cenario_teste.html#ad8a4eef6f2ab108d850feb24949506ea">   20</a></span>    <a class="code hl_class" href="class_sessao.html">Sessao</a> <a class="code hl_variable" href="struct_cenario_teste.html#ad8a4eef6f2ab108d850feb24949506ea">sAdmin</a>, <a class="code hl_variable" href="struct_cenario_teste.html#ac1338bdf738a805c767450372b6553c5">sSistema</a>, <a class="code hl_variable" href="struct_cenario_teste.html#a138e59aa907e5301183ec11bd4bf41d8">sCarlos</a>, <a class="code hl_variable" href="struct_cenario_teste.html#acf04dbe2e6270dd45faeb772904d5173">sPedro</a>, <a class="code hl_variable" href="struct_cenario_teste.html#afc856625df94b3039988a68d993bdb42">sMarina</a>, <a class="code hl_variable" href="struct_cenario_teste.html#a1ed72990ce6ac5e0334be29c8db9412b">sJoao</a>, <a class="code hl_variable" href="struct_cenario_teste.html#a34b55e81895e132732759dd68d153053">sMaria</a>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="structCenarioTeste.html">   18</a></span><span class="keyword">struct </span><a class="code hl_function" href="structCenarioTeste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a> {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="structCenarioTeste.html#a094bd7a2b16890b1c4c2405472035f9f">   19</a></span>    <a class="code hl_class" href="classUsuario.html">Usuario</a> <a class="code hl_variable" href="structCenarioTeste.html#a094bd7a2b16890b1c4c2405472035f9f">admin</a>, <a class="code hl_variable" href="structCenarioTeste.html#abeea0aa32fc4509bedf3fd8cfc04b659">sistema</a>, <a class="code hl_variable" href="structCenarioTeste.html#ad5735c8d11d1ce2d4dd94b4b69e911c8">carlos</a>, <a class="code hl_variable" href="structCenarioTeste.html#a83d7b245fa0896b2585fe2a54048a772">pedro</a>, <a class="code hl_variable" href="structCenarioTeste.html#a9cc649a5113e9d4c926ced3918f3fe9a">marina</a>, <a class="code hl_variable" href="structCenarioTeste.html#ade1414fb609f0deb1d992e5fb822215d">joao</a>, <a class="code hl_variable" href="structCenarioTeste.html#a05ce861adfb6d07d0776e8b396692b99">maria</a>;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="structCenarioTeste.html#ad8a4eef6f2ab108d850feb24949506ea">   20</a></span>    <a class="code hl_class" href="classSessao.html">Sessao</a> <a class="code hl_variable" href="structCenarioTeste.html#ad8a4eef6f2ab108d850feb24949506ea">sAdmin</a>, <a class="code hl_variable" href="structCenarioTeste.html#ac1338bdf738a805c767450372b6553c5">sSistema</a>, <a class="code hl_variable" href="structCenarioTeste.html#a138e59aa907e5301183ec11bd4bf41d8">sCarlos</a>, <a class="code hl_variable" href="structCenarioTeste.html#acf04dbe2e6270dd45faeb772904d5173">sPedro</a>, <a class="code hl_variable" href="structCenarioTeste.html#afc856625df94b3039988a68d993bdb42">sMarina</a>, <a class="code hl_variable" href="structCenarioTeste.html#a1ed72990ce6ac5e0334be29c8db9412b">sJoao</a>, <a class="code hl_variable" href="structCenarioTeste.html#a34b55e81895e132732759dd68d153053">sMaria</a>;</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_function" href="struct_cenario_teste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a>();</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_function" href="structCenarioTeste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a>();</div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_function" href="struct_cenario_teste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">~CenarioTeste</a>();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <a class="code hl_function" href="structCenarioTeste.html#aa64ebf56422eaf6561ea5a8ee8b4214d">~CenarioTeste</a>();</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="struct_cenario_teste.html#aac4179e94df164bb1877c351c6b50db0">   29</a></span>    <a class="code hl_function" href="struct_cenario_teste.html#aac4179e94df164bb1877c351c6b50db0">CenarioTeste</a>(<span class="keyword">const</span> <a class="code hl_function" href="struct_cenario_teste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a>&amp;);</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="struct_cenario_teste.html#aaa08825822cf9353a3d876f03efe7fd5">   30</a></span>    <a class="code hl_function" href="struct_cenario_teste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a>&amp; <a class="code hl_function" href="struct_cenario_teste.html#aaa08825822cf9353a3d876f03efe7fd5">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="struct_cenario_teste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a>&amp;);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="structCenarioTeste.html#aac4179e94df164bb1877c351c6b50db0">   29</a></span>    <a class="code hl_function" href="structCenarioTeste.html#aac4179e94df164bb1877c351c6b50db0">CenarioTeste</a>(<span class="keyword">const</span> <a class="code hl_function" href="structCenarioTeste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a>&amp;);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="structCenarioTeste.html#aaa08825822cf9353a3d876f03efe7fd5">   30</a></span>    <a class="code hl_function" href="structCenarioTeste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a>&amp; <a class="code hl_function" href="structCenarioTeste.html#aaa08825822cf9353a3d876f03efe7fd5">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="structCenarioTeste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste</a>&amp;);</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>};</div>
 </div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><a class="code hl_class" href="class_dados_ocorrencia.html">DadosOcorrencia</a> <a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="keyword">const</span> std::string&amp; local, <span class="keyword">const</span> <a class="code hl_class" href="class_data.html">Data</a>&amp; data, <span class="keyword">const</span> std::string&amp; porte,</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> <a class="code hl_function" href="cenario__teste_8h.html#a337d85d5cb6acc61a399a2bcbf0a2b4f">dadosOcorrencia</a>(<span class="keyword">const</span> std::string&amp; local, <span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; data, <span class="keyword">const</span> std::string&amp; porte,</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>                                <span class="keywordtype">int</span> equipe, <span class="keyword">const</span> std::string&amp; categoria = <span class="stringliteral">&quot;Pavimentacao&quot;</span>,</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>                                <span class="keyword">const</span> std::string&amp; foto = <span class="stringliteral">&quot;buraco.jpg&quot;</span>,</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>                                <span class="keyword">const</span> std::string&amp; horario = <span class="stringliteral">&quot;10:15&quot;</span>);</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keywordtype">void</span> <a class="code hl_function" href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* classe, <span class="keywordtype">int</span> testes);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="keywordtype">void</span> <a class="code hl_function" href="cenario__teste_8h.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="keyword">const</span> <span class="keywordtype">char</span>* classe, <span class="keywordtype">int</span> testes);</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="preprocessor">#endif</span></div>
-<div class="ttc" id="acenario__teste_8cpp_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
-<div class="ttc" id="acenario__teste_8cpp_html_ab0b0dc3ebbece911058c56e6704a0adb"><div class="ttname"><a href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a></div><div class="ttdeci">DadosOcorrencia dadosOcorrencia(const std::string &amp;local, const Data &amp;data, const std::string &amp;porte, int equipe, const std::string &amp;categoria, const std::string &amp;foto, const std::string &amp;horario)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00029">cenario_teste.cpp:29</a></div></div>
-<div class="ttc" id="aclass_dados_ocorrencia_html"><div class="ttname"><a href="class_dados_ocorrencia.html">DadosOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8h_source.html#l00011">dados_ocorrencia.h:11</a></div></div>
-<div class="ttc" id="aclass_data_html"><div class="ttname"><a href="class_data.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
-<div class="ttc" id="aclass_sessao_html"><div class="ttname"><a href="class_sessao.html">Sessao</a></div><div class="ttdef"><b>Definição</b> <a href="sessao_8h_source.html#l00008">sessao.h:8</a></div></div>
-<div class="ttc" id="aclass_usuario_html"><div class="ttname"><a href="class_usuario.html">Usuario</a></div><div class="ttdef"><b>Definição</b> <a href="usuario_8h_source.html#l00011">usuario.h:11</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html_a337d85d5cb6acc61a399a2bcbf0a2b4f"><div class="ttname"><a href="cenario__teste_8h.html#a337d85d5cb6acc61a399a2bcbf0a2b4f">dadosOcorrencia</a></div><div class="ttdeci">DadosOcorrencia dadosOcorrencia(const std::string &amp;local, const Data &amp;data, const std::string &amp;porte, int equipe, const std::string &amp;categoria=&quot;Pavimentacao&quot;, const std::string &amp;foto=&quot;buraco.jpg&quot;, const std::string &amp;horario=&quot;10:15&quot;)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00029">cenario_teste.cpp:29</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8h.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
+<div class="ttc" id="aclassDadosOcorrencia_html"><div class="ttname"><a href="classDadosOcorrencia.html">DadosOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8h_source.html#l00011">dados_ocorrencia.h:11</a></div></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="aclassSessao_html"><div class="ttname"><a href="classSessao.html">Sessao</a></div><div class="ttdef"><b>Definição</b> <a href="sessao_8h_source.html#l00008">sessao.h:8</a></div></div>
+<div class="ttc" id="aclassUsuario_html"><div class="ttname"><a href="classUsuario.html">Usuario</a></div><div class="ttdef"><b>Definição</b> <a href="usuario_8h_source.html#l00011">usuario.h:11</a></div></div>
 <div class="ttc" id="adados__ocorrencia_8h_html"><div class="ttname"><a href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a></div></div>
 <div class="ttc" id="adata_8h_html"><div class="ttname"><a href="data_8h.html">data.h</a></div></div>
 <div class="ttc" id="asessao_8h_html"><div class="ttname"><a href="sessao_8h.html">sessao.h</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_a05ce861adfb6d07d0776e8b396692b99"><div class="ttname"><a href="struct_cenario_teste.html#a05ce861adfb6d07d0776e8b396692b99">CenarioTeste::maria</a></div><div class="ttdeci">Usuario maria</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_a094bd7a2b16890b1c4c2405472035f9f"><div class="ttname"><a href="struct_cenario_teste.html#a094bd7a2b16890b1c4c2405472035f9f">CenarioTeste::admin</a></div><div class="ttdeci">Usuario admin</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_a138e59aa907e5301183ec11bd4bf41d8"><div class="ttname"><a href="struct_cenario_teste.html#a138e59aa907e5301183ec11bd4bf41d8">CenarioTeste::sCarlos</a></div><div class="ttdeci">Sessao sCarlos</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_a1ed72990ce6ac5e0334be29c8db9412b"><div class="ttname"><a href="struct_cenario_teste.html#a1ed72990ce6ac5e0334be29c8db9412b">CenarioTeste::sJoao</a></div><div class="ttdeci">Sessao sJoao</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_a34b55e81895e132732759dd68d153053"><div class="ttname"><a href="struct_cenario_teste.html#a34b55e81895e132732759dd68d153053">CenarioTeste::sMaria</a></div><div class="ttdeci">Sessao sMaria</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_a3cfb3f9ca1946b0c3c54fce1e044b62c"><div class="ttname"><a href="struct_cenario_teste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste::CenarioTeste</a></div><div class="ttdeci">CenarioTeste()</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00011">cenario_teste.cpp:11</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_a83d7b245fa0896b2585fe2a54048a772"><div class="ttname"><a href="struct_cenario_teste.html#a83d7b245fa0896b2585fe2a54048a772">CenarioTeste::pedro</a></div><div class="ttdeci">Usuario pedro</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_a9cc649a5113e9d4c926ced3918f3fe9a"><div class="ttname"><a href="struct_cenario_teste.html#a9cc649a5113e9d4c926ced3918f3fe9a">CenarioTeste::marina</a></div><div class="ttdeci">Usuario marina</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_aaa08825822cf9353a3d876f03efe7fd5"><div class="ttname"><a href="struct_cenario_teste.html#aaa08825822cf9353a3d876f03efe7fd5">CenarioTeste::operator=</a></div><div class="ttdeci">CenarioTeste &amp; operator=(const CenarioTeste &amp;)</div></div>
-<div class="ttc" id="astruct_cenario_teste_html_aac4179e94df164bb1877c351c6b50db0"><div class="ttname"><a href="struct_cenario_teste.html#aac4179e94df164bb1877c351c6b50db0">CenarioTeste::CenarioTeste</a></div><div class="ttdeci">CenarioTeste(const CenarioTeste &amp;)</div></div>
-<div class="ttc" id="astruct_cenario_teste_html_abeea0aa32fc4509bedf3fd8cfc04b659"><div class="ttname"><a href="struct_cenario_teste.html#abeea0aa32fc4509bedf3fd8cfc04b659">CenarioTeste::sistema</a></div><div class="ttdeci">Usuario sistema</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_ac1338bdf738a805c767450372b6553c5"><div class="ttname"><a href="struct_cenario_teste.html#ac1338bdf738a805c767450372b6553c5">CenarioTeste::sSistema</a></div><div class="ttdeci">Sessao sSistema</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_acf04dbe2e6270dd45faeb772904d5173"><div class="ttname"><a href="struct_cenario_teste.html#acf04dbe2e6270dd45faeb772904d5173">CenarioTeste::sPedro</a></div><div class="ttdeci">Sessao sPedro</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_ad5735c8d11d1ce2d4dd94b4b69e911c8"><div class="ttname"><a href="struct_cenario_teste.html#ad5735c8d11d1ce2d4dd94b4b69e911c8">CenarioTeste::carlos</a></div><div class="ttdeci">Usuario carlos</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_ad8a4eef6f2ab108d850feb24949506ea"><div class="ttname"><a href="struct_cenario_teste.html#ad8a4eef6f2ab108d850feb24949506ea">CenarioTeste::sAdmin</a></div><div class="ttdeci">Sessao sAdmin</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_ade1414fb609f0deb1d992e5fb822215d"><div class="ttname"><a href="struct_cenario_teste.html#ade1414fb609f0deb1d992e5fb822215d">CenarioTeste::joao</a></div><div class="ttdeci">Usuario joao</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
-<div class="ttc" id="astruct_cenario_teste_html_afc856625df94b3039988a68d993bdb42"><div class="ttname"><a href="struct_cenario_teste.html#afc856625df94b3039988a68d993bdb42">CenarioTeste::sMarina</a></div><div class="ttdeci">Sessao sMarina</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a05ce861adfb6d07d0776e8b396692b99"><div class="ttname"><a href="structCenarioTeste.html#a05ce861adfb6d07d0776e8b396692b99">CenarioTeste::maria</a></div><div class="ttdeci">Usuario maria</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a094bd7a2b16890b1c4c2405472035f9f"><div class="ttname"><a href="structCenarioTeste.html#a094bd7a2b16890b1c4c2405472035f9f">CenarioTeste::admin</a></div><div class="ttdeci">Usuario admin</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a138e59aa907e5301183ec11bd4bf41d8"><div class="ttname"><a href="structCenarioTeste.html#a138e59aa907e5301183ec11bd4bf41d8">CenarioTeste::sCarlos</a></div><div class="ttdeci">Sessao sCarlos</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a1ed72990ce6ac5e0334be29c8db9412b"><div class="ttname"><a href="structCenarioTeste.html#a1ed72990ce6ac5e0334be29c8db9412b">CenarioTeste::sJoao</a></div><div class="ttdeci">Sessao sJoao</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a34b55e81895e132732759dd68d153053"><div class="ttname"><a href="structCenarioTeste.html#a34b55e81895e132732759dd68d153053">CenarioTeste::sMaria</a></div><div class="ttdeci">Sessao sMaria</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a3cfb3f9ca1946b0c3c54fce1e044b62c"><div class="ttname"><a href="structCenarioTeste.html#a3cfb3f9ca1946b0c3c54fce1e044b62c">CenarioTeste::CenarioTeste</a></div><div class="ttdeci">CenarioTeste()</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00011">cenario_teste.cpp:11</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a83d7b245fa0896b2585fe2a54048a772"><div class="ttname"><a href="structCenarioTeste.html#a83d7b245fa0896b2585fe2a54048a772">CenarioTeste::pedro</a></div><div class="ttdeci">Usuario pedro</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_a9cc649a5113e9d4c926ced3918f3fe9a"><div class="ttname"><a href="structCenarioTeste.html#a9cc649a5113e9d4c926ced3918f3fe9a">CenarioTeste::marina</a></div><div class="ttdeci">Usuario marina</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_aa64ebf56422eaf6561ea5a8ee8b4214d"><div class="ttname"><a href="structCenarioTeste.html#aa64ebf56422eaf6561ea5a8ee8b4214d">CenarioTeste::~CenarioTeste</a></div><div class="ttdeci">~CenarioTeste()</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00027">cenario_teste.cpp:27</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_aaa08825822cf9353a3d876f03efe7fd5"><div class="ttname"><a href="structCenarioTeste.html#aaa08825822cf9353a3d876f03efe7fd5">CenarioTeste::operator=</a></div><div class="ttdeci">CenarioTeste &amp; operator=(const CenarioTeste &amp;)</div></div>
+<div class="ttc" id="astructCenarioTeste_html_aac4179e94df164bb1877c351c6b50db0"><div class="ttname"><a href="structCenarioTeste.html#aac4179e94df164bb1877c351c6b50db0">CenarioTeste::CenarioTeste</a></div><div class="ttdeci">CenarioTeste(const CenarioTeste &amp;)</div></div>
+<div class="ttc" id="astructCenarioTeste_html_abeea0aa32fc4509bedf3fd8cfc04b659"><div class="ttname"><a href="structCenarioTeste.html#abeea0aa32fc4509bedf3fd8cfc04b659">CenarioTeste::sistema</a></div><div class="ttdeci">Usuario sistema</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_ac1338bdf738a805c767450372b6553c5"><div class="ttname"><a href="structCenarioTeste.html#ac1338bdf738a805c767450372b6553c5">CenarioTeste::sSistema</a></div><div class="ttdeci">Sessao sSistema</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_acf04dbe2e6270dd45faeb772904d5173"><div class="ttname"><a href="structCenarioTeste.html#acf04dbe2e6270dd45faeb772904d5173">CenarioTeste::sPedro</a></div><div class="ttdeci">Sessao sPedro</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_ad5735c8d11d1ce2d4dd94b4b69e911c8"><div class="ttname"><a href="structCenarioTeste.html#ad5735c8d11d1ce2d4dd94b4b69e911c8">CenarioTeste::carlos</a></div><div class="ttdeci">Usuario carlos</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_ad8a4eef6f2ab108d850feb24949506ea"><div class="ttname"><a href="structCenarioTeste.html#ad8a4eef6f2ab108d850feb24949506ea">CenarioTeste::sAdmin</a></div><div class="ttdeci">Sessao sAdmin</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_ade1414fb609f0deb1d992e5fb822215d"><div class="ttname"><a href="structCenarioTeste.html#ade1414fb609f0deb1d992e5fb822215d">CenarioTeste::joao</a></div><div class="ttdeci">Usuario joao</div><div class="ttdef"><b>Definição</b> <a href="#l00019">cenario_teste.h:19</a></div></div>
+<div class="ttc" id="astructCenarioTeste_html_afc856625df94b3039988a68d993bdb42"><div class="ttname"><a href="structCenarioTeste.html#afc856625df94b3039988a68d993bdb42">CenarioTeste::sMarina</a></div><div class="ttdeci">Sessao sMarina</div><div class="ttdef"><b>Definição</b> <a href="#l00020">cenario_teste.h:20</a></div></div>
 <div class="ttc" id="ausuario_8h_html"><div class="ttname"><a href="usuario_8h.html">usuario.h</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
@@ -187,7 +167,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('cenario__teste
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="cenario__teste_8h.html">cenario_teste.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>
 </body>

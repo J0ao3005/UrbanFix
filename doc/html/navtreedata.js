@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "UrbanFix", "index.html", [
-    [ "UrbanFix — Sprints 3 a 6", "index.html", "index" ],
+    [ "UrbanFix — Sprints 3 a 7", "index.html", "index" ],
     [ "Namespaces", "namespaces.html", [
       [ "Lista de namespaces", "namespaces.html", "namespaces_dup" ],
       [ "Membros do namespace", "namespacemembers.html", [
@@ -57,13 +57,13 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "alerta_8cpp.html",
-"class_pendencia_s_l_a.html#a727f2354fbcf83a0c15c17f1d4e03135",
-"globals_func_r.html",
-"unit___data_8cpp.html#a202f0d9fd19c52291218f2bfb9a5e226",
-"unit___i_servico_usuarios_8cpp.html#a59cb0f4d2f3bd7ea31b6c899ae9ae741",
-"unit___sessao_8h.html#a37e8584e90618edf63526263d8ead6ba"
+"classOcorrencia.html#a0250ed06e3f02076abdb553bc5afd220",
+"functions_func_~.html",
+"unit__DadosOcorrencia_8h.html#a443a888e801f742cae0eb2c6914ce937",
+"unit__IRepositorio_8h.html#a4d78e8c76831a9366616e44c58bd592c",
+"unit__ServicoOcorrencias_8cpp.html#a5b649e299e4af7bcf67784b4fee6aa98"
 ];
 
-const SYNCONMSG = 'clique para desativar a sincronização do painel';
-const SYNCOFFMSG = 'clique para ativar a sincronização do painel';
-const LISTOFALLMEMBERS = 'Mostrar lista completa dos membros';
+var SYNCONMSG = 'clique para desativar a sincronização do painel';
+var SYNCOFFMSG = 'clique para ativar a sincronização do painel';
+var LISTOFALLMEMBERS = 'Mostrar lista completa dos membros';

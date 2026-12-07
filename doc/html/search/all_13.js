@@ -1,5 +1,29 @@
 var searchData=
 [
-  ['qt_20dll_20windows_20mingw_0',['Arquitetura Qt / DLL (Windows / MinGW)',['../index.html#autotoc_md6',1,'']]],
-  ['query_1',['query',['../class_consulta.html#a04d95069ddc4651f5b047ba24331f0d4',1,'Consulta::query()'],['../class_i_servico_ocorrencias.html#a9873546cbd4679301ea49d55c6b789af',1,'IServicoOcorrencias::query()'],['../class_i_servico_ordens_servico.html#ad3aa74340b49d06120e63fcec190300b',1,'IServicoOrdensServico::query(const FiltroHistorico &amp;filtro, int idSessao)=0'],['../class_i_servico_ordens_servico.html#ab886bf15f887eee57cdf359e27e05801',1,'IServicoOrdensServico::query(const FiltroAlerta &amp;filtro, int idSessao)=0'],['../class_servico_ocorrencias.html#ad9c6304eaac4756d41c0e9ce97191f98',1,'ServicoOcorrencias::query()'],['../class_servico_ordens_servico.html#aae62f2fa9595f12655845fbc32b79c9d',1,'ServicoOrdensServico::query(const FiltroHistorico &amp;f, int idSessao)'],['../class_servico_ordens_servico.html#ab255f038fbc0d9c5f9ecd9155d91af2b',1,'ServicoOrdensServico::query(const FiltroAlerta &amp;f, int idSessao)']]]
+  ['papel_0',['Papel',['../namespacePapel.html',1,'']]],
+  ['papel_5f_1',['papel_',['../classDadosUsuario.html#ac129ce4ce37dab7e257d3494df46e321',1,'DadosUsuario']]],
+  ['papelcadastravel_2',['papelCadastravel',['../utilitarios_8cpp.html#a26f576e89ed957c1fbceefc8439fd15b',1,'papelCadastravel(const std::string &amp;papel):&#160;utilitarios.cpp'],['../utilitarios_8h.html#a26f576e89ed957c1fbceefc8439fd15b',1,'papelCadastravel(const std::string &amp;papel):&#160;utilitarios.cpp']]],
+  ['papelcomequipe_3',['papelComEquipe',['../utilitarios_8cpp.html#aef573b14276b2853c6498a64537c6a2c',1,'papelComEquipe(const std::string &amp;papel):&#160;utilitarios.cpp'],['../utilitarios_8h.html#aef573b14276b2853c6498a64537c6a2c',1,'papelComEquipe(const std::string &amp;papel):&#160;utilitarios.cpp']]],
+  ['patterns_20sprints_205_20a_207_4',['Design Patterns (Sprints 5 a 7)',['../index.html#autotoc_md11',1,'']]],
+  ['pedro_5',['pedro',['../structCenarioTeste.html#a83d7b245fa0896b2585fe2a54048a772',1,'CenarioTeste']]],
+  ['pendencia_5fsla_2ecpp_6',['pendencia_sla.cpp',['../pendencia__sla_8cpp.html',1,'']]],
+  ['pendencia_5fsla_2eh_7',['pendencia_sla.h',['../pendencia__sla_8h.html',1,'']]],
+  ['pendenciasla_8',['PendenciaSLA',['../classPendenciaSLA.html',1,'PendenciaSLA'],['../classPendenciaSLA.html#a68e3de6288c7830ddb66e309c56978be',1,'PendenciaSLA::PendenciaSLA(int id=0, int idOcorrencia=0, int idEquipe=0, const std::string &amp;estado=&quot;Aberta&quot;)'],['../classPendenciaSLA.html#a727f2354fbcf83a0c15c17f1d4e03135',1,'PendenciaSLA::PendenciaSLA(const PendenciaSLA &amp;outra)']]],
+  ['pendenciassla_5f_9',['pendenciasSLA_',['../classRepositorio.html#af43a566af107121b43d5dfd4cf2c1201',1,'Repositorio']]],
+  ['pendingsla_10',['pendingSla',['../classIServicoOrdensServico.html#a91a45ca9e989d67e9c352186c2d4054f',1,'IServicoOrdensServico::pendingSla()'],['../classServicoOrdensServico.html#a2c261088b71f077cf28539b90435f2d5',1,'ServicoOrdensServico::pendingSla()']]],
+  ['pendingslaid_11',['pendingSlaId',['../classAlerta.html#a63d34a34dec224accb3efbd5d4314c26',1,'Alerta']]],
+  ['pendingslas_12',['pendingSlas',['../classIRepositorio.html#a7a504e9d1db26fecb307905f41b82b22',1,'IRepositorio::pendingSlas()'],['../classRepositorio.html#a5f1751ed9d8fb9f30f04272286c3c866',1,'Repositorio::pendingSlas()']]],
+  ['pesado_13',['PESADO',['../namespacePorte.html#a08f9ca10fd9ce704e735b201211ed8cf',1,'Porte']]],
+  ['photo_14',['photo',['../classDadosOcorrencia.html#af00bab9153b60ec9a24c85356abe6f1e',1,'DadosOcorrencia']]],
+  ['place_15',['place',['../classDadosOcorrencia.html#a4cec2bf4e0b86dfca1926b3ab4b784b6',1,'DadosOcorrencia']]],
+  ['por_20interfaces_16',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md6',1,'']]],
+  ['porte_17',['Porte',['../namespacePorte.html',1,'']]],
+  ['porte_5f_18',['porte_',['../classDadosOcorrencia.html#ab7eac2af6055874289817469ca402ea2',1,'DadosOcorrencia']]],
+  ['portevalido_19',['porteValido',['../utilitarios_8cpp.html#ab064e0fe8cbf6b0c13477feba2e4bb07',1,'porteValido(const std::string &amp;porte):&#160;utilitarios.cpp'],['../utilitarios_8h.html#ab064e0fe8cbf6b0c13477feba2e4bb07',1,'porteValido(const std::string &amp;porte):&#160;utilitarios.cpp']]],
+  ['pos_5f_20',['pos_',['../classIterador.html#af558ecf158fb7468679b822937e51203',1,'Iterador']]],
+  ['prepare_21',['prepare',['../classServicoOrdensServico.html#af5e8b44cfb3d5acc7714caa66ec743b5',1,'ServicoOrdensServico']]],
+  ['produto_20e_20testes_20de_20console_20linux_20ou_20windows_20mingw_22',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md9',1,'']]],
+  ['proofphoto_23',['proofPhoto',['../classExecucaoOS.html#a333db8f82e78c05a5b20803371ce36de',1,'ExecucaoOS']]],
+  ['proximoid_5f_24',['proximoId_',['../classRepositorio.html#a173b5ce78bd71c67231121db45b39a61',1,'Repositorio']]],
+  ['proximoidsessao_5f_25',['proximoIdSessao_',['../classServico.html#aba46e5801a2e44924190ef0eeb8b24b0',1,'Servico']]]
 ];
