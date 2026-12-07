@@ -1,7 +1,7 @@
 #ifndef UNIT_CONSULTA
 #define UNIT_CONSULTA
 
-// Testes unitários da classe Consulta (src/consulta.h, interface).
+// Testes unitários da classe Consulta (src/api/consulta.h, interface).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_Consulta_constructor(void);

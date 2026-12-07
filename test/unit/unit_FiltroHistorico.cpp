@@ -3,7 +3,7 @@
 
 #include "unit_FiltroHistorico.h"
 #include "cenario_teste.h"
-#include "../../src/filtro_historico.h"
+#include "filtro_historico.h"
 
 namespace {
 /** Saída: o filtro do CT-02 de "Consultar histórico de OS" (outubro/2026, cidadão 8). */

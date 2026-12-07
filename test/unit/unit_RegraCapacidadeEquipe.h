@@ -1,7 +1,7 @@
 #ifndef UNIT_REGRA_CAPACIDADE_EQUIPE
 #define UNIT_REGRA_CAPACIDADE_EQUIPE
 
-// Testes unitários da classe RegraCapacidadeEquipe (src/regra_capacidade_equipe.h).
+// Testes unitários da classe RegraCapacidadeEquipe (src/servicos/regra_capacidade_equipe.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_RegraCapacidadeEquipe_constructor(void);

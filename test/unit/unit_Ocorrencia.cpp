@@ -3,8 +3,8 @@
 
 #include "unit_Ocorrencia.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/ocorrencia.h"
+#include "constantes.h"
+#include "ocorrencia.h"
 
 namespace {
 /** Saída: a ocorrência 101 ("Buraco na via", equipe 2) aberta pelo Cidadão 7. */

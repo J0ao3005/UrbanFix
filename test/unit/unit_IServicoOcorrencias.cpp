@@ -6,9 +6,9 @@
 
 #include "unit_IServicoOcorrencias.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/fabrica.h"
-#include "../../src/servico_ocorrencias.h"
+#include "constantes.h"
+#include "fabrica.h"
+#include "servico_ocorrencias.h"
 
 // Testes da INTERFACE IServicoOcorrencias: criação pela fábrica e uso somente pela interface.
 

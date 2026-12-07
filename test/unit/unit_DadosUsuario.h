@@ -1,7 +1,7 @@
 #ifndef UNIT_DADOS_USUARIO
 #define UNIT_DADOS_USUARIO
 
-// Testes unitários da classe DadosUsuario (src/dados_usuario.h).
+// Testes unitários da classe DadosUsuario (src/dominio/dados_usuario.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_DadosUsuario_constructor(void);

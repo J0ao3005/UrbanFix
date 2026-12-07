@@ -1,7 +1,7 @@
 #ifndef UNIT_SESSAO
 #define UNIT_SESSAO
 
-// Testes unitários da classe Sessao (src/sessao.h).
+// Testes unitários da classe Sessao (src/dominio/sessao.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_Sessao_constructor(void);

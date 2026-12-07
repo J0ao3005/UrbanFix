@@ -5,9 +5,9 @@
 
 #include "unit_Colecao.h"
 #include "cenario_teste.h"
-#include "../../src/colecao.h"
-#include "../../src/constantes.h"
-#include "../../src/ocorrencia.h"
+#include "colecao.h"
+#include "constantes.h"
+#include "ocorrencia.h"
 
 namespace {
 /** Saída: coleção com 0, 10, 20, ..., 90. */

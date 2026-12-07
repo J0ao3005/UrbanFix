@@ -2,10 +2,10 @@
 
 #include <iostream>
 
-#include "../../src/constantes.h"
-#include "../../src/dados_usuario.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/servico_usuarios.h"
+#include "constantes.h"
+#include "dados_usuario.h"
+#include "i_repositorio.h"
+#include "servico_usuarios.h"
 
 // Cadastra o elenco pelo próprio serviço (assim os ids e as validações são os reais).
 CenarioTeste::CenarioTeste()

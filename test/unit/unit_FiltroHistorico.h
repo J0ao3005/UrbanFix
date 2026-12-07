@@ -1,7 +1,7 @@
 #ifndef UNIT_FILTRO_HISTORICO
 #define UNIT_FILTRO_HISTORICO
 
-// Testes unitários da classe FiltroHistorico (src/filtro_historico.h).
+// Testes unitários da classe FiltroHistorico (src/dominio/filtro_historico.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_FiltroHistorico_constructor(void);

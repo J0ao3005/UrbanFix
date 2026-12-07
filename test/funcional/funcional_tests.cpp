@@ -6,21 +6,23 @@
 #include <ctime>
 #include <iostream>
 
-#include "../../src/constantes.h"
-#include "../../src/fabrica.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/i_servico_ocorrencias.h"
-#include "../../src/i_servico_ordens_servico.h"
-#include "../../src/i_servico_usuarios.h"
+#include "constantes.h"
+#include "i_fabrica_urbanfix.h"
+#include "i_repositorio.h"
+#include "i_servico_ocorrencias.h"
+#include "i_servico_ordens_servico.h"
+#include "i_servico_usuarios.h"
 
-// Os testes funcionais usam SOMENTE a API pública: interfaces (i_*.h, regra.h,
-// consulta.h) e a fábrica. Nenhuma classe concreta é incluída aqui.
+// Os testes funcionais usam SOMENTE a API pública do componente: a fábrica abstrata
+// IFabricaUrbanFix, as interfaces (i_*.h, regra.h, consulta.h) e os objetos de
+// domínio. O Makefile os compila sem acesso a src/servicos; o Repositorio
+// (IRepositorio) é consultado apenas como oráculo para conferir os resultados.
 
 namespace {
 
 /**
- * Dono de um objeto criado pela fábrica: libera com delete ao sair do escopo.
- * Entrada (construtor): ponteiro devolvido por criar...(). Saída (operator*): o objeto pela interface.
+ * Dona da fábrica do componente: libera a fábrica (e tudo o que ela criou) ao sair do escopo.
+ * Entrada (construtor): ponteiro devolvido por criarFabricaUrbanFix(). Saída (operator*): a fábrica.
  */
 template <class T>
 class Dono {
@@ -78,8 +80,8 @@ void cadastroFuncionalTest() {
     // carga inicial
     Usuario admin(1, DadosUsuario("Admin", Data(1975, 1, 1), "Prefeitura", Papel::ADMINISTRADOR));
     Sessao sessaoAdmin(admin);
-    Dono<IServicoUsuarios> donoUsuarios(criarServicoUsuarios());
-    IServicoUsuarios& usuarios = *donoUsuarios;
+    Dono<IFabricaUrbanFix> fabrica(criarFabricaUrbanFix());
+    IServicoUsuarios& usuarios = (*fabrica).criarServicoUsuarios();
     int idAdmin = usuarios.add(sessaoAdmin);
     assert(idAdmin > 0);
 
@@ -112,10 +114,8 @@ void cadastroFuncionalTest() {
     ok("Somente o Administrador cadastra usuarios");
 
     // --- Cadastrar ocorrência urbana (com a regra de capacidade da prefeitura) ---
-    Dono<IServicoOcorrencias> donoOcorrencias(criarServicoOcorrencias());
-    IServicoOcorrencias& ocorrencias = *donoOcorrencias;
-    Dono<Regra<DadosOcorrencia> > donoCapacidade(criarRegraCapacidadeEquipe());  // 5 ativas e 1 Pesado por dia
-    Regra<DadosOcorrencia>& capacidade = *donoCapacidade;
+    IServicoOcorrencias& ocorrencias = (*fabrica).criarServicoOcorrencias();
+    Regra<DadosOcorrencia>& capacidade = (*fabrica).criarRegraCapacidadeEquipe(5, 1);  // 5 ativas e 1 Pesado por dia
     ocorrencias.add(capacidade);
     int idJoao = ocorrencias.add(sessaoJoao);
 
@@ -184,8 +184,8 @@ void atendimentoFuncionalTest() {
 
     Usuario admin(1, DadosUsuario("Admin", Data(1975, 1, 1), "Prefeitura", Papel::ADMINISTRADOR));
     Sessao sessaoAdmin(admin);
-    Dono<IServicoUsuarios> donoUsuarios(criarServicoUsuarios());
-    IServicoUsuarios& usuarios = *donoUsuarios;
+    Dono<IFabricaUrbanFix> fabrica(criarFabricaUrbanFix());
+    IServicoUsuarios& usuarios = (*fabrica).criarServicoUsuarios();
     int idAdmin = usuarios.add(sessaoAdmin);
 
     Usuario carlos, pedro, joao, maria, marina;
@@ -197,10 +197,8 @@ void atendimentoFuncionalTest() {
     Sessao sessaoCarlos(carlos), sessaoPedro(pedro), sessaoJoao(joao), sessaoMaria(maria), sessaoMarina(marina);
 
     // João abre 4 ocorrências da equipe 2 e Maria abre 1
-    Dono<IServicoOcorrencias> donoOcorrencias(criarServicoOcorrencias());
-    IServicoOcorrencias& ocorrencias = *donoOcorrencias;
-    Dono<Regra<DadosOcorrencia> > donoCapacidade(criarRegraCapacidadeEquipe());  // 5 ativas e 1 Pesado por dia
-    Regra<DadosOcorrencia>& capacidade = *donoCapacidade;
+    IServicoOcorrencias& ocorrencias = (*fabrica).criarServicoOcorrencias();
+    Regra<DadosOcorrencia>& capacidade = (*fabrica).criarRegraCapacidadeEquipe(5, 1);  // 5 ativas e 1 Pesado por dia
     ocorrencias.add(capacidade);
     int idJoaoOc = ocorrencias.add(sessaoJoao);
     int idMariaOc = ocorrencias.add(sessaoMaria);
@@ -212,8 +210,7 @@ void atendimentoFuncionalTest() {
     assert(ocorrencias.registrar(ocorrencia("Rua E, 5", Data(2026, 10, 9), Porte::LEVE, 2, "Iluminacao"), o5, idMariaOc));
 
     // --- fila da equipe ---
-    Dono<IServicoOrdensServico> donoOrdens(criarServicoOrdensServico());
-    IServicoOrdensServico& ordens = *donoOrdens;
+    IServicoOrdensServico& ordens = (*fabrica).criarServicoOrdensServico();
     int idCarlos = ordens.add(sessaoCarlos);
     int idPedro = ordens.add(sessaoPedro);
     assert(ordens.listPending(2, idCarlos).size() == 5);
@@ -305,12 +302,10 @@ void complexFuncionalTest() {
     Usuario sistema(2, DadosUsuario("Sistema", Data(1980, 1, 1), "Prefeitura", Papel::SISTEMA));
     Sessao sessaoAdmin(admin), sessaoSistema(sistema);
 
-    Dono<IServicoUsuarios> donoUsuarios(criarServicoUsuarios());
-    IServicoUsuarios& usuarios = *donoUsuarios;
-    Dono<IServicoOcorrencias> donoOcorrencias(criarServicoOcorrencias());
-    IServicoOcorrencias& ocorrencias = *donoOcorrencias;
-    Dono<IServicoOrdensServico> donoOrdens(criarServicoOrdensServico());
-    IServicoOrdensServico& ordens = *donoOrdens;
+    Dono<IFabricaUrbanFix> fabrica(criarFabricaUrbanFix());
+    IServicoUsuarios& usuarios = (*fabrica).criarServicoUsuarios();
+    IServicoOcorrencias& ocorrencias = (*fabrica).criarServicoOcorrencias();
+    IServicoOrdensServico& ordens = (*fabrica).criarServicoOrdensServico();
     int idAdmin = usuarios.add(sessaoAdmin);
 
     Usuario carlos, pedro, marina, rafael, joao, maria;
@@ -325,8 +320,7 @@ void complexFuncionalTest() {
     ok("Administrador cadastra 2 equipes, 2 gestores e 2 cidadaos");
 
     // duas regras plugadas pela prefeitura cliente
-    Dono<Regra<DadosOcorrencia> > donoCapacidade(criarRegraCapacidadeEquipe());  // 5 ativas e 1 Pesado por dia
-    Regra<DadosOcorrencia>& capacidade = *donoCapacidade;
+    Regra<DadosOcorrencia>& capacidade = (*fabrica).criarRegraCapacidadeEquipe(5, 1);  // 5 ativas e 1 Pesado por dia
     RegraCategoriasPermitidas categorias;
     ocorrencias.add(capacidade);
     ocorrencias.add(categorias);

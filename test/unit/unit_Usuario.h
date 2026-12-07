@@ -1,7 +1,7 @@
 #ifndef UNIT_USUARIO
 #define UNIT_USUARIO
 
-// Testes unitários da classe Usuario (src/usuario.h).
+// Testes unitários da classe Usuario (src/dominio/usuario.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_Usuario_constructor(void);

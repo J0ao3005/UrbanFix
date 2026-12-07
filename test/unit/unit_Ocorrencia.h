@@ -1,7 +1,7 @@
 #ifndef UNIT_OCORRENCIA
 #define UNIT_OCORRENCIA
 
-// Testes unitários da classe Ocorrencia (src/ocorrencia.h).
+// Testes unitários da classe Ocorrencia (src/dominio/ocorrencia.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_Ocorrencia_constructor(void);

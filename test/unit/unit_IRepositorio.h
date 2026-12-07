@@ -1,7 +1,7 @@
 #ifndef UNIT_I_REPOSITORIO
 #define UNIT_I_REPOSITORIO
 
-// Testes unitários da classe IRepositorio (src/i_repositorio.h, interface).
+// Testes unitários da classe IRepositorio (src/persistencia/i_repositorio.h, interface).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_IRepositorio_constructor(void);

@@ -1,7 +1,7 @@
 #ifndef UNIT_ALERTA
 #define UNIT_ALERTA
 
-// Testes unitários da classe Alerta (src/alerta.h).
+// Testes unitários da classe Alerta (src/dominio/alerta.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_Alerta_constructor(void);

@@ -1,7 +1,7 @@
 #ifndef UNIT_I_SERVICO_OCORRENCIAS
 #define UNIT_I_SERVICO_OCORRENCIAS
 
-// Testes unitários da classe IServicoOcorrencias (src/i_servico_ocorrencias.h, interface).
+// Testes unitários da classe IServicoOcorrencias (src/api/i_servico_ocorrencias.h, interface).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_IServicoOcorrencias_constructor(void);

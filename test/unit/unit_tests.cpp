@@ -3,15 +3,17 @@
 
 #include "unit_tests.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/fabrica.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/regra_capacidade_equipe.h"
-#include "../../src/repositorio.h"
-#include "../../src/servico_ocorrencias.h"
-#include "../../src/servico_ordens_servico.h"
-#include "../../src/servico_usuarios.h"
-#include "../../src/utilitarios.h"
+#include "constantes.h"
+#include "fabrica.h"
+#include "fabrica_urbanfix.h"
+#include "i_fabrica_urbanfix.h"
+#include "i_repositorio.h"
+#include "regra_capacidade_equipe.h"
+#include "repositorio.h"
+#include "servico_ocorrencias.h"
+#include "servico_ordens_servico.h"
+#include "servico_usuarios.h"
+#include "utilitarios.h"
 
 void unit_aparar(void) {
     assert(aparar("  Rua Treze, 23 \t\r\n") == "Rua Treze, 23");
@@ -116,6 +118,18 @@ void unit_criarRegraCapacidadeEquipe(void) {
     delete outra;
 }
 
+void unit_criarFabricaUrbanFix(void) {
+    IFabricaUrbanFix* a = criarFabricaUrbanFix();
+    IFabricaUrbanFix* b = criarFabricaUrbanFix();
+    assert(a != 0 && b != 0 && a != b);  // fábricas independentes
+    assert(dynamic_cast<FabricaUrbanFix*>(a) != 0);
+    assert(a->quantidadeObjetos() == 0);
+    a->criarServicoUsuarios();
+    assert(a->quantidadeObjetos() == 1 && b->quantidadeObjetos() == 0);
+    delete a;  // libera a fábrica e o que ela criou
+    delete b;
+}
+
 void run_unit_tests_globals(void) {
     unit_aparar();
     unit_textoParaData();
@@ -130,5 +144,6 @@ void run_unit_tests_globals(void) {
     unit_criarServicoOcorrencias();
     unit_criarServicoOrdensServico();
     unit_criarRegraCapacidadeEquipe();
-    aprovado("funcoes globais", 13);
+    unit_criarFabricaUrbanFix();
+    aprovado("funcoes globais", 14);
 }

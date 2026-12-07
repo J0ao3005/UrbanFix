@@ -3,8 +3,8 @@
 
 #include "unit_Servico.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/servico.h"
+#include "constantes.h"
+#include "servico.h"
 
 namespace {
 

@@ -3,8 +3,8 @@
 
 #include "unit_Sessao.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/sessao.h"
+#include "constantes.h"
+#include "sessao.h"
 
 namespace {
 const Usuario JOAO(7, DadosUsuario("Joao Silva", Data(1998, 5, 20), "Comunidade", Papel::CIDADAO));

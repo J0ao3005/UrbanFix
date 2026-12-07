@@ -1,7 +1,7 @@
 #ifndef UNIT_SERVICO
 #define UNIT_SERVICO
 
-// Testes unitários da classe Servico (src/servico.h).
+// Testes unitários da classe Servico (src/servicos/servico.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_Servico_constructor(void);

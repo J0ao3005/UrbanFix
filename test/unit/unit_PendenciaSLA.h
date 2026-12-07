@@ -1,7 +1,7 @@
 #ifndef UNIT_PENDENCIA_S_L_A
 #define UNIT_PENDENCIA_S_L_A
 
-// Testes unitários da classe PendenciaSLA (src/pendencia_sla.h).
+// Testes unitários da classe PendenciaSLA (src/dominio/pendencia_sla.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_PendenciaSLA_constructor(void);

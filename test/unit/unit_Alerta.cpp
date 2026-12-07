@@ -3,7 +3,7 @@
 
 #include "unit_Alerta.h"
 #include "cenario_teste.h"
-#include "../../src/alerta.h"
+#include "alerta.h"
 
 void unit_Alerta_constructor(void) {
     Alerta vazio;

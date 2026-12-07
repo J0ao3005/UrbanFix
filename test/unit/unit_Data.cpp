@@ -4,7 +4,7 @@
 
 #include "unit_Data.h"
 #include "cenario_teste.h"
-#include "../../src/data.h"
+#include "data.h"
 
 void unit_Data_constructor(void) {
     Data nula;

@@ -3,7 +3,7 @@
 
 #include "unit_FiltroAlerta.h"
 #include "cenario_teste.h"
-#include "../../src/filtro_alerta.h"
+#include "filtro_alerta.h"
 
 // FiltroAlerta não tem critérios (a Sessao delimita os alertas); os testes
 // garantem que a forma canônica funciona e pode ser usada por valor.

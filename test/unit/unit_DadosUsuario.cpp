@@ -3,8 +3,8 @@
 
 #include "unit_DadosUsuario.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/dados_usuario.h"
+#include "constantes.h"
+#include "dados_usuario.h"
 
 namespace {
 /** Saída: os dados de Carlos Mendes do CT-01 de "Cadastrar usuário". */

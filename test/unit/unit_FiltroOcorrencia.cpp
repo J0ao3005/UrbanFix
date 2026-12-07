@@ -3,8 +3,8 @@
 
 #include "unit_FiltroOcorrencia.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/filtro_ocorrencia.h"
+#include "constantes.h"
+#include "filtro_ocorrencia.h"
 
 namespace {
 /** Saída: o filtro do CT-01 de "Consultar ocorrência urbana" (outubro/2026, Confirmada). */

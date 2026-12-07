@@ -3,7 +3,7 @@
 
 #include "unit_Consulta.h"
 #include "cenario_teste.h"
-#include "../../src/consulta.h"
+#include "consulta.h"
 
 // Consulta<T, F> é uma INTERFACE (todas as consultas da API têm o nome query e o
 // tipo do filtro escolhe qual roda). É testada com uma implementação de teste.

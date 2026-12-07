@@ -6,10 +6,10 @@
 
 #include "unit_IServicoOrdensServico.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/fabrica.h"
-#include "../../src/i_repositorio.h"
-#include "../../src/servico_ordens_servico.h"
+#include "constantes.h"
+#include "fabrica.h"
+#include "i_repositorio.h"
+#include "servico_ordens_servico.h"
 
 // Testes da INTERFACE IServicoOrdensServico: criação pela fábrica e uso somente pela
 // interface (inclusive pelas duas interfaces Consulta que ela estende).
@@ -130,6 +130,18 @@ void unit_IServicoOrdensServico_queryAlertas(void) {
     delete s;
 }
 
+void unit_IServicoOrdensServico_pendingSla(void) {
+    CenarioTeste c;
+    IServicoOrdensServico* s = criarServicoOrdensServico();
+    int oc = abrir(c.joao, "Rua A", Data(2026, 1, 2));
+    s->generatePendingAlerts(s->add(c.sSistema));
+    int idMarina = s->add(c.sMarina);
+    PendenciaSLA p;
+    assert(s->pendingSla(s->query(FiltroAlerta(), idMarina).at(0).pendingSlaId(), p, idMarina));
+    assert(p.occurrenceId() == oc);
+    delete s;
+}
+
 void run_unit_tests_IServicoOrdensServico(void) {
     unit_IServicoOrdensServico_constructor();
     unit_IServicoOrdensServico_destructor();
@@ -141,5 +153,6 @@ void run_unit_tests_IServicoOrdensServico(void) {
     unit_IServicoOrdensServico_slaPercentage();
     unit_IServicoOrdensServico_generatePendingAlerts();
     unit_IServicoOrdensServico_queryAlertas();
-    aprovado("IServicoOrdensServico", 10);
+    unit_IServicoOrdensServico_pendingSla();
+    aprovado("IServicoOrdensServico", 11);
 }

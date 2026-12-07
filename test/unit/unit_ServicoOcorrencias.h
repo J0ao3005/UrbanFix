@@ -1,7 +1,7 @@
 #ifndef UNIT_SERVICO_OCORRENCIAS
 #define UNIT_SERVICO_OCORRENCIAS
 
-// Testes unitários da classe ServicoOcorrencias (src/servico_ocorrencias.h).
+// Testes unitários da classe ServicoOcorrencias (src/servicos/servico_ocorrencias.h).
 // Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).
 
 void unit_ServicoOcorrencias_constructor(void);

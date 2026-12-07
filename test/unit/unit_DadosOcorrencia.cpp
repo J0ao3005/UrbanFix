@@ -4,8 +4,8 @@
 
 #include "unit_DadosOcorrencia.h"
 #include "cenario_teste.h"
-#include "../../src/constantes.h"
-#include "../../src/dados_ocorrencia.h"
+#include "constantes.h"
+#include "dados_ocorrencia.h"
 
 namespace {
 /** Saída: os dados do CT-01 de "Cadastrar ocorrência urbana". */
