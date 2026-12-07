@@ -101,6 +101,14 @@ public:
      */
     virtual Colecao<Alerta> query(const FiltroAlerta& f, int idSessao);
 
+    /**
+     * Consulta uma pendência de SLA.
+     * Entradas: idPendencia, pendencia (saída) e idSessao.
+     * Escopo: Gestor Público e Administrador, qualquer pendência; Equipe de Campo, só as da própria equipe.
+     * Saída: true se a pendência existe e está no escopo ('pendencia' recebe a cópia); false caso contrário.
+     */
+    virtual bool pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const;
+
 private:
     ServicoOrdensServico(const ServicoOrdensServico&);             // cópia proibida
     ServicoOrdensServico& operator=(const ServicoOrdensServico&);  // atribuição proibida

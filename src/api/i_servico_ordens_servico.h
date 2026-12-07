@@ -9,12 +9,13 @@
 #include "filtro_historico.h"
 #include "i_servico.h"
 #include "ocorrencia.h"
+#include "pendencia_sla.h"
 
 // INTERFACE da API: execução de Ordens de Serviço, histórico, SLA e alertas
 // ("Registrar execução de OS", "Consultar histórico de OS e cumprimento de SLA" e
 // "Alerta sobre pendência de SLA"). Implementa o contrato Consulta duas vezes.
 // Classe concreta: ServicoOrdensServico (servico_ordens_servico.h). Instância:
-// criarServicoOrdensServico() (fabrica.h). Classe abstrata; cópia proibida.
+// IFabricaUrbanFix::criarServicoOrdensServico(). Classe abstrata; cópia proibida.
 class IServicoOrdensServico : public virtual IServico,
                               public Consulta<ExecucaoOS, FiltroHistorico>,
                               public Consulta<Alerta, FiltroAlerta> {
@@ -83,6 +84,16 @@ public:
      * Saída: alertas do usuário ligados a pendências abertas.
      */
     virtual Colecao<Alerta> query(const FiltroAlerta& filtro, int idSessao) = 0;
+
+    /**
+     * Consulta uma pendência de SLA (usada para detalhar os alertas).
+     * Entradas: idPendencia, pendencia (saída) e idSessao.
+     * Escopo: Gestor Público e Administrador veem qualquer pendência; Equipe de Campo,
+     *         só as da própria equipe; outros papéis, nenhuma.
+     * Saída: true se a pendência existe e está no escopo (nesse caso 'pendencia' recebe uma
+     *        cópia); false caso contrário ('pendencia' não muda).
+     */
+    virtual bool pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const = 0;
 
 protected:
     /** Construtor protegido. Entradas: nenhuma. */

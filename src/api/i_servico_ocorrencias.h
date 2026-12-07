@@ -11,7 +11,7 @@
 // INTERFACE da API: cadastro e consulta de ocorrências urbanas
 // ("Cadastrar ocorrência urbana" e "Consultar ocorrência urbana").
 // Classe concreta: ServicoOcorrencias (servico_ocorrencias.h). Instância:
-// criarServicoOcorrencias() (fabrica.h). Classe abstrata; cópia proibida.
+// IFabricaUrbanFix::criarServicoOcorrencias(). Classe abstrata; cópia proibida.
 class IServicoOcorrencias : public virtual IServico,
                             public Consulta<Ocorrencia, FiltroOcorrencia> {
 public:

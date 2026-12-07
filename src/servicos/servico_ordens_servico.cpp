@@ -238,3 +238,15 @@ Colecao<Alerta> ServicoOrdensServico::query(const FiltroAlerta&, int idSessao) {
     }
     return resultado;
 }
+
+// Pendência de SLA no escopo do papel (detalhe de alertas).
+bool ServicoOrdensServico::pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const {
+    const Usuario* u = user(idSessao);
+    if (!u) return false;
+    const PendenciaSLA* p = repositorio().findPendingSla(idPendencia);
+    if (!p) return false;
+    bool permitido = visaoTotal(u->role()) || (u->role() == Papel::EQUIPE_CAMPO && u->teamId() == p->teamId());
+    if (!permitido) return false;
+    pendencia = *p;
+    return true;
+}

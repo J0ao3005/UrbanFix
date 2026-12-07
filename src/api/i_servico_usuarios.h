@@ -7,8 +7,8 @@
 #include "usuario.h"
 
 // INTERFACE da API: cadastro de usuários (funcionalidade "Cadastrar usuário").
-// Classe concreta: ServicoUsuarios (servico_usuarios.h). Instância: criarServicoUsuarios()
-// (fabrica.h). Classe abstrata; cópia proibida (herdada de IServico).
+// Classe concreta: ServicoUsuarios (servico_usuarios.h). Instância:
+// IFabricaUrbanFix::criarServicoUsuarios(). Classe abstrata; cópia proibida (herdada de IServico).
 class IServicoUsuarios : public virtual IServico {
 public:
     /** Destrutor virtual. Entradas: nenhuma. Saída: nenhuma. */
