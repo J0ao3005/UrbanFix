@@ -1,4 +1,4 @@
 var pendencia__sla_8h =
 [
-    [ "PendenciaSLA", "classPendenciaSLA.html", "classPendenciaSLA" ]
+    [ "PendenciaSLA", "class_pendencia_s_l_a.html", "class_pendencia_s_l_a" ]
 ];

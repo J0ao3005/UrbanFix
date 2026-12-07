@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Componentes membro</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,22 +35,47 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.15.0 -->
+<!-- Gerado por Doxygen 1.18.0 -->
 <script type="text/javascript">
-var searchBox = new SearchBox("searchBox", "search/",'.html');
+let searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-$(function() { codefold.init(); });
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Localizar',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -58,20 +83,16 @@ $(function() {
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" style="-moz-user-select:none;" 
-       class="ui-resizable-handle">
+  <div id="splitbar" class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('functions_m.html','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('functions_m.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -89,17 +110,19 @@ $(function(){initNavTree('functions_m.html','',''); });
 </div>
 
 <div class="contents">
-<div class="textblock">Lista de todas as classes membro com referência para as classes a que pertencem:</div>
+<div class="textblock">Lista de todas as classes membro com referência para as classes a que pertencem:</div><br/>
+<div class="qindex"><a class="qindex" href="functions.html#index_a">A</a><div class="alphasepar"></div><a class="qindex" href="functions_b.html#index_b">B</a><div class="alphasepar"></div><a class="qindex" href="functions_c.html#index_c">C</a><div class="alphasepar"></div><a class="qindex" href="functions_d.html#index_d">D</a><div class="alphasepar"></div><a class="qindex" href="functions_e.html#index_e">E</a><div class="alphasepar"></div><a class="qindex" href="functions_f.html#index_f">F</a><div class="alphasepar"></div><a class="qindex" href="functions_g.html#index_g">G</a><div class="alphasepar"></div><a class="qindex" href="functions_h.html#index_h">H</a><div class="alphasepar"></div><a class="qindex" href="functions_i.html#index_i">I</a><div class="alphasepar"></div><a class="qindex" href="functions_j.html#index_j">J</a><div class="alphasepar"></div><a class="qindex" href="functions_k.html#index_k">K</a><div class="alphasepar"></div><a class="qindex" href="functions_l.html#index_l">L</a><div class="alphasepar"></div><a class="qindex" href="functions_m.html#index_m">M</a><div class="alphasepar"></div><a class="qindex" href="functions_n.html#index_n">N</a><div class="alphasepar"></div><a class="qindex" href="functions_o.html#index_o">O</a><div class="alphasepar"></div><a class="qindex" href="functions_p.html#index_p">P</a><div class="alphasepar"></div><a class="qindex" href="functions_q.html#index_q">Q</a><div class="alphasepar"></div><a class="qindex" href="functions_r.html#index_r">R</a><div class="alphasepar"></div><a class="qindex" href="functions_s.html#index_s">S</a><div class="alphasepar"></div><a class="qindex" href="functions_t.html#index_t">T</a><div class="alphasepar"></div><a class="qindex" href="functions_u.html#index_u">U</a><div class="alphasepar"></div><a class="qindex" href="functions_v.html#index_v">V</a><div class="alphasepar"></div><a class="qindex" href="functions_w.html#index_w">W</a><div class="alphasepar"></div><a class="qindex" href="functions_y.html#index_y">Y</a><div class="alphasepar"></div><a class="qindex" href="functions_~.html#index_~">~</a></div>
+
 
 <h3 class="doxsection"><a id="index_m" name="index_m"></a>- m -</h3><ul>
-<li>maria&#160;:&#160;<a class="el" href="structCenarioTeste.html#a05ce861adfb6d07d0776e8b396692b99">CenarioTeste</a></li>
-<li>marina&#160;:&#160;<a class="el" href="structCenarioTeste.html#a9cc649a5113e9d4c926ced3918f3fe9a">CenarioTeste</a></li>
-<li>maxActive()&#160;:&#160;<a class="el" href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">RegraCapacidadeEquipe</a></li>
-<li>maxAtivas_&#160;:&#160;<a class="el" href="classRegraCapacidadeEquipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">RegraCapacidadeEquipe</a></li>
-<li>maxHeavyPerDay()&#160;:&#160;<a class="el" href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438">RegraCapacidadeEquipe</a></li>
-<li>maxPesadosDia_&#160;:&#160;<a class="el" href="classRegraCapacidadeEquipe.html#a2983c12bb47ca43f1cc2db26c1596802">RegraCapacidadeEquipe</a></li>
-<li>mes_&#160;:&#160;<a class="el" href="classData.html#a6ae9ca8ed89367d6c0d329f55c327bb7">Data</a></li>
-<li>month()&#160;:&#160;<a class="el" href="classData.html#ace122dff1acb120059fbf41c6b0975fb">Data</a></li>
+<li>maria&#160;:&#160;<a class="el" href="struct_cenario_teste.html#a05ce861adfb6d07d0776e8b396692b99">CenarioTeste</a></li>
+<li>marina&#160;:&#160;<a class="el" href="struct_cenario_teste.html#a9cc649a5113e9d4c926ced3918f3fe9a">CenarioTeste</a></li>
+<li>maxActive()&#160;:&#160;<a class="el" href="class_regra_capacidade_equipe.html#a4e62721dab294fa5f8a211a5ea0a03ff">RegraCapacidadeEquipe</a></li>
+<li>maxAtivas_&#160;:&#160;<a class="el" href="class_regra_capacidade_equipe.html#af53caf1f1b0fa02bd8811ef980e64ea2">RegraCapacidadeEquipe</a></li>
+<li>maxHeavyPerDay()&#160;:&#160;<a class="el" href="class_regra_capacidade_equipe.html#ac59250ad69236c7eb49f8bdb004cc438">RegraCapacidadeEquipe</a></li>
+<li>maxPesadosDia_&#160;:&#160;<a class="el" href="class_regra_capacidade_equipe.html#a2983c12bb47ca43f1cc2db26c1596802">RegraCapacidadeEquipe</a></li>
+<li>mes_&#160;:&#160;<a class="el" href="class_data.html#a6ae9ca8ed89367d6c0d329f55c327bb7">Data</a></li>
+<li>month()&#160;:&#160;<a class="el" href="class_data.html#ace122dff1acb120059fbf41c6b0975fb">Data</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
@@ -107,7 +130,7 @@ $(function(){initNavTree('functions_m.html','',''); });
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>
 </body>

@@ -1,4 +1,4 @@
 var usuario_8h =
 [
-    [ "Usuario", "classUsuario.html", "classUsuario" ]
+    [ "Usuario", "class_usuario.html", "class_usuario" ]
 ];

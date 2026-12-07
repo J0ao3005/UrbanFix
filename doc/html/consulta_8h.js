@@ -1,4 +1,4 @@
 var consulta_8h =
 [
-    [ "Consulta&lt; T, F &gt;", "classConsulta.html", "classConsulta" ]
+    [ "Consulta&lt; T, F &gt;", "class_consulta.html", "class_consulta" ]
 ];

@@ -1,0 +1,208 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_Consulta.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___consulta_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_Consulta.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit___consulta_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="unit___consulta_8h.html">unit_Consulta.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="cenario__teste_8h.html">cenario_teste.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="consulta_8h.html">../../src/consulta.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment">// Consulta&lt;T, F&gt; é uma INTERFACE (todas as consultas da API têm o nome query e o</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// tipo do filtro escolhe qual roda). É testada com uma implementação de teste.</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keywordtype">int</span> destruidas = 0;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">struct </span>FiltroMaximo {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordtype">int</span> maximo;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>};</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">class </span>ConsultaNumeros : <span class="keyword">public</span> <a class="code hl_class" href="class_consulta.html">Consulta</a>&lt;int, FiltroMaximo&gt; {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keyword">virtual</span> ~ConsultaNumeros() { ++destruidas; }</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">virtual</span> Colecao&lt;int&gt; query(<span class="keyword">const</span> FiltroMaximo&amp; f, <span class="keywordtype">int</span> idSessao) {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>        Colecao&lt;int&gt; r;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <span class="keywordflow">if</span> (idSessao != 1) <span class="keywordflow">return</span> r;  <span class="comment">// fora do escopo: coleção vazia</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 1; i &lt;= f.maximo; ++i) r.<a class="code hl_function" href="class_colecao.html#a47f3df618798f7af27380d773bdd8dc1">add</a>(i);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        <span class="keywordflow">return</span> r;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    }</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>};</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>}  <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="}">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="unit___consulta_8cpp.html#a8814b2719fbaa0f2b2d19099fb0ac737">   34</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___consulta_8cpp.html#a8814b2719fbaa0f2b2d19099fb0ac737">unit_Consulta_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    ConsultaNumeros c;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <a class="code hl_class" href="class_consulta.html">Consulta&lt;int, FiltroMaximo&gt;</a>&amp; <span class="keyword">interface </span>= c;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    (void)interface;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>}</div>
+</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="foldopen" id="foldopen00040" data-start="{" data-end="}">
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="unit___consulta_8cpp.html#aca6caef238a5f870450f7d3dcf5e76e5">   40</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___consulta_8cpp.html#aca6caef238a5f870450f7d3dcf5e76e5">unit_Consulta_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    destruidas = 0;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <a class="code hl_class" href="class_consulta.html">Consulta&lt;int, FiltroMaximo&gt;</a>* c = <span class="keyword">new</span> ConsultaNumeros();</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keyword">delete</span> c;  <span class="comment">// destrutor virtual</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    assert(destruidas == 1);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>}</div>
+</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="unit___consulta_8cpp.html#ae00063c6195bdcb215e16fd6599656a8">   47</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___consulta_8cpp.html#ae00063c6195bdcb215e16fd6599656a8">unit_Consulta_query</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    ConsultaNumeros impl;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <a class="code hl_class" href="class_consulta.html">Consulta&lt;int, FiltroMaximo&gt;</a>&amp; c = impl;</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    FiltroMaximo tres = {3};</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;int&gt;</a> r = c.<a class="code hl_function" href="class_consulta.html#a04d95069ddc4651f5b047ba24331f0d4">query</a>(tres, 1);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    assert(r.<a class="code hl_function" href="class_colecao.html#a115b0e7923ad5f0822fbbc61b03c1121">size</a>() == 3 &amp;&amp; r.<a class="code hl_function" href="class_colecao.html#a884f7c64157cc691d381c05d7ba0bdc1">at</a>(0) == 1 &amp;&amp; r.<a class="code hl_function" href="class_colecao.html#a884f7c64157cc691d381c05d7ba0bdc1">at</a>(2) == 3);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    assert(c.<a class="code hl_function" href="class_consulta.html#a04d95069ddc4651f5b047ba24331f0d4">query</a>(tres, 2).empty());  <span class="comment">// outra sessão: vazia, sem erro</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}</div>
+</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="unit___consulta_8cpp.html#a7a5a593c3e057f45190ae9858af7c444">   56</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___consulta_8cpp.html#a7a5a593c3e057f45190ae9858af7c444">run_unit_tests_Consulta</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_function" href="unit___consulta_8cpp.html#a8814b2719fbaa0f2b2d19099fb0ac737">unit_Consulta_constructor</a>();</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_function" href="unit___consulta_8cpp.html#aca6caef238a5f870450f7d3dcf5e76e5">unit_Consulta_destructor</a>();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <a class="code hl_function" href="unit___consulta_8cpp.html#ae00063c6195bdcb215e16fd6599656a8">unit_Consulta_query</a>();</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <a class="code hl_function" href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="stringliteral">&quot;Consulta&quot;</span>, 3);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
+</div>
+<div class="ttc" id="acenario__teste_8cpp_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html"><div class="ttname"><a href="cenario__teste_8h.html">cenario_teste.h</a></div></div>
+<div class="ttc" id="aclass_colecao_html"><div class="ttname"><a href="class_colecao.html">Colecao</a></div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00014">colecao.h:14</a></div></div>
+<div class="ttc" id="aclass_colecao_html_a115b0e7923ad5f0822fbbc61b03c1121"><div class="ttname"><a href="class_colecao.html#a115b0e7923ad5f0822fbbc61b03c1121">Colecao::size</a></div><div class="ttdeci">int size() const</div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00134">colecao.h:134</a></div></div>
+<div class="ttc" id="aclass_colecao_html_a47f3df618798f7af27380d773bdd8dc1"><div class="ttname"><a href="class_colecao.html#a47f3df618798f7af27380d773bdd8dc1">Colecao::add</a></div><div class="ttdeci">void add(const T &amp;item)</div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00116">colecao.h:116</a></div></div>
+<div class="ttc" id="aclass_colecao_html_a884f7c64157cc691d381c05d7ba0bdc1"><div class="ttname"><a href="class_colecao.html#a884f7c64157cc691d381c05d7ba0bdc1">Colecao::at</a></div><div class="ttdeci">const T &amp; at(int indice) const</div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00125">colecao.h:125</a></div></div>
+<div class="ttc" id="aclass_consulta_html"><div class="ttname"><a href="class_consulta.html">Consulta</a></div><div class="ttdef"><b>Definição</b> <a href="consulta_8h_source.html#l00009">consulta.h:9</a></div></div>
+<div class="ttc" id="aclass_consulta_html_a04d95069ddc4651f5b047ba24331f0d4"><div class="ttname"><a href="class_consulta.html#a04d95069ddc4651f5b047ba24331f0d4">Consulta::query</a></div><div class="ttdeci">virtual Colecao&lt; T &gt; query(const F &amp;filtro, int idSessao)=0</div></div>
+<div class="ttc" id="aconsulta_8h_html"><div class="ttname"><a href="consulta_8h.html">consulta.h</a></div></div>
+<div class="ttc" id="aunit___consulta_8cpp_html_a7a5a593c3e057f45190ae9858af7c444"><div class="ttname"><a href="unit___consulta_8cpp.html#a7a5a593c3e057f45190ae9858af7c444">run_unit_tests_Consulta</a></div><div class="ttdeci">void run_unit_tests_Consulta(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00056">unit_Consulta.cpp:56</a></div></div>
+<div class="ttc" id="aunit___consulta_8cpp_html_a8814b2719fbaa0f2b2d19099fb0ac737"><div class="ttname"><a href="unit___consulta_8cpp.html#a8814b2719fbaa0f2b2d19099fb0ac737">unit_Consulta_constructor</a></div><div class="ttdeci">void unit_Consulta_constructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00034">unit_Consulta.cpp:34</a></div></div>
+<div class="ttc" id="aunit___consulta_8cpp_html_aca6caef238a5f870450f7d3dcf5e76e5"><div class="ttname"><a href="unit___consulta_8cpp.html#aca6caef238a5f870450f7d3dcf5e76e5">unit_Consulta_destructor</a></div><div class="ttdeci">void unit_Consulta_destructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00040">unit_Consulta.cpp:40</a></div></div>
+<div class="ttc" id="aunit___consulta_8cpp_html_ae00063c6195bdcb215e16fd6599656a8"><div class="ttname"><a href="unit___consulta_8cpp.html#ae00063c6195bdcb215e16fd6599656a8">unit_Consulta_query</a></div><div class="ttdeci">void unit_Consulta_query(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00047">unit_Consulta.cpp:47</a></div></div>
+<div class="ttc" id="aunit___consulta_8h_html"><div class="ttname"><a href="unit___consulta_8h.html">unit_Consulta.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___consulta_8cpp.html">unit_Consulta.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

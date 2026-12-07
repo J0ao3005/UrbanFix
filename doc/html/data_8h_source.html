@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Código-Fonte de src/data.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,22 +35,47 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.15.0 -->
+<!-- Gerado por Doxygen 1.18.0 -->
 <script type="text/javascript">
-var searchBox = new SearchBox("searchBox", "search/",'.html');
+let searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-$(function() { codefold.init(); });
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Localizar',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -58,20 +83,16 @@ $(function() {
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" style="-moz-user-select:none;" 
-       class="ui-resizable-handle">
+  <div id="splitbar" class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('data_8h_source.html','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('data_8h_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -102,89 +123,88 @@ $(function(){initNavTree('data_8h_source.html','',''); });
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="comment">// para indicar &quot;sem limite&quot;. Também concentra as conversões de horário (HH:MM)</span></div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="comment">// e de instantes (time_t, em segundos), usados nos prazos e no tempo de resolução.</span></div>
 <div class="foldopen" id="foldopen00010" data-start="{" data-end="};">
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="classData.html">   10</a></span><span class="keyword">class </span><a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a> {</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="class_data.html">   10</a></span><span class="keyword">class </span><a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a> {</div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="comment">// ---------------- forma canônica ----------------</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>();</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>();</div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(<span class="keywordtype">int</span> ano, <span class="keywordtype">int</span> mes, <span class="keywordtype">int</span> dia);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(<span class="keywordtype">int</span> ano, <span class="keywordtype">int</span> mes, <span class="keywordtype">int</span> dia);</div>
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(<span class="keyword">const</span> <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra);</div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; <a class="code hl_function" href="classData.html#a4288ff71d5a7b22110b16846fec5a46f">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; <a class="code hl_function" href="class_data.html#a4288ff71d5a7b22110b16846fec5a46f">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra);</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span></div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classData.html#aab31956423290f0d62dcca47ab4d16dd">~Data</a>();</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keyword">virtual</span> <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">~Data</a>();</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="comment">// ---------------- consultas ----------------</span></div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classData.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64">year</a>() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classData.html#ace122dff1acb120059fbf41c6b0975fb">month</a>() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classData.html#af8baf811d51adfa1ade5e67401d9a8d2">day</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_data.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64">year</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_data.html#ace122dff1acb120059fbf41c6b0975fb">month</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_data.html#af8baf811d51adfa1ade5e67401d9a8d2">day</a>() <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span></div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classData.html#a0693535e64514ebdea90a3d3b94ba9ac">valid</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_data.html#a0693535e64514ebdea90a3d3b94ba9ac">valid</a>() <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span></div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classData.html#af0c867ee0a1b0916ce50e9966cd252ef">isNull</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_data.html#af0c867ee0a1b0916ce50e9966cd252ef">isNull</a>() <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span></div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classData.html#a764680287fc3239bfa3cfc6bc7080da4">key</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_data.html#a764680287fc3239bfa3cfc6bc7080da4">key</a>() <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span></div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordtype">long</span> <a class="code hl_function" href="classData.html#ac814d867d981a5a1499dea37dcd300d5">toDays</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordtype">long</span> <a class="code hl_function" href="class_data.html#ac814d867d981a5a1499dea37dcd300d5">toDays</a>() <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span></div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    std::string <a class="code hl_function" href="classData.html#a41710bc8c45113c5e7da2f763147e913">toString</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    std::string <a class="code hl_function" href="class_data.html#a41710bc8c45113c5e7da2f763147e913">toString</a>() <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span> </div>
 <div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="comment">// ---------------- comparações ----------------</span></div>
 <div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="comment">// Entrada: outra data. Saída: resultado da comparação pela chave AAAAMMDD.</span></div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classData.html#a8815bdb2e7688f8cf4d46c24662bc9ae">operator==</a>(<span class="keyword">const</span> <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classData.html#ac2d5c784772307d7c55f3f1391dfb1b8">operator!=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classData.html#af034b31d8f08295b5f57e3f62504ae0d">operator&lt;</a>(<span class="keyword">const</span> <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="classData.html#aff58ce7b187c8c8920a908fa29236163">operator&lt;=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_data.html#a8815bdb2e7688f8cf4d46c24662bc9ae">operator==</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_data.html#ac2d5c784772307d7c55f3f1391dfb1b8">operator!=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_data.html#af034b31d8f08295b5f57e3f62504ae0d">operator&lt;</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_data.html#aff58ce7b187c8c8920a908fa29236163">operator&lt;=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; outra) <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <span class="comment">// ---------------- utilitários (estáticos) ----------------</span></div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span></div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keyword">static</span> <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a> <a class="code hl_function" href="classData.html#aa3e1b32497071dfcf0a10b54ff7db152">today</a>();</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keyword">static</span> <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a> <a class="code hl_function" href="class_data.html#aa3e1b32497071dfcf0a10b54ff7db152">today</a>();</div>
 <div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span></div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classData.html#a4b891f8a23e1acd50584660acd4fbcd9">daysInMonth</a>(<span class="keywordtype">int</span> ano, <span class="keywordtype">int</span> mes);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_data.html#a4b891f8a23e1acd50584660acd4fbcd9">daysInMonth</a>(<span class="keywordtype">int</span> ano, <span class="keywordtype">int</span> mes);</div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">validTime</a>(<span class="keyword">const</span> std::string&amp; hhmm);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="class_data.html#a49d00e88cb7d57d63e8d48717ef4b0a1">validTime</a>(<span class="keyword">const</span> std::string&amp; hhmm);</div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span></div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classData.html#adb00a6d7015adc53890027338e59b44d">timeToMinutes</a>(<span class="keyword">const</span> std::string&amp; hhmm);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keyword">static</span> <span class="keywordtype">int</span> <a class="code hl_function" href="class_data.html#adb00a6d7015adc53890027338e59b44d">timeToMinutes</a>(<span class="keyword">const</span> std::string&amp; hhmm);</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span></div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keyword">static</span> std::time_t <a class="code hl_function" href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">timestamp</a>(<span class="keyword">const</span> <a class="code hl_function" href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; data, <span class="keyword">const</span> std::string&amp; hhmm);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="keyword">static</span> std::time_t <a class="code hl_function" href="class_data.html#a359fb7ccbb1ddab8150b12ef9a765813">timestamp</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>&amp; data, <span class="keyword">const</span> std::string&amp; hhmm);</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span></div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    <span class="keyword">static</span> std::time_t <a class="code hl_function" href="classData.html#ac1678836d65320c0270092a144284edd">now</a>();</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    <span class="keyword">static</span> std::time_t <a class="code hl_function" href="class_data.html#ac1678836d65320c0270092a144284edd">now</a>();</div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="classData.html#a0428c4b183c771500fbee1f3d5ec8d37">   95</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classData.html#a0428c4b183c771500fbee1f3d5ec8d37">ano_</a>;</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="classData.html#a6ae9ca8ed89367d6c0d329f55c327bb7">   96</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classData.html#a6ae9ca8ed89367d6c0d329f55c327bb7">mes_</a>;</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classData.html#a2585a93ef6839bdb4abc6924ad8cce53">   97</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classData.html#a2585a93ef6839bdb4abc6924ad8cce53">dia_</a>;</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="class_data.html#a0428c4b183c771500fbee1f3d5ec8d37">   95</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_data.html#a0428c4b183c771500fbee1f3d5ec8d37">ano_</a>;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="class_data.html#a6ae9ca8ed89367d6c0d329f55c327bb7">   96</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_data.html#a6ae9ca8ed89367d6c0d329f55c327bb7">mes_</a>;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="class_data.html#a2585a93ef6839bdb4abc6924ad8cce53">   97</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="class_data.html#a2585a93ef6839bdb4abc6924ad8cce53">dia_</a>;</div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>};</div>
 </div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="preprocessor">#endif</span></div>
-<div class="ttc" id="aclassData_html_a0428c4b183c771500fbee1f3d5ec8d37"><div class="ttname"><a href="classData.html#a0428c4b183c771500fbee1f3d5ec8d37">Data::ano_</a></div><div class="ttdeci">int ano_</div><div class="ttdef"><b>Definição</b> <a href="#l00095">data.h:95</a></div></div>
-<div class="ttc" id="aclassData_html_a0693535e64514ebdea90a3d3b94ba9ac"><div class="ttname"><a href="classData.html#a0693535e64514ebdea90a3d3b94ba9ac">Data::valid</a></div><div class="ttdeci">bool valid() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00043">data.cpp:43</a></div></div>
-<div class="ttc" id="aclassData_html_a2585a93ef6839bdb4abc6924ad8cce53"><div class="ttname"><a href="classData.html#a2585a93ef6839bdb4abc6924ad8cce53">Data::dia_</a></div><div class="ttdeci">int dia_</div><div class="ttdef"><b>Definição</b> <a href="#l00097">data.h:97</a></div></div>
-<div class="ttc" id="aclassData_html_a359fb7ccbb1ddab8150b12ef9a765813"><div class="ttname"><a href="classData.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a></div><div class="ttdeci">static std::time_t timestamp(const Data &amp;data, const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00100">data.cpp:100</a></div></div>
-<div class="ttc" id="aclassData_html_a3f12a9a51ee0bd2e05c7c74d3ddb7e64"><div class="ttname"><a href="classData.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64">Data::year</a></div><div class="ttdeci">int year() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00027">data.cpp:27</a></div></div>
-<div class="ttc" id="aclassData_html_a41710bc8c45113c5e7da2f763147e913"><div class="ttname"><a href="classData.html#a41710bc8c45113c5e7da2f763147e913">Data::toString</a></div><div class="ttdeci">std::string toString() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00065">data.cpp:65</a></div></div>
-<div class="ttc" id="aclassData_html_a4288ff71d5a7b22110b16846fec5a46f"><div class="ttname"><a href="classData.html#a4288ff71d5a7b22110b16846fec5a46f">Data::operator=</a></div><div class="ttdeci">Data &amp; operator=(const Data &amp;outra)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00015">data.cpp:15</a></div></div>
-<div class="ttc" id="aclassData_html_a49d00e88cb7d57d63e8d48717ef4b0a1"><div class="ttname"><a href="classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a></div><div class="ttdeci">static bool validTime(const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00097">data.cpp:97</a></div></div>
-<div class="ttc" id="aclassData_html_a4b891f8a23e1acd50584660acd4fbcd9"><div class="ttname"><a href="classData.html#a4b891f8a23e1acd50584660acd4fbcd9">Data::daysInMonth</a></div><div class="ttdeci">static int daysInMonth(int ano, int mes)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00032">data.cpp:32</a></div></div>
-<div class="ttc" id="aclassData_html_a6ae9ca8ed89367d6c0d329f55c327bb7"><div class="ttname"><a href="classData.html#a6ae9ca8ed89367d6c0d329f55c327bb7">Data::mes_</a></div><div class="ttdeci">int mes_</div><div class="ttdef"><b>Definição</b> <a href="#l00096">data.h:96</a></div></div>
-<div class="ttc" id="aclassData_html_a764680287fc3239bfa3cfc6bc7080da4"><div class="ttname"><a href="classData.html#a764680287fc3239bfa3cfc6bc7080da4">Data::key</a></div><div class="ttdeci">int key() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00051">data.cpp:51</a></div></div>
-<div class="ttc" id="aclassData_html_a8815bdb2e7688f8cf4d46c24662bc9ae"><div class="ttname"><a href="classData.html#a8815bdb2e7688f8cf4d46c24662bc9ae">Data::operator==</a></div><div class="ttdeci">bool operator==(const Data &amp;outra) const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00071">data.cpp:71</a></div></div>
-<div class="ttc" id="aclassData_html_aa3e1b32497071dfcf0a10b54ff7db152"><div class="ttname"><a href="classData.html#aa3e1b32497071dfcf0a10b54ff7db152">Data::today</a></div><div class="ttdeci">static Data today()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00077">data.cpp:77</a></div></div>
-<div class="ttc" id="aclassData_html_aab31956423290f0d62dcca47ab4d16dd"><div class="ttname"><a href="classData.html#aab31956423290f0d62dcca47ab4d16dd">Data::~Data</a></div><div class="ttdeci">virtual ~Data()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00025">data.cpp:25</a></div></div>
-<div class="ttc" id="aclassData_html_ac1678836d65320c0270092a144284edd"><div class="ttname"><a href="classData.html#ac1678836d65320c0270092a144284edd">Data::now</a></div><div class="ttdeci">static std::time_t now()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00107">data.cpp:107</a></div></div>
-<div class="ttc" id="aclassData_html_ac2d5c784772307d7c55f3f1391dfb1b8"><div class="ttname"><a href="classData.html#ac2d5c784772307d7c55f3f1391dfb1b8">Data::operator!=</a></div><div class="ttdeci">bool operator!=(const Data &amp;outra) const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00072">data.cpp:72</a></div></div>
-<div class="ttc" id="aclassData_html_ac814d867d981a5a1499dea37dcd300d5"><div class="ttname"><a href="classData.html#ac814d867d981a5a1499dea37dcd300d5">Data::toDays</a></div><div class="ttdeci">long toDays() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00054">data.cpp:54</a></div></div>
-<div class="ttc" id="aclassData_html_ace122dff1acb120059fbf41c6b0975fb"><div class="ttname"><a href="classData.html#ace122dff1acb120059fbf41c6b0975fb">Data::month</a></div><div class="ttdeci">int month() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00028">data.cpp:28</a></div></div>
-<div class="ttc" id="aclassData_html_adb00a6d7015adc53890027338e59b44d"><div class="ttname"><a href="classData.html#adb00a6d7015adc53890027338e59b44d">Data::timeToMinutes</a></div><div class="ttdeci">static int timeToMinutes(const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00084">data.cpp:84</a></div></div>
-<div class="ttc" id="aclassData_html_af034b31d8f08295b5f57e3f62504ae0d"><div class="ttname"><a href="classData.html#af034b31d8f08295b5f57e3f62504ae0d">Data::operator&lt;</a></div><div class="ttdeci">bool operator&lt;(const Data &amp;outra) const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00073">data.cpp:73</a></div></div>
-<div class="ttc" id="aclassData_html_af0c867ee0a1b0916ce50e9966cd252ef"><div class="ttname"><a href="classData.html#af0c867ee0a1b0916ce50e9966cd252ef">Data::isNull</a></div><div class="ttdeci">bool isNull() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00049">data.cpp:49</a></div></div>
-<div class="ttc" id="aclassData_html_af11f741cb7f587e2e495452a8905a22a"><div class="ttname"><a href="classData.html#af11f741cb7f587e2e495452a8905a22a">Data::Data</a></div><div class="ttdeci">Data()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00006">data.cpp:6</a></div></div>
-<div class="ttc" id="aclassData_html_af8baf811d51adfa1ade5e67401d9a8d2"><div class="ttname"><a href="classData.html#af8baf811d51adfa1ade5e67401d9a8d2">Data::day</a></div><div class="ttdeci">int day() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00029">data.cpp:29</a></div></div>
-<div class="ttc" id="aclassData_html_aff58ce7b187c8c8920a908fa29236163"><div class="ttname"><a href="classData.html#aff58ce7b187c8c8920a908fa29236163">Data::operator&lt;=</a></div><div class="ttdeci">bool operator&lt;=(const Data &amp;outra) const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00074">data.cpp:74</a></div></div>
+<div class="ttc" id="aclass_data_html_a0428c4b183c771500fbee1f3d5ec8d37"><div class="ttname"><a href="class_data.html#a0428c4b183c771500fbee1f3d5ec8d37">Data::ano_</a></div><div class="ttdeci">int ano_</div><div class="ttdef"><b>Definição</b> <a href="#l00095">data.h:95</a></div></div>
+<div class="ttc" id="aclass_data_html_a0693535e64514ebdea90a3d3b94ba9ac"><div class="ttname"><a href="class_data.html#a0693535e64514ebdea90a3d3b94ba9ac">Data::valid</a></div><div class="ttdeci">bool valid() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00043">data.cpp:43</a></div></div>
+<div class="ttc" id="aclass_data_html_a2585a93ef6839bdb4abc6924ad8cce53"><div class="ttname"><a href="class_data.html#a2585a93ef6839bdb4abc6924ad8cce53">Data::dia_</a></div><div class="ttdeci">int dia_</div><div class="ttdef"><b>Definição</b> <a href="#l00097">data.h:97</a></div></div>
+<div class="ttc" id="aclass_data_html_a359fb7ccbb1ddab8150b12ef9a765813"><div class="ttname"><a href="class_data.html#a359fb7ccbb1ddab8150b12ef9a765813">Data::timestamp</a></div><div class="ttdeci">static std::time_t timestamp(const Data &amp;data, const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00100">data.cpp:100</a></div></div>
+<div class="ttc" id="aclass_data_html_a3f12a9a51ee0bd2e05c7c74d3ddb7e64"><div class="ttname"><a href="class_data.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64">Data::year</a></div><div class="ttdeci">int year() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00027">data.cpp:27</a></div></div>
+<div class="ttc" id="aclass_data_html_a41710bc8c45113c5e7da2f763147e913"><div class="ttname"><a href="class_data.html#a41710bc8c45113c5e7da2f763147e913">Data::toString</a></div><div class="ttdeci">std::string toString() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00065">data.cpp:65</a></div></div>
+<div class="ttc" id="aclass_data_html_a4288ff71d5a7b22110b16846fec5a46f"><div class="ttname"><a href="class_data.html#a4288ff71d5a7b22110b16846fec5a46f">Data::operator=</a></div><div class="ttdeci">Data &amp; operator=(const Data &amp;outra)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00015">data.cpp:15</a></div></div>
+<div class="ttc" id="aclass_data_html_a49d00e88cb7d57d63e8d48717ef4b0a1"><div class="ttname"><a href="class_data.html#a49d00e88cb7d57d63e8d48717ef4b0a1">Data::validTime</a></div><div class="ttdeci">static bool validTime(const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00097">data.cpp:97</a></div></div>
+<div class="ttc" id="aclass_data_html_a4b891f8a23e1acd50584660acd4fbcd9"><div class="ttname"><a href="class_data.html#a4b891f8a23e1acd50584660acd4fbcd9">Data::daysInMonth</a></div><div class="ttdeci">static int daysInMonth(int ano, int mes)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00032">data.cpp:32</a></div></div>
+<div class="ttc" id="aclass_data_html_a6ae9ca8ed89367d6c0d329f55c327bb7"><div class="ttname"><a href="class_data.html#a6ae9ca8ed89367d6c0d329f55c327bb7">Data::mes_</a></div><div class="ttdeci">int mes_</div><div class="ttdef"><b>Definição</b> <a href="#l00096">data.h:96</a></div></div>
+<div class="ttc" id="aclass_data_html_a764680287fc3239bfa3cfc6bc7080da4"><div class="ttname"><a href="class_data.html#a764680287fc3239bfa3cfc6bc7080da4">Data::key</a></div><div class="ttdeci">int key() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00051">data.cpp:51</a></div></div>
+<div class="ttc" id="aclass_data_html_a8815bdb2e7688f8cf4d46c24662bc9ae"><div class="ttname"><a href="class_data.html#a8815bdb2e7688f8cf4d46c24662bc9ae">Data::operator==</a></div><div class="ttdeci">bool operator==(const Data &amp;outra) const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00071">data.cpp:71</a></div></div>
+<div class="ttc" id="aclass_data_html_aa3e1b32497071dfcf0a10b54ff7db152"><div class="ttname"><a href="class_data.html#aa3e1b32497071dfcf0a10b54ff7db152">Data::today</a></div><div class="ttdeci">static Data today()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00077">data.cpp:77</a></div></div>
+<div class="ttc" id="aclass_data_html_ac1678836d65320c0270092a144284edd"><div class="ttname"><a href="class_data.html#ac1678836d65320c0270092a144284edd">Data::now</a></div><div class="ttdeci">static std::time_t now()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00107">data.cpp:107</a></div></div>
+<div class="ttc" id="aclass_data_html_ac2d5c784772307d7c55f3f1391dfb1b8"><div class="ttname"><a href="class_data.html#ac2d5c784772307d7c55f3f1391dfb1b8">Data::operator!=</a></div><div class="ttdeci">bool operator!=(const Data &amp;outra) const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00072">data.cpp:72</a></div></div>
+<div class="ttc" id="aclass_data_html_ac814d867d981a5a1499dea37dcd300d5"><div class="ttname"><a href="class_data.html#ac814d867d981a5a1499dea37dcd300d5">Data::toDays</a></div><div class="ttdeci">long toDays() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00054">data.cpp:54</a></div></div>
+<div class="ttc" id="aclass_data_html_ace122dff1acb120059fbf41c6b0975fb"><div class="ttname"><a href="class_data.html#ace122dff1acb120059fbf41c6b0975fb">Data::month</a></div><div class="ttdeci">int month() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00028">data.cpp:28</a></div></div>
+<div class="ttc" id="aclass_data_html_adb00a6d7015adc53890027338e59b44d"><div class="ttname"><a href="class_data.html#adb00a6d7015adc53890027338e59b44d">Data::timeToMinutes</a></div><div class="ttdeci">static int timeToMinutes(const std::string &amp;hhmm)</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00084">data.cpp:84</a></div></div>
+<div class="ttc" id="aclass_data_html_af034b31d8f08295b5f57e3f62504ae0d"><div class="ttname"><a href="class_data.html#af034b31d8f08295b5f57e3f62504ae0d">Data::operator&lt;</a></div><div class="ttdeci">bool operator&lt;(const Data &amp;outra) const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00073">data.cpp:73</a></div></div>
+<div class="ttc" id="aclass_data_html_af0c867ee0a1b0916ce50e9966cd252ef"><div class="ttname"><a href="class_data.html#af0c867ee0a1b0916ce50e9966cd252ef">Data::isNull</a></div><div class="ttdeci">bool isNull() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00049">data.cpp:49</a></div></div>
+<div class="ttc" id="aclass_data_html_af11f741cb7f587e2e495452a8905a22a"><div class="ttname"><a href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data::Data</a></div><div class="ttdeci">Data()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00006">data.cpp:6</a></div></div>
+<div class="ttc" id="aclass_data_html_af8baf811d51adfa1ade5e67401d9a8d2"><div class="ttname"><a href="class_data.html#af8baf811d51adfa1ade5e67401d9a8d2">Data::day</a></div><div class="ttdeci">int day() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00029">data.cpp:29</a></div></div>
+<div class="ttc" id="aclass_data_html_aff58ce7b187c8c8920a908fa29236163"><div class="ttname"><a href="class_data.html#aff58ce7b187c8c8920a908fa29236163">Data::operator&lt;=</a></div><div class="ttdeci">bool operator&lt;=(const Data &amp;outra) const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00074">data.cpp:74</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
@@ -192,7 +212,7 @@ $(function(){initNavTree('data_8h_source.html','',''); });
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="data_8h.html">data.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>
 </body>

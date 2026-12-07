@@ -13,14 +13,17 @@ CXXFLAGS ?= -std=c++11 -Wall -Wextra -pedantic -O2
 
 ifeq ($(OS),Windows_NT)
   EXE := .exe
-  RUN := bin\\
+  RUN_UNIT := bin\unit_tests.exe
+  RUN_FUNC := bin\funcional_tests.exe
   RMF := del /Q
   BINFILES := bin\urbanfix.exe bin\funcional_tests.exe bin\unit_tests.exe
 else
   EXE :=
-  RUN := ./bin/
+  RUN_UNIT := ./bin/unit_tests
+  RUN_FUNC := ./bin/funcional_tests
   RMF := rm -f
   BINFILES := bin/urbanfix bin/funcional_tests bin/unit_tests
+endifFILES := bin/urbanfix bin/funcional_tests bin/unit_tests
 endif
 
 SRC_LIB   := $(filter-out src/main.cpp,$(wildcard src/*.cpp))
@@ -42,10 +45,10 @@ bin/unit_tests$(EXE): $(UNIT_SRC) $(UNIT_H) $(SRC_LIB) $(HEADERS)
 	$(CXX) $(CXXFLAGS) $(UNIT_SRC) $(SRC_LIB) -o $@
 
 unit: bin/unit_tests$(EXE)
-	$(RUN)unit_tests$(EXE)
+	$(RUN_UNIT)
 
 funcional: bin/funcional_tests$(EXE)
-	$(RUN)funcional_tests$(EXE)
+	$(RUN_FUNC)
 
 test: unit funcional
 

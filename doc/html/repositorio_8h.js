@@ -1,4 +1,4 @@
 var repositorio_8h =
 [
-    [ "Repositorio", "classRepositorio.html", "classRepositorio" ]
+    [ "Repositorio", "class_repositorio.html", "class_repositorio" ]
 ];

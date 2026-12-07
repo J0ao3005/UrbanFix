@@ -1,4 +1,4 @@
 var regra__capacidade__equipe_8h =
 [
-    [ "RegraCapacidadeEquipe", "classRegraCapacidadeEquipe.html", "classRegraCapacidadeEquipe" ]
+    [ "RegraCapacidadeEquipe", "class_regra_capacidade_equipe.html", "class_regra_capacidade_equipe" ]
 ];

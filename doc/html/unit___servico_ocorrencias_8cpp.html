@@ -1,0 +1,358 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Referência ao ficheiro test/unit/unit_ServicoOcorrencias.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___servico_ocorrencias_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência ao ficheiro unit_ServicoOcorrencias.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;cassert&gt;</code><br />
+<code>#include &quot;<a class="el" href="unit___servico_ocorrencias_8h_source.html">unit_ServicoOcorrencias.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="cenario__teste_8h_source.html">cenario_teste.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="constantes_8h_source.html">../../src/constantes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="i__repositorio_8h_source.html">../../src/i_repositorio.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="regra__capacidade__equipe_8h_source.html">../../src/regra_capacidade_equipe.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="servico__ocorrencias_8h_source.html">../../src/servico_ocorrencias.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para unit_ServicoOcorrencias.cpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="unit___servico_ocorrencias_8cpp_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:aa08d56f24b8d85b41a746136855beefa" id="r_aa08d56f24b8d85b41a746136855beefa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa08d56f24b8d85b41a746136855beefa">unit_ServicoOcorrencias_constructor</a> (void)</td></tr>
+<tr class="memitem:a8a84d6c0c18450af69ee0834254464a9" id="r_a8a84d6c0c18450af69ee0834254464a9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8a84d6c0c18450af69ee0834254464a9">unit_ServicoOcorrencias_destructor</a> (void)</td></tr>
+<tr class="memitem:a5b649e299e4af7bcf67784b4fee6aa98" id="r_a5b649e299e4af7bcf67784b4fee6aa98"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5b649e299e4af7bcf67784b4fee6aa98">unit_ServicoOcorrencias_add</a> (void)</td></tr>
+<tr class="memitem:ab45d02698b101e18770853f3dec68d9a" id="r_ab45d02698b101e18770853f3dec68d9a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab45d02698b101e18770853f3dec68d9a">unit_ServicoOcorrencias_registrar</a> (void)</td></tr>
+<tr class="memitem:a781cb4fa4cc5e34c1371dabc0b02c546" id="r_a781cb4fa4cc5e34c1371dabc0b02c546"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a781cb4fa4cc5e34c1371dabc0b02c546">unit_ServicoOcorrencias_query</a> (void)</td></tr>
+<tr class="memitem:a79382ec5557d481080e2f313a38b208b" id="r_a79382ec5557d481080e2f313a38b208b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a79382ec5557d481080e2f313a38b208b">run_unit_tests_ServicoOcorrencias</a> (void)</td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="a79382ec5557d481080e2f313a38b208b" name="a79382ec5557d481080e2f313a38b208b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79382ec5557d481080e2f313a38b208b">&#9670;&#160;</a></span>run_unit_tests_ServicoOcorrencias()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void run_unit_tests_ServicoOcorrencias </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Executa todos os testes unitários de <a class="el" href="class_servico_ocorrencias.html">ServicoOcorrencias</a>. </p>
+
+<p class="definition">Definido na linha <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00120">120</a> do ficheiro <a class="el" href="unit___servico_ocorrencias_8cpp_source.html">unit_ServicoOcorrencias.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="cenario__teste_8cpp_source.html#l00035">aprovado()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00120">run_unit_tests_ServicoOcorrencias()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00038">unit_ServicoOcorrencias_add()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00021">unit_ServicoOcorrencias_constructor()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00030">unit_ServicoOcorrencias_destructor()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00086">unit_ServicoOcorrencias_query()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00049">unit_ServicoOcorrencias_registrar()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="test_2unit_2main_8cpp_source.html#l00048">main()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00120">run_unit_tests_ServicoOcorrencias()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_a79382ec5557d481080e2f313a38b208b_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_a79382ec5557d481080e2f313a38b208b_icgraph.svg" width="332" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a5b649e299e4af7bcf67784b4fee6aa98" name="a5b649e299e4af7bcf67784b4fee6aa98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b649e299e4af7bcf67784b4fee6aa98">&#9670;&#160;</a></span>unit_ServicoOcorrencias_add()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOcorrencias_add </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00038">38</a> do ficheiro <a class="el" href="unit___servico_ocorrencias_8cpp_source.html">unit_ServicoOcorrencias.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="servico__ocorrencias_8cpp_source.html#l00014">ServicoOcorrencias::add()</a>, <a class="el" href="cenario__teste_8cpp_source.html#l00029">dadosOcorrencia()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00017">ServicoOcorrencias::registrar()</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sJoao</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00038">unit_ServicoOcorrencias_add()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00120">run_unit_tests_ServicoOcorrencias()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00038">unit_ServicoOcorrencias_add()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_a5b649e299e4af7bcf67784b4fee6aa98_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_a5b649e299e4af7bcf67784b4fee6aa98_icgraph.svg" width="572" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa08d56f24b8d85b41a746136855beefa" name="aa08d56f24b8d85b41a746136855beefa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa08d56f24b8d85b41a746136855beefa">&#9670;&#160;</a></span>unit_ServicoOcorrencias_constructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOcorrencias_constructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00021">21</a> do ficheiro <a class="el" href="unit___servico_ocorrencias_8cpp_source.html">unit_ServicoOcorrencias.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="servico__ocorrencias_8cpp_source.html#l00014">ServicoOcorrencias::add()</a>, <a class="el" href="cenario__teste_8cpp_source.html#l00029">dadosOcorrencia()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00050">ServicoOcorrencias::query()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00017">ServicoOcorrencias::registrar()</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sJoao</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00021">unit_ServicoOcorrencias_constructor()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00120">run_unit_tests_ServicoOcorrencias()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00021">unit_ServicoOcorrencias_constructor()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_aa08d56f24b8d85b41a746136855beefa_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_aa08d56f24b8d85b41a746136855beefa_icgraph.svg" width="544" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a8a84d6c0c18450af69ee0834254464a9" name="a8a84d6c0c18450af69ee0834254464a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a84d6c0c18450af69ee0834254464a9">&#9670;&#160;</a></span>unit_ServicoOcorrencias_destructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOcorrencias_destructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00030">30</a> do ficheiro <a class="el" href="unit___servico_ocorrencias_8cpp_source.html">unit_ServicoOcorrencias.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="class_i_servico_ocorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add()</a>, <a class="el" href="regra__capacidade__equipe_8cpp_source.html#l00023">RegraCapacidadeEquipe::maxActive()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00008">ServicoOcorrencias::ServicoOcorrencias()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00030">unit_ServicoOcorrencias_destructor()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00120">run_unit_tests_ServicoOcorrencias()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00030">unit_ServicoOcorrencias_destructor()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_a8a84d6c0c18450af69ee0834254464a9_cgraph.svg" width="100%" height="466"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_a8a84d6c0c18450af69ee0834254464a9_icgraph.svg" width="544" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a781cb4fa4cc5e34c1371dabc0b02c546" name="a781cb4fa4cc5e34c1371dabc0b02c546"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a781cb4fa4cc5e34c1371dabc0b02c546">&#9670;&#160;</a></span>unit_ServicoOcorrencias_query()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOcorrencias_query </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00086">86</a> do ficheiro <a class="el" href="unit___servico_ocorrencias_8cpp_source.html">unit_ServicoOcorrencias.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="servico__ocorrencias_8cpp_source.html#l00014">ServicoOcorrencias::add()</a>, <a class="el" href="constantes_8h_source.html#l00017">SituacaoOcorrencia::CONFIRMADA</a>, <a class="el" href="cenario__teste_8cpp_source.html#l00029">dadosOcorrencia()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="filtro__ocorrencia_8cpp_source.html#l00004">FiltroOcorrencia::FiltroOcorrencia()</a>, <a class="el" href="colecao_8h_source.html#l00164">Iterador&lt; T &gt;::hasNext()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00031">Ocorrencia::id()</a>, <a class="el" href="colecao_8h_source.html#l00131">Colecao&lt; T &gt;::iterator()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="colecao_8h_source.html#l00167">Iterador&lt; T &gt;::next()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00050">ServicoOcorrencias::query()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00017">ServicoOcorrencias::registrar()</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sAdmin</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sCarlos</a>, <a class="el" href="colecao_8h_source.html#l00134">Colecao&lt; T &gt;::size()</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sJoao</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sMaria</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sMarina</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sSistema</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00086">unit_ServicoOcorrencias_query()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00120">run_unit_tests_ServicoOcorrencias()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00086">unit_ServicoOcorrencias_query()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_a781cb4fa4cc5e34c1371dabc0b02c546_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_a781cb4fa4cc5e34c1371dabc0b02c546_icgraph.svg" width="544" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab45d02698b101e18770853f3dec68d9a" name="ab45d02698b101e18770853f3dec68d9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab45d02698b101e18770853f3dec68d9a">&#9670;&#160;</a></span>unit_ServicoOcorrencias_registrar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_ServicoOcorrencias_registrar </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00049">49</a> do ficheiro <a class="el" href="unit___servico_ocorrencias_8cpp_source.html">unit_ServicoOcorrencias.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="servico__ocorrencias_8cpp_source.html#l00014">ServicoOcorrencias::add()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00032">Ocorrencia::citizenId()</a>, <a class="el" href="constantes_8h_source.html#l00017">SituacaoOcorrencia::CONFIRMADA</a>, <a class="el" href="cenario__teste_8cpp_source.html#l00029">dadosOcorrencia()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00031">Ocorrencia::id()</a>, <a class="el" href="usuario_8cpp_source.html#l00024">Usuario::id()</a>, <a class="el" href="cenario__teste_8h_source.html#l00019">CenarioTeste::joao</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00017">ServicoOcorrencias::registrar()</a>, <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sCarlos</a>, <a class="el" href="cenario__teste_8h_source.html#l00020">CenarioTeste::sJoao</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00036">Ocorrencia::status()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00033">Ocorrencia::teamId()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00049">unit_ServicoOcorrencias_registrar()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00120">run_unit_tests_ServicoOcorrencias()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00049">unit_ServicoOcorrencias_registrar()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_ab45d02698b101e18770853f3dec68d9a_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___servico_ocorrencias_8cpp_ab45d02698b101e18770853f3dec68d9a_icgraph.svg" width="544" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___servico_ocorrencias_8cpp.html">unit_ServicoOcorrencias.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

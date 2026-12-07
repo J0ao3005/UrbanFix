@@ -57,13 +57,13 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "alerta_8cpp.html",
-"classPendenciaSLA.html#a727f2354fbcf83a0c15c17f1d4e03135",
+"class_pendencia_s_l_a.html#a727f2354fbcf83a0c15c17f1d4e03135",
 "globals_func_r.html",
-"unit__Data_8cpp.html#a202f0d9fd19c52291218f2bfb9a5e226",
-"unit__IServico_8cpp.html#ab8b168e93f4c1eade4723329bc6bc15a",
-"unit__Sessao_8h.html#a37e8584e90618edf63526263d8ead6ba"
+"unit___data_8cpp.html#a202f0d9fd19c52291218f2bfb9a5e226",
+"unit___i_servico_usuarios_8cpp.html#a59cb0f4d2f3bd7ea31b6c899ae9ae741",
+"unit___sessao_8h.html#a37e8584e90618edf63526263d8ead6ba"
 ];
 
-var SYNCONMSG = 'clique para desativar a sincronização do painel';
-var SYNCOFFMSG = 'clique para ativar a sincronização do painel';
-var LISTOFALLMEMBERS = 'Mostrar lista completa dos membros';
+const SYNCONMSG = 'clique para desativar a sincronização do painel';
+const SYNCOFFMSG = 'clique para ativar a sincronização do painel';
+const LISTOFALLMEMBERS = 'Mostrar lista completa dos membros';

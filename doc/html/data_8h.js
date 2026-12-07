@@ -1,4 +1,4 @@
 var data_8h =
 [
-    [ "Data", "classData.html", "classData" ]
+    [ "Data", "class_data.html", "class_data" ]
 ];

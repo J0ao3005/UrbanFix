@@ -1,4 +1,4 @@
 var servico__ocorrencias_8h =
 [
-    [ "ServicoOcorrencias", "classServicoOcorrencias.html", "classServicoOcorrencias" ]
+    [ "ServicoOcorrencias", "class_servico_ocorrencias.html", "class_servico_ocorrencias" ]
 ];

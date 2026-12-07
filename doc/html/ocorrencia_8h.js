@@ -1,4 +1,4 @@
 var ocorrencia_8h =
 [
-    [ "Ocorrencia", "classOcorrencia.html", "classOcorrencia" ]
+    [ "Ocorrencia", "class_ocorrencia.html", "class_ocorrencia" ]
 ];

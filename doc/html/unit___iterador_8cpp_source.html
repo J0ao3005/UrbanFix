@@ -1,0 +1,246 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_Iterador.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___iterador_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_Iterador.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit___iterador_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="unit___iterador_8h.html">unit_Iterador.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="cenario__teste_8h.html">cenario_teste.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="colecao_8h.html">../../src/colecao.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><a class="code hl_class" href="class_colecao.html">Colecao&lt;std::string&gt;</a> ab() {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;std::string&gt;</a> c;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    c.<a class="code hl_function" href="class_colecao.html#a47f3df618798f7af27380d773bdd8dc1">add</a>(<span class="stringliteral">&quot;a&quot;</span>);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    c.<a class="code hl_function" href="class_colecao.html#a47f3df618798f7af27380d773bdd8dc1">add</a>(<span class="stringliteral">&quot;b&quot;</span>);</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordflow">return</span> c;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>}</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>}  <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="}">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="unit___iterador_8cpp.html#a63bc2965d8108222467287b0590cb20d">   20</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a63bc2965d8108222467287b0590cb20d">unit_Iterador_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a> vazio;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    assert(!vazio.<a class="code hl_function" href="class_iterador.html#ac2ba6b0b32f391626b7cc5e5498fda80">hasNext</a>());  <span class="comment">// sem coleção</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;std::string&gt;</a> c = ab();</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a> it(&amp;c);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    assert(it.<a class="code hl_function" href="class_iterador.html#ac2ba6b0b32f391626b7cc5e5498fda80">hasNext</a>() &amp;&amp; it.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>() == <span class="stringliteral">&quot;a&quot;</span>);  <span class="comment">// começa no primeiro item</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>}</div>
+</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="foldopen" id="foldopen00028" data-start="{" data-end="}">
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="unit___iterador_8cpp.html#af47b11add4f795cde546bb4ff40f73b1">   28</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#af47b11add4f795cde546bb4ff40f73b1">unit_Iterador_copyConstructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;std::string&gt;</a> c = ab();</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a> it = c.<a class="code hl_function" href="class_colecao.html#a76308abe31b3e2830e7ce774887b89e5">iterator</a>();</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    it.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>();</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a> copia(it);  <span class="comment">// cópia rasa: mesma coleção e mesma posição</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    assert(copia.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>() == <span class="stringliteral">&quot;b&quot;</span> &amp;&amp; !copia.<a class="code hl_function" href="class_iterador.html#ac2ba6b0b32f391626b7cc5e5498fda80">hasNext</a>());</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    assert(it.<a class="code hl_function" href="class_iterador.html#ac2ba6b0b32f391626b7cc5e5498fda80">hasNext</a>() &amp;&amp; it.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>() == <span class="stringliteral">&quot;b&quot;</span>);  <span class="comment">// posições independentes</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>}</div>
+</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="foldopen" id="foldopen00037" data-start="{" data-end="}">
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="unit___iterador_8cpp.html#a7c1c358214802ba540736a9bc942d153">   37</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a7c1c358214802ba540736a9bc942d153">unit_Iterador_operatorAssign</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;std::string&gt;</a> c = ab();</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a> a;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    a = c.<a class="code hl_function" href="class_colecao.html#a76308abe31b3e2830e7ce774887b89e5">iterator</a>();</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    assert(a.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>() == <span class="stringliteral">&quot;a&quot;</span>);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a>&amp; mesmo = a;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    a = mesmo;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    assert(a.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>() == <span class="stringliteral">&quot;b&quot;</span>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>}</div>
+</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="unit___iterador_8cpp.html#a5acca4cf1e32a09cf7ca20161fb59594">   47</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a5acca4cf1e32a09cf7ca20161fb59594">unit_Iterador_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;std::string&gt;</a> c = ab();</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a> it = c.<a class="code hl_function" href="class_colecao.html#a76308abe31b3e2830e7ce774887b89e5">iterator</a>();</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        it.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>();</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    assert(c.<a class="code hl_function" href="class_colecao.html#a115b0e7923ad5f0822fbbc61b03c1121">size</a>() == 2 &amp;&amp; c.<a class="code hl_function" href="class_colecao.html#a884f7c64157cc691d381c05d7ba0bdc1">at</a>(0) == <span class="stringliteral">&quot;a&quot;</span>);  <span class="comment">// o Iterador não destrói a Colecao</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}</div>
+</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="}">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="unit___iterador_8cpp.html#a8264357138439525f1d2f436741725dd">   56</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a8264357138439525f1d2f436741725dd">unit_Iterador_hasNext</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;std::string&gt;</a> c = ab();</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a> it = c.<a class="code hl_function" href="class_colecao.html#a76308abe31b3e2830e7ce774887b89e5">iterator</a>();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    assert(it.<a class="code hl_function" href="class_iterador.html#ac2ba6b0b32f391626b7cc5e5498fda80">hasNext</a>());</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    it.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>();</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    assert(it.<a class="code hl_function" href="class_iterador.html#ac2ba6b0b32f391626b7cc5e5498fda80">hasNext</a>());</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    it.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>();</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    assert(!it.<a class="code hl_function" href="class_iterador.html#ac2ba6b0b32f391626b7cc5e5498fda80">hasNext</a>());</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>}</div>
+</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
+<div class="foldopen" id="foldopen00066" data-start="{" data-end="}">
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="unit___iterador_8cpp.html#a74902b36d721f59057a1ba183a9b6c2b">   66</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a74902b36d721f59057a1ba183a9b6c2b">unit_Iterador_next</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <a class="code hl_class" href="class_colecao.html">Colecao&lt;std::string&gt;</a> c = ab();</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a> it = c.<a class="code hl_function" href="class_colecao.html#a76308abe31b3e2830e7ce774887b89e5">iterator</a>();</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    assert(it.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>() == <span class="stringliteral">&quot;a&quot;</span> &amp;&amp; it.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>() == <span class="stringliteral">&quot;b&quot;</span>);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordtype">bool</span> lancou = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    <span class="keywordflow">try</span> { it.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>(); } <span class="keywordflow">catch</span> (<span class="keyword">const</span> std::out_of_range&amp;) { lancou = <span class="keyword">true</span>; }</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    assert(lancou);</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    lancou = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <a class="code hl_class" href="class_iterador.html">Iterador&lt;std::string&gt;</a> vazio;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keywordflow">try</span> { vazio.<a class="code hl_function" href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">next</a>(); } <span class="keywordflow">catch</span> (<span class="keyword">const</span> std::out_of_range&amp;) { lancou = <span class="keyword">true</span>; }</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    assert(lancou);</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>}</div>
+</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="foldopen" id="foldopen00079" data-start="{" data-end="}">
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="unit___iterador_8cpp.html#aa8e89114f8d29d99ec696e13bd14fb62">   79</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#aa8e89114f8d29d99ec696e13bd14fb62">run_unit_tests_Iterador</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <a class="code hl_function" href="unit___iterador_8cpp.html#a63bc2965d8108222467287b0590cb20d">unit_Iterador_constructor</a>();</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <a class="code hl_function" href="unit___iterador_8cpp.html#af47b11add4f795cde546bb4ff40f73b1">unit_Iterador_copyConstructor</a>();</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <a class="code hl_function" href="unit___iterador_8cpp.html#a7c1c358214802ba540736a9bc942d153">unit_Iterador_operatorAssign</a>();</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <a class="code hl_function" href="unit___iterador_8cpp.html#a5acca4cf1e32a09cf7ca20161fb59594">unit_Iterador_destructor</a>();</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <a class="code hl_function" href="unit___iterador_8cpp.html#a8264357138439525f1d2f436741725dd">unit_Iterador_hasNext</a>();</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <a class="code hl_function" href="unit___iterador_8cpp.html#a74902b36d721f59057a1ba183a9b6c2b">unit_Iterador_next</a>();</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    <a class="code hl_function" href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="stringliteral">&quot;Iterador&quot;</span>, 6);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>}</div>
+</div>
+<div class="ttc" id="acenario__teste_8cpp_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html"><div class="ttname"><a href="cenario__teste_8h.html">cenario_teste.h</a></div></div>
+<div class="ttc" id="aclass_colecao_html"><div class="ttname"><a href="class_colecao.html">Colecao</a></div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00014">colecao.h:14</a></div></div>
+<div class="ttc" id="aclass_colecao_html_a115b0e7923ad5f0822fbbc61b03c1121"><div class="ttname"><a href="class_colecao.html#a115b0e7923ad5f0822fbbc61b03c1121">Colecao::size</a></div><div class="ttdeci">int size() const</div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00134">colecao.h:134</a></div></div>
+<div class="ttc" id="aclass_colecao_html_a47f3df618798f7af27380d773bdd8dc1"><div class="ttname"><a href="class_colecao.html#a47f3df618798f7af27380d773bdd8dc1">Colecao::add</a></div><div class="ttdeci">void add(const T &amp;item)</div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00116">colecao.h:116</a></div></div>
+<div class="ttc" id="aclass_colecao_html_a76308abe31b3e2830e7ce774887b89e5"><div class="ttname"><a href="class_colecao.html#a76308abe31b3e2830e7ce774887b89e5">Colecao::iterator</a></div><div class="ttdeci">Iterador&lt; T &gt; iterator() const</div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00131">colecao.h:131</a></div></div>
+<div class="ttc" id="aclass_colecao_html_a884f7c64157cc691d381c05d7ba0bdc1"><div class="ttname"><a href="class_colecao.html#a884f7c64157cc691d381c05d7ba0bdc1">Colecao::at</a></div><div class="ttdeci">const T &amp; at(int indice) const</div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00125">colecao.h:125</a></div></div>
+<div class="ttc" id="aclass_iterador_html"><div class="ttname"><a href="class_iterador.html">Iterador</a></div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00061">colecao.h:61</a></div></div>
+<div class="ttc" id="aclass_iterador_html_a76eaed5fdf0844cb6d5baed6fd5dc0f6"><div class="ttname"><a href="class_iterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">Iterador::next</a></div><div class="ttdeci">const T &amp; next()</div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00167">colecao.h:167</a></div></div>
+<div class="ttc" id="aclass_iterador_html_ac2ba6b0b32f391626b7cc5e5498fda80"><div class="ttname"><a href="class_iterador.html#ac2ba6b0b32f391626b7cc5e5498fda80">Iterador::hasNext</a></div><div class="ttdeci">bool hasNext() const</div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00164">colecao.h:164</a></div></div>
+<div class="ttc" id="acolecao_8h_html"><div class="ttname"><a href="colecao_8h.html">colecao.h</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a5acca4cf1e32a09cf7ca20161fb59594"><div class="ttname"><a href="unit___iterador_8cpp.html#a5acca4cf1e32a09cf7ca20161fb59594">unit_Iterador_destructor</a></div><div class="ttdeci">void unit_Iterador_destructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00047">unit_Iterador.cpp:47</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a63bc2965d8108222467287b0590cb20d"><div class="ttname"><a href="unit___iterador_8cpp.html#a63bc2965d8108222467287b0590cb20d">unit_Iterador_constructor</a></div><div class="ttdeci">void unit_Iterador_constructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00020">unit_Iterador.cpp:20</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a74902b36d721f59057a1ba183a9b6c2b"><div class="ttname"><a href="unit___iterador_8cpp.html#a74902b36d721f59057a1ba183a9b6c2b">unit_Iterador_next</a></div><div class="ttdeci">void unit_Iterador_next(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00066">unit_Iterador.cpp:66</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a7c1c358214802ba540736a9bc942d153"><div class="ttname"><a href="unit___iterador_8cpp.html#a7c1c358214802ba540736a9bc942d153">unit_Iterador_operatorAssign</a></div><div class="ttdeci">void unit_Iterador_operatorAssign(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00037">unit_Iterador.cpp:37</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a8264357138439525f1d2f436741725dd"><div class="ttname"><a href="unit___iterador_8cpp.html#a8264357138439525f1d2f436741725dd">unit_Iterador_hasNext</a></div><div class="ttdeci">void unit_Iterador_hasNext(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00056">unit_Iterador.cpp:56</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_aa8e89114f8d29d99ec696e13bd14fb62"><div class="ttname"><a href="unit___iterador_8cpp.html#aa8e89114f8d29d99ec696e13bd14fb62">run_unit_tests_Iterador</a></div><div class="ttdeci">void run_unit_tests_Iterador(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00079">unit_Iterador.cpp:79</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_af47b11add4f795cde546bb4ff40f73b1"><div class="ttname"><a href="unit___iterador_8cpp.html#af47b11add4f795cde546bb4ff40f73b1">unit_Iterador_copyConstructor</a></div><div class="ttdeci">void unit_Iterador_copyConstructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00028">unit_Iterador.cpp:28</a></div></div>
+<div class="ttc" id="aunit___iterador_8h_html"><div class="ttname"><a href="unit___iterador_8h.html">unit_Iterador.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___iterador_8cpp.html">unit_Iterador.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

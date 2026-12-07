@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Referência ao ficheiro test/unit/cenario_teste.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,22 +35,47 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.15.0 -->
+<!-- Gerado por Doxygen 1.18.0 -->
 <script type="text/javascript">
-var searchBox = new SearchBox("searchBox", "search/",'.html');
+let searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-$(function() { codefold.init(); });
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Localizar',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -58,20 +83,16 @@ $(function() {
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" style="-moz-user-select:none;" 
-       class="ui-resizable-handle">
+  <div id="splitbar" class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('cenario__teste_8h.html','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('cenario__teste_8h.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -100,24 +121,24 @@ $(function(){initNavTree('cenario__teste_8h.html','',''); });
 </div><div class="textblock"><div class="dynheader">
 Diagrama de dependências de inclusão para cenario_teste.h:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="cenario__teste_8h__incl.svg" width="496" height="418"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="cenario__teste_8h__incl.svg" width="475" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 Este grafo mostra quais são os ficheiros que incluem directamente ou indirectamente este ficheiro:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="cenario__teste_8h__dep__incl.svg" width="100%" height="398"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="cenario__teste_8h__dep__incl.svg" width="100%" height="396"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div>
 <p><a href="cenario__teste_8h_source.html">Ir para o código fonte deste ficheiro.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Componentes</h2></td></tr>
-<tr class="memitem:CenarioTeste" id="r_CenarioTeste"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structCenarioTeste.html">CenarioTeste</a></td></tr>
+<tr class="memitem:CenarioTeste" id="r_CenarioTeste"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_cenario_teste.html">CenarioTeste</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Funções</h2></td></tr>
-<tr class="memitem:a337d85d5cb6acc61a399a2bcbf0a2b4f" id="r_a337d85d5cb6acc61a399a2bcbf0a2b4f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a337d85d5cb6acc61a399a2bcbf0a2b4f">dadosOcorrencia</a> (const std::string &amp;local, const <a class="el" href="classData.html">Data</a> &amp;data, const std::string &amp;porte, int equipe, const std::string &amp;categoria=&quot;Pavimentacao&quot;, const std::string &amp;foto=&quot;buraco.jpg&quot;, const std::string &amp;horario=&quot;10:15&quot;)</td></tr>
-<tr class="memitem:a978660f065e26a8d4ba0d39bb17add85" id="r_a978660f065e26a8d4ba0d39bb17add85"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a978660f065e26a8d4ba0d39bb17add85">aprovado</a> (const char *classe, int testes)</td></tr>
+<tr class="memitem:a337d85d5cb6acc61a399a2bcbf0a2b4f" id="r_a337d85d5cb6acc61a399a2bcbf0a2b4f"><td class="memItemLeft"><a class="el" href="class_dados_ocorrencia.html">DadosOcorrencia</a>&#160;</td><td class="memItemRight"><a class="el" href="#a337d85d5cb6acc61a399a2bcbf0a2b4f">dadosOcorrencia</a> (const std::string &amp;local, const <a class="el" href="class_data.html">Data</a> &amp;data, const std::string &amp;porte, int equipe, const std::string &amp;categoria=&quot;Pavimentacao&quot;, const std::string &amp;foto=&quot;buraco.jpg&quot;, const std::string &amp;horario=&quot;10:15&quot;)</td></tr>
+<tr class="memitem:a978660f065e26a8d4ba0d39bb17add85" id="r_a978660f065e26a8d4ba0d39bb17add85"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a978660f065e26a8d4ba0d39bb17add85">aprovado</a> (const char *classe, int testes)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
 <a id="a978660f065e26a8d4ba0d39bb17add85" name="a978660f065e26a8d4ba0d39bb17add85"></a>
@@ -142,7 +163,14 @@ Funções</h2></td></tr>
 
 <p class="definition">Definido na linha <a class="el" href="cenario__teste_8cpp_source.html#l00035">35</a> do ficheiro <a class="el" href="cenario__teste_8cpp_source.html">cenario_teste.cpp</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Alerta_8cpp_source.html#l00041">run_unit_tests_Alerta()</a>, <a class="el" href="unit__Colecao_8cpp_source.html#l00117">run_unit_tests_Colecao()</a>, <a class="el" href="unit__Consulta_8cpp_source.html#l00056">run_unit_tests_Consulta()</a>, <a class="el" href="unit__DadosOcorrencia_8cpp_source.html#l00085">run_unit_tests_DadosOcorrencia()</a>, <a class="el" href="unit__DadosUsuario_8cpp_source.html#l00071">run_unit_tests_DadosUsuario()</a>, <a class="el" href="unit__Data_8cpp_source.html#l00159">run_unit_tests_Data()</a>, <a class="el" href="unit__ExecucaoOS_8cpp_source.html#l00088">run_unit_tests_ExecucaoOS()</a>, <a class="el" href="unit__FiltroAlerta_8cpp_source.html#l00037">run_unit_tests_FiltroAlerta()</a>, <a class="el" href="unit__FiltroHistorico_8cpp_source.html#l00057">run_unit_tests_FiltroHistorico()</a>, <a class="el" href="unit__FiltroOcorrencia_8cpp_source.html#l00060">run_unit_tests_FiltroOcorrencia()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00119">run_unit_tests_globals()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00199">run_unit_tests_IRepositorio()</a>, <a class="el" href="unit__IServico_8cpp_source.html#l00086">run_unit_tests_IServico()</a>, <a class="el" href="unit__IServicoOcorrencias_8cpp_source.html#l00074">run_unit_tests_IServicoOcorrencias()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00133">run_unit_tests_IServicoOrdensServico()</a>, <a class="el" href="unit__IServicoUsuarios_8cpp_source.html#l00077">run_unit_tests_IServicoUsuarios()</a>, <a class="el" href="unit__Iterador_8cpp_source.html#l00079">run_unit_tests_Iterador()</a>, <a class="el" href="unit__Ocorrencia_8cpp_source.html#l00067">run_unit_tests_Ocorrencia()</a>, <a class="el" href="unit__PendenciaSLA_8cpp_source.html#l00061">run_unit_tests_PendenciaSLA()</a>, <a class="el" href="unit__Regra_8cpp_source.html#l00064">run_unit_tests_Regra()</a>, <a class="el" href="unit__RegraCapacidadeEquipe_8cpp_source.html#l00064">run_unit_tests_RegraCapacidadeEquipe()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a>, <a class="el" href="unit__Servico_8cpp_source.html#l00077">run_unit_tests_Servico()</a>, <a class="el" href="unit__ServicoOcorrencias_8cpp_source.html#l00120">run_unit_tests_ServicoOcorrencias()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00263">run_unit_tests_ServicoOrdensServico()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00098">run_unit_tests_ServicoUsuarios()</a>, <a class="el" href="unit__Sessao_8cpp_source.html#l00058">run_unit_tests_Sessao()</a> e <a class="el" href="unit__Usuario_8cpp_source.html#l00074">run_unit_tests_Usuario()</a>.</p>
+<p class="reference">Referências <a class="el" href="cenario__teste_8cpp_source.html#l00035">aprovado()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="cenario__teste_8cpp_source.html#l00035">aprovado()</a>, <a class="el" href="unit___alerta_8cpp_source.html#l00041">run_unit_tests_Alerta()</a>, <a class="el" href="unit___colecao_8cpp_source.html#l00117">run_unit_tests_Colecao()</a>, <a class="el" href="unit___consulta_8cpp_source.html#l00056">run_unit_tests_Consulta()</a>, <a class="el" href="unit___dados_ocorrencia_8cpp_source.html#l00085">run_unit_tests_DadosOcorrencia()</a>, <a class="el" href="unit___dados_usuario_8cpp_source.html#l00071">run_unit_tests_DadosUsuario()</a>, <a class="el" href="unit___data_8cpp_source.html#l00159">run_unit_tests_Data()</a>, <a class="el" href="unit___execucao_o_s_8cpp_source.html#l00088">run_unit_tests_ExecucaoOS()</a>, <a class="el" href="unit___filtro_alerta_8cpp_source.html#l00037">run_unit_tests_FiltroAlerta()</a>, <a class="el" href="unit___filtro_historico_8cpp_source.html#l00057">run_unit_tests_FiltroHistorico()</a>, <a class="el" href="unit___filtro_ocorrencia_8cpp_source.html#l00060">run_unit_tests_FiltroOcorrencia()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00119">run_unit_tests_globals()</a>, <a class="el" href="unit___i_repositorio_8cpp_source.html#l00199">run_unit_tests_IRepositorio()</a>, <a class="el" href="unit___i_servico_8cpp_source.html#l00086">run_unit_tests_IServico()</a>, <a class="el" href="unit___i_servico_ocorrencias_8cpp_source.html#l00074">run_unit_tests_IServicoOcorrencias()</a>, <a class="el" href="unit___i_servico_ordens_servico_8cpp_source.html#l00133">run_unit_tests_IServicoOrdensServico()</a>, <a class="el" href="unit___i_servico_usuarios_8cpp_source.html#l00077">run_unit_tests_IServicoUsuarios()</a>, <a class="el" href="unit___iterador_8cpp_source.html#l00079">run_unit_tests_Iterador()</a>, <a class="el" href="unit___ocorrencia_8cpp_source.html#l00067">run_unit_tests_Ocorrencia()</a>, <a class="el" href="unit___pendencia_s_l_a_8cpp_source.html#l00061">run_unit_tests_PendenciaSLA()</a>, <a class="el" href="unit___regra_8cpp_source.html#l00064">run_unit_tests_Regra()</a>, <a class="el" href="unit___regra_capacidade_equipe_8cpp_source.html#l00064">run_unit_tests_RegraCapacidadeEquipe()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a>, <a class="el" href="unit___servico_8cpp_source.html#l00077">run_unit_tests_Servico()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00120">run_unit_tests_ServicoOcorrencias()</a>, <a class="el" href="unit___servico_ordens_servico_8cpp_source.html#l00263">run_unit_tests_ServicoOrdensServico()</a>, <a class="el" href="unit___servico_usuarios_8cpp_source.html#l00098">run_unit_tests_ServicoUsuarios()</a>, <a class="el" href="unit___sessao_8cpp_source.html#l00058">run_unit_tests_Sessao()</a> e <a class="el" href="unit___usuario_8cpp_source.html#l00074">run_unit_tests_Usuario()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="cenario__teste_8h_a978660f065e26a8d4ba0d39bb17add85_cgraph.svg" width="86" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -158,14 +186,14 @@ Este é o diagrama das funções que utilizam esta função:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a> dadosOcorrencia </td>
+          <td class="memname"><a class="el" href="class_dados_ocorrencia.html">DadosOcorrencia</a> dadosOcorrencia </td>
           <td>(</td>
           <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>local</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="classData.html">Data</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="class_data.html">Data</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -194,11 +222,18 @@ Este é o diagrama das funções que utilizam esta função:</div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Monta os dados de uma ocorrência no formato do CT-01 do Projeto da API. Entradas: endereço, data, porte, equipe e, opcionalmente, categoria, foto e horário. Saída: <a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a> pronto para registrar. </p>
+<p>Monta os dados de uma ocorrência no formato do CT-01 do Projeto da API. Entradas: endereço, data, porte, equipe e, opcionalmente, categoria, foto e horário. Saída: <a class="el" href="class_dados_ocorrencia.html">DadosOcorrencia</a> pronto para registrar. </p>
 
 <p class="definition">Definido na linha <a class="el" href="cenario__teste_8cpp_source.html#l00029">29</a> do ficheiro <a class="el" href="cenario__teste_8cpp_source.html">cenario_teste.cpp</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__IRepositorio_8cpp_source.html#l00100">unit_IRepositorio_addOccurrence()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00144">unit_IRepositorio_countActiveByTeam()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00152">unit_IRepositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00183">unit_IRepositorio_hasActiveService()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00065">unit_IRepositorio_occurrences()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00107">unit_IRepositorio_updateOccurrenceStatus()</a>, <a class="el" href="unit__IServicoOcorrencias_8cpp_source.html#l00061">unit_IServicoOcorrencias_add()</a>, <a class="el" href="unit__IServicoOcorrencias_8cpp_source.html#l00049">unit_IServicoOcorrencias_query()</a>, <a class="el" href="unit__IServicoOcorrencias_8cpp_source.html#l00036">unit_IServicoOcorrencias_registrar()</a>, <a class="el" href="unit__Regra_8cpp_source.html#l00055">unit_Regra_allows()</a>, <a class="el" href="unit__RegraCapacidadeEquipe_8cpp_source.html#l00030">unit_RegraCapacidadeEquipe_allows()</a>, <a class="el" href="unit__ServicoOcorrencias_8cpp_source.html#l00038">unit_ServicoOcorrencias_add()</a>, <a class="el" href="unit__ServicoOcorrencias_8cpp_source.html#l00021">unit_ServicoOcorrencias_constructor()</a>, <a class="el" href="unit__ServicoOcorrencias_8cpp_source.html#l00086">unit_ServicoOcorrencias_query()</a> e <a class="el" href="unit__ServicoOcorrencias_8cpp_source.html#l00049">unit_ServicoOcorrencias_registrar()</a>.</p>
+<p class="reference">Referências <a class="el" href="dados__ocorrencia_8cpp_source.html#l00004">DadosOcorrencia::DadosOcorrencia()</a> e <a class="el" href="cenario__teste_8cpp_source.html#l00029">dadosOcorrencia()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="cenario__teste_8cpp_source.html#l00029">dadosOcorrencia()</a>, <a class="el" href="unit___i_repositorio_8cpp_source.html#l00100">unit_IRepositorio_addOccurrence()</a>, <a class="el" href="unit___i_repositorio_8cpp_source.html#l00144">unit_IRepositorio_countActiveByTeam()</a>, <a class="el" href="unit___i_repositorio_8cpp_source.html#l00152">unit_IRepositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit___i_repositorio_8cpp_source.html#l00183">unit_IRepositorio_hasActiveService()</a>, <a class="el" href="unit___i_repositorio_8cpp_source.html#l00065">unit_IRepositorio_occurrences()</a>, <a class="el" href="unit___i_repositorio_8cpp_source.html#l00107">unit_IRepositorio_updateOccurrenceStatus()</a>, <a class="el" href="unit___i_servico_ocorrencias_8cpp_source.html#l00061">unit_IServicoOcorrencias_add()</a>, <a class="el" href="unit___i_servico_ocorrencias_8cpp_source.html#l00049">unit_IServicoOcorrencias_query()</a>, <a class="el" href="unit___i_servico_ocorrencias_8cpp_source.html#l00036">unit_IServicoOcorrencias_registrar()</a>, <a class="el" href="unit___regra_8cpp_source.html#l00055">unit_Regra_allows()</a>, <a class="el" href="unit___regra_capacidade_equipe_8cpp_source.html#l00030">unit_RegraCapacidadeEquipe_allows()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00038">unit_ServicoOcorrencias_add()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00021">unit_ServicoOcorrencias_constructor()</a>, <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00086">unit_ServicoOcorrencias_query()</a> e <a class="el" href="unit___servico_ocorrencias_8cpp_source.html#l00049">unit_ServicoOcorrencias_registrar()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="cenario__teste_8h_a337d85d5cb6acc61a399a2bcbf0a2b4f_cgraph.svg" width="410" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -221,7 +256,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="cenario__teste_8h.html">cenario_teste.h</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>
 </body>

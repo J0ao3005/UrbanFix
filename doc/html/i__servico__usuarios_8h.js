@@ -1,4 +1,4 @@
 var i__servico__usuarios_8h =
 [
-    [ "IServicoUsuarios", "classIServicoUsuarios.html", "classIServicoUsuarios" ]
+    [ "IServicoUsuarios", "class_i_servico_usuarios.html", "class_i_servico_usuarios" ]
 ];

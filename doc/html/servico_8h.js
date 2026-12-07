@@ -1,4 +1,4 @@
 var servico_8h =
 [
-    [ "Servico", "classServico.html", "classServico" ]
+    [ "Servico", "class_servico.html", "class_servico" ]
 ];

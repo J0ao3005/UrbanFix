@@ -1,8 +1,0 @@
-var unit__FiltroAlerta_8h =
-[
-    [ "run_unit_tests_FiltroAlerta", "unit__FiltroAlerta_8h.html#a6126bf3a58c858155057d52713e702a5", null ],
-    [ "unit_FiltroAlerta_constructor", "unit__FiltroAlerta_8h.html#a058fe8bcdb07efa9e3a988ddf4b4ac3f", null ],
-    [ "unit_FiltroAlerta_copyConstructor", "unit__FiltroAlerta_8h.html#ab6676b90f409e73f5a3e9714dc767965", null ],
-    [ "unit_FiltroAlerta_destructor", "unit__FiltroAlerta_8h.html#a9dd0744cb2c2609aaefebd9264e530b8", null ],
-    [ "unit_FiltroAlerta_operatorAssign", "unit__FiltroAlerta_8h.html#a92c41888a9affec82ef98a3b3b631df1", null ]
-];

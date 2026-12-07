@@ -3,12 +3,12 @@
 <head>
 <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
-<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>UrbanFix: Código-Fonte de test/unit/main.cpp</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
-<script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
 <link href="navtree.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="navtreedata.js"></script>
@@ -35,22 +35,47 @@
 </table>
 </div>
 <!-- end header part -->
-<!-- Gerado por Doxygen 1.15.0 -->
+<!-- Gerado por Doxygen 1.18.0 -->
 <script type="text/javascript">
-var searchBox = new SearchBox("searchBox", "search/",'.html');
+let searchBox = new SearchBox("searchBox", "search/",'.html');
 </script>
 <script type="text/javascript">
-$(function() { codefold.init(); });
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
 </script>
 <script type="text/javascript" src="menudata.js"></script>
 <script type="text/javascript" src="menu.js"></script>
-<script type="text/javascript">
-$(function() {
-  initMenu('',true,false,'search.php','Localizar',true);
-  $(function() { init_search(); });
-});
-</script>
-<div id="main-nav"></div>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
 </div><!-- top -->
 <div id="side-nav" class="ui-resizable side-nav-resizable">
   <div id="nav-tree">
@@ -58,20 +83,16 @@ $(function() {
       <div id="nav-sync" class="sync"></div>
     </div>
   </div>
-  <div id="splitbar" style="-moz-user-select:none;" 
-       class="ui-resizable-handle">
+  <div id="splitbar" class="ui-resizable-handle">
   </div>
 </div>
 <script type="text/javascript">
-$(function(){initNavTree('test_2unit_2main_8cpp_source.html','',''); });
+document.addEventListener('DOMContentLoaded',() => { initNavTree('test_2unit_2main_8cpp_source.html','',''); });
 </script>
 <div id="container">
 <div id="doc-content">
 <!-- window showing the filter options -->
-<div id="MSearchSelectWindow"
-     onmouseover="return searchBox.OnSearchSelectShow()"
-     onmouseout="return searchBox.OnSearchSelectHide()"
-     onkeydown="return searchBox.OnSearchSelectKey(event)">
+<div id="MSearchSelectWindow">
 </div>
 
 <!-- iframe showing the search results (closed by default) -->
@@ -102,37 +123,37 @@ $(function(){initNavTree('test_2unit_2main_8cpp_source.html','',''); });
 <div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="unit__tests_8h.html">unit_tests.h</a>&quot;</span></div>
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="comment">// valores e entidades do domínio</span></div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Data_8h.html">unit_Data.h</a>&quot;</span></div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="unit__DadosUsuario_8h.html">unit_DadosUsuario.h</a>&quot;</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Usuario_8h.html">unit_Usuario.h</a>&quot;</span></div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Sessao_8h.html">unit_Sessao.h</a>&quot;</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;<a class="code" href="unit__DadosOcorrencia_8h.html">unit_DadosOcorrencia.h</a>&quot;</span></div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Ocorrencia_8h.html">unit_Ocorrencia.h</a>&quot;</span></div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &quot;<a class="code" href="unit__ExecucaoOS_8h.html">unit_ExecucaoOS.h</a>&quot;</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &quot;<a class="code" href="unit__PendenciaSLA_8h.html">unit_PendenciaSLA.h</a>&quot;</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Alerta_8h.html">unit_Alerta.h</a>&quot;</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &quot;<a class="code" href="unit__FiltroOcorrencia_8h.html">unit_FiltroOcorrencia.h</a>&quot;</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &quot;<a class="code" href="unit__FiltroHistorico_8h.html">unit_FiltroHistorico.h</a>&quot;</span></div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="preprocessor">#include &quot;<a class="code" href="unit__FiltroAlerta_8h.html">unit_FiltroAlerta.h</a>&quot;</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Colecao_8h.html">unit_Colecao.h</a>&quot;</span></div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Iterador_8h.html">unit_Iterador.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="unit___data_8h.html">unit_Data.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="unit___dados_usuario_8h.html">unit_DadosUsuario.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="unit___usuario_8h.html">unit_Usuario.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="unit___sessao_8h.html">unit_Sessao.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &quot;<a class="code" href="unit___dados_ocorrencia_8h.html">unit_DadosOcorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &quot;<a class="code" href="unit___ocorrencia_8h.html">unit_Ocorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &quot;<a class="code" href="unit___execucao_o_s_8h.html">unit_ExecucaoOS.h</a>&quot;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &quot;<a class="code" href="unit___pendencia_s_l_a_8h.html">unit_PendenciaSLA.h</a>&quot;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &quot;<a class="code" href="unit___alerta_8h.html">unit_Alerta.h</a>&quot;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &quot;<a class="code" href="unit___filtro_ocorrencia_8h.html">unit_FiltroOcorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &quot;<a class="code" href="unit___filtro_historico_8h.html">unit_FiltroHistorico.h</a>&quot;</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="preprocessor">#include &quot;<a class="code" href="unit___filtro_alerta_8h.html">unit_FiltroAlerta.h</a>&quot;</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#include &quot;<a class="code" href="unit___colecao_8h.html">unit_Colecao.h</a>&quot;</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="preprocessor">#include &quot;<a class="code" href="unit___iterador_8h.html">unit_Iterador.h</a>&quot;</span></div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment">// interfaces da API e pontos de extensão</span></div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Regra_8h.html">unit_Regra.h</a>&quot;</span></div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Consulta_8h.html">unit_Consulta.h</a>&quot;</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#include &quot;<a class="code" href="unit__IRepositorio_8h.html">unit_IRepositorio.h</a>&quot;</span></div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">#include &quot;<a class="code" href="unit__IServico_8h.html">unit_IServico.h</a>&quot;</span></div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &quot;<a class="code" href="unit__IServicoUsuarios_8h.html">unit_IServicoUsuarios.h</a>&quot;</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#include &quot;<a class="code" href="unit__IServicoOcorrencias_8h.html">unit_IServicoOcorrencias.h</a>&quot;</span></div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &quot;<a class="code" href="unit__IServicoOrdensServico_8h.html">unit_IServicoOrdensServico.h</a>&quot;</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#include &quot;<a class="code" href="unit___regra_8h.html">unit_Regra.h</a>&quot;</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="preprocessor">#include &quot;<a class="code" href="unit___consulta_8h.html">unit_Consulta.h</a>&quot;</span></div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="preprocessor">#include &quot;<a class="code" href="unit___i_repositorio_8h.html">unit_IRepositorio.h</a>&quot;</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">#include &quot;<a class="code" href="unit___i_servico_8h.html">unit_IServico.h</a>&quot;</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="preprocessor">#include &quot;<a class="code" href="unit___i_servico_usuarios_8h.html">unit_IServicoUsuarios.h</a>&quot;</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="preprocessor">#include &quot;<a class="code" href="unit___i_servico_ocorrencias_8h.html">unit_IServicoOcorrencias.h</a>&quot;</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="preprocessor">#include &quot;<a class="code" href="unit___i_servico_ordens_servico_8h.html">unit_IServicoOrdensServico.h</a>&quot;</span></div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="comment">// classes concretas</span></div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &quot;<a class="code" href="unit__RegraCapacidadeEquipe_8h.html">unit_RegraCapacidadeEquipe.h</a>&quot;</span></div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Repositorio_8h.html">unit_Repositorio.h</a>&quot;</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Servico_8h.html">unit_Servico.h</a>&quot;</span></div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;<a class="code" href="unit__ServicoUsuarios_8h.html">unit_ServicoUsuarios.h</a>&quot;</span></div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;<a class="code" href="unit__ServicoOcorrencias_8h.html">unit_ServicoOcorrencias.h</a>&quot;</span></div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="preprocessor">#include &quot;<a class="code" href="unit__ServicoOrdensServico_8h.html">unit_ServicoOrdensServico.h</a>&quot;</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#include &quot;<a class="code" href="unit___regra_capacidade_equipe_8h.html">unit_RegraCapacidadeEquipe.h</a>&quot;</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#include &quot;<a class="code" href="unit___repositorio_8h.html">unit_Repositorio.h</a>&quot;</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#include &quot;<a class="code" href="unit___servico_8h.html">unit_Servico.h</a>&quot;</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#include &quot;<a class="code" href="unit___servico_usuarios_8h.html">unit_ServicoUsuarios.h</a>&quot;</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="preprocessor">#include &quot;<a class="code" href="unit___servico_ocorrencias_8h.html">unit_ServicoOcorrencias.h</a>&quot;</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="preprocessor">#include &quot;<a class="code" href="unit___servico_ordens_servico_8h.html">unit_ServicoOrdensServico.h</a>&quot;</span></div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
 <div class="foldopen" id="foldopen00048" data-start="{" data-end="}">
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="test_2unit_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">   48</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="src_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>() {</div>
@@ -140,95 +161,95 @@ $(function(){initNavTree('test_2unit_2main_8cpp_source.html','',''); });
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_function" href="unit__tests_8cpp.html#a3c0e95dc2c0e773fe7c7e0a2c06b2aa1">run_unit_tests_globals</a>();</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <a class="code hl_function" href="unit__Data_8cpp.html#af73181832aec8958648575e5777575d0">run_unit_tests_Data</a>();</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <a class="code hl_function" href="unit__DadosUsuario_8cpp.html#a467fe613e521ec2ce3e35e005326d02b">run_unit_tests_DadosUsuario</a>();</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <a class="code hl_function" href="unit__Usuario_8cpp.html#a3b5b6ec87502c1b4cde627ffbd6de545">run_unit_tests_Usuario</a>();</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <a class="code hl_function" href="unit__Sessao_8cpp.html#a2066304627dd42d8cc92616658283e3a">run_unit_tests_Sessao</a>();</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_function" href="unit__DadosOcorrencia_8cpp.html#a1b09f9dad4433304d6630a3ba08111ab">run_unit_tests_DadosOcorrencia</a>();</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_function" href="unit__Ocorrencia_8cpp.html#a39a288b0121c3b1ef3728d3e98cb634c">run_unit_tests_Ocorrencia</a>();</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <a class="code hl_function" href="unit__ExecucaoOS_8cpp.html#a5e1becb4be1c62cf5c4701202a1e9097">run_unit_tests_ExecucaoOS</a>();</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <a class="code hl_function" href="unit__PendenciaSLA_8cpp.html#ac2aedc1c19734d275368dae2dc4b536b">run_unit_tests_PendenciaSLA</a>();</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <a class="code hl_function" href="unit__Alerta_8cpp.html#a98203edc19f10adaee6be93ba9f24e16">run_unit_tests_Alerta</a>();</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <a class="code hl_function" href="unit__FiltroOcorrencia_8cpp.html#af25e18d311692c572c18b099ac0e907d">run_unit_tests_FiltroOcorrencia</a>();</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <a class="code hl_function" href="unit__FiltroHistorico_8cpp.html#a769cddabdb5873c727138a6781b72f43">run_unit_tests_FiltroHistorico</a>();</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <a class="code hl_function" href="unit__FiltroAlerta_8cpp.html#a6126bf3a58c858155057d52713e702a5">run_unit_tests_FiltroAlerta</a>();</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_function" href="unit__Colecao_8cpp.html#ad3b7326e2c56a5ae1d8410a9c5bf8aa9">run_unit_tests_Colecao</a>();</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_function" href="unit__Iterador_8cpp.html#aa8e89114f8d29d99ec696e13bd14fb62">run_unit_tests_Iterador</a>();</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <a class="code hl_function" href="unit___data_8cpp.html#af73181832aec8958648575e5777575d0">run_unit_tests_Data</a>();</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <a class="code hl_function" href="unit___dados_usuario_8cpp.html#a467fe613e521ec2ce3e35e005326d02b">run_unit_tests_DadosUsuario</a>();</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <a class="code hl_function" href="unit___usuario_8cpp.html#a3b5b6ec87502c1b4cde627ffbd6de545">run_unit_tests_Usuario</a>();</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <a class="code hl_function" href="unit___sessao_8cpp.html#a2066304627dd42d8cc92616658283e3a">run_unit_tests_Sessao</a>();</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_function" href="unit___dados_ocorrencia_8cpp.html#a1b09f9dad4433304d6630a3ba08111ab">run_unit_tests_DadosOcorrencia</a>();</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_function" href="unit___ocorrencia_8cpp.html#a39a288b0121c3b1ef3728d3e98cb634c">run_unit_tests_Ocorrencia</a>();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <a class="code hl_function" href="unit___execucao_o_s_8cpp.html#a5e1becb4be1c62cf5c4701202a1e9097">run_unit_tests_ExecucaoOS</a>();</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <a class="code hl_function" href="unit___pendencia_s_l_a_8cpp.html#ac2aedc1c19734d275368dae2dc4b536b">run_unit_tests_PendenciaSLA</a>();</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <a class="code hl_function" href="unit___alerta_8cpp.html#a98203edc19f10adaee6be93ba9f24e16">run_unit_tests_Alerta</a>();</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#af25e18d311692c572c18b099ac0e907d">run_unit_tests_FiltroOcorrencia</a>();</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <a class="code hl_function" href="unit___filtro_historico_8cpp.html#a769cddabdb5873c727138a6781b72f43">run_unit_tests_FiltroHistorico</a>();</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <a class="code hl_function" href="unit___filtro_alerta_8cpp.html#a6126bf3a58c858155057d52713e702a5">run_unit_tests_FiltroAlerta</a>();</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_function" href="unit___colecao_8cpp.html#ad3b7326e2c56a5ae1d8410a9c5bf8aa9">run_unit_tests_Colecao</a>();</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_function" href="unit___iterador_8cpp.html#aa8e89114f8d29d99ec696e13bd14fb62">run_unit_tests_Iterador</a>();</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_function" href="unit__Regra_8cpp.html#a48e870a2bc1db3859de29b0b4d8e5e4b">run_unit_tests_Regra</a>();</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <a class="code hl_function" href="unit__Consulta_8cpp.html#a7a5a593c3e057f45190ae9858af7c444">run_unit_tests_Consulta</a>();</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <a class="code hl_function" href="unit__IRepositorio_8cpp.html#a90ed2ba986794f91acd5f8e7d90310cd">run_unit_tests_IRepositorio</a>();</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    <a class="code hl_function" href="unit__IServico_8cpp.html#ac890a2101ec40c5152a6d8f6509a21a6">run_unit_tests_IServico</a>();</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <a class="code hl_function" href="unit__IServicoUsuarios_8cpp.html#a59cb0f4d2f3bd7ea31b6c899ae9ae741">run_unit_tests_IServicoUsuarios</a>();</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <a class="code hl_function" href="unit__IServicoOcorrencias_8cpp.html#a4c1355024267c9107cc2c4c5572793b8">run_unit_tests_IServicoOcorrencias</a>();</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <a class="code hl_function" href="unit__IServicoOrdensServico_8cpp.html#a9b8757f397966c12d3dd06bdb1377d30">run_unit_tests_IServicoOrdensServico</a>();</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_function" href="unit___regra_8cpp.html#a48e870a2bc1db3859de29b0b4d8e5e4b">run_unit_tests_Regra</a>();</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <a class="code hl_function" href="unit___consulta_8cpp.html#a7a5a593c3e057f45190ae9858af7c444">run_unit_tests_Consulta</a>();</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a90ed2ba986794f91acd5f8e7d90310cd">run_unit_tests_IRepositorio</a>();</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    <a class="code hl_function" href="unit___i_servico_8cpp.html#ac890a2101ec40c5152a6d8f6509a21a6">run_unit_tests_IServico</a>();</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <a class="code hl_function" href="unit___i_servico_usuarios_8cpp.html#a59cb0f4d2f3bd7ea31b6c899ae9ae741">run_unit_tests_IServicoUsuarios</a>();</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <a class="code hl_function" href="unit___i_servico_ocorrencias_8cpp.html#a4c1355024267c9107cc2c4c5572793b8">run_unit_tests_IServicoOcorrencias</a>();</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <a class="code hl_function" href="unit___i_servico_ordens_servico_8cpp.html#a9b8757f397966c12d3dd06bdb1377d30">run_unit_tests_IServicoOrdensServico</a>();</div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <a class="code hl_function" href="unit__RegraCapacidadeEquipe_8cpp.html#a956b3b1d6b1cc87a61e68bbf6b63f1cd">run_unit_tests_RegraCapacidadeEquipe</a>();</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <a class="code hl_function" href="unit__Repositorio_8cpp.html#a81bbd593b26f7d1b4c3b36637eea9508">run_unit_tests_Repositorio</a>();</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <a class="code hl_function" href="unit__Servico_8cpp.html#a4c3d8b42bf68b1895122e5f5ec59c735">run_unit_tests_Servico</a>();</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <a class="code hl_function" href="unit__ServicoUsuarios_8cpp.html#a3d8dd0b9df3fda22dab15bc904224535">run_unit_tests_ServicoUsuarios</a>();</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <a class="code hl_function" href="unit__ServicoOcorrencias_8cpp.html#a79382ec5557d481080e2f313a38b208b">run_unit_tests_ServicoOcorrencias</a>();</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <a class="code hl_function" href="unit__ServicoOrdensServico_8cpp.html#ac5f753dd27774600966661df246b4195">run_unit_tests_ServicoOrdensServico</a>();</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <a class="code hl_function" href="unit___regra_capacidade_equipe_8cpp.html#a956b3b1d6b1cc87a61e68bbf6b63f1cd">run_unit_tests_RegraCapacidadeEquipe</a>();</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <a class="code hl_function" href="unit___repositorio_8cpp.html#a81bbd593b26f7d1b4c3b36637eea9508">run_unit_tests_Repositorio</a>();</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <a class="code hl_function" href="unit___servico_8cpp.html#a4c3d8b42bf68b1895122e5f5ec59c735">run_unit_tests_Servico</a>();</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <a class="code hl_function" href="unit___servico_usuarios_8cpp.html#a3d8dd0b9df3fda22dab15bc904224535">run_unit_tests_ServicoUsuarios</a>();</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <a class="code hl_function" href="unit___servico_ocorrencias_8cpp.html#a79382ec5557d481080e2f313a38b208b">run_unit_tests_ServicoOcorrencias</a>();</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <a class="code hl_function" href="unit___servico_ordens_servico_8cpp.html#ac5f753dd27774600966661df246b4195">run_unit_tests_ServicoOrdensServico</a>();</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;\nTodos os testes unitarios passaram.&quot;</span> &lt;&lt; std::endl;</div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="keywordflow">return</span> 0;</div>
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>
 </div>
 <div class="ttc" id="asrc_2main_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="src_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definição</b> <a href="src_2main_8cpp_source.html#l00359">main.cpp:359</a></div></div>
-<div class="ttc" id="aunit__Alerta_8cpp_html_a98203edc19f10adaee6be93ba9f24e16"><div class="ttname"><a href="unit__Alerta_8cpp.html#a98203edc19f10adaee6be93ba9f24e16">run_unit_tests_Alerta</a></div><div class="ttdeci">void run_unit_tests_Alerta(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Alerta_8cpp_source.html#l00041">unit_Alerta.cpp:41</a></div></div>
-<div class="ttc" id="aunit__Alerta_8h_html"><div class="ttname"><a href="unit__Alerta_8h.html">unit_Alerta.h</a></div></div>
-<div class="ttc" id="aunit__Colecao_8cpp_html_ad3b7326e2c56a5ae1d8410a9c5bf8aa9"><div class="ttname"><a href="unit__Colecao_8cpp.html#ad3b7326e2c56a5ae1d8410a9c5bf8aa9">run_unit_tests_Colecao</a></div><div class="ttdeci">void run_unit_tests_Colecao(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Colecao_8cpp_source.html#l00117">unit_Colecao.cpp:117</a></div></div>
-<div class="ttc" id="aunit__Colecao_8h_html"><div class="ttname"><a href="unit__Colecao_8h.html">unit_Colecao.h</a></div></div>
-<div class="ttc" id="aunit__Consulta_8cpp_html_a7a5a593c3e057f45190ae9858af7c444"><div class="ttname"><a href="unit__Consulta_8cpp.html#a7a5a593c3e057f45190ae9858af7c444">run_unit_tests_Consulta</a></div><div class="ttdeci">void run_unit_tests_Consulta(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Consulta_8cpp_source.html#l00056">unit_Consulta.cpp:56</a></div></div>
-<div class="ttc" id="aunit__Consulta_8h_html"><div class="ttname"><a href="unit__Consulta_8h.html">unit_Consulta.h</a></div></div>
-<div class="ttc" id="aunit__DadosOcorrencia_8cpp_html_a1b09f9dad4433304d6630a3ba08111ab"><div class="ttname"><a href="unit__DadosOcorrencia_8cpp.html#a1b09f9dad4433304d6630a3ba08111ab">run_unit_tests_DadosOcorrencia</a></div><div class="ttdeci">void run_unit_tests_DadosOcorrencia(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__DadosOcorrencia_8cpp_source.html#l00085">unit_DadosOcorrencia.cpp:85</a></div></div>
-<div class="ttc" id="aunit__DadosOcorrencia_8h_html"><div class="ttname"><a href="unit__DadosOcorrencia_8h.html">unit_DadosOcorrencia.h</a></div></div>
-<div class="ttc" id="aunit__DadosUsuario_8cpp_html_a467fe613e521ec2ce3e35e005326d02b"><div class="ttname"><a href="unit__DadosUsuario_8cpp.html#a467fe613e521ec2ce3e35e005326d02b">run_unit_tests_DadosUsuario</a></div><div class="ttdeci">void run_unit_tests_DadosUsuario(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__DadosUsuario_8cpp_source.html#l00071">unit_DadosUsuario.cpp:71</a></div></div>
-<div class="ttc" id="aunit__DadosUsuario_8h_html"><div class="ttname"><a href="unit__DadosUsuario_8h.html">unit_DadosUsuario.h</a></div></div>
-<div class="ttc" id="aunit__Data_8cpp_html_af73181832aec8958648575e5777575d0"><div class="ttname"><a href="unit__Data_8cpp.html#af73181832aec8958648575e5777575d0">run_unit_tests_Data</a></div><div class="ttdeci">void run_unit_tests_Data(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Data_8cpp_source.html#l00159">unit_Data.cpp:159</a></div></div>
-<div class="ttc" id="aunit__Data_8h_html"><div class="ttname"><a href="unit__Data_8h.html">unit_Data.h</a></div></div>
-<div class="ttc" id="aunit__ExecucaoOS_8cpp_html_a5e1becb4be1c62cf5c4701202a1e9097"><div class="ttname"><a href="unit__ExecucaoOS_8cpp.html#a5e1becb4be1c62cf5c4701202a1e9097">run_unit_tests_ExecucaoOS</a></div><div class="ttdeci">void run_unit_tests_ExecucaoOS(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__ExecucaoOS_8cpp_source.html#l00088">unit_ExecucaoOS.cpp:88</a></div></div>
-<div class="ttc" id="aunit__ExecucaoOS_8h_html"><div class="ttname"><a href="unit__ExecucaoOS_8h.html">unit_ExecucaoOS.h</a></div></div>
-<div class="ttc" id="aunit__FiltroAlerta_8cpp_html_a6126bf3a58c858155057d52713e702a5"><div class="ttname"><a href="unit__FiltroAlerta_8cpp.html#a6126bf3a58c858155057d52713e702a5">run_unit_tests_FiltroAlerta</a></div><div class="ttdeci">void run_unit_tests_FiltroAlerta(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__FiltroAlerta_8cpp_source.html#l00037">unit_FiltroAlerta.cpp:37</a></div></div>
-<div class="ttc" id="aunit__FiltroAlerta_8h_html"><div class="ttname"><a href="unit__FiltroAlerta_8h.html">unit_FiltroAlerta.h</a></div></div>
-<div class="ttc" id="aunit__FiltroHistorico_8cpp_html_a769cddabdb5873c727138a6781b72f43"><div class="ttname"><a href="unit__FiltroHistorico_8cpp.html#a769cddabdb5873c727138a6781b72f43">run_unit_tests_FiltroHistorico</a></div><div class="ttdeci">void run_unit_tests_FiltroHistorico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__FiltroHistorico_8cpp_source.html#l00057">unit_FiltroHistorico.cpp:57</a></div></div>
-<div class="ttc" id="aunit__FiltroHistorico_8h_html"><div class="ttname"><a href="unit__FiltroHistorico_8h.html">unit_FiltroHistorico.h</a></div></div>
-<div class="ttc" id="aunit__FiltroOcorrencia_8cpp_html_af25e18d311692c572c18b099ac0e907d"><div class="ttname"><a href="unit__FiltroOcorrencia_8cpp.html#af25e18d311692c572c18b099ac0e907d">run_unit_tests_FiltroOcorrencia</a></div><div class="ttdeci">void run_unit_tests_FiltroOcorrencia(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__FiltroOcorrencia_8cpp_source.html#l00060">unit_FiltroOcorrencia.cpp:60</a></div></div>
-<div class="ttc" id="aunit__FiltroOcorrencia_8h_html"><div class="ttname"><a href="unit__FiltroOcorrencia_8h.html">unit_FiltroOcorrencia.h</a></div></div>
-<div class="ttc" id="aunit__IRepositorio_8cpp_html_a90ed2ba986794f91acd5f8e7d90310cd"><div class="ttname"><a href="unit__IRepositorio_8cpp.html#a90ed2ba986794f91acd5f8e7d90310cd">run_unit_tests_IRepositorio</a></div><div class="ttdeci">void run_unit_tests_IRepositorio(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__IRepositorio_8cpp_source.html#l00199">unit_IRepositorio.cpp:199</a></div></div>
-<div class="ttc" id="aunit__IRepositorio_8h_html"><div class="ttname"><a href="unit__IRepositorio_8h.html">unit_IRepositorio.h</a></div></div>
-<div class="ttc" id="aunit__IServicoOcorrencias_8cpp_html_a4c1355024267c9107cc2c4c5572793b8"><div class="ttname"><a href="unit__IServicoOcorrencias_8cpp.html#a4c1355024267c9107cc2c4c5572793b8">run_unit_tests_IServicoOcorrencias</a></div><div class="ttdeci">void run_unit_tests_IServicoOcorrencias(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__IServicoOcorrencias_8cpp_source.html#l00074">unit_IServicoOcorrencias.cpp:74</a></div></div>
-<div class="ttc" id="aunit__IServicoOcorrencias_8h_html"><div class="ttname"><a href="unit__IServicoOcorrencias_8h.html">unit_IServicoOcorrencias.h</a></div></div>
-<div class="ttc" id="aunit__IServicoOrdensServico_8cpp_html_a9b8757f397966c12d3dd06bdb1377d30"><div class="ttname"><a href="unit__IServicoOrdensServico_8cpp.html#a9b8757f397966c12d3dd06bdb1377d30">run_unit_tests_IServicoOrdensServico</a></div><div class="ttdeci">void run_unit_tests_IServicoOrdensServico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__IServicoOrdensServico_8cpp_source.html#l00133">unit_IServicoOrdensServico.cpp:133</a></div></div>
-<div class="ttc" id="aunit__IServicoOrdensServico_8h_html"><div class="ttname"><a href="unit__IServicoOrdensServico_8h.html">unit_IServicoOrdensServico.h</a></div></div>
-<div class="ttc" id="aunit__IServicoUsuarios_8cpp_html_a59cb0f4d2f3bd7ea31b6c899ae9ae741"><div class="ttname"><a href="unit__IServicoUsuarios_8cpp.html#a59cb0f4d2f3bd7ea31b6c899ae9ae741">run_unit_tests_IServicoUsuarios</a></div><div class="ttdeci">void run_unit_tests_IServicoUsuarios(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__IServicoUsuarios_8cpp_source.html#l00077">unit_IServicoUsuarios.cpp:77</a></div></div>
-<div class="ttc" id="aunit__IServicoUsuarios_8h_html"><div class="ttname"><a href="unit__IServicoUsuarios_8h.html">unit_IServicoUsuarios.h</a></div></div>
-<div class="ttc" id="aunit__IServico_8cpp_html_ac890a2101ec40c5152a6d8f6509a21a6"><div class="ttname"><a href="unit__IServico_8cpp.html#ac890a2101ec40c5152a6d8f6509a21a6">run_unit_tests_IServico</a></div><div class="ttdeci">void run_unit_tests_IServico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__IServico_8cpp_source.html#l00086">unit_IServico.cpp:86</a></div></div>
-<div class="ttc" id="aunit__IServico_8h_html"><div class="ttname"><a href="unit__IServico_8h.html">unit_IServico.h</a></div></div>
-<div class="ttc" id="aunit__Iterador_8cpp_html_aa8e89114f8d29d99ec696e13bd14fb62"><div class="ttname"><a href="unit__Iterador_8cpp.html#aa8e89114f8d29d99ec696e13bd14fb62">run_unit_tests_Iterador</a></div><div class="ttdeci">void run_unit_tests_Iterador(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Iterador_8cpp_source.html#l00079">unit_Iterador.cpp:79</a></div></div>
-<div class="ttc" id="aunit__Iterador_8h_html"><div class="ttname"><a href="unit__Iterador_8h.html">unit_Iterador.h</a></div></div>
-<div class="ttc" id="aunit__Ocorrencia_8cpp_html_a39a288b0121c3b1ef3728d3e98cb634c"><div class="ttname"><a href="unit__Ocorrencia_8cpp.html#a39a288b0121c3b1ef3728d3e98cb634c">run_unit_tests_Ocorrencia</a></div><div class="ttdeci">void run_unit_tests_Ocorrencia(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Ocorrencia_8cpp_source.html#l00067">unit_Ocorrencia.cpp:67</a></div></div>
-<div class="ttc" id="aunit__Ocorrencia_8h_html"><div class="ttname"><a href="unit__Ocorrencia_8h.html">unit_Ocorrencia.h</a></div></div>
-<div class="ttc" id="aunit__PendenciaSLA_8cpp_html_ac2aedc1c19734d275368dae2dc4b536b"><div class="ttname"><a href="unit__PendenciaSLA_8cpp.html#ac2aedc1c19734d275368dae2dc4b536b">run_unit_tests_PendenciaSLA</a></div><div class="ttdeci">void run_unit_tests_PendenciaSLA(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__PendenciaSLA_8cpp_source.html#l00061">unit_PendenciaSLA.cpp:61</a></div></div>
-<div class="ttc" id="aunit__PendenciaSLA_8h_html"><div class="ttname"><a href="unit__PendenciaSLA_8h.html">unit_PendenciaSLA.h</a></div></div>
-<div class="ttc" id="aunit__RegraCapacidadeEquipe_8cpp_html_a956b3b1d6b1cc87a61e68bbf6b63f1cd"><div class="ttname"><a href="unit__RegraCapacidadeEquipe_8cpp.html#a956b3b1d6b1cc87a61e68bbf6b63f1cd">run_unit_tests_RegraCapacidadeEquipe</a></div><div class="ttdeci">void run_unit_tests_RegraCapacidadeEquipe(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__RegraCapacidadeEquipe_8cpp_source.html#l00064">unit_RegraCapacidadeEquipe.cpp:64</a></div></div>
-<div class="ttc" id="aunit__RegraCapacidadeEquipe_8h_html"><div class="ttname"><a href="unit__RegraCapacidadeEquipe_8h.html">unit_RegraCapacidadeEquipe.h</a></div></div>
-<div class="ttc" id="aunit__Regra_8cpp_html_a48e870a2bc1db3859de29b0b4d8e5e4b"><div class="ttname"><a href="unit__Regra_8cpp.html#a48e870a2bc1db3859de29b0b4d8e5e4b">run_unit_tests_Regra</a></div><div class="ttdeci">void run_unit_tests_Regra(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Regra_8cpp_source.html#l00064">unit_Regra.cpp:64</a></div></div>
-<div class="ttc" id="aunit__Regra_8h_html"><div class="ttname"><a href="unit__Regra_8h.html">unit_Regra.h</a></div></div>
-<div class="ttc" id="aunit__Repositorio_8cpp_html_a81bbd593b26f7d1b4c3b36637eea9508"><div class="ttname"><a href="unit__Repositorio_8cpp.html#a81bbd593b26f7d1b4c3b36637eea9508">run_unit_tests_Repositorio</a></div><div class="ttdeci">void run_unit_tests_Repositorio(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Repositorio_8cpp_source.html#l00250">unit_Repositorio.cpp:250</a></div></div>
-<div class="ttc" id="aunit__Repositorio_8h_html"><div class="ttname"><a href="unit__Repositorio_8h.html">unit_Repositorio.h</a></div></div>
-<div class="ttc" id="aunit__ServicoOcorrencias_8cpp_html_a79382ec5557d481080e2f313a38b208b"><div class="ttname"><a href="unit__ServicoOcorrencias_8cpp.html#a79382ec5557d481080e2f313a38b208b">run_unit_tests_ServicoOcorrencias</a></div><div class="ttdeci">void run_unit_tests_ServicoOcorrencias(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__ServicoOcorrencias_8cpp_source.html#l00120">unit_ServicoOcorrencias.cpp:120</a></div></div>
-<div class="ttc" id="aunit__ServicoOcorrencias_8h_html"><div class="ttname"><a href="unit__ServicoOcorrencias_8h.html">unit_ServicoOcorrencias.h</a></div></div>
-<div class="ttc" id="aunit__ServicoOrdensServico_8cpp_html_ac5f753dd27774600966661df246b4195"><div class="ttname"><a href="unit__ServicoOrdensServico_8cpp.html#ac5f753dd27774600966661df246b4195">run_unit_tests_ServicoOrdensServico</a></div><div class="ttdeci">void run_unit_tests_ServicoOrdensServico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__ServicoOrdensServico_8cpp_source.html#l00263">unit_ServicoOrdensServico.cpp:263</a></div></div>
-<div class="ttc" id="aunit__ServicoOrdensServico_8h_html"><div class="ttname"><a href="unit__ServicoOrdensServico_8h.html">unit_ServicoOrdensServico.h</a></div></div>
-<div class="ttc" id="aunit__ServicoUsuarios_8cpp_html_a3d8dd0b9df3fda22dab15bc904224535"><div class="ttname"><a href="unit__ServicoUsuarios_8cpp.html#a3d8dd0b9df3fda22dab15bc904224535">run_unit_tests_ServicoUsuarios</a></div><div class="ttdeci">void run_unit_tests_ServicoUsuarios(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__ServicoUsuarios_8cpp_source.html#l00098">unit_ServicoUsuarios.cpp:98</a></div></div>
-<div class="ttc" id="aunit__ServicoUsuarios_8h_html"><div class="ttname"><a href="unit__ServicoUsuarios_8h.html">unit_ServicoUsuarios.h</a></div></div>
-<div class="ttc" id="aunit__Servico_8cpp_html_a4c3d8b42bf68b1895122e5f5ec59c735"><div class="ttname"><a href="unit__Servico_8cpp.html#a4c3d8b42bf68b1895122e5f5ec59c735">run_unit_tests_Servico</a></div><div class="ttdeci">void run_unit_tests_Servico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Servico_8cpp_source.html#l00077">unit_Servico.cpp:77</a></div></div>
-<div class="ttc" id="aunit__Servico_8h_html"><div class="ttname"><a href="unit__Servico_8h.html">unit_Servico.h</a></div></div>
-<div class="ttc" id="aunit__Sessao_8cpp_html_a2066304627dd42d8cc92616658283e3a"><div class="ttname"><a href="unit__Sessao_8cpp.html#a2066304627dd42d8cc92616658283e3a">run_unit_tests_Sessao</a></div><div class="ttdeci">void run_unit_tests_Sessao(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Sessao_8cpp_source.html#l00058">unit_Sessao.cpp:58</a></div></div>
-<div class="ttc" id="aunit__Sessao_8h_html"><div class="ttname"><a href="unit__Sessao_8h.html">unit_Sessao.h</a></div></div>
-<div class="ttc" id="aunit__Usuario_8cpp_html_a3b5b6ec87502c1b4cde627ffbd6de545"><div class="ttname"><a href="unit__Usuario_8cpp.html#a3b5b6ec87502c1b4cde627ffbd6de545">run_unit_tests_Usuario</a></div><div class="ttdeci">void run_unit_tests_Usuario(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__Usuario_8cpp_source.html#l00074">unit_Usuario.cpp:74</a></div></div>
-<div class="ttc" id="aunit__Usuario_8h_html"><div class="ttname"><a href="unit__Usuario_8h.html">unit_Usuario.h</a></div></div>
+<div class="ttc" id="aunit___alerta_8cpp_html_a98203edc19f10adaee6be93ba9f24e16"><div class="ttname"><a href="unit___alerta_8cpp.html#a98203edc19f10adaee6be93ba9f24e16">run_unit_tests_Alerta</a></div><div class="ttdeci">void run_unit_tests_Alerta(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___alerta_8cpp_source.html#l00041">unit_Alerta.cpp:41</a></div></div>
+<div class="ttc" id="aunit___alerta_8h_html"><div class="ttname"><a href="unit___alerta_8h.html">unit_Alerta.h</a></div></div>
+<div class="ttc" id="aunit___colecao_8cpp_html_ad3b7326e2c56a5ae1d8410a9c5bf8aa9"><div class="ttname"><a href="unit___colecao_8cpp.html#ad3b7326e2c56a5ae1d8410a9c5bf8aa9">run_unit_tests_Colecao</a></div><div class="ttdeci">void run_unit_tests_Colecao(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___colecao_8cpp_source.html#l00117">unit_Colecao.cpp:117</a></div></div>
+<div class="ttc" id="aunit___colecao_8h_html"><div class="ttname"><a href="unit___colecao_8h.html">unit_Colecao.h</a></div></div>
+<div class="ttc" id="aunit___consulta_8cpp_html_a7a5a593c3e057f45190ae9858af7c444"><div class="ttname"><a href="unit___consulta_8cpp.html#a7a5a593c3e057f45190ae9858af7c444">run_unit_tests_Consulta</a></div><div class="ttdeci">void run_unit_tests_Consulta(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___consulta_8cpp_source.html#l00056">unit_Consulta.cpp:56</a></div></div>
+<div class="ttc" id="aunit___consulta_8h_html"><div class="ttname"><a href="unit___consulta_8h.html">unit_Consulta.h</a></div></div>
+<div class="ttc" id="aunit___dados_ocorrencia_8cpp_html_a1b09f9dad4433304d6630a3ba08111ab"><div class="ttname"><a href="unit___dados_ocorrencia_8cpp.html#a1b09f9dad4433304d6630a3ba08111ab">run_unit_tests_DadosOcorrencia</a></div><div class="ttdeci">void run_unit_tests_DadosOcorrencia(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___dados_ocorrencia_8cpp_source.html#l00085">unit_DadosOcorrencia.cpp:85</a></div></div>
+<div class="ttc" id="aunit___dados_ocorrencia_8h_html"><div class="ttname"><a href="unit___dados_ocorrencia_8h.html">unit_DadosOcorrencia.h</a></div></div>
+<div class="ttc" id="aunit___dados_usuario_8cpp_html_a467fe613e521ec2ce3e35e005326d02b"><div class="ttname"><a href="unit___dados_usuario_8cpp.html#a467fe613e521ec2ce3e35e005326d02b">run_unit_tests_DadosUsuario</a></div><div class="ttdeci">void run_unit_tests_DadosUsuario(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___dados_usuario_8cpp_source.html#l00071">unit_DadosUsuario.cpp:71</a></div></div>
+<div class="ttc" id="aunit___dados_usuario_8h_html"><div class="ttname"><a href="unit___dados_usuario_8h.html">unit_DadosUsuario.h</a></div></div>
+<div class="ttc" id="aunit___data_8cpp_html_af73181832aec8958648575e5777575d0"><div class="ttname"><a href="unit___data_8cpp.html#af73181832aec8958648575e5777575d0">run_unit_tests_Data</a></div><div class="ttdeci">void run_unit_tests_Data(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___data_8cpp_source.html#l00159">unit_Data.cpp:159</a></div></div>
+<div class="ttc" id="aunit___data_8h_html"><div class="ttname"><a href="unit___data_8h.html">unit_Data.h</a></div></div>
+<div class="ttc" id="aunit___execucao_o_s_8cpp_html_a5e1becb4be1c62cf5c4701202a1e9097"><div class="ttname"><a href="unit___execucao_o_s_8cpp.html#a5e1becb4be1c62cf5c4701202a1e9097">run_unit_tests_ExecucaoOS</a></div><div class="ttdeci">void run_unit_tests_ExecucaoOS(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___execucao_o_s_8cpp_source.html#l00088">unit_ExecucaoOS.cpp:88</a></div></div>
+<div class="ttc" id="aunit___execucao_o_s_8h_html"><div class="ttname"><a href="unit___execucao_o_s_8h.html">unit_ExecucaoOS.h</a></div></div>
+<div class="ttc" id="aunit___filtro_alerta_8cpp_html_a6126bf3a58c858155057d52713e702a5"><div class="ttname"><a href="unit___filtro_alerta_8cpp.html#a6126bf3a58c858155057d52713e702a5">run_unit_tests_FiltroAlerta</a></div><div class="ttdeci">void run_unit_tests_FiltroAlerta(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___filtro_alerta_8cpp_source.html#l00037">unit_FiltroAlerta.cpp:37</a></div></div>
+<div class="ttc" id="aunit___filtro_alerta_8h_html"><div class="ttname"><a href="unit___filtro_alerta_8h.html">unit_FiltroAlerta.h</a></div></div>
+<div class="ttc" id="aunit___filtro_historico_8cpp_html_a769cddabdb5873c727138a6781b72f43"><div class="ttname"><a href="unit___filtro_historico_8cpp.html#a769cddabdb5873c727138a6781b72f43">run_unit_tests_FiltroHistorico</a></div><div class="ttdeci">void run_unit_tests_FiltroHistorico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___filtro_historico_8cpp_source.html#l00057">unit_FiltroHistorico.cpp:57</a></div></div>
+<div class="ttc" id="aunit___filtro_historico_8h_html"><div class="ttname"><a href="unit___filtro_historico_8h.html">unit_FiltroHistorico.h</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_af25e18d311692c572c18b099ac0e907d"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#af25e18d311692c572c18b099ac0e907d">run_unit_tests_FiltroOcorrencia</a></div><div class="ttdeci">void run_unit_tests_FiltroOcorrencia(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___filtro_ocorrencia_8cpp_source.html#l00060">unit_FiltroOcorrencia.cpp:60</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8h_html"><div class="ttname"><a href="unit___filtro_ocorrencia_8h.html">unit_FiltroOcorrencia.h</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a90ed2ba986794f91acd5f8e7d90310cd"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a90ed2ba986794f91acd5f8e7d90310cd">run_unit_tests_IRepositorio</a></div><div class="ttdeci">void run_unit_tests_IRepositorio(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___i_repositorio_8cpp_source.html#l00199">unit_IRepositorio.cpp:199</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8h_html"><div class="ttname"><a href="unit___i_repositorio_8h.html">unit_IRepositorio.h</a></div></div>
+<div class="ttc" id="aunit___i_servico_8cpp_html_ac890a2101ec40c5152a6d8f6509a21a6"><div class="ttname"><a href="unit___i_servico_8cpp.html#ac890a2101ec40c5152a6d8f6509a21a6">run_unit_tests_IServico</a></div><div class="ttdeci">void run_unit_tests_IServico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___i_servico_8cpp_source.html#l00086">unit_IServico.cpp:86</a></div></div>
+<div class="ttc" id="aunit___i_servico_8h_html"><div class="ttname"><a href="unit___i_servico_8h.html">unit_IServico.h</a></div></div>
+<div class="ttc" id="aunit___i_servico_ocorrencias_8cpp_html_a4c1355024267c9107cc2c4c5572793b8"><div class="ttname"><a href="unit___i_servico_ocorrencias_8cpp.html#a4c1355024267c9107cc2c4c5572793b8">run_unit_tests_IServicoOcorrencias</a></div><div class="ttdeci">void run_unit_tests_IServicoOcorrencias(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___i_servico_ocorrencias_8cpp_source.html#l00074">unit_IServicoOcorrencias.cpp:74</a></div></div>
+<div class="ttc" id="aunit___i_servico_ocorrencias_8h_html"><div class="ttname"><a href="unit___i_servico_ocorrencias_8h.html">unit_IServicoOcorrencias.h</a></div></div>
+<div class="ttc" id="aunit___i_servico_ordens_servico_8cpp_html_a9b8757f397966c12d3dd06bdb1377d30"><div class="ttname"><a href="unit___i_servico_ordens_servico_8cpp.html#a9b8757f397966c12d3dd06bdb1377d30">run_unit_tests_IServicoOrdensServico</a></div><div class="ttdeci">void run_unit_tests_IServicoOrdensServico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___i_servico_ordens_servico_8cpp_source.html#l00133">unit_IServicoOrdensServico.cpp:133</a></div></div>
+<div class="ttc" id="aunit___i_servico_ordens_servico_8h_html"><div class="ttname"><a href="unit___i_servico_ordens_servico_8h.html">unit_IServicoOrdensServico.h</a></div></div>
+<div class="ttc" id="aunit___i_servico_usuarios_8cpp_html_a59cb0f4d2f3bd7ea31b6c899ae9ae741"><div class="ttname"><a href="unit___i_servico_usuarios_8cpp.html#a59cb0f4d2f3bd7ea31b6c899ae9ae741">run_unit_tests_IServicoUsuarios</a></div><div class="ttdeci">void run_unit_tests_IServicoUsuarios(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___i_servico_usuarios_8cpp_source.html#l00077">unit_IServicoUsuarios.cpp:77</a></div></div>
+<div class="ttc" id="aunit___i_servico_usuarios_8h_html"><div class="ttname"><a href="unit___i_servico_usuarios_8h.html">unit_IServicoUsuarios.h</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_aa8e89114f8d29d99ec696e13bd14fb62"><div class="ttname"><a href="unit___iterador_8cpp.html#aa8e89114f8d29d99ec696e13bd14fb62">run_unit_tests_Iterador</a></div><div class="ttdeci">void run_unit_tests_Iterador(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___iterador_8cpp_source.html#l00079">unit_Iterador.cpp:79</a></div></div>
+<div class="ttc" id="aunit___iterador_8h_html"><div class="ttname"><a href="unit___iterador_8h.html">unit_Iterador.h</a></div></div>
+<div class="ttc" id="aunit___ocorrencia_8cpp_html_a39a288b0121c3b1ef3728d3e98cb634c"><div class="ttname"><a href="unit___ocorrencia_8cpp.html#a39a288b0121c3b1ef3728d3e98cb634c">run_unit_tests_Ocorrencia</a></div><div class="ttdeci">void run_unit_tests_Ocorrencia(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___ocorrencia_8cpp_source.html#l00067">unit_Ocorrencia.cpp:67</a></div></div>
+<div class="ttc" id="aunit___ocorrencia_8h_html"><div class="ttname"><a href="unit___ocorrencia_8h.html">unit_Ocorrencia.h</a></div></div>
+<div class="ttc" id="aunit___pendencia_s_l_a_8cpp_html_ac2aedc1c19734d275368dae2dc4b536b"><div class="ttname"><a href="unit___pendencia_s_l_a_8cpp.html#ac2aedc1c19734d275368dae2dc4b536b">run_unit_tests_PendenciaSLA</a></div><div class="ttdeci">void run_unit_tests_PendenciaSLA(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___pendencia_s_l_a_8cpp_source.html#l00061">unit_PendenciaSLA.cpp:61</a></div></div>
+<div class="ttc" id="aunit___pendencia_s_l_a_8h_html"><div class="ttname"><a href="unit___pendencia_s_l_a_8h.html">unit_PendenciaSLA.h</a></div></div>
+<div class="ttc" id="aunit___regra_8cpp_html_a48e870a2bc1db3859de29b0b4d8e5e4b"><div class="ttname"><a href="unit___regra_8cpp.html#a48e870a2bc1db3859de29b0b4d8e5e4b">run_unit_tests_Regra</a></div><div class="ttdeci">void run_unit_tests_Regra(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___regra_8cpp_source.html#l00064">unit_Regra.cpp:64</a></div></div>
+<div class="ttc" id="aunit___regra_8h_html"><div class="ttname"><a href="unit___regra_8h.html">unit_Regra.h</a></div></div>
+<div class="ttc" id="aunit___regra_capacidade_equipe_8cpp_html_a956b3b1d6b1cc87a61e68bbf6b63f1cd"><div class="ttname"><a href="unit___regra_capacidade_equipe_8cpp.html#a956b3b1d6b1cc87a61e68bbf6b63f1cd">run_unit_tests_RegraCapacidadeEquipe</a></div><div class="ttdeci">void run_unit_tests_RegraCapacidadeEquipe(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___regra_capacidade_equipe_8cpp_source.html#l00064">unit_RegraCapacidadeEquipe.cpp:64</a></div></div>
+<div class="ttc" id="aunit___regra_capacidade_equipe_8h_html"><div class="ttname"><a href="unit___regra_capacidade_equipe_8h.html">unit_RegraCapacidadeEquipe.h</a></div></div>
+<div class="ttc" id="aunit___repositorio_8cpp_html_a81bbd593b26f7d1b4c3b36637eea9508"><div class="ttname"><a href="unit___repositorio_8cpp.html#a81bbd593b26f7d1b4c3b36637eea9508">run_unit_tests_Repositorio</a></div><div class="ttdeci">void run_unit_tests_Repositorio(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___repositorio_8cpp_source.html#l00250">unit_Repositorio.cpp:250</a></div></div>
+<div class="ttc" id="aunit___repositorio_8h_html"><div class="ttname"><a href="unit___repositorio_8h.html">unit_Repositorio.h</a></div></div>
+<div class="ttc" id="aunit___servico_8cpp_html_a4c3d8b42bf68b1895122e5f5ec59c735"><div class="ttname"><a href="unit___servico_8cpp.html#a4c3d8b42bf68b1895122e5f5ec59c735">run_unit_tests_Servico</a></div><div class="ttdeci">void run_unit_tests_Servico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___servico_8cpp_source.html#l00077">unit_Servico.cpp:77</a></div></div>
+<div class="ttc" id="aunit___servico_8h_html"><div class="ttname"><a href="unit___servico_8h.html">unit_Servico.h</a></div></div>
+<div class="ttc" id="aunit___servico_ocorrencias_8cpp_html_a79382ec5557d481080e2f313a38b208b"><div class="ttname"><a href="unit___servico_ocorrencias_8cpp.html#a79382ec5557d481080e2f313a38b208b">run_unit_tests_ServicoOcorrencias</a></div><div class="ttdeci">void run_unit_tests_ServicoOcorrencias(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___servico_ocorrencias_8cpp_source.html#l00120">unit_ServicoOcorrencias.cpp:120</a></div></div>
+<div class="ttc" id="aunit___servico_ocorrencias_8h_html"><div class="ttname"><a href="unit___servico_ocorrencias_8h.html">unit_ServicoOcorrencias.h</a></div></div>
+<div class="ttc" id="aunit___servico_ordens_servico_8cpp_html_ac5f753dd27774600966661df246b4195"><div class="ttname"><a href="unit___servico_ordens_servico_8cpp.html#ac5f753dd27774600966661df246b4195">run_unit_tests_ServicoOrdensServico</a></div><div class="ttdeci">void run_unit_tests_ServicoOrdensServico(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___servico_ordens_servico_8cpp_source.html#l00263">unit_ServicoOrdensServico.cpp:263</a></div></div>
+<div class="ttc" id="aunit___servico_ordens_servico_8h_html"><div class="ttname"><a href="unit___servico_ordens_servico_8h.html">unit_ServicoOrdensServico.h</a></div></div>
+<div class="ttc" id="aunit___servico_usuarios_8cpp_html_a3d8dd0b9df3fda22dab15bc904224535"><div class="ttname"><a href="unit___servico_usuarios_8cpp.html#a3d8dd0b9df3fda22dab15bc904224535">run_unit_tests_ServicoUsuarios</a></div><div class="ttdeci">void run_unit_tests_ServicoUsuarios(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___servico_usuarios_8cpp_source.html#l00098">unit_ServicoUsuarios.cpp:98</a></div></div>
+<div class="ttc" id="aunit___servico_usuarios_8h_html"><div class="ttname"><a href="unit___servico_usuarios_8h.html">unit_ServicoUsuarios.h</a></div></div>
+<div class="ttc" id="aunit___sessao_8cpp_html_a2066304627dd42d8cc92616658283e3a"><div class="ttname"><a href="unit___sessao_8cpp.html#a2066304627dd42d8cc92616658283e3a">run_unit_tests_Sessao</a></div><div class="ttdeci">void run_unit_tests_Sessao(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___sessao_8cpp_source.html#l00058">unit_Sessao.cpp:58</a></div></div>
+<div class="ttc" id="aunit___sessao_8h_html"><div class="ttname"><a href="unit___sessao_8h.html">unit_Sessao.h</a></div></div>
+<div class="ttc" id="aunit___usuario_8cpp_html_a3b5b6ec87502c1b4cde627ffbd6de545"><div class="ttname"><a href="unit___usuario_8cpp.html#a3b5b6ec87502c1b4cde627ffbd6de545">run_unit_tests_Usuario</a></div><div class="ttdeci">void run_unit_tests_Usuario(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___usuario_8cpp_source.html#l00074">unit_Usuario.cpp:74</a></div></div>
+<div class="ttc" id="aunit___usuario_8h_html"><div class="ttname"><a href="unit___usuario_8h.html">unit_Usuario.h</a></div></div>
 <div class="ttc" id="aunit__tests_8cpp_html_a3c0e95dc2c0e773fe7c7e0a2c06b2aa1"><div class="ttname"><a href="unit__tests_8cpp.html#a3c0e95dc2c0e773fe7c7e0a2c06b2aa1">run_unit_tests_globals</a></div><div class="ttdeci">void run_unit_tests_globals(void)</div><div class="ttdef"><b>Definição</b> <a href="unit__tests_8cpp_source.html#l00119">unit_tests.cpp:119</a></div></div>
 <div class="ttc" id="aunit__tests_8h_html"><div class="ttname"><a href="unit__tests_8h.html">unit_tests.h</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
@@ -238,7 +259,7 @@ $(function(){initNavTree('test_2unit_2main_8cpp_source.html','',''); });
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="test_2unit_2main_8cpp.html">main.cpp</a></li>
-    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
   </ul>
 </div>
 </body>

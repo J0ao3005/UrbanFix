@@ -1,4 +1,4 @@
 var alerta_8h =
 [
-    [ "Alerta", "classAlerta.html", "classAlerta" ]
+    [ "Alerta", "class_alerta.html", "class_alerta" ]
 ];

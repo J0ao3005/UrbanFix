@@ -1,0 +1,484 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_IRepositorio.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___i_repositorio_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_IRepositorio.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit___i_repositorio_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#if __cplusplus &gt;= 201103L</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;type_traits&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="unit___i_repositorio_8h.html">unit_IRepositorio.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="cenario__teste_8h.html">cenario_teste.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="constantes_8h.html">../../src/constantes.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="i__repositorio_8h.html">../../src/i_repositorio.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="repositorio_8h.html">../../src/repositorio.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="comment">// Testes da INTERFACE IRepositorio: cada operação é chamada SOMENTE pela interface</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="comment">// (IRepositorio&amp;, obtida pela função global repositorio()), verificando o contrato</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">// documentado em i_repositorio.h e o despacho para a classe concreta.</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; r() {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>();</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordflow">return</span> i;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>}</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>}  <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="}">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a933ff1aaef1e0d2ec619ca9b830da4d6">   26</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a933ff1aaef1e0d2ec619ca9b830da4d6">unit_IRepositorio_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#if __cplusplus &gt;= 201103L</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keyword">static_assert</span>(std::is_abstract&lt;IRepositorio&gt;::value, <span class="stringliteral">&quot;IRepositorio deve ser abstrata&quot;</span>);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keyword">static_assert</span>(std::is_base_of&lt;IRepositorio, Repositorio&gt;::value, <span class="stringliteral">&quot;Repositorio implementa IRepositorio&quot;</span>);</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>();  <span class="comment">// a única forma de obter a interface</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    assert(<span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="class_repositorio.html">Repositorio</a>*<span class="keyword">&gt;</span>(&amp;i) == &amp;<a class="code hl_function" href="class_repositorio.html#adc8e01428835e665881863eb9fd9add4">Repositorio::instance</a>());</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>}</div>
+</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="}">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a68d4e2e20503138c06f7d5ada1d99874">   35</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a68d4e2e20503138c06f7d5ada1d99874">unit_IRepositorio_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="preprocessor">#if __cplusplus &gt;= 201103L</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">static_assert</span>(std::has_virtual_destructor&lt;IRepositorio&gt;::value, <span class="stringliteral">&quot;destrutor virtual&quot;</span>);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="comment">// O destrutor do singleton é privado: nada a destruir pela interface.</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}</div>
+</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="foldopen" id="foldopen00042" data-start="{" data-end="}">
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#ada11757d48115ed5357f349b8f429160">   42</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ada11757d48115ed5357f349b8f429160">unit_IRepositorio_clear</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">addUser</a>(<a class="code hl_function" href="class_usuario.html#aa85a5371a098dfba5449140d9b8a472f">Usuario</a>(i.<a class="code hl_function" href="class_i_repositorio.html#a113263df2eaad169e13ecf71db3f7103">newId</a>(), <a class="code hl_class" href="class_dados_usuario.html">DadosUsuario</a>(<span class="stringliteral">&quot;A&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(1990, 1, 1), <span class="stringliteral">&quot;X&quot;</span>, <a class="code hl_variable" href="namespace_papel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a>)));</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">users</a>().empty() &amp;&amp; i.<a class="code hl_function" href="class_i_repositorio.html#a113263df2eaad169e13ecf71db3f7103">newId</a>() == 100);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>}</div>
+</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a62ac69d6906b968cad0f700a6be567c3">   50</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a62ac69d6906b968cad0f700a6be567c3">unit_IRepositorio_newId</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keywordtype">int</span> a = i.<a class="code hl_function" href="class_i_repositorio.html#a113263df2eaad169e13ecf71db3f7103">newId</a>();</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a113263df2eaad169e13ecf71db3f7103">newId</a>() == a + 1);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>}</div>
+</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="foldopen" id="foldopen00057" data-start="{" data-end="}">
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#aaf96be65ba6ad7c23f2b41b3cbdce4f0">   57</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#aaf96be65ba6ad7c23f2b41b3cbdce4f0">unit_IRepositorio_users</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">users</a>().empty());</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">addUser</a>(<a class="code hl_function" href="class_usuario.html#aa85a5371a098dfba5449140d9b8a472f">Usuario</a>(100, <a class="code hl_function" href="class_dados_usuario.html#a696a06a8eb4218182aae57d367c04c9e">DadosUsuario</a>(<span class="stringliteral">&quot;A&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(1990, 1, 1), <span class="stringliteral">&quot;X&quot;</span>, <a class="code hl_variable" href="namespace_papel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a>)));</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">users</a>().size() == 1);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>}</div>
+</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="foldopen" id="foldopen00065" data-start="{" data-end="}">
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#ab76d202f09d82e1c1c2938951dce3dd8">   65</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ab76d202f09d82e1c1c2938951dce3dd8">unit_IRepositorio_occurrences</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    i.<a class="code hl_function" href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<a class="code hl_function" href="class_ocorrencia.html#ab9096bba7fb2d7a1edbe5bfe28aff1ed">Ocorrencia</a>(100, 7, <a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Rua&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 13), <a class="code hl_variable" href="namespace_porte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, 2), <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>));</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#ad8f7703e50bfdbdfa51664ac5125031b">occurrences</a>().size() == 1);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>}</div>
+</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="foldopen" id="foldopen00072" data-start="{" data-end="}">
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a8be3668943a5694f61177a152563818e">   72</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a8be3668943a5694f61177a152563818e">unit_IRepositorio_executions</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a8958b6cbba315630e459341760a8180b">addExecution</a>(<a class="code hl_function" href="class_execucao_o_s.html#a996e2ec16f4f103c5d8c94803b98414d">ExecucaoOS</a>(12, <a class="code hl_variable" href="namespace_situacao_execucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">SituacaoExecucao::CONCLUIDA</a>, <span class="stringliteral">&quot;f.jpg&quot;</span>));</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a97fc59ffdfa1a74342302ea427c747de">executions</a>().size() == 1);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>}</div>
+</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="foldopen" id="foldopen00079" data-start="{" data-end="}">
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a637863bd643a7c730e8ecde31e21665f">   79</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a637863bd643a7c730e8ecde31e21665f">unit_IRepositorio_pendingSlas</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a983e22060673f037f16625b32f9100b7">addPendingSla</a>(<a class="code hl_function" href="class_pendencia_s_l_a.html#a68e3de6288c7830ddb66e309c56978be">PendenciaSLA</a>(201, 12, 2));</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a7a504e9d1db26fecb307905f41b82b22">pendingSlas</a>().size() == 1);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>}</div>
+</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
+<div class="foldopen" id="foldopen00086" data-start="{" data-end="}">
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#ab615bd72b1ff11b5f170f7a7b5844859">   86</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ab615bd72b1ff11b5f170f7a7b5844859">unit_IRepositorio_alerts</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    i.<a class="code hl_function" href="class_i_repositorio.html#aabad926580107f3111f2d7431fcf51c0">addAlert</a>(<a class="code hl_function" href="class_alerta.html#ade974ec5b0ec01fe8871f715384da3b8">Alerta</a>(3, 201));</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9">alerts</a>().size() == 1);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>}</div>
+</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
+<div class="foldopen" id="foldopen00093" data-start="{" data-end="}">
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a4d78e8c76831a9366616e44c58bd592c">   93</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a4d78e8c76831a9366616e44c58bd592c">unit_IRepositorio_addUser</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">addUser</a>(<a class="code hl_function" href="class_usuario.html#aa85a5371a098dfba5449140d9b8a472f">Usuario</a>(100, <a class="code hl_function" href="class_dados_usuario.html#a696a06a8eb4218182aae57d367c04c9e">DadosUsuario</a>(<span class="stringliteral">&quot;A&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(1990, 1, 1), <span class="stringliteral">&quot;X&quot;</span>, <a class="code hl_variable" href="namespace_papel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a>)));</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a049dc8d534c9ba5a7cdfdb684757e23d">findUser</a>(100) != 0);</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>}</div>
+</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+<div class="foldopen" id="foldopen00100" data-start="{" data-end="}">
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#ae35a02291dae9004b65d9433c9c6763b">  100</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ae35a02291dae9004b65d9433c9c6763b">unit_IRepositorio_addOccurrence</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    i.<a class="code hl_function" href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<a class="code hl_function" href="class_ocorrencia.html#ab9096bba7fb2d7a1edbe5bfe28aff1ed">Ocorrencia</a>(100, 7, <a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Rua&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 13), <a class="code hl_variable" href="namespace_porte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, 2), <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>));</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">findOccurrence</a>(100) != 0);</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>}</div>
+</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="foldopen" id="foldopen00107" data-start="{" data-end="}">
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#aef86eadbe03dbaabcec9da7c15d3e8e5">  107</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#aef86eadbe03dbaabcec9da7c15d3e8e5">unit_IRepositorio_updateOccurrenceStatus</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    assert(!i.<a class="code hl_function" href="class_i_repositorio.html#ae59ecd3cabb35395ac60144afaa2567a">updateOccurrenceStatus</a>(100, <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#ae82dbe7cb1177c5993d6fa9366a6ac79">SituacaoOcorrencia::REALIZADA</a>));  <span class="comment">// inexistente</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    i.<a class="code hl_function" href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<a class="code hl_function" href="class_ocorrencia.html#ab9096bba7fb2d7a1edbe5bfe28aff1ed">Ocorrencia</a>(100, 7, <a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Rua&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 13), <a class="code hl_variable" href="namespace_porte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, 2), <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>));</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#ae59ecd3cabb35395ac60144afaa2567a">updateOccurrenceStatus</a>(100, <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6">SituacaoOcorrencia::IMPEDIDA</a>));</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">findOccurrence</a>(100)-&gt;<a class="code hl_function" href="class_ocorrencia.html#a03f482303a39810b97baea7e42abd7ea">status</a>() == <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6">SituacaoOcorrencia::IMPEDIDA</a>);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>}</div>
+</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
+<div class="foldopen" id="foldopen00116" data-start="{" data-end="}">
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a13913bf619bbad69725785005a0d9548">  116</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a13913bf619bbad69725785005a0d9548">unit_IRepositorio_addExecution</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a8958b6cbba315630e459341760a8180b">addExecution</a>(<a class="code hl_function" href="class_execucao_o_s.html#a996e2ec16f4f103c5d8c94803b98414d">ExecucaoOS</a>(12, <a class="code hl_variable" href="namespace_situacao_execucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">SituacaoExecucao::CONCLUIDA</a>, <span class="stringliteral">&quot;f.jpg&quot;</span>));</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#af3663d2ace058d609f3c261de7391fe6">findExecution</a>(12) != 0);</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>}</div>
+</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span> </div>
+<div class="foldopen" id="foldopen00123" data-start="{" data-end="}">
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#ac81372c0bad3dbb8d62e50c5982c0a9a">  123</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ac81372c0bad3dbb8d62e50c5982c0a9a">unit_IRepositorio_addPendingSla</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a983e22060673f037f16625b32f9100b7">addPendingSla</a>(<a class="code hl_function" href="class_pendencia_s_l_a.html#a68e3de6288c7830ddb66e309c56978be">PendenciaSLA</a>(201, 12, 2));</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a3f8e763a1c2a989ca744806cf09efc72">findPendingSla</a>(201) != 0 &amp;&amp; i.<a class="code hl_function" href="class_i_repositorio.html#ab937855506a6c53e23da63a8b2f44025">hasOpenPending</a>(12));</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>}</div>
+</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="foldopen" id="foldopen00130" data-start="{" data-end="}">
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a67189ffe754fbdff0d330c5ea81ecd4f">  130</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a67189ffe754fbdff0d330c5ea81ecd4f">unit_IRepositorio_updatePendingSlaStatus</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    assert(!i.<a class="code hl_function" href="class_i_repositorio.html#a456fcf48ceb7133992712220fe518d7c">updatePendingSlaStatus</a>(201, <a class="code hl_variable" href="namespace_situacao_pendencia.html#a9d39c430c639a5608ec30d979a16415a">SituacaoPendencia::TRATADA</a>));</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a983e22060673f037f16625b32f9100b7">addPendingSla</a>(<a class="code hl_function" href="class_pendencia_s_l_a.html#a68e3de6288c7830ddb66e309c56978be">PendenciaSLA</a>(201, 12, 2));</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a456fcf48ceb7133992712220fe518d7c">updatePendingSlaStatus</a>(201, <a class="code hl_variable" href="namespace_situacao_pendencia.html#a9d39c430c639a5608ec30d979a16415a">SituacaoPendencia::TRATADA</a>) &amp;&amp; !i.<a class="code hl_function" href="class_i_repositorio.html#ab937855506a6c53e23da63a8b2f44025">hasOpenPending</a>(12));</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>}</div>
+</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span> </div>
+<div class="foldopen" id="foldopen00138" data-start="{" data-end="}">
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#accd92b7cfcf6fd91459882cd8e9a1e3f">  138</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#accd92b7cfcf6fd91459882cd8e9a1e3f">unit_IRepositorio_addAlert</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#aabad926580107f3111f2d7431fcf51c0">addAlert</a>(<a class="code hl_class" href="class_alerta.html">Alerta</a>(3, 201)) &amp;&amp; !i.<a class="code hl_function" href="class_i_repositorio.html#aabad926580107f3111f2d7431fcf51c0">addAlert</a>(<a class="code hl_class" href="class_alerta.html">Alerta</a>(3, 201)));</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>}</div>
+</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span> </div>
+<div class="foldopen" id="foldopen00144" data-start="{" data-end="}">
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#ab2d27abd01534ead7d7e56b42a238cfb">  144</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ab2d27abd01534ead7d7e56b42a238cfb">unit_IRepositorio_countActiveByTeam</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#ad518a358be2e6df8078b7894916494e8">countActiveByTeam</a>(2) == 0);</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    i.<a class="code hl_function" href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<a class="code hl_function" href="class_ocorrencia.html#ab9096bba7fb2d7a1edbe5bfe28aff1ed">Ocorrencia</a>(100, 7, <a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Rua&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 13), <a class="code hl_variable" href="namespace_porte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, 2), <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>));</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#ad518a358be2e6df8078b7894916494e8">countActiveByTeam</a>(2) == 1);</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>}</div>
+</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
+<div class="foldopen" id="foldopen00152" data-start="{" data-end="}">
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a246d5ab5f363417bf3eeefc171d9d724">  152</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a246d5ab5f363417bf3eeefc171d9d724">unit_IRepositorio_countHeavyByTeamAndDate</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    i.<a class="code hl_function" href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<a class="code hl_function" href="class_ocorrencia.html#ab9096bba7fb2d7a1edbe5bfe28aff1ed">Ocorrencia</a>(100, 7, <a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Rua&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 13), <a class="code hl_variable" href="namespace_porte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a>, 2), <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>));</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#af3d28f8dd2d98a1563519b81c16b924e">countHeavyByTeamAndDate</a>(2, <a class="code hl_class" href="class_data.html">Data</a>(2026, 10, 13)) == 1);</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>}</div>
+</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span> </div>
+<div class="foldopen" id="foldopen00159" data-start="{" data-end="}">
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a7becaaec260d1cb889b9763ff2cd3108">  159</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a7becaaec260d1cb889b9763ff2cd3108">unit_IRepositorio_findUser</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>    assert(r().findUser(100) == 0);</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>}</div>
+</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span> </div>
+<div class="foldopen" id="foldopen00163" data-start="{" data-end="}">
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a94dce11ff98eb4faa2b2aaff9da8b5db">  163</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a94dce11ff98eb4faa2b2aaff9da8b5db">unit_IRepositorio_findOccurrence</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>    assert(r().findOccurrence(100) == 0);</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>}</div>
+</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span> </div>
+<div class="foldopen" id="foldopen00167" data-start="{" data-end="}">
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#acdd3e02dbea8acddbf82b45c8f96a22f">  167</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#acdd3e02dbea8acddbf82b45c8f96a22f">unit_IRepositorio_findPendingSla</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    assert(r().findPendingSla(201) == 0);</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>}</div>
+</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span> </div>
+<div class="foldopen" id="foldopen00171" data-start="{" data-end="}">
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a7d444f1c9d74076c79eee62e5e3d776f">  171</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a7d444f1c9d74076c79eee62e5e3d776f">unit_IRepositorio_findExecution</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>    assert(r().findExecution(12) == 0);</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>}</div>
+</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span> </div>
+<div class="foldopen" id="foldopen00175" data-start="{" data-end="}">
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a67abf2a36006af09680f43128b18425e">  175</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a67abf2a36006af09680f43128b18425e">unit_IRepositorio_teamExists</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    assert(!i.<a class="code hl_function" href="class_i_repositorio.html#a8cb9926d52187e6d5f841e872f57104e">teamExists</a>(2));</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">addUser</a>(<a class="code hl_function" href="class_usuario.html#aa85a5371a098dfba5449140d9b8a472f">Usuario</a>(100, <a class="code hl_function" href="class_dados_usuario.html#a696a06a8eb4218182aae57d367c04c9e">DadosUsuario</a>(<span class="stringliteral">&quot;Carlos&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(1992, 7, 15), <span class="stringliteral">&quot;Prefeitura&quot;</span>, <a class="code hl_variable" href="namespace_papel.html#a13c82ad8bf8feb08bc3fac11146407d6">Papel::EQUIPE_CAMPO</a>, 2)));</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a8cb9926d52187e6d5f841e872f57104e">teamExists</a>(2));</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>}</div>
+</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span> </div>
+<div class="foldopen" id="foldopen00183" data-start="{" data-end="}">
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a096586f9dee7114b1d9fabc799781e4d">  183</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a096586f9dee7114b1d9fabc799781e4d">unit_IRepositorio_hasActiveService</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>    assert(!i.<a class="code hl_function" href="class_i_repositorio.html#a2c15e588956091a20680a1a0164fcdec">hasActiveService</a>(<span class="stringliteral">&quot;Rua&quot;</span>, <span class="stringliteral">&quot;Pavimentacao&quot;</span>));</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>    i.<a class="code hl_function" href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<a class="code hl_function" href="class_ocorrencia.html#ab9096bba7fb2d7a1edbe5bfe28aff1ed">Ocorrencia</a>(100, 7, <a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Rua&quot;</span>, <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 13), <a class="code hl_variable" href="namespace_porte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, 2), <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>));</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#a2c15e588956091a20680a1a0164fcdec">hasActiveService</a>(<span class="stringliteral">&quot;Rua&quot;</span>, <span class="stringliteral">&quot;Pavimentacao&quot;</span>));</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>}</div>
+</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span> </div>
+<div class="foldopen" id="foldopen00191" data-start="{" data-end="}">
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a4d14b1651c4b8e97c28cff0005ab13e7">  191</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a4d14b1651c4b8e97c28cff0005ab13e7">unit_IRepositorio_hasOpenPending</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    <a class="code hl_class" href="class_i_repositorio.html">IRepositorio</a>&amp; i = r();</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    assert(!i.<a class="code hl_function" href="class_i_repositorio.html#ab937855506a6c53e23da63a8b2f44025">hasOpenPending</a>(12));</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a983e22060673f037f16625b32f9100b7">addPendingSla</a>(<a class="code hl_function" href="class_pendencia_s_l_a.html#a68e3de6288c7830ddb66e309c56978be">PendenciaSLA</a>(201, 12, 2));</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    assert(i.<a class="code hl_function" href="class_i_repositorio.html#ab937855506a6c53e23da63a8b2f44025">hasOpenPending</a>(12));</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>    i.<a class="code hl_function" href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>}</div>
+</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span> </div>
+<div class="foldopen" id="foldopen00199" data-start="{" data-end="}">
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno"><a class="line" href="unit___i_repositorio_8cpp.html#a90ed2ba986794f91acd5f8e7d90310cd">  199</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a90ed2ba986794f91acd5f8e7d90310cd">run_unit_tests_IRepositorio</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a933ff1aaef1e0d2ec619ca9b830da4d6">unit_IRepositorio_constructor</a>();</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a68d4e2e20503138c06f7d5ada1d99874">unit_IRepositorio_destructor</a>();</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ada11757d48115ed5357f349b8f429160">unit_IRepositorio_clear</a>();</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a62ac69d6906b968cad0f700a6be567c3">unit_IRepositorio_newId</a>();</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#aaf96be65ba6ad7c23f2b41b3cbdce4f0">unit_IRepositorio_users</a>();</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ab76d202f09d82e1c1c2938951dce3dd8">unit_IRepositorio_occurrences</a>();</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a8be3668943a5694f61177a152563818e">unit_IRepositorio_executions</a>();</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a637863bd643a7c730e8ecde31e21665f">unit_IRepositorio_pendingSlas</a>();</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ab615bd72b1ff11b5f170f7a7b5844859">unit_IRepositorio_alerts</a>();</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a4d78e8c76831a9366616e44c58bd592c">unit_IRepositorio_addUser</a>();</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ae35a02291dae9004b65d9433c9c6763b">unit_IRepositorio_addOccurrence</a>();</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#aef86eadbe03dbaabcec9da7c15d3e8e5">unit_IRepositorio_updateOccurrenceStatus</a>();</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a13913bf619bbad69725785005a0d9548">unit_IRepositorio_addExecution</a>();</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ac81372c0bad3dbb8d62e50c5982c0a9a">unit_IRepositorio_addPendingSla</a>();</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a67189ffe754fbdff0d330c5ea81ecd4f">unit_IRepositorio_updatePendingSlaStatus</a>();</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#accd92b7cfcf6fd91459882cd8e9a1e3f">unit_IRepositorio_addAlert</a>();</div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#ab2d27abd01534ead7d7e56b42a238cfb">unit_IRepositorio_countActiveByTeam</a>();</div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a246d5ab5f363417bf3eeefc171d9d724">unit_IRepositorio_countHeavyByTeamAndDate</a>();</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a7becaaec260d1cb889b9763ff2cd3108">unit_IRepositorio_findUser</a>();</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a94dce11ff98eb4faa2b2aaff9da8b5db">unit_IRepositorio_findOccurrence</a>();</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#acdd3e02dbea8acddbf82b45c8f96a22f">unit_IRepositorio_findPendingSla</a>();</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a7d444f1c9d74076c79eee62e5e3d776f">unit_IRepositorio_findExecution</a>();</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a67abf2a36006af09680f43128b18425e">unit_IRepositorio_teamExists</a>();</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a096586f9dee7114b1d9fabc799781e4d">unit_IRepositorio_hasActiveService</a>();</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>    <a class="code hl_function" href="unit___i_repositorio_8cpp.html#a4d14b1651c4b8e97c28cff0005ab13e7">unit_IRepositorio_hasOpenPending</a>();</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>    <a class="code hl_function" href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="stringliteral">&quot;IRepositorio&quot;</span>, 25);</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>}</div>
+</div>
+<div class="ttc" id="acenario__teste_8cpp_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
+<div class="ttc" id="acenario__teste_8cpp_html_ab0b0dc3ebbece911058c56e6704a0adb"><div class="ttname"><a href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a></div><div class="ttdeci">DadosOcorrencia dadosOcorrencia(const std::string &amp;local, const Data &amp;data, const std::string &amp;porte, int equipe, const std::string &amp;categoria, const std::string &amp;foto, const std::string &amp;horario)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00029">cenario_teste.cpp:29</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html"><div class="ttname"><a href="cenario__teste_8h.html">cenario_teste.h</a></div></div>
+<div class="ttc" id="aclass_alerta_html"><div class="ttname"><a href="class_alerta.html">Alerta</a></div><div class="ttdef"><b>Definição</b> <a href="alerta_8h_source.html#l00005">alerta.h:5</a></div></div>
+<div class="ttc" id="aclass_alerta_html_ade974ec5b0ec01fe8871f715384da3b8"><div class="ttname"><a href="class_alerta.html#ade974ec5b0ec01fe8871f715384da3b8">Alerta::Alerta</a></div><div class="ttdeci">Alerta(int idDestinatario=0, int idPendenciaSLA=0)</div><div class="ttdef"><b>Definição</b> <a href="alerta_8cpp_source.html#l00004">alerta.cpp:4</a></div></div>
+<div class="ttc" id="aclass_dados_usuario_html"><div class="ttname"><a href="class_dados_usuario.html">DadosUsuario</a></div><div class="ttdef"><b>Definição</b> <a href="dados__usuario_8h_source.html#l00009">dados_usuario.h:9</a></div></div>
+<div class="ttc" id="aclass_dados_usuario_html_a696a06a8eb4218182aae57d367c04c9e"><div class="ttname"><a href="class_dados_usuario.html#a696a06a8eb4218182aae57d367c04c9e">DadosUsuario::DadosUsuario</a></div><div class="ttdeci">DadosUsuario()</div><div class="ttdef"><b>Definição</b> <a href="dados__usuario_8cpp_source.html#l00004">dados_usuario.cpp:4</a></div></div>
+<div class="ttc" id="aclass_data_html"><div class="ttname"><a href="class_data.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="aclass_data_html_af11f741cb7f587e2e495452a8905a22a"><div class="ttname"><a href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data::Data</a></div><div class="ttdeci">Data()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00006">data.cpp:6</a></div></div>
+<div class="ttc" id="aclass_execucao_o_s_html_a996e2ec16f4f103c5d8c94803b98414d"><div class="ttname"><a href="class_execucao_o_s.html#a996e2ec16f4f103c5d8c94803b98414d">ExecucaoOS::ExecucaoOS</a></div><div class="ttdeci">ExecucaoOS(int idOcorrencia=0, const std::string &amp;situacao=&quot;&quot;, const std::string &amp;fotoComprovacao=&quot;&quot;, const Data &amp;data=Data(), const std::string &amp;horario=&quot;&quot;)</div><div class="ttdef"><b>Definição</b> <a href="execucao__os_8cpp_source.html#l00004">execucao_os.cpp:4</a></div></div>
+<div class="ttc" id="aclass_i_repositorio_html"><div class="ttname"><a href="class_i_repositorio.html">IRepositorio</a></div><div class="ttdef"><b>Definição</b> <a href="i__repositorio_8h_source.html#l00019">i_repositorio.h:19</a></div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a049dc8d534c9ba5a7cdfdb684757e23d"><div class="ttname"><a href="class_i_repositorio.html#a049dc8d534c9ba5a7cdfdb684757e23d">IRepositorio::findUser</a></div><div class="ttdeci">virtual const Usuario * findUser(int id) const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a113263df2eaad169e13ecf71db3f7103"><div class="ttname"><a href="class_i_repositorio.html#a113263df2eaad169e13ecf71db3f7103">IRepositorio::newId</a></div><div class="ttdeci">virtual int newId()=0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a2c15e588956091a20680a1a0164fcdec"><div class="ttname"><a href="class_i_repositorio.html#a2c15e588956091a20680a1a0164fcdec">IRepositorio::hasActiveService</a></div><div class="ttdeci">virtual bool hasActiveService(const std::string &amp;local, const std::string &amp;categoria) const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a3f8e763a1c2a989ca744806cf09efc72"><div class="ttname"><a href="class_i_repositorio.html#a3f8e763a1c2a989ca744806cf09efc72">IRepositorio::findPendingSla</a></div><div class="ttdeci">virtual const PendenciaSLA * findPendingSla(int id) const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a44b445fd9e82f814efa0569f9cbdebf5"><div class="ttname"><a href="class_i_repositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">IRepositorio::users</a></div><div class="ttdeci">virtual const std::vector&lt; Usuario &gt; &amp; users() const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a456fcf48ceb7133992712220fe518d7c"><div class="ttname"><a href="class_i_repositorio.html#a456fcf48ceb7133992712220fe518d7c">IRepositorio::updatePendingSlaStatus</a></div><div class="ttdeci">virtual bool updatePendingSlaStatus(int idPendencia, const std::string &amp;estado)=0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95"><div class="ttname"><a href="class_i_repositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">IRepositorio::findOccurrence</a></div><div class="ttdeci">virtual const Ocorrencia * findOccurrence(int id) const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a60d027ea0129006fdc2036baf0ff5ada"><div class="ttname"><a href="class_i_repositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear</a></div><div class="ttdeci">virtual void clear()=0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a7a504e9d1db26fecb307905f41b82b22"><div class="ttname"><a href="class_i_repositorio.html#a7a504e9d1db26fecb307905f41b82b22">IRepositorio::pendingSlas</a></div><div class="ttdeci">virtual const std::vector&lt; PendenciaSLA &gt; &amp; pendingSlas() const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a7ccf71dad3e00ccad8c9b9d2f844d4f6"><div class="ttname"><a href="class_i_repositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">IRepositorio::addUser</a></div><div class="ttdeci">virtual void addUser(const Usuario &amp;usuario)=0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a8958b6cbba315630e459341760a8180b"><div class="ttname"><a href="class_i_repositorio.html#a8958b6cbba315630e459341760a8180b">IRepositorio::addExecution</a></div><div class="ttdeci">virtual void addExecution(const ExecucaoOS &amp;execucao)=0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a8cb9926d52187e6d5f841e872f57104e"><div class="ttname"><a href="class_i_repositorio.html#a8cb9926d52187e6d5f841e872f57104e">IRepositorio::teamExists</a></div><div class="ttdeci">virtual bool teamExists(int idEquipe) const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a97fc59ffdfa1a74342302ea427c747de"><div class="ttname"><a href="class_i_repositorio.html#a97fc59ffdfa1a74342302ea427c747de">IRepositorio::executions</a></div><div class="ttdeci">virtual const std::vector&lt; ExecucaoOS &gt; &amp; executions() const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_a983e22060673f037f16625b32f9100b7"><div class="ttname"><a href="class_i_repositorio.html#a983e22060673f037f16625b32f9100b7">IRepositorio::addPendingSla</a></div><div class="ttdeci">virtual void addPendingSla(const PendenciaSLA &amp;pendencia)=0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_aabad926580107f3111f2d7431fcf51c0"><div class="ttname"><a href="class_i_repositorio.html#aabad926580107f3111f2d7431fcf51c0">IRepositorio::addAlert</a></div><div class="ttdeci">virtual bool addAlert(const Alerta &amp;alerta)=0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_ab937855506a6c53e23da63a8b2f44025"><div class="ttname"><a href="class_i_repositorio.html#ab937855506a6c53e23da63a8b2f44025">IRepositorio::hasOpenPending</a></div><div class="ttdeci">virtual bool hasOpenPending(int idOcorrencia) const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_abd3a4707c7f1a2e3a18c4e365fe298d5"><div class="ttname"><a href="class_i_repositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">IRepositorio::addOccurrence</a></div><div class="ttdeci">virtual void addOccurrence(const Ocorrencia &amp;ocorrencia)=0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_ad518a358be2e6df8078b7894916494e8"><div class="ttname"><a href="class_i_repositorio.html#ad518a358be2e6df8078b7894916494e8">IRepositorio::countActiveByTeam</a></div><div class="ttdeci">virtual int countActiveByTeam(int idEquipe) const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_ad8d0e4ebe51092322a39c5788bb26bd9"><div class="ttname"><a href="class_i_repositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9">IRepositorio::alerts</a></div><div class="ttdeci">virtual const std::vector&lt; Alerta &gt; &amp; alerts() const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_ad8f7703e50bfdbdfa51664ac5125031b"><div class="ttname"><a href="class_i_repositorio.html#ad8f7703e50bfdbdfa51664ac5125031b">IRepositorio::occurrences</a></div><div class="ttdeci">virtual const std::vector&lt; Ocorrencia &gt; &amp; occurrences() const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_ae59ecd3cabb35395ac60144afaa2567a"><div class="ttname"><a href="class_i_repositorio.html#ae59ecd3cabb35395ac60144afaa2567a">IRepositorio::updateOccurrenceStatus</a></div><div class="ttdeci">virtual bool updateOccurrenceStatus(int idOcorrencia, const std::string &amp;situacao)=0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_af3663d2ace058d609f3c261de7391fe6"><div class="ttname"><a href="class_i_repositorio.html#af3663d2ace058d609f3c261de7391fe6">IRepositorio::findExecution</a></div><div class="ttdeci">virtual const ExecucaoOS * findExecution(int idOcorrencia) const =0</div></div>
+<div class="ttc" id="aclass_i_repositorio_html_af3d28f8dd2d98a1563519b81c16b924e"><div class="ttname"><a href="class_i_repositorio.html#af3d28f8dd2d98a1563519b81c16b924e">IRepositorio::countHeavyByTeamAndDate</a></div><div class="ttdeci">virtual int countHeavyByTeamAndDate(int idEquipe, const Data &amp;data) const =0</div></div>
+<div class="ttc" id="aclass_ocorrencia_html_a03f482303a39810b97baea7e42abd7ea"><div class="ttname"><a href="class_ocorrencia.html#a03f482303a39810b97baea7e42abd7ea">Ocorrencia::status</a></div><div class="ttdeci">std::string status() const</div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8cpp_source.html#l00036">ocorrencia.cpp:36</a></div></div>
+<div class="ttc" id="aclass_ocorrencia_html_ab9096bba7fb2d7a1edbe5bfe28aff1ed"><div class="ttname"><a href="class_ocorrencia.html#ab9096bba7fb2d7a1edbe5bfe28aff1ed">Ocorrencia::Ocorrencia</a></div><div class="ttdeci">Ocorrencia()</div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8cpp_source.html#l00004">ocorrencia.cpp:4</a></div></div>
+<div class="ttc" id="aclass_pendencia_s_l_a_html_a68e3de6288c7830ddb66e309c56978be"><div class="ttname"><a href="class_pendencia_s_l_a.html#a68e3de6288c7830ddb66e309c56978be">PendenciaSLA::PendenciaSLA</a></div><div class="ttdeci">PendenciaSLA(int id=0, int idOcorrencia=0, int idEquipe=0, const std::string &amp;estado=&quot;Aberta&quot;)</div><div class="ttdef"><b>Definição</b> <a href="pendencia__sla_8cpp_source.html#l00004">pendencia_sla.cpp:4</a></div></div>
+<div class="ttc" id="aclass_repositorio_html"><div class="ttname"><a href="class_repositorio.html">Repositorio</a></div><div class="ttdef"><b>Definição</b> <a href="repositorio_8h_source.html#l00013">repositorio.h:13</a></div></div>
+<div class="ttc" id="aclass_repositorio_html_adc8e01428835e665881863eb9fd9add4"><div class="ttname"><a href="class_repositorio.html#adc8e01428835e665881863eb9fd9add4">Repositorio::instance</a></div><div class="ttdeci">static Repositorio &amp; instance()</div><div class="ttdef"><b>Definição</b> <a href="repositorio_8cpp_source.html#l00014">repositorio.cpp:14</a></div></div>
+<div class="ttc" id="aclass_usuario_html_aa85a5371a098dfba5449140d9b8a472f"><div class="ttname"><a href="class_usuario.html#aa85a5371a098dfba5449140d9b8a472f">Usuario::Usuario</a></div><div class="ttdeci">Usuario()</div><div class="ttdef"><b>Definição</b> <a href="usuario_8cpp_source.html#l00004">usuario.cpp:4</a></div></div>
+<div class="ttc" id="aconstantes_8h_html"><div class="ttname"><a href="constantes_8h.html">constantes.h</a></div></div>
+<div class="ttc" id="ai__repositorio_8h_html"><div class="ttname"><a href="i__repositorio_8h.html">i_repositorio.h</a></div></div>
+<div class="ttc" id="ai__repositorio_8h_html_aec1a8408721134b98f4be92ff398816f"><div class="ttname"><a href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a></div><div class="ttdeci">IRepositorio &amp; repositorio()</div><div class="ttdef"><b>Definição</b> <a href="repositorio_8cpp_source.html#l00020">repositorio.cpp:20</a></div></div>
+<div class="ttc" id="anamespace_papel_html_a13c82ad8bf8feb08bc3fac11146407d6"><div class="ttname"><a href="namespace_papel.html#a13c82ad8bf8feb08bc3fac11146407d6">Papel::EQUIPE_CAMPO</a></div><div class="ttdeci">const std::string EQUIPE_CAMPO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00010">constantes.h:10</a></div></div>
+<div class="ttc" id="anamespace_papel_html_a76c64c11d5d93e7aa360e6d5a2b77fa2"><div class="ttname"><a href="namespace_papel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a></div><div class="ttdeci">const std::string CIDADAO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00009">constantes.h:9</a></div></div>
+<div class="ttc" id="anamespace_porte_html_a08f9ca10fd9ce704e735b201211ed8cf"><div class="ttname"><a href="namespace_porte.html#a08f9ca10fd9ce704e735b201211ed8cf">Porte::PESADO</a></div><div class="ttdeci">const std::string PESADO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00030">constantes.h:30</a></div></div>
+<div class="ttc" id="anamespace_porte_html_af720c9e0b8f64b4ee6ceb5cba3daefc4"><div class="ttname"><a href="namespace_porte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a></div><div class="ttdeci">const std::string LEVE</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00029">constantes.h:29</a></div></div>
+<div class="ttc" id="anamespace_situacao_execucao_html_aa494cdc8804eb7e7fc4dce92afccdfbe"><div class="ttname"><a href="namespace_situacao_execucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">SituacaoExecucao::CONCLUIDA</a></div><div class="ttdeci">const std::string CONCLUIDA</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00023">constantes.h:23</a></div></div>
+<div class="ttc" id="anamespace_situacao_ocorrencia_html_a9bd9b82d3dc130ee523b6c85c117e947"><div class="ttname"><a href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a></div><div class="ttdeci">const std::string CONFIRMADA</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00017">constantes.h:17</a></div></div>
+<div class="ttc" id="anamespace_situacao_ocorrencia_html_ae11cf9982b5b62c3df1dea9cdb1f6fe6"><div class="ttname"><a href="namespace_situacao_ocorrencia.html#ae11cf9982b5b62c3df1dea9cdb1f6fe6">SituacaoOcorrencia::IMPEDIDA</a></div><div class="ttdeci">const std::string IMPEDIDA</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00019">constantes.h:19</a></div></div>
+<div class="ttc" id="anamespace_situacao_ocorrencia_html_ae82dbe7cb1177c5993d6fa9366a6ac79"><div class="ttname"><a href="namespace_situacao_ocorrencia.html#ae82dbe7cb1177c5993d6fa9366a6ac79">SituacaoOcorrencia::REALIZADA</a></div><div class="ttdeci">const std::string REALIZADA</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00018">constantes.h:18</a></div></div>
+<div class="ttc" id="anamespace_situacao_pendencia_html_a9d39c430c639a5608ec30d979a16415a"><div class="ttname"><a href="namespace_situacao_pendencia.html#a9d39c430c639a5608ec30d979a16415a">SituacaoPendencia::TRATADA</a></div><div class="ttdeci">const std::string TRATADA</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00035">constantes.h:35</a></div></div>
+<div class="ttc" id="arepositorio_8h_html"><div class="ttname"><a href="repositorio_8h.html">repositorio.h</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a096586f9dee7114b1d9fabc799781e4d"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a096586f9dee7114b1d9fabc799781e4d">unit_IRepositorio_hasActiveService</a></div><div class="ttdeci">void unit_IRepositorio_hasActiveService(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00183">unit_IRepositorio.cpp:183</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a13913bf619bbad69725785005a0d9548"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a13913bf619bbad69725785005a0d9548">unit_IRepositorio_addExecution</a></div><div class="ttdeci">void unit_IRepositorio_addExecution(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00116">unit_IRepositorio.cpp:116</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a246d5ab5f363417bf3eeefc171d9d724"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a246d5ab5f363417bf3eeefc171d9d724">unit_IRepositorio_countHeavyByTeamAndDate</a></div><div class="ttdeci">void unit_IRepositorio_countHeavyByTeamAndDate(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00152">unit_IRepositorio.cpp:152</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a4d14b1651c4b8e97c28cff0005ab13e7"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a4d14b1651c4b8e97c28cff0005ab13e7">unit_IRepositorio_hasOpenPending</a></div><div class="ttdeci">void unit_IRepositorio_hasOpenPending(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00191">unit_IRepositorio.cpp:191</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a4d78e8c76831a9366616e44c58bd592c"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a4d78e8c76831a9366616e44c58bd592c">unit_IRepositorio_addUser</a></div><div class="ttdeci">void unit_IRepositorio_addUser(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00093">unit_IRepositorio.cpp:93</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a62ac69d6906b968cad0f700a6be567c3"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a62ac69d6906b968cad0f700a6be567c3">unit_IRepositorio_newId</a></div><div class="ttdeci">void unit_IRepositorio_newId(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00050">unit_IRepositorio.cpp:50</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a637863bd643a7c730e8ecde31e21665f"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a637863bd643a7c730e8ecde31e21665f">unit_IRepositorio_pendingSlas</a></div><div class="ttdeci">void unit_IRepositorio_pendingSlas(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00079">unit_IRepositorio.cpp:79</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a67189ffe754fbdff0d330c5ea81ecd4f"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a67189ffe754fbdff0d330c5ea81ecd4f">unit_IRepositorio_updatePendingSlaStatus</a></div><div class="ttdeci">void unit_IRepositorio_updatePendingSlaStatus(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00130">unit_IRepositorio.cpp:130</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a67abf2a36006af09680f43128b18425e"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a67abf2a36006af09680f43128b18425e">unit_IRepositorio_teamExists</a></div><div class="ttdeci">void unit_IRepositorio_teamExists(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00175">unit_IRepositorio.cpp:175</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a68d4e2e20503138c06f7d5ada1d99874"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a68d4e2e20503138c06f7d5ada1d99874">unit_IRepositorio_destructor</a></div><div class="ttdeci">void unit_IRepositorio_destructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00035">unit_IRepositorio.cpp:35</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a7becaaec260d1cb889b9763ff2cd3108"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a7becaaec260d1cb889b9763ff2cd3108">unit_IRepositorio_findUser</a></div><div class="ttdeci">void unit_IRepositorio_findUser(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00159">unit_IRepositorio.cpp:159</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a7d444f1c9d74076c79eee62e5e3d776f"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a7d444f1c9d74076c79eee62e5e3d776f">unit_IRepositorio_findExecution</a></div><div class="ttdeci">void unit_IRepositorio_findExecution(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00171">unit_IRepositorio.cpp:171</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a8be3668943a5694f61177a152563818e"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a8be3668943a5694f61177a152563818e">unit_IRepositorio_executions</a></div><div class="ttdeci">void unit_IRepositorio_executions(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00072">unit_IRepositorio.cpp:72</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a90ed2ba986794f91acd5f8e7d90310cd"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a90ed2ba986794f91acd5f8e7d90310cd">run_unit_tests_IRepositorio</a></div><div class="ttdeci">void run_unit_tests_IRepositorio(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00199">unit_IRepositorio.cpp:199</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a933ff1aaef1e0d2ec619ca9b830da4d6"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a933ff1aaef1e0d2ec619ca9b830da4d6">unit_IRepositorio_constructor</a></div><div class="ttdeci">void unit_IRepositorio_constructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00026">unit_IRepositorio.cpp:26</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_a94dce11ff98eb4faa2b2aaff9da8b5db"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#a94dce11ff98eb4faa2b2aaff9da8b5db">unit_IRepositorio_findOccurrence</a></div><div class="ttdeci">void unit_IRepositorio_findOccurrence(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00163">unit_IRepositorio.cpp:163</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_aaf96be65ba6ad7c23f2b41b3cbdce4f0"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#aaf96be65ba6ad7c23f2b41b3cbdce4f0">unit_IRepositorio_users</a></div><div class="ttdeci">void unit_IRepositorio_users(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00057">unit_IRepositorio.cpp:57</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_ab2d27abd01534ead7d7e56b42a238cfb"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#ab2d27abd01534ead7d7e56b42a238cfb">unit_IRepositorio_countActiveByTeam</a></div><div class="ttdeci">void unit_IRepositorio_countActiveByTeam(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00144">unit_IRepositorio.cpp:144</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_ab615bd72b1ff11b5f170f7a7b5844859"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#ab615bd72b1ff11b5f170f7a7b5844859">unit_IRepositorio_alerts</a></div><div class="ttdeci">void unit_IRepositorio_alerts(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00086">unit_IRepositorio.cpp:86</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_ab76d202f09d82e1c1c2938951dce3dd8"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#ab76d202f09d82e1c1c2938951dce3dd8">unit_IRepositorio_occurrences</a></div><div class="ttdeci">void unit_IRepositorio_occurrences(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00065">unit_IRepositorio.cpp:65</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_ac81372c0bad3dbb8d62e50c5982c0a9a"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#ac81372c0bad3dbb8d62e50c5982c0a9a">unit_IRepositorio_addPendingSla</a></div><div class="ttdeci">void unit_IRepositorio_addPendingSla(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00123">unit_IRepositorio.cpp:123</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_accd92b7cfcf6fd91459882cd8e9a1e3f"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#accd92b7cfcf6fd91459882cd8e9a1e3f">unit_IRepositorio_addAlert</a></div><div class="ttdeci">void unit_IRepositorio_addAlert(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00138">unit_IRepositorio.cpp:138</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_acdd3e02dbea8acddbf82b45c8f96a22f"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#acdd3e02dbea8acddbf82b45c8f96a22f">unit_IRepositorio_findPendingSla</a></div><div class="ttdeci">void unit_IRepositorio_findPendingSla(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00167">unit_IRepositorio.cpp:167</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_ada11757d48115ed5357f349b8f429160"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#ada11757d48115ed5357f349b8f429160">unit_IRepositorio_clear</a></div><div class="ttdeci">void unit_IRepositorio_clear(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00042">unit_IRepositorio.cpp:42</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_ae35a02291dae9004b65d9433c9c6763b"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#ae35a02291dae9004b65d9433c9c6763b">unit_IRepositorio_addOccurrence</a></div><div class="ttdeci">void unit_IRepositorio_addOccurrence(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00100">unit_IRepositorio.cpp:100</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8cpp_html_aef86eadbe03dbaabcec9da7c15d3e8e5"><div class="ttname"><a href="unit___i_repositorio_8cpp.html#aef86eadbe03dbaabcec9da7c15d3e8e5">unit_IRepositorio_updateOccurrenceStatus</a></div><div class="ttdeci">void unit_IRepositorio_updateOccurrenceStatus(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00107">unit_IRepositorio.cpp:107</a></div></div>
+<div class="ttc" id="aunit___i_repositorio_8h_html"><div class="ttname"><a href="unit___i_repositorio_8h.html">unit_IRepositorio.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___i_repositorio_8cpp.html">unit_IRepositorio.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

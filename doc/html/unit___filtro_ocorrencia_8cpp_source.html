@@ -1,0 +1,234 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_FiltroOcorrencia.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___filtro_ocorrencia_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_FiltroOcorrencia.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit___filtro_ocorrencia_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="unit___filtro_ocorrencia_8h.html">unit_FiltroOcorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="cenario__teste_8h.html">cenario_teste.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="constantes_8h.html">../../src/constantes.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="filtro__ocorrencia_8h.html">../../src/filtro_ocorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><a class="code hl_class" href="class_filtro_ocorrencia.html">FiltroOcorrencia</a> outubro() {</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="class_filtro_ocorrencia.html#a9bebc843a86d02be1d2776f517c3f012">FiltroOcorrencia</a>(<a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 1), <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 31), <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>, 2);</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>}</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>}  <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="foldopen" id="foldopen00016" data-start="{" data-end="}">
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="unit___filtro_ocorrencia_8cpp.html#ab6fe790148b1dd15ec5766a3b6b55fa0">   16</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#ab6fe790148b1dd15ec5766a3b6b55fa0">unit_FiltroOcorrencia_constructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <a class="code hl_class" href="class_filtro_ocorrencia.html">FiltroOcorrencia</a> vazio;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    assert(vazio.<a class="code hl_function" href="class_filtro_ocorrencia.html#a7fe864d6d5513df3b29a1a6ff76e2eab">start</a>().<a class="code hl_function" href="class_data.html#af0c867ee0a1b0916ce50e9966cd252ef">isNull</a>() &amp;&amp; vazio.<a class="code hl_function" href="class_filtro_ocorrencia.html#ac86f0ddcdef9d42abd50b28ca4f922a5">end</a>().<a class="code hl_function" href="class_data.html#af0c867ee0a1b0916ce50e9966cd252ef">isNull</a>() &amp;&amp; vazio.<a class="code hl_function" href="class_filtro_ocorrencia.html#a16a846b0a432bf240d47279fc339af4f">status</a>().empty() &amp;&amp; vazio.<a class="code hl_function" href="class_filtro_ocorrencia.html#ace7f24532143359df08dfc0124f341ba">teamId</a>() == 0);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <a class="code hl_class" href="class_filtro_ocorrencia.html">FiltroOcorrencia</a> periodo(<a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 11, 1), <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 11, 30));  <span class="comment">// CT-02: sem situação nem equipe</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    assert(periodo.<a class="code hl_function" href="class_filtro_ocorrencia.html#a16a846b0a432bf240d47279fc339af4f">status</a>().empty() &amp;&amp; periodo.<a class="code hl_function" href="class_filtro_ocorrencia.html#ace7f24532143359df08dfc0124f341ba">teamId</a>() == 0 &amp;&amp; periodo.<a class="code hl_function" href="class_filtro_ocorrencia.html#ac86f0ddcdef9d42abd50b28ca4f922a5">end</a>() == <a class="code hl_class" href="class_data.html">Data</a>(2026, 11, 30));</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>}</div>
+</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="}">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="unit___filtro_ocorrencia_8cpp.html#a0b8242d9807126bb9f5d929f2542db9a">   23</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a0b8242d9807126bb9f5d929f2542db9a">unit_FiltroOcorrencia_copyConstructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <a class="code hl_class" href="class_filtro_ocorrencia.html">FiltroOcorrencia</a> original = outubro();</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_class" href="class_filtro_ocorrencia.html">FiltroOcorrencia</a> copia(original);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    assert(copia.<a class="code hl_function" href="class_filtro_ocorrencia.html#a7fe864d6d5513df3b29a1a6ff76e2eab">start</a>() == <a class="code hl_class" href="class_data.html">Data</a>(2026, 10, 1) &amp;&amp; copia.<a class="code hl_function" href="class_filtro_ocorrencia.html#ac86f0ddcdef9d42abd50b28ca4f922a5">end</a>() == <a class="code hl_class" href="class_data.html">Data</a>(2026, 10, 31) &amp;&amp;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>           copia.<a class="code hl_function" href="class_filtro_ocorrencia.html#a16a846b0a432bf240d47279fc339af4f">status</a>() == <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a> &amp;&amp; copia.<a class="code hl_function" href="class_filtro_ocorrencia.html#ace7f24532143359df08dfc0124f341ba">teamId</a>() == 2);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    original = <a class="code hl_function" href="class_filtro_ocorrencia.html#a9bebc843a86d02be1d2776f517c3f012">FiltroOcorrencia</a>();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    assert(copia.<a class="code hl_function" href="class_filtro_ocorrencia.html#ace7f24532143359df08dfc0124f341ba">teamId</a>() == 2);  <span class="comment">// cópia profunda</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>}</div>
+</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="foldopen" id="foldopen00032" data-start="{" data-end="}">
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="unit___filtro_ocorrencia_8cpp.html#a0b77ca5113d5d8f41906be48bf547d80">   32</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a0b77ca5113d5d8f41906be48bf547d80">unit_FiltroOcorrencia_operatorAssign</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <a class="code hl_class" href="class_filtro_ocorrencia.html">FiltroOcorrencia</a> a;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    a = outubro();</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    assert(a.<a class="code hl_function" href="class_filtro_ocorrencia.html#a16a846b0a432bf240d47279fc339af4f">status</a>() == <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <a class="code hl_class" href="class_filtro_ocorrencia.html">FiltroOcorrencia</a>&amp; mesmo = a;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    a = mesmo;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    assert(a.<a class="code hl_function" href="class_filtro_ocorrencia.html#ace7f24532143359df08dfc0124f341ba">teamId</a>() == 2);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>}</div>
+</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="foldopen" id="foldopen00041" data-start="{" data-end="}">
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="unit___filtro_ocorrencia_8cpp.html#a6117addee01da348b577e75900da1d35">   41</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a6117addee01da348b577e75900da1d35">unit_FiltroOcorrencia_destructor</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <a class="code hl_class" href="class_filtro_ocorrencia.html">FiltroOcorrencia</a>* f = <span class="keyword">new</span> <a class="code hl_function" href="class_filtro_ocorrencia.html#a9bebc843a86d02be1d2776f517c3f012">FiltroOcorrencia</a>(outubro());</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keyword">delete</span> f;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>}</div>
+</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="unit___filtro_ocorrencia_8cpp.html#a243636b1b42f3d82f91af86b83909b8f">   46</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a243636b1b42f3d82f91af86b83909b8f">unit_FiltroOcorrencia_start</a>(<span class="keywordtype">void</span>) { assert(outubro().start() == <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 1)); }</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="unit___filtro_ocorrencia_8cpp.html#ac817c0e015416c33bf8649ada8980a16">   48</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#ac817c0e015416c33bf8649ada8980a16">unit_FiltroOcorrencia_end</a>(<span class="keywordtype">void</span>) { assert(outubro().end() == <a class="code hl_function" href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data</a>(2026, 10, 31)); }</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="unit___filtro_ocorrencia_8cpp.html#af15a4a8f95e643a6a8e87cbdf64e0ba3">   50</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#af15a4a8f95e643a6a8e87cbdf64e0ba3">unit_FiltroOcorrencia_status</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    assert(outubro().status() == <a class="code hl_variable" href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    assert(<a class="code hl_function" href="class_filtro_ocorrencia.html#a9bebc843a86d02be1d2776f517c3f012">FiltroOcorrencia</a>().status().empty());  <span class="comment">// &quot;&quot; = qualquer situação</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
+</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="foldopen" id="foldopen00055" data-start="{" data-end="}">
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="unit___filtro_ocorrencia_8cpp.html#a33008fc9fa6d19fb5dfa58f2a9953029">   55</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a33008fc9fa6d19fb5dfa58f2a9953029">unit_FiltroOcorrencia_teamId</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    assert(outubro().teamId() == 2);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    assert(<a class="code hl_function" href="class_filtro_ocorrencia.html#a9bebc843a86d02be1d2776f517c3f012">FiltroOcorrencia</a>().teamId() == 0);  <span class="comment">// 0 = escopo da sessão</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>}</div>
+</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="foldopen" id="foldopen00060" data-start="{" data-end="}">
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="unit___filtro_ocorrencia_8cpp.html#af25e18d311692c572c18b099ac0e907d">   60</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#af25e18d311692c572c18b099ac0e907d">run_unit_tests_FiltroOcorrencia</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#ab6fe790148b1dd15ec5766a3b6b55fa0">unit_FiltroOcorrencia_constructor</a>();</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a0b8242d9807126bb9f5d929f2542db9a">unit_FiltroOcorrencia_copyConstructor</a>();</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a0b77ca5113d5d8f41906be48bf547d80">unit_FiltroOcorrencia_operatorAssign</a>();</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a6117addee01da348b577e75900da1d35">unit_FiltroOcorrencia_destructor</a>();</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a243636b1b42f3d82f91af86b83909b8f">unit_FiltroOcorrencia_start</a>();</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#ac817c0e015416c33bf8649ada8980a16">unit_FiltroOcorrencia_end</a>();</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#af15a4a8f95e643a6a8e87cbdf64e0ba3">unit_FiltroOcorrencia_status</a>();</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_function" href="unit___filtro_ocorrencia_8cpp.html#a33008fc9fa6d19fb5dfa58f2a9953029">unit_FiltroOcorrencia_teamId</a>();</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <a class="code hl_function" href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a>(<span class="stringliteral">&quot;FiltroOcorrencia&quot;</span>, 8);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>}</div>
+</div>
+<div class="ttc" id="acenario__teste_8cpp_html_a978660f065e26a8d4ba0d39bb17add85"><div class="ttname"><a href="cenario__teste_8cpp.html#a978660f065e26a8d4ba0d39bb17add85">aprovado</a></div><div class="ttdeci">void aprovado(const char *classe, int testes)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00035">cenario_teste.cpp:35</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html"><div class="ttname"><a href="cenario__teste_8h.html">cenario_teste.h</a></div></div>
+<div class="ttc" id="aclass_data_html"><div class="ttname"><a href="class_data.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00010">data.h:10</a></div></div>
+<div class="ttc" id="aclass_data_html_af0c867ee0a1b0916ce50e9966cd252ef"><div class="ttname"><a href="class_data.html#af0c867ee0a1b0916ce50e9966cd252ef">Data::isNull</a></div><div class="ttdeci">bool isNull() const</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00049">data.cpp:49</a></div></div>
+<div class="ttc" id="aclass_data_html_af11f741cb7f587e2e495452a8905a22a"><div class="ttname"><a href="class_data.html#af11f741cb7f587e2e495452a8905a22a">Data::Data</a></div><div class="ttdeci">Data()</div><div class="ttdef"><b>Definição</b> <a href="data_8cpp_source.html#l00006">data.cpp:6</a></div></div>
+<div class="ttc" id="aclass_filtro_ocorrencia_html"><div class="ttname"><a href="class_filtro_ocorrencia.html">FiltroOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="filtro__ocorrencia_8h_source.html#l00009">filtro_ocorrencia.h:9</a></div></div>
+<div class="ttc" id="aclass_filtro_ocorrencia_html_a16a846b0a432bf240d47279fc339af4f"><div class="ttname"><a href="class_filtro_ocorrencia.html#a16a846b0a432bf240d47279fc339af4f">FiltroOcorrencia::status</a></div><div class="ttdeci">std::string status() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__ocorrencia_8cpp_source.html#l00029">filtro_ocorrencia.cpp:29</a></div></div>
+<div class="ttc" id="aclass_filtro_ocorrencia_html_a7fe864d6d5513df3b29a1a6ff76e2eab"><div class="ttname"><a href="class_filtro_ocorrencia.html#a7fe864d6d5513df3b29a1a6ff76e2eab">FiltroOcorrencia::start</a></div><div class="ttdeci">Data start() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__ocorrencia_8cpp_source.html#l00027">filtro_ocorrencia.cpp:27</a></div></div>
+<div class="ttc" id="aclass_filtro_ocorrencia_html_a9bebc843a86d02be1d2776f517c3f012"><div class="ttname"><a href="class_filtro_ocorrencia.html#a9bebc843a86d02be1d2776f517c3f012">FiltroOcorrencia::FiltroOcorrencia</a></div><div class="ttdeci">FiltroOcorrencia(const Data &amp;inicio=Data(), const Data &amp;fim=Data(), const std::string &amp;situacao=&quot;&quot;, int idEquipe=0)</div><div class="ttdef"><b>Definição</b> <a href="filtro__ocorrencia_8cpp_source.html#l00004">filtro_ocorrencia.cpp:4</a></div></div>
+<div class="ttc" id="aclass_filtro_ocorrencia_html_ac86f0ddcdef9d42abd50b28ca4f922a5"><div class="ttname"><a href="class_filtro_ocorrencia.html#ac86f0ddcdef9d42abd50b28ca4f922a5">FiltroOcorrencia::end</a></div><div class="ttdeci">Data end() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__ocorrencia_8cpp_source.html#l00028">filtro_ocorrencia.cpp:28</a></div></div>
+<div class="ttc" id="aclass_filtro_ocorrencia_html_ace7f24532143359df08dfc0124f341ba"><div class="ttname"><a href="class_filtro_ocorrencia.html#ace7f24532143359df08dfc0124f341ba">FiltroOcorrencia::teamId</a></div><div class="ttdeci">int teamId() const</div><div class="ttdef"><b>Definição</b> <a href="filtro__ocorrencia_8cpp_source.html#l00030">filtro_ocorrencia.cpp:30</a></div></div>
+<div class="ttc" id="aconstantes_8h_html"><div class="ttname"><a href="constantes_8h.html">constantes.h</a></div></div>
+<div class="ttc" id="afiltro__ocorrencia_8h_html"><div class="ttname"><a href="filtro__ocorrencia_8h.html">filtro_ocorrencia.h</a></div></div>
+<div class="ttc" id="anamespace_situacao_ocorrencia_html_a9bd9b82d3dc130ee523b6c85c117e947"><div class="ttname"><a href="namespace_situacao_ocorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a></div><div class="ttdeci">const std::string CONFIRMADA</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00017">constantes.h:17</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_a0b77ca5113d5d8f41906be48bf547d80"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#a0b77ca5113d5d8f41906be48bf547d80">unit_FiltroOcorrencia_operatorAssign</a></div><div class="ttdeci">void unit_FiltroOcorrencia_operatorAssign(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00032">unit_FiltroOcorrencia.cpp:32</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_a0b8242d9807126bb9f5d929f2542db9a"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#a0b8242d9807126bb9f5d929f2542db9a">unit_FiltroOcorrencia_copyConstructor</a></div><div class="ttdeci">void unit_FiltroOcorrencia_copyConstructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00023">unit_FiltroOcorrencia.cpp:23</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_a243636b1b42f3d82f91af86b83909b8f"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#a243636b1b42f3d82f91af86b83909b8f">unit_FiltroOcorrencia_start</a></div><div class="ttdeci">void unit_FiltroOcorrencia_start(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00046">unit_FiltroOcorrencia.cpp:46</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_a33008fc9fa6d19fb5dfa58f2a9953029"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#a33008fc9fa6d19fb5dfa58f2a9953029">unit_FiltroOcorrencia_teamId</a></div><div class="ttdeci">void unit_FiltroOcorrencia_teamId(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00055">unit_FiltroOcorrencia.cpp:55</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_a6117addee01da348b577e75900da1d35"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#a6117addee01da348b577e75900da1d35">unit_FiltroOcorrencia_destructor</a></div><div class="ttdeci">void unit_FiltroOcorrencia_destructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00041">unit_FiltroOcorrencia.cpp:41</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_ab6fe790148b1dd15ec5766a3b6b55fa0"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#ab6fe790148b1dd15ec5766a3b6b55fa0">unit_FiltroOcorrencia_constructor</a></div><div class="ttdeci">void unit_FiltroOcorrencia_constructor(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00016">unit_FiltroOcorrencia.cpp:16</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_ac817c0e015416c33bf8649ada8980a16"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#ac817c0e015416c33bf8649ada8980a16">unit_FiltroOcorrencia_end</a></div><div class="ttdeci">void unit_FiltroOcorrencia_end(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00048">unit_FiltroOcorrencia.cpp:48</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_af15a4a8f95e643a6a8e87cbdf64e0ba3"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#af15a4a8f95e643a6a8e87cbdf64e0ba3">unit_FiltroOcorrencia_status</a></div><div class="ttdeci">void unit_FiltroOcorrencia_status(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00050">unit_FiltroOcorrencia.cpp:50</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8cpp_html_af25e18d311692c572c18b099ac0e907d"><div class="ttname"><a href="unit___filtro_ocorrencia_8cpp.html#af25e18d311692c572c18b099ac0e907d">run_unit_tests_FiltroOcorrencia</a></div><div class="ttdeci">void run_unit_tests_FiltroOcorrencia(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00060">unit_FiltroOcorrencia.cpp:60</a></div></div>
+<div class="ttc" id="aunit___filtro_ocorrencia_8h_html"><div class="ttname"><a href="unit___filtro_ocorrencia_8h.html">unit_FiltroOcorrencia.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___filtro_ocorrencia_8cpp.html">unit_FiltroOcorrencia.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

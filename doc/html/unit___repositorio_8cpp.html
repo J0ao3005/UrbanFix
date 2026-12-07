@@ -1,0 +1,1070 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Referência ao ficheiro test/unit/unit_Repositorio.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___repositorio_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência ao ficheiro unit_Repositorio.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;cassert&gt;</code><br />
+<code>#include &quot;<a class="el" href="unit___repositorio_8h_source.html">unit_Repositorio.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="cenario__teste_8h_source.html">cenario_teste.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="constantes_8h_source.html">../../src/constantes.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="repositorio_8h_source.html">../../src/repositorio.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para unit_Repositorio.cpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="unit___repositorio_8cpp_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a9aef206b03c5d8bdb8fea9639abf1735" id="r_a9aef206b03c5d8bdb8fea9639abf1735"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9aef206b03c5d8bdb8fea9639abf1735">unit_Repositorio_constructor</a> (void)</td></tr>
+<tr class="memitem:a56c723d1067f0f04d182306bf977feb9" id="r_a56c723d1067f0f04d182306bf977feb9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a56c723d1067f0f04d182306bf977feb9">unit_Repositorio_destructor</a> (void)</td></tr>
+<tr class="memitem:a414d36a128a18d3015f442a01c60759f" id="r_a414d36a128a18d3015f442a01c60759f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a414d36a128a18d3015f442a01c60759f">unit_Repositorio_instance</a> (void)</td></tr>
+<tr class="memitem:a9cef5e6fe3cd15de59bae7364161eb00" id="r_a9cef5e6fe3cd15de59bae7364161eb00"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a9cef5e6fe3cd15de59bae7364161eb00">unit_Repositorio_clear</a> (void)</td></tr>
+<tr class="memitem:a06aec7894b0db29cb6bf430b2459a301" id="r_a06aec7894b0db29cb6bf430b2459a301"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a06aec7894b0db29cb6bf430b2459a301">unit_Repositorio_newId</a> (void)</td></tr>
+<tr class="memitem:ab859f90d8be26ae8fa0152e4979beedc" id="r_ab859f90d8be26ae8fa0152e4979beedc"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab859f90d8be26ae8fa0152e4979beedc">unit_Repositorio_users</a> (void)</td></tr>
+<tr class="memitem:a062ceff9ee61f727adf31e8c3a3e8ecf" id="r_a062ceff9ee61f727adf31e8c3a3e8ecf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a062ceff9ee61f727adf31e8c3a3e8ecf">unit_Repositorio_occurrences</a> (void)</td></tr>
+<tr class="memitem:a0724bbed3e30a744c62e89cc9d796fe3" id="r_a0724bbed3e30a744c62e89cc9d796fe3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0724bbed3e30a744c62e89cc9d796fe3">unit_Repositorio_executions</a> (void)</td></tr>
+<tr class="memitem:afed43b44d9d62023de86c0473fd2e3ca" id="r_afed43b44d9d62023de86c0473fd2e3ca"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afed43b44d9d62023de86c0473fd2e3ca">unit_Repositorio_pendingSlas</a> (void)</td></tr>
+<tr class="memitem:a0bb3bca7fe4a979af7df95ce1ebc7750" id="r_a0bb3bca7fe4a979af7df95ce1ebc7750"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0bb3bca7fe4a979af7df95ce1ebc7750">unit_Repositorio_alerts</a> (void)</td></tr>
+<tr class="memitem:a7072099244ef90406326316739ecc2a5" id="r_a7072099244ef90406326316739ecc2a5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a7072099244ef90406326316739ecc2a5">unit_Repositorio_addUser</a> (void)</td></tr>
+<tr class="memitem:a0343e7fdbce9e374d8a86362fca9fd02" id="r_a0343e7fdbce9e374d8a86362fca9fd02"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a0343e7fdbce9e374d8a86362fca9fd02">unit_Repositorio_addOccurrence</a> (void)</td></tr>
+<tr class="memitem:ab4e4029f6b8afd56a2898583ff01ebb9" id="r_ab4e4029f6b8afd56a2898583ff01ebb9"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab4e4029f6b8afd56a2898583ff01ebb9">unit_Repositorio_updateOccurrenceStatus</a> (void)</td></tr>
+<tr class="memitem:a17bff1821aeba1d23223a8bde0c89a38" id="r_a17bff1821aeba1d23223a8bde0c89a38"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a17bff1821aeba1d23223a8bde0c89a38">unit_Repositorio_addExecution</a> (void)</td></tr>
+<tr class="memitem:a4d45bfbae58ae043edd190674b16e842" id="r_a4d45bfbae58ae043edd190674b16e842"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4d45bfbae58ae043edd190674b16e842">unit_Repositorio_addPendingSla</a> (void)</td></tr>
+<tr class="memitem:aa413cf0d0ead5db9c6a4876691a5c536" id="r_aa413cf0d0ead5db9c6a4876691a5c536"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa413cf0d0ead5db9c6a4876691a5c536">unit_Repositorio_updatePendingSlaStatus</a> (void)</td></tr>
+<tr class="memitem:a395fa8a75531923e371420ddad8960b7" id="r_a395fa8a75531923e371420ddad8960b7"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a395fa8a75531923e371420ddad8960b7">unit_Repositorio_addAlert</a> (void)</td></tr>
+<tr class="memitem:ab881f84c63215278d58a3463363b0591" id="r_ab881f84c63215278d58a3463363b0591"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab881f84c63215278d58a3463363b0591">unit_Repositorio_countActiveByTeam</a> (void)</td></tr>
+<tr class="memitem:aaea415b4796d9b5d1181d3b2aa1b462f" id="r_aaea415b4796d9b5d1181d3b2aa1b462f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaea415b4796d9b5d1181d3b2aa1b462f">unit_Repositorio_countHeavyByTeamAndDate</a> (void)</td></tr>
+<tr class="memitem:aa3786e732c1bc90bb55bbc46a295ca7b" id="r_aa3786e732c1bc90bb55bbc46a295ca7b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa3786e732c1bc90bb55bbc46a295ca7b">unit_Repositorio_findUser</a> (void)</td></tr>
+<tr class="memitem:ae1faa2cfc07b0211d872441c95a6c677" id="r_ae1faa2cfc07b0211d872441c95a6c677"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae1faa2cfc07b0211d872441c95a6c677">unit_Repositorio_findOccurrence</a> (void)</td></tr>
+<tr class="memitem:a304154818a4ee695d56cfa83b6e1adb5" id="r_a304154818a4ee695d56cfa83b6e1adb5"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a304154818a4ee695d56cfa83b6e1adb5">unit_Repositorio_findPendingSla</a> (void)</td></tr>
+<tr class="memitem:afcb96333a0d82649e94ee7736d6dd57b" id="r_afcb96333a0d82649e94ee7736d6dd57b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afcb96333a0d82649e94ee7736d6dd57b">unit_Repositorio_findExecution</a> (void)</td></tr>
+<tr class="memitem:a220216f573f6a85b3a1ebfd9c41bc8ac" id="r_a220216f573f6a85b3a1ebfd9c41bc8ac"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a220216f573f6a85b3a1ebfd9c41bc8ac">unit_Repositorio_teamExists</a> (void)</td></tr>
+<tr class="memitem:a8e10a8cf4bb85b83cc3226a9a1c3cf78" id="r_a8e10a8cf4bb85b83cc3226a9a1c3cf78"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8e10a8cf4bb85b83cc3226a9a1c3cf78">unit_Repositorio_hasActiveService</a> (void)</td></tr>
+<tr class="memitem:a5fe2baf34cba1a31078580428a9b718e" id="r_a5fe2baf34cba1a31078580428a9b718e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5fe2baf34cba1a31078580428a9b718e">unit_Repositorio_hasOpenPending</a> (void)</td></tr>
+<tr class="memitem:a81bbd593b26f7d1b4c3b36637eea9508" id="r_a81bbd593b26f7d1b4c3b36637eea9508"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a81bbd593b26f7d1b4c3b36637eea9508">run_unit_tests_Repositorio</a> (void)</td></tr>
+</table>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="a81bbd593b26f7d1b4c3b36637eea9508" name="a81bbd593b26f7d1b4c3b36637eea9508"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81bbd593b26f7d1b4c3b36637eea9508">&#9670;&#160;</a></span>run_unit_tests_Repositorio()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void run_unit_tests_Repositorio </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Executa todos os testes unitários de <a class="el" href="class_repositorio.html">Repositorio</a>. </p>
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00250">250</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="cenario__teste_8cpp_source.html#l00035">aprovado()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00159">unit_Repositorio_addAlert()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00134">unit_Repositorio_addExecution()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00116">unit_Repositorio_addOccurrence()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00143">unit_Repositorio_addPendingSla()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00107">unit_Repositorio_addUser()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00100">unit_Repositorio_alerts()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00168">unit_Repositorio_countActiveByTeam()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00178">unit_Repositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00037">unit_Repositorio_destructor()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00086">unit_Repositorio_executions()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00211">unit_Repositorio_findExecution()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00196">unit_Repositorio_findOccurrence()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00204">unit_Repositorio_findPendingSla()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00188">unit_Repositorio_findUser()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00230">unit_Repositorio_hasActiveService()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00241">unit_Repositorio_hasOpenPending()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00042">unit_Repositorio_instance()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00065">unit_Repositorio_newId()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00079">unit_Repositorio_occurrences()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00093">unit_Repositorio_pendingSlas()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00219">unit_Repositorio_teamExists()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00123">unit_Repositorio_updateOccurrenceStatus()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00150">unit_Repositorio_updatePendingSlaStatus()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00071">unit_Repositorio_users()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="test_2unit_2main_8cpp_source.html#l00048">main()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a81bbd593b26f7d1b4c3b36637eea9508_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a81bbd593b26f7d1b4c3b36637eea9508_icgraph.svg" width="284" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a395fa8a75531923e371420ddad8960b7" name="a395fa8a75531923e371420ddad8960b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a395fa8a75531923e371420ddad8960b7">&#9670;&#160;</a></span>unit_Repositorio_addAlert()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_addAlert </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00159">159</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00076">Repositorio::addAlert()</a>, <a class="el" href="repositorio_8cpp_source.html#l00042">Repositorio::alerts()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00159">unit_Repositorio_addAlert()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00159">unit_Repositorio_addAlert()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a395fa8a75531923e371420ddad8960b7_cgraph.svg" width="559" height="164"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a395fa8a75531923e371420ddad8960b7_icgraph.svg" width="503" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a17bff1821aeba1d23223a8bde0c89a38" name="a17bff1821aeba1d23223a8bde0c89a38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17bff1821aeba1d23223a8bde0c89a38">&#9670;&#160;</a></span>unit_Repositorio_addExecution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_addExecution </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00134">134</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00062">Repositorio::addExecution()</a>, <a class="el" href="execucao__os_8cpp_source.html#l00042">ExecucaoOS::attach()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="constantes_8h_source.html#l00023">SituacaoExecucao::CONCLUIDA</a>, <a class="el" href="repositorio_8cpp_source.html#l00128">Repositorio::findExecution()</a>, <a class="el" href="execucao__os_8cpp_source.html#l00039">ExecucaoOS::recordedAt()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00134">unit_Repositorio_addExecution()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00134">unit_Repositorio_addExecution()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a17bff1821aeba1d23223a8bde0c89a38_cgraph.svg" width="435" height="240"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a17bff1821aeba1d23223a8bde0c89a38_icgraph.svg" width="534" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a0343e7fdbce9e374d8a86362fca9fd02" name="a0343e7fdbce9e374d8a86362fca9fd02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0343e7fdbce9e374d8a86362fca9fd02">&#9670;&#160;</a></span>unit_Repositorio_addOccurrence()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_addOccurrence </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00116">116</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00048">Repositorio::addOccurrence()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="repositorio_8cpp_source.html#l00116">Repositorio::findOccurrence()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00116">unit_Repositorio_addOccurrence()</a> e <a class="el" href="ocorrencia_8cpp_source.html#l00035">Ocorrencia::weight()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00116">unit_Repositorio_addOccurrence()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a0343e7fdbce9e374d8a86362fca9fd02_cgraph.svg" width="100%" height="480"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a0343e7fdbce9e374d8a86362fca9fd02_icgraph.svg" width="543" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a4d45bfbae58ae043edd190674b16e842" name="a4d45bfbae58ae043edd190674b16e842"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d45bfbae58ae043edd190674b16e842">&#9670;&#160;</a></span>unit_Repositorio_addPendingSla()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_addPendingSla </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00143">143</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00064">Repositorio::addPendingSla()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00122">Repositorio::findPendingSla()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00027">PendenciaSLA::occurrenceId()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00004">PendenciaSLA::PendenciaSLA()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00143">unit_Repositorio_addPendingSla()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00143">unit_Repositorio_addPendingSla()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a4d45bfbae58ae043edd190674b16e842_cgraph.svg" width="643" height="240"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a4d45bfbae58ae043edd190674b16e842_icgraph.svg" width="542" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a7072099244ef90406326316739ecc2a5" name="a7072099244ef90406326316739ecc2a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7072099244ef90406326316739ecc2a5">&#9670;&#160;</a></span>unit_Repositorio_addUser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_addUser </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00107">107</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00046">Repositorio::addUser()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00110">Repositorio::findUser()</a>, <a class="el" href="usuario_8cpp_source.html#l00028">Usuario::teamId()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00107">unit_Repositorio_addUser()</a> e <a class="el" href="usuario_8cpp_source.html#l00004">Usuario::Usuario()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00107">unit_Repositorio_addUser()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a7072099244ef90406326316739ecc2a5_cgraph.svg" width="575" height="240"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a7072099244ef90406326316739ecc2a5_icgraph.svg" width="504" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a0bb3bca7fe4a979af7df95ce1ebc7750" name="a0bb3bca7fe4a979af7df95ce1ebc7750"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bb3bca7fe4a979af7df95ce1ebc7750">&#9670;&#160;</a></span>unit_Repositorio_alerts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_alerts </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00100">100</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00076">Repositorio::addAlert()</a>, <a class="el" href="alerta_8cpp_source.html#l00004">Alerta::Alerta()</a>, <a class="el" href="repositorio_8cpp_source.html#l00042">Repositorio::alerts()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00100">unit_Repositorio_alerts()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00100">unit_Repositorio_alerts()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a0bb3bca7fe4a979af7df95ce1ebc7750_cgraph.svg" width="543" height="215"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a0bb3bca7fe4a979af7df95ce1ebc7750_icgraph.svg" width="487" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a9cef5e6fe3cd15de59bae7364161eb00" name="a9cef5e6fe3cd15de59bae7364161eb00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cef5e6fe3cd15de59bae7364161eb00">&#9670;&#160;</a></span>unit_Repositorio_clear()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_clear </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00050">50</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00076">Repositorio::addAlert()</a>, <a class="el" href="repositorio_8cpp_source.html#l00062">Repositorio::addExecution()</a>, <a class="el" href="repositorio_8cpp_source.html#l00048">Repositorio::addOccurrence()</a>, <a class="el" href="repositorio_8cpp_source.html#l00064">Repositorio::addPendingSla()</a>, <a class="el" href="repositorio_8cpp_source.html#l00046">Repositorio::addUser()</a>, <a class="el" href="alerta_8cpp_source.html#l00004">Alerta::Alerta()</a>, <a class="el" href="repositorio_8cpp_source.html#l00042">Repositorio::alerts()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="constantes_8h_source.html#l00023">SituacaoExecucao::CONCLUIDA</a>, <a class="el" href="execucao__os_8cpp_source.html#l00004">ExecucaoOS::ExecucaoOS()</a>, <a class="el" href="repositorio_8cpp_source.html#l00040">Repositorio::executions()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="repositorio_8cpp_source.html#l00034">Repositorio::newId()</a>, <a class="el" href="repositorio_8cpp_source.html#l00039">Repositorio::occurrences()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00004">PendenciaSLA::PendenciaSLA()</a>, <a class="el" href="repositorio_8cpp_source.html#l00041">Repositorio::pendingSlas()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a> e <a class="el" href="repositorio_8cpp_source.html#l00038">Repositorio::users()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a9cef5e6fe3cd15de59bae7364161eb00_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a9cef5e6fe3cd15de59bae7364161eb00_icgraph.svg" width="483" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a9aef206b03c5d8bdb8fea9639abf1735" name="a9aef206b03c5d8bdb8fea9639abf1735"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9aef206b03c5d8bdb8fea9639abf1735">&#9670;&#160;</a></span>unit_Repositorio_constructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_constructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00029">29</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00042">Repositorio::alerts()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00040">Repositorio::executions()</a>, <a class="el" href="repositorio_8cpp_source.html#l00034">Repositorio::newId()</a>, <a class="el" href="repositorio_8cpp_source.html#l00039">Repositorio::occurrences()</a>, <a class="el" href="repositorio_8cpp_source.html#l00041">Repositorio::pendingSlas()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a> e <a class="el" href="repositorio_8cpp_source.html#l00038">Repositorio::users()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a9aef206b03c5d8bdb8fea9639abf1735_cgraph.svg" width="412" height="342"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a9aef206b03c5d8bdb8fea9639abf1735_icgraph.svg" width="520" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab881f84c63215278d58a3463363b0591" name="ab881f84c63215278d58a3463363b0591"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab881f84c63215278d58a3463363b0591">&#9670;&#160;</a></span>unit_Repositorio_countActiveByTeam()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_countActiveByTeam </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00168">168</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00048">Repositorio::addOccurrence()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00088">Repositorio::countActiveByTeam()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="constantes_8h_source.html#l00018">SituacaoOcorrencia::REALIZADA</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00168">unit_Repositorio_countActiveByTeam()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00168">unit_Repositorio_countActiveByTeam()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_ab881f84c63215278d58a3463363b0591_cgraph.svg" width="434" height="206"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_ab881f84c63215278d58a3463363b0591_icgraph.svg" width="524" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aaea415b4796d9b5d1181d3b2aa1b462f" name="aaea415b4796d9b5d1181d3b2aa1b462f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaea415b4796d9b5d1181d3b2aa1b462f">&#9670;&#160;</a></span>unit_Repositorio_countHeavyByTeamAndDate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_countHeavyByTeamAndDate </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00178">178</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00048">Repositorio::addOccurrence()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00098">Repositorio::countHeavyByTeamAndDate()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00178">unit_Repositorio_countHeavyByTeamAndDate()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00178">unit_Repositorio_countHeavyByTeamAndDate()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_aaea415b4796d9b5d1181d3b2aa1b462f_cgraph.svg" width="100%" height="467"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_aaea415b4796d9b5d1181d3b2aa1b462f_icgraph.svg" width="526" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a56c723d1067f0f04d182306bf977feb9" name="a56c723d1067f0f04d182306bf977feb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56c723d1067f0f04d182306bf977feb9">&#9670;&#160;</a></span>unit_Repositorio_destructor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_destructor </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00037">37</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="unit___repositorio_8cpp_source.html#l00037">unit_Repositorio_destructor()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00037">unit_Repositorio_destructor()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a56c723d1067f0f04d182306bf977feb9_cgraph.svg" width="191" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a56c723d1067f0f04d182306bf977feb9_icgraph.svg" width="514" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a0724bbed3e30a744c62e89cc9d796fe3" name="a0724bbed3e30a744c62e89cc9d796fe3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0724bbed3e30a744c62e89cc9d796fe3">&#9670;&#160;</a></span>unit_Repositorio_executions()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_executions </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00086">86</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00062">Repositorio::addExecution()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="constantes_8h_source.html#l00023">SituacaoExecucao::CONCLUIDA</a>, <a class="el" href="execucao__os_8cpp_source.html#l00004">ExecucaoOS::ExecucaoOS()</a>, <a class="el" href="repositorio_8cpp_source.html#l00040">Repositorio::executions()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00086">unit_Repositorio_executions()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00086">unit_Repositorio_executions()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a0724bbed3e30a744c62e89cc9d796fe3_cgraph.svg" width="428" height="190"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a0724bbed3e30a744c62e89cc9d796fe3_icgraph.svg" width="518" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="afcb96333a0d82649e94ee7736d6dd57b" name="afcb96333a0d82649e94ee7736d6dd57b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcb96333a0d82649e94ee7736d6dd57b">&#9670;&#160;</a></span>unit_Repositorio_findExecution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_findExecution </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00211">211</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00062">Repositorio::addExecution()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="constantes_8h_source.html#l00023">SituacaoExecucao::CONCLUIDA</a>, <a class="el" href="execucao__os_8cpp_source.html#l00004">ExecucaoOS::ExecucaoOS()</a>, <a class="el" href="repositorio_8cpp_source.html#l00128">Repositorio::findExecution()</a>, <a class="el" href="execucao__os_8cpp_source.html#l00035">ExecucaoOS::proofPhoto()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00211">unit_Repositorio_findExecution()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00211">unit_Repositorio_findExecution()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_afcb96333a0d82649e94ee7736d6dd57b_cgraph.svg" width="444" height="240"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_afcb96333a0d82649e94ee7736d6dd57b_icgraph.svg" width="534" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae1faa2cfc07b0211d872441c95a6c677" name="ae1faa2cfc07b0211d872441c95a6c677"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1faa2cfc07b0211d872441c95a6c677">&#9670;&#160;</a></span>unit_Repositorio_findOccurrence()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_findOccurrence </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00196">196</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00048">Repositorio::addOccurrence()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00034">Ocorrencia::details()</a>, <a class="el" href="repositorio_8cpp_source.html#l00116">Repositorio::findOccurrence()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00042">DadosOcorrencia::place()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00196">unit_Repositorio_findOccurrence()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00196">unit_Repositorio_findOccurrence()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_ae1faa2cfc07b0211d872441c95a6c677_cgraph.svg" width="452" height="291"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_ae1faa2cfc07b0211d872441c95a6c677_icgraph.svg" width="543" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a304154818a4ee695d56cfa83b6e1adb5" name="a304154818a4ee695d56cfa83b6e1adb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a304154818a4ee695d56cfa83b6e1adb5">&#9670;&#160;</a></span>unit_Repositorio_findPendingSla()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_findPendingSla </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00204">204</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00064">Repositorio::addPendingSla()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00122">Repositorio::findPendingSla()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00004">PendenciaSLA::PendenciaSLA()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00204">unit_Repositorio_findPendingSla()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00204">unit_Repositorio_findPendingSla()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a304154818a4ee695d56cfa83b6e1adb5_cgraph.svg" width="643" height="190"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a304154818a4ee695d56cfa83b6e1adb5_icgraph.svg" width="542" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa3786e732c1bc90bb55bbc46a295ca7b" name="aa3786e732c1bc90bb55bbc46a295ca7b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3786e732c1bc90bb55bbc46a295ca7b">&#9670;&#160;</a></span>unit_Repositorio_findUser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_findUser </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00188">188</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00046">Repositorio::addUser()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00110">Repositorio::findUser()</a>, <a class="el" href="usuario_8cpp_source.html#l00024">Usuario::id()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00188">unit_Repositorio_findUser()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00188">unit_Repositorio_findUser()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_aa3786e732c1bc90bb55bbc46a295ca7b_cgraph.svg" width="375" height="190"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_aa3786e732c1bc90bb55bbc46a295ca7b_icgraph.svg" width="504" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a8e10a8cf4bb85b83cc3226a9a1c3cf78" name="a8e10a8cf4bb85b83cc3226a9a1c3cf78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e10a8cf4bb85b83cc3226a9a1c3cf78">&#9670;&#160;</a></span>unit_Repositorio_hasActiveService()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_hasActiveService </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00230">230</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00048">Repositorio::addOccurrence()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="repositorio_8cpp_source.html#l00141">Repositorio::hasActiveService()</a>, <a class="el" href="constantes_8h_source.html#l00030">Porte::PESADO</a>, <a class="el" href="constantes_8h_source.html#l00018">SituacaoOcorrencia::REALIZADA</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00230">unit_Repositorio_hasActiveService()</a> e <a class="el" href="repositorio_8cpp_source.html#l00051">Repositorio::updateOccurrenceStatus()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00230">unit_Repositorio_hasActiveService()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a8e10a8cf4bb85b83cc3226a9a1c3cf78_cgraph.svg" width="100%" height="594"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a8e10a8cf4bb85b83cc3226a9a1c3cf78_icgraph.svg" width="514" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a5fe2baf34cba1a31078580428a9b718e" name="a5fe2baf34cba1a31078580428a9b718e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5fe2baf34cba1a31078580428a9b718e">&#9670;&#160;</a></span>unit_Repositorio_hasOpenPending()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_hasOpenPending </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00241">241</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00064">Repositorio::addPendingSla()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00151">Repositorio::hasOpenPending()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00004">PendenciaSLA::PendenciaSLA()</a>, <a class="el" href="constantes_8h_source.html#l00035">SituacaoPendencia::TRATADA</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00241">unit_Repositorio_hasOpenPending()</a> e <a class="el" href="repositorio_8cpp_source.html#l00066">Repositorio::updatePendingSlaStatus()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00241">unit_Repositorio_hasOpenPending()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a5fe2baf34cba1a31078580428a9b718e_cgraph.svg" width="608" height="256"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a5fe2baf34cba1a31078580428a9b718e_icgraph.svg" width="507" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a414d36a128a18d3015f442a01c60759f" name="a414d36a128a18d3015f442a01c60759f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a414d36a128a18d3015f442a01c60759f">&#9670;&#160;</a></span>unit_Repositorio_instance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_instance </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00042">42</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00014">Repositorio::instance()</a>, <a class="el" href="repositorio_8cpp_source.html#l00020">repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00042">unit_Repositorio_instance()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00042">unit_Repositorio_instance()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a414d36a128a18d3015f442a01c60759f_cgraph.svg" width="100%" height="374"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a414d36a128a18d3015f442a01c60759f_icgraph.svg" width="504" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a06aec7894b0db29cb6bf430b2459a301" name="a06aec7894b0db29cb6bf430b2459a301"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06aec7894b0db29cb6bf430b2459a301">&#9670;&#160;</a></span>unit_Repositorio_newId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_newId </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00065">65</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00034">Repositorio::newId()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00065">unit_Repositorio_newId()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00065">unit_Repositorio_newId()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a06aec7894b0db29cb6bf430b2459a301_cgraph.svg" width="347" height="88"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a06aec7894b0db29cb6bf430b2459a301_icgraph.svg" width="490" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a062ceff9ee61f727adf31e8c3a3e8ecf" name="a062ceff9ee61f727adf31e8c3a3e8ecf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a062ceff9ee61f727adf31e8c3a3e8ecf">&#9670;&#160;</a></span>unit_Repositorio_occurrences()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_occurrences </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00079">79</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00048">Repositorio::addOccurrence()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="repositorio_8cpp_source.html#l00039">Repositorio::occurrences()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00079">unit_Repositorio_occurrences()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00079">unit_Repositorio_occurrences()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a062ceff9ee61f727adf31e8c3a3e8ecf_cgraph.svg" width="436" height="190"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a062ceff9ee61f727adf31e8c3a3e8ecf_icgraph.svg" width="526" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="afed43b44d9d62023de86c0473fd2e3ca" name="afed43b44d9d62023de86c0473fd2e3ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afed43b44d9d62023de86c0473fd2e3ca">&#9670;&#160;</a></span>unit_Repositorio_pendingSlas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_pendingSlas </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00093">93</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00064">Repositorio::addPendingSla()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00004">PendenciaSLA::PendenciaSLA()</a>, <a class="el" href="repositorio_8cpp_source.html#l00041">Repositorio::pendingSlas()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00093">unit_Repositorio_pendingSlas()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00093">unit_Repositorio_pendingSlas()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_afed43b44d9d62023de86c0473fd2e3ca_cgraph.svg" width="627" height="190"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_afed43b44d9d62023de86c0473fd2e3ca_icgraph.svg" width="526" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a220216f573f6a85b3a1ebfd9c41bc8ac" name="a220216f573f6a85b3a1ebfd9c41bc8ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a220216f573f6a85b3a1ebfd9c41bc8ac">&#9670;&#160;</a></span>unit_Repositorio_teamExists()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_teamExists </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00219">219</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00046">Repositorio::addUser()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="dados__usuario_8cpp_source.html#l00004">DadosUsuario::DadosUsuario()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="constantes_8h_source.html#l00011">Papel::GESTOR</a>, <a class="el" href="repositorio_8cpp_source.html#l00134">Repositorio::teamExists()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00219">unit_Repositorio_teamExists()</a> e <a class="el" href="usuario_8cpp_source.html#l00004">Usuario::Usuario()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00219">unit_Repositorio_teamExists()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a220216f573f6a85b3a1ebfd9c41bc8ac_cgraph.svg" width="443" height="291"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_a220216f573f6a85b3a1ebfd9c41bc8ac_icgraph.svg" width="522" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab4e4029f6b8afd56a2898583ff01ebb9" name="ab4e4029f6b8afd56a2898583ff01ebb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4e4029f6b8afd56a2898583ff01ebb9">&#9670;&#160;</a></span>unit_Repositorio_updateOccurrenceStatus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_updateOccurrenceStatus </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00123">123</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00048">Repositorio::addOccurrence()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00032">Ocorrencia::citizenId()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="data_8cpp_source.html#l00006">Data::Data()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00034">Ocorrencia::details()</a>, <a class="el" href="repositorio_8cpp_source.html#l00116">Repositorio::findOccurrence()</a>, <a class="el" href="constantes_8h_source.html#l00029">Porte::LEVE</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00042">DadosOcorrencia::place()</a>, <a class="el" href="constantes_8h_source.html#l00018">SituacaoOcorrencia::REALIZADA</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00036">Ocorrencia::status()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00033">Ocorrencia::teamId()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00123">unit_Repositorio_updateOccurrenceStatus()</a> e <a class="el" href="repositorio_8cpp_source.html#l00051">Repositorio::updateOccurrenceStatus()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00123">unit_Repositorio_updateOccurrenceStatus()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_ab4e4029f6b8afd56a2898583ff01ebb9_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_ab4e4029f6b8afd56a2898583ff01ebb9_icgraph.svg" width="562" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa413cf0d0ead5db9c6a4876691a5c536" name="aa413cf0d0ead5db9c6a4876691a5c536"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa413cf0d0ead5db9c6a4876691a5c536">&#9670;&#160;</a></span>unit_Repositorio_updatePendingSlaStatus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_updatePendingSlaStatus </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00150">150</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00064">Repositorio::addPendingSla()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="repositorio_8cpp_source.html#l00122">Repositorio::findPendingSla()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00004">PendenciaSLA::PendenciaSLA()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00029">PendenciaSLA::status()</a>, <a class="el" href="constantes_8h_source.html#l00035">SituacaoPendencia::TRATADA</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00150">unit_Repositorio_updatePendingSlaStatus()</a> e <a class="el" href="repositorio_8cpp_source.html#l00066">Repositorio::updatePendingSlaStatus()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00150">unit_Repositorio_updatePendingSlaStatus()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_aa413cf0d0ead5db9c6a4876691a5c536_cgraph.svg" width="642" height="307"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_aa413cf0d0ead5db9c6a4876691a5c536_icgraph.svg" width="542" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab859f90d8be26ae8fa0152e4979beedc" name="ab859f90d8be26ae8fa0152e4979beedc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab859f90d8be26ae8fa0152e4979beedc">&#9670;&#160;</a></span>unit_Repositorio_users()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void unit_Repositorio_users </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="unit___repositorio_8cpp_source.html#l00071">71</a> do ficheiro <a class="el" href="unit___repositorio_8cpp_source.html">unit_Repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00046">Repositorio::addUser()</a>, <a class="el" href="repositorio_8cpp_source.html#l00025">Repositorio::clear()</a>, <a class="el" href="unit___repositorio_8cpp_source.html#l00071">unit_Repositorio_users()</a> e <a class="el" href="repositorio_8cpp_source.html#l00038">Repositorio::users()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit___repositorio_8cpp_source.html#l00250">run_unit_tests_Repositorio()</a> e <a class="el" href="unit___repositorio_8cpp_source.html#l00071">unit_Repositorio_users()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_ab859f90d8be26ae8fa0152e4979beedc_cgraph.svg" width="358" height="139"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="unit___repositorio_8cpp_ab859f90d8be26ae8fa0152e4979beedc_icgraph.svg" width="487" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___repositorio_8cpp.html">unit_Repositorio.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

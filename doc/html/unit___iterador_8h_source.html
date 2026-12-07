@@ -1,0 +1,150 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_Iterador.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 6</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('unit___iterador_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_Iterador.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit___iterador_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef UNIT_ITERADOR</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define UNIT_ITERADOR</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="comment">// Testes unitários da classe Iterador (src/colecao.h).</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="comment">// Todas as funções: Entradas: nenhuma. Saída: nenhuma (assert interrompe se falhar).</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a63bc2965d8108222467287b0590cb20d">unit_Iterador_constructor</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#af47b11add4f795cde546bb4ff40f73b1">unit_Iterador_copyConstructor</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a7c1c358214802ba540736a9bc942d153">unit_Iterador_operatorAssign</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a5acca4cf1e32a09cf7ca20161fb59594">unit_Iterador_destructor</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a8264357138439525f1d2f436741725dd">unit_Iterador_hasNext</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#a74902b36d721f59057a1ba183a9b6c2b">unit_Iterador_next</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keywordtype">void</span> <a class="code hl_function" href="unit___iterador_8cpp.html#aa8e89114f8d29d99ec696e13bd14fb62">run_unit_tests_Iterador</a>(<span class="keywordtype">void</span>);</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a5acca4cf1e32a09cf7ca20161fb59594"><div class="ttname"><a href="unit___iterador_8cpp.html#a5acca4cf1e32a09cf7ca20161fb59594">unit_Iterador_destructor</a></div><div class="ttdeci">void unit_Iterador_destructor(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___iterador_8cpp_source.html#l00047">unit_Iterador.cpp:47</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a63bc2965d8108222467287b0590cb20d"><div class="ttname"><a href="unit___iterador_8cpp.html#a63bc2965d8108222467287b0590cb20d">unit_Iterador_constructor</a></div><div class="ttdeci">void unit_Iterador_constructor(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___iterador_8cpp_source.html#l00020">unit_Iterador.cpp:20</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a74902b36d721f59057a1ba183a9b6c2b"><div class="ttname"><a href="unit___iterador_8cpp.html#a74902b36d721f59057a1ba183a9b6c2b">unit_Iterador_next</a></div><div class="ttdeci">void unit_Iterador_next(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___iterador_8cpp_source.html#l00066">unit_Iterador.cpp:66</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a7c1c358214802ba540736a9bc942d153"><div class="ttname"><a href="unit___iterador_8cpp.html#a7c1c358214802ba540736a9bc942d153">unit_Iterador_operatorAssign</a></div><div class="ttdeci">void unit_Iterador_operatorAssign(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___iterador_8cpp_source.html#l00037">unit_Iterador.cpp:37</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_a8264357138439525f1d2f436741725dd"><div class="ttname"><a href="unit___iterador_8cpp.html#a8264357138439525f1d2f436741725dd">unit_Iterador_hasNext</a></div><div class="ttdeci">void unit_Iterador_hasNext(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___iterador_8cpp_source.html#l00056">unit_Iterador.cpp:56</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_aa8e89114f8d29d99ec696e13bd14fb62"><div class="ttname"><a href="unit___iterador_8cpp.html#aa8e89114f8d29d99ec696e13bd14fb62">run_unit_tests_Iterador</a></div><div class="ttdeci">void run_unit_tests_Iterador(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___iterador_8cpp_source.html#l00079">unit_Iterador.cpp:79</a></div></div>
+<div class="ttc" id="aunit___iterador_8cpp_html_af47b11add4f795cde546bb4ff40f73b1"><div class="ttname"><a href="unit___iterador_8cpp.html#af47b11add4f795cde546bb4ff40f73b1">unit_Iterador_copyConstructor</a></div><div class="ttdeci">void unit_Iterador_copyConstructor(void)</div><div class="ttdef"><b>Definição</b> <a href="unit___iterador_8cpp_source.html#l00028">unit_Iterador.cpp:28</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit___iterador_8h.html">unit_Iterador.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
