@@ -11,12 +11,5 @@ var classExecucaoOS =
     [ "recordedAt", "classExecucaoOS.html#a456d8dac5f7adfa307375d5490d2c07a", null ],
     [ "status", "classExecucaoOS.html#aa73f54f1ea4b316f3db455bda1e43728", null ],
     [ "teamId", "classExecucaoOS.html#a52e3750a2d48134e5827d8f4c9eec848", null ],
-    [ "time", "classExecucaoOS.html#a4f6eb631e8a3f43ec94a861cd5e35421", null ],
-    [ "data_", "classExecucaoOS.html#aa5c32977cf025ce8ebe7d3f18c7ef281", null ],
-    [ "foto_", "classExecucaoOS.html#a27e7b2fd85931c51ecd982053a77d218", null ],
-    [ "horario_", "classExecucaoOS.html#af351111cb8e80cc4fb1c059f409132c8", null ],
-    [ "idEquipe_", "classExecucaoOS.html#ac7f08e3c13b5684f1ee160dbc52b9ec5", null ],
-    [ "idOcorrencia_", "classExecucaoOS.html#a284d864a516a4300b94d409bd645bf1d", null ],
-    [ "recordedAt_", "classExecucaoOS.html#a5f85221b01c88c7af79af8438e799630", null ],
-    [ "situacao_", "classExecucaoOS.html#aee902ff9d47ee8bac6ac889613bfc7b9", null ]
+    [ "time", "classExecucaoOS.html#a4f6eb631e8a3f43ec94a861cd5e35421", null ]
 ];

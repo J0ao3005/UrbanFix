@@ -22,8 +22,5 @@ var classData =
     [ "toString", "classData.html#a41710bc8c45113c5e7da2f763147e913", null ],
     [ "valid", "classData.html#a0693535e64514ebdea90a3d3b94ba9ac", null ],
     [ "validTime", "classData.html#a49d00e88cb7d57d63e8d48717ef4b0a1", null ],
-    [ "year", "classData.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64", null ],
-    [ "ano_", "classData.html#a0428c4b183c771500fbee1f3d5ec8d37", null ],
-    [ "dia_", "classData.html#a2585a93ef6839bdb4abc6924ad8cce53", null ],
-    [ "mes_", "classData.html#a6ae9ca8ed89367d6c0d329f55c327bb7", null ]
+    [ "year", "classData.html#a3f12a9a51ee0bd2e05c7c74d3ddb7e64", null ]
 ];

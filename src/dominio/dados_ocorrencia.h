@@ -5,10 +5,50 @@
 #include <string>
 
 #include "data.h"
+#include "handle_body.h"
+#include "handle_body_apoio.h"
 
-// Dados de entrada de uma ocorrência urbana informados pelo Cidadão
-// (ValueObject, cópia profunda).
-class DadosOcorrencia {
+// CORPO (Body) de DadosOcorrencia: guarda os dados informados pelo Cidadão e calcula o prazo.
+// Lado "implementação" do idioma Handle-Body; o cliente usa a classe DadosOcorrencia (o handle),
+// que delega a este corpo.
+class DadosOcorrenciaBody : public Body {
+public:
+    /** Construtor (também é o padrão, usado pelo Handle). Saída: dados vazios (equipe 0). */
+    DadosOcorrenciaBody(const std::string& titulo = "", const Data& data = Data(),
+                        const std::string& horario = "", const std::string& local = "",
+                        const std::string& foto = "", const std::string& categoria = "",
+                        const std::string& porte = "", int idEquipe = 0);
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma. */
+    virtual ~DadosOcorrenciaBody();
+
+    std::string title() const;
+    Data date() const;
+    std::string startTime() const;
+    std::string place() const;
+    std::string photo() const;
+    std::string category() const;
+    std::string weight() const;
+    int teamId() const;
+    bool validStartTime() const;
+    bool limitTime(int sla, std::time_t& limite) const;
+
+private:
+    DadosOcorrenciaBody(const DadosOcorrenciaBody&);             // cópia proibida (o handle compartilha o corpo)
+    DadosOcorrenciaBody& operator=(const DadosOcorrenciaBody&);  // atribuição proibida
+
+    std::string titulo_;
+    std::string horario_;
+    std::string local_;
+    std::string foto_;
+    std::string categoria_;
+    std::string porte_;
+    Data data_;
+    int idEquipe_;
+};
+
+// Dados de entrada de uma ocorrência urbana informados pelo Cidadão (ValueObject).
+// HANDLE do idioma Handle-Body (template Handle<T>): a cópia compartilha o corpo DadosOcorrenciaBody.
+class DadosOcorrencia : public Handle<DadosOcorrenciaBody> {
 public:
     // ---------------- forma canônica ----------------
 
@@ -32,13 +72,13 @@ public:
                     const std::string& local, const std::string& foto,
                     const std::string& categoria, const std::string& porte, int idEquipe);
 
-    /** Construtor de cópia. Entrada: outros dados. Saída: cópia independente. */
+    /** Construtor de cópia. Entrada: outros dados. Saída: objeto que compartilha o corpo dos outros (valor imutável, equivale a uma cópia independente). */
     DadosOcorrencia(const DadosOcorrencia& outro);
 
     /** Atribuição. Entrada: outros dados. Saída: referência a este objeto, igual ao outro. */
     DadosOcorrencia& operator=(const DadosOcorrencia& outro);
 
-    /** Destrutor. Entradas: nenhuma. Saída: nenhuma. */
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (libera o corpo quando for a última referência). */
     virtual ~DadosOcorrencia();
 
     // ---------------- consultas ----------------
@@ -72,16 +112,6 @@ public:
      *        (nesse caso 'limite' não muda).
      */
     bool limitTime(int sla, std::time_t& limite) const;
-
-private:
-    std::string titulo_;
-    std::string horario_;
-    std::string local_;
-    std::string foto_;
-    std::string categoria_;
-    std::string porte_;
-    Data data_;
-    int idEquipe_;
 };
 
 #endif

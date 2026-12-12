@@ -4,13 +4,65 @@
 #include <string>
 #include <vector>
 
+#include "handle_body.h"
+#include "handle_body_apoio.h"
 #include "i_repositorio.h"
 
-// CLASSE CONCRETA da interface IRepositorio. Singleton: único dono dos dados em
-// memória. Compõe as entidades por valor (vector<T>): clear() ou a destruição do
-// Repositorio exclui tudo em cascata. Os vetores são privados: leitura pelas
-// consultas e escrita só pelas operações de gravação da interface. Cópia proibida.
-class Repositorio : public IRepositorio {
+// CORPO (Body) de Repositorio: único dono dos dados em memória. Compõe as entidades por
+// valor (vector<T>): clear() ou a destruição do corpo exclui tudo em cascata. Lado
+// "implementação" do idioma Handle-Body; o singleton Repositorio (o handle) delega a este corpo.
+// Os vetores são privados: leitura pelas consultas e escrita só pelas operações de gravação.
+class RepositorioBody : public Body {
+public:
+    /** Construtor padrão (usado pelo Handle). Entradas: nenhuma. Saída: repositório vazio (ids a partir de 100). */
+    RepositorioBody();
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (os vetores destroem as entidades). */
+    virtual ~RepositorioBody();
+
+    void clear();
+    int newId();
+
+    const std::vector<Usuario>& users() const;
+    const std::vector<Ocorrencia>& occurrences() const;
+    const std::vector<ExecucaoOS>& executions() const;
+    const std::vector<PendenciaSLA>& pendingSlas() const;
+    const std::vector<Alerta>& alerts() const;
+
+    void addUser(const Usuario& usuario);
+    void addOccurrence(const Ocorrencia& ocorrencia);
+    bool updateOccurrenceStatus(int idOcorrencia, const std::string& situacao);
+    void addExecution(const ExecucaoOS& execucao);
+    void addPendingSla(const PendenciaSLA& pendencia);
+    bool updatePendingSlaStatus(int idPendencia, const std::string& estado);
+    bool addAlert(const Alerta& alerta);
+
+    int countActiveByTeam(int idEquipe) const;
+    int countHeavyByTeamAndDate(int idEquipe, const Data& data) const;
+
+    const Usuario* findUser(int id) const;
+    const Ocorrencia* findOccurrence(int id) const;
+    const PendenciaSLA* findPendingSla(int id) const;
+    const ExecucaoOS* findExecution(int idOcorrencia) const;
+    bool teamExists(int idEquipe) const;
+    bool hasActiveService(const std::string& local, const std::string& categoria) const;
+    bool hasOpenPending(int idOcorrencia) const;
+
+private:
+    RepositorioBody(const RepositorioBody&);             // cópia proibida
+    RepositorioBody& operator=(const RepositorioBody&);  // atribuição proibida
+
+    int proximoId_;
+    std::vector<Usuario> usuarios_;
+    std::vector<Ocorrencia> ocorrencias_;
+    std::vector<ExecucaoOS> execucoesOS_;
+    std::vector<PendenciaSLA> pendenciasSLA_;  // também recebe pendências de sistemas externos
+    std::vector<Alerta> alertas_;
+};
+
+// CLASSE CONCRETA da interface IRepositorio. Singleton: único objeto do programa. É o
+// HANDLE do idioma Handle-Body (template Handle<T>): guarda só o RepositorioBody, que é
+// dono dos dados, e delega a ele todas as operações. Cópia proibida.
+class Repositorio : public IRepositorio, public Handle<RepositorioBody> {
 public:
     /** Entradas: nenhuma. Saída: referência à instância única do Repositorio. */
     static Repositorio& instance();
@@ -84,13 +136,6 @@ private:
     Repositorio& operator=(const Repositorio&);  // atribuição proibida
     /** Destrutor privado: só a instância estática é destruída, ao fim do programa. */
     virtual ~Repositorio();
-
-    int proximoId_;
-    std::vector<Usuario> usuarios_;
-    std::vector<Ocorrencia> ocorrencias_;
-    std::vector<ExecucaoOS> execucoesOS_;
-    std::vector<PendenciaSLA> pendenciasSLA_;  // também recebe pendências de sistemas externos
-    std::vector<Alerta> alertas_;
 };
 
 #endif

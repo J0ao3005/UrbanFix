@@ -6,16 +6,18 @@
 #include "i_repositorio.h"
 #include "utilitarios.h"
 
+// ------------------------------------------------------------------ corpo (ServicoOrdensServicoBody)
+
 // Construtor padrão.
-ServicoOrdensServico::ServicoOrdensServico() : IServico(), IServicoOrdensServico(), Servico() {}
+ServicoOrdensServicoBody::ServicoOrdensServicoBody() : ServicoBody() {}
 
 // Destrutor.
-ServicoOrdensServico::~ServicoOrdensServico() {}
+ServicoOrdensServicoBody::~ServicoOrdensServicoBody() {}
 
 // ------------------------------------------------------------------ fila
 
 // Ocorrências Confirmadas da equipe, respeitando o escopo do papel.
-Colecao<Ocorrencia> ServicoOrdensServico::listPending(int idEquipe, int idSessao) const {
+Colecao<Ocorrencia> ServicoOrdensServicoBody::listPending(int idEquipe, int idSessao) const {
     Colecao<Ocorrencia> resultado;
     const Usuario* u = user(idSessao);
     if (!u) return resultado;
@@ -33,7 +35,7 @@ Colecao<Ocorrencia> ServicoOrdensServico::listPending(int idEquipe, int idSessao
 // ------------------------------------------------------------------ execução
 
 // Valida a execução e monta a versão final (situação decidida pelo prazo).
-bool ServicoOrdensServico::prepare(const Usuario& equipe, int idOc, const ExecucaoOS& exec,
+bool ServicoOrdensServicoBody::prepare(const Usuario& equipe, int idOc, const ExecucaoOS& exec,
                                    ExecucaoOS& pronta) const {
     const IRepositorio& repo = repositorio();
     if (exec.occurrenceId() != idOc) return false;
@@ -73,7 +75,7 @@ bool ServicoOrdensServico::prepare(const Usuario& equipe, int idOc, const Execuc
 }
 
 // Grava a execução e atualiza a ocorrência (libera a vaga da equipe).
-void ServicoOrdensServico::commit(const ExecucaoOS& pronta) {
+void ServicoOrdensServicoBody::commit(const ExecucaoOS& pronta) {
     IRepositorio& repo = repositorio();
     repo.addExecution(pronta);
     const std::string nova = pronta.status() == SituacaoExecucao::IMPEDIDA
@@ -83,7 +85,7 @@ void ServicoOrdensServico::commit(const ExecucaoOS& pronta) {
 }
 
 // Registro individual.
-bool ServicoOrdensServico::record(int idOc, const ExecucaoOS& exec, int idSessao) {
+bool ServicoOrdensServicoBody::record(int idOc, const ExecucaoOS& exec, int idSessao) {
     const Usuario* u = user(idSessao);
     if (!u || u->role() != Papel::EQUIPE_CAMPO) return false;
     ExecucaoOS pronta;
@@ -93,7 +95,7 @@ bool ServicoOrdensServico::record(int idOc, const ExecucaoOS& exec, int idSessao
 }
 
 // Registro em lote: valida tudo antes de gravar.
-bool ServicoOrdensServico::record(int idEq, const Colecao<ExecucaoOS>& lista, int idSessao) {
+bool ServicoOrdensServicoBody::record(int idEq, const Colecao<ExecucaoOS>& lista, int idSessao) {
     const Usuario* u = user(idSessao);
     if (!u || u->role() != Papel::EQUIPE_CAMPO || u->teamId() != idEq) return false;
     if (lista.empty()) return false;
@@ -114,7 +116,7 @@ bool ServicoOrdensServico::record(int idEq, const Colecao<ExecucaoOS>& lista, in
 }
 
 // Minutos entre a abertura e a conclusão.
-bool ServicoOrdensServico::resolutionTime(int idOc, int& minutos, int idSessao) const {
+bool ServicoOrdensServicoBody::resolutionTime(int idOc, int& minutos, int idSessao) const {
     const Usuario* u = user(idSessao);
     if (!u) return false;
     const IRepositorio& repo = repositorio();
@@ -135,7 +137,7 @@ bool ServicoOrdensServico::resolutionTime(int idOc, int& minutos, int idSessao) 
 // ------------------------------------------------------------------ histórico e SLA
 
 // Histórico com os limites de visibilidade do papel.
-Colecao<ExecucaoOS> ServicoOrdensServico::history(const FiltroHistorico& f, int idSessao,
+Colecao<ExecucaoOS> ServicoOrdensServicoBody::history(const FiltroHistorico& f, int idSessao,
                                                   bool& permitido) const {
     Colecao<ExecucaoOS> resultado;
     permitido = false;
@@ -167,13 +169,13 @@ Colecao<ExecucaoOS> ServicoOrdensServico::history(const FiltroHistorico& f, int 
     return resultado;
 }
 
-Colecao<ExecucaoOS> ServicoOrdensServico::query(const FiltroHistorico& f, int idSessao) {
+Colecao<ExecucaoOS> ServicoOrdensServicoBody::query(const FiltroHistorico& f, int idSessao) {
     bool permitido;
     return history(f, idSessao, permitido);
 }
 
 // Percentual de execuções "Concluida" (no prazo) sobre o total do período.
-bool ServicoOrdensServico::slaPercentage(const FiltroHistorico& f, double& perc, int idSessao) {
+bool ServicoOrdensServicoBody::slaPercentage(const FiltroHistorico& f, double& perc, int idSessao) {
     bool permitido;
     Colecao<ExecucaoOS> lista = history(f, idSessao, permitido);
     if (!permitido || lista.empty()) return false;
@@ -187,7 +189,7 @@ bool ServicoOrdensServico::slaPercentage(const FiltroHistorico& f, double& perc,
 // ------------------------------------------------------------------ alertas
 
 // Rotina interna: pendências vencidas, pendências tratadas e alertas aos gestores.
-bool ServicoOrdensServico::generatePendingAlerts(int idSessao) {
+bool ServicoOrdensServicoBody::generatePendingAlerts(int idSessao) {
     const Usuario* u = user(idSessao);
     if (!u || u->role() != Papel::SISTEMA) return false;
     IRepositorio& repo = repositorio();
@@ -225,7 +227,7 @@ bool ServicoOrdensServico::generatePendingAlerts(int idSessao) {
 }
 
 // Alertas do usuário em sessão ligados a pendências abertas.
-Colecao<Alerta> ServicoOrdensServico::query(const FiltroAlerta&, int idSessao) {
+Colecao<Alerta> ServicoOrdensServicoBody::query(const FiltroAlerta&, int idSessao) {
     Colecao<Alerta> resultado;
     const Usuario* u = user(idSessao);
     if (!u) return resultado;
@@ -240,7 +242,7 @@ Colecao<Alerta> ServicoOrdensServico::query(const FiltroAlerta&, int idSessao) {
 }
 
 // Pendência de SLA no escopo do papel (detalhe de alertas).
-bool ServicoOrdensServico::pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const {
+bool ServicoOrdensServicoBody::pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const {
     const Usuario* u = user(idSessao);
     if (!u) return false;
     const PendenciaSLA* p = repositorio().findPendingSla(idPendencia);
@@ -249,4 +251,55 @@ bool ServicoOrdensServico::pendingSla(int idPendencia, PendenciaSLA& pendencia, 
     if (!permitido) return false;
     pendencia = *p;
     return true;
+}
+
+// ------------------------------------------------------------------ handle (ServicoOrdensServico)
+
+// Construtor padrão: troca o corpo de Servico pelo ServicoOrdensServicoBody.
+ServicoOrdensServico::ServicoOrdensServico() : IServico(), IServicoOrdensServico(), Servico() {
+    trocarCorpo(pImpl_, new ServicoOrdensServicoBody());
+}
+
+// Destrutor: o Handle<ServicoBody> solta a referência (o corpo some junto).
+ServicoOrdensServico::~ServicoOrdensServico() {}
+
+// O corpo criado no construtor é sempre um ServicoOrdensServicoBody.
+ServicoOrdensServicoBody* ServicoOrdensServico::corpo() const {
+    return static_cast<ServicoOrdensServicoBody*>(pImpl_);
+}
+
+Colecao<Ocorrencia> ServicoOrdensServico::listPending(int idEquipe, int idSessao) const {
+    return corpo()->listPending(idEquipe, idSessao);
+}
+
+bool ServicoOrdensServico::record(int idOc, const ExecucaoOS& exec, int idSessao) {
+    return corpo()->record(idOc, exec, idSessao);
+}
+
+bool ServicoOrdensServico::record(int idEq, const Colecao<ExecucaoOS>& lista, int idSessao) {
+    return corpo()->record(idEq, lista, idSessao);
+}
+
+bool ServicoOrdensServico::resolutionTime(int idOc, int& minutos, int idSessao) const {
+    return corpo()->resolutionTime(idOc, minutos, idSessao);
+}
+
+Colecao<ExecucaoOS> ServicoOrdensServico::query(const FiltroHistorico& f, int idSessao) {
+    return corpo()->query(f, idSessao);
+}
+
+bool ServicoOrdensServico::slaPercentage(const FiltroHistorico& f, double& perc, int idSessao) {
+    return corpo()->slaPercentage(f, perc, idSessao);
+}
+
+bool ServicoOrdensServico::generatePendingAlerts(int idSessao) {
+    return corpo()->generatePendingAlerts(idSessao);
+}
+
+Colecao<Alerta> ServicoOrdensServico::query(const FiltroAlerta& f, int idSessao) {
+    return corpo()->query(f, idSessao);
+}
+
+bool ServicoOrdensServico::pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const {
+    return corpo()->pendingSla(idPendencia, pendencia, idSessao);
 }

@@ -1,0 +1,25 @@
+var classDadosOcorrenciaBody =
+[
+    [ "DadosOcorrenciaBody", "classDadosOcorrenciaBody.html#aa6b9396ef8254542f86ff625097e82de", null ],
+    [ "~DadosOcorrenciaBody", "classDadosOcorrenciaBody.html#a01f454a32a438c5c8525c666cfb6c2f3", null ],
+    [ "DadosOcorrenciaBody", "classDadosOcorrenciaBody.html#a7e81ca9d3627e96a90019b466783b739", null ],
+    [ "category", "classDadosOcorrenciaBody.html#abd473f9feec86cc9942997beac11b4fe", null ],
+    [ "date", "classDadosOcorrenciaBody.html#a8f628b5d120a216008b3cde80c95a18c", null ],
+    [ "limitTime", "classDadosOcorrenciaBody.html#a93e09219b9c052dbfd360ab65ffe60da", null ],
+    [ "operator=", "classDadosOcorrenciaBody.html#a9da1fc70bac312e85cbd42537c908f54", null ],
+    [ "photo", "classDadosOcorrenciaBody.html#af15c3d9f42e176905e6e907a3f481b4b", null ],
+    [ "place", "classDadosOcorrenciaBody.html#a631d392cb9db7e8fcbcc23190c007787", null ],
+    [ "startTime", "classDadosOcorrenciaBody.html#a064372c437b1e8c71261d556804fb512", null ],
+    [ "teamId", "classDadosOcorrenciaBody.html#a83a0ba1d60bb4c7e3ccf7278c84c168c", null ],
+    [ "title", "classDadosOcorrenciaBody.html#afe9fcfb7d6910ee0602f3bb829e60cab", null ],
+    [ "validStartTime", "classDadosOcorrenciaBody.html#a87e74442cf21ba43d93115c200812ce6", null ],
+    [ "weight", "classDadosOcorrenciaBody.html#a0dd4b3849fbd03f1a2bb55ad3ca34700", null ],
+    [ "categoria_", "classDadosOcorrenciaBody.html#ae2da01ebba98fcbec669da1aaea5b99c", null ],
+    [ "data_", "classDadosOcorrenciaBody.html#a89d5130c1f1ed9006b61da92a455e6c7", null ],
+    [ "foto_", "classDadosOcorrenciaBody.html#a17a0607988b55b8b7b2a6858b9f5d67e", null ],
+    [ "horario_", "classDadosOcorrenciaBody.html#a73e590aa6e5ef01e724b10439c2d50f3", null ],
+    [ "idEquipe_", "classDadosOcorrenciaBody.html#a3bb73a95672247b58c64206241e64bf7", null ],
+    [ "local_", "classDadosOcorrenciaBody.html#a199b94cbbb13f8056a9efe917e0876f2", null ],
+    [ "porte_", "classDadosOcorrenciaBody.html#a41a06dee38dd6337ea2c4c683f3a197c", null ],
+    [ "titulo_", "classDadosOcorrenciaBody.html#a02625cfabd98e5e13216be06841774a8", null ]
+];

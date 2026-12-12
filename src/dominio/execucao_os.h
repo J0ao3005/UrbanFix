@@ -5,11 +5,55 @@
 #include <string>
 
 #include "data.h"
+#include "handle_body.h"
+#include "handle_body_apoio.h"
 
-// Execução de uma Ordem de Serviço (cópia profunda). A Equipe de Campo informa
+// CORPO (Body) de ExecucaoOS: guarda os dados da execução. Lado "implementação" do idioma
+// Handle-Body; o cliente usa a classe ExecucaoOS (o handle), que delega a este corpo.
+// Este corpo pode ser alterado (attach), então tem construtor de cópia: o handle o usa
+// para o copy-on-write (separarCorpo).
+class ExecucaoOSBody : public Body {
+public:
+    /** Construtor (também é o padrão, usado pelo Handle). Saída: execução ainda não gravada. */
+    explicit ExecucaoOSBody(int idOcorrencia = 0, const std::string& situacao = "",
+                            const std::string& fotoComprovacao = "", const Data& data = Data(),
+                            const std::string& horario = "");
+    /** Construtor de cópia. Entrada: outro corpo. Saída: corpo igual, com zero referências. */
+    ExecucaoOSBody(const ExecucaoOSBody& outro);
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma. */
+    virtual ~ExecucaoOSBody();
+
+    // attach(idEquipe, quando) esconderia o attach() de Body; esta linha o mantém visível
+    // para o Handle<ExecucaoOSBody>, que conta as referências.
+    using Body::attach;
+
+    int occurrenceId() const;
+    std::string status() const;
+    std::string proofPhoto() const;
+    Data date() const;
+    std::string time() const;
+    int teamId() const;
+    std::time_t recordedAt() const;
+    void attach(int idEquipe, std::time_t quando);
+
+private:
+    ExecucaoOSBody& operator=(const ExecucaoOSBody&);  // atribuição proibida
+
+    int idOcorrencia_;
+    std::string situacao_;
+    std::string foto_;
+    Data data_;
+    std::string horario_;
+    int idEquipe_;
+    std::time_t recordedAt_;
+};
+
+// Execução de uma Ordem de Serviço. A Equipe de Campo informa
 // ocorrência, situação, foto e, opcionalmente, a data/hora do reparo; o serviço
 // confirma a situação final e chama attach() com a equipe e o instante do registro.
-class ExecucaoOS {
+// HANDLE do idioma Handle-Body (template Handle<T>): a cópia compartilha o corpo ExecucaoOSBody
+// e attach() faz copy-on-write, para que alterar uma execução não altere as cópias dela.
+class ExecucaoOS : public Handle<ExecucaoOSBody> {
 public:
     // ---------------- forma canônica ----------------
 
@@ -26,13 +70,13 @@ public:
                         const std::string& fotoComprovacao = "", const Data& data = Data(),
                         const std::string& horario = "");
 
-    /** Construtor de cópia. Entrada: outra execução. Saída: cópia independente. */
+    /** Construtor de cópia. Entrada: outra execução. Saída: execução que compartilha o corpo da outra até que uma delas seja alterada (copy-on-write). */
     ExecucaoOS(const ExecucaoOS& outra);
 
     /** Atribuição. Entrada: outra execução. Saída: referência a esta execução, igual à outra. */
     ExecucaoOS& operator=(const ExecucaoOS& outra);
 
-    /** Destrutor. Entradas: nenhuma. Saída: nenhuma. */
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (libera o corpo quando for a última referência). */
     virtual ~ExecucaoOS();
 
     // ---------------- consultas ----------------
@@ -60,15 +104,6 @@ public:
      * Saída: nenhuma.
      */
     void attach(int idEquipe, std::time_t quando);
-
-private:
-    int idOcorrencia_;
-    std::string situacao_;
-    std::string foto_;
-    Data data_;
-    std::string horario_;
-    int idEquipe_;
-    std::time_t recordedAt_;
 };
 
 #endif

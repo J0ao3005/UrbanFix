@@ -18,6 +18,8 @@ var dir_99e8efb7985db3832d54cf06274403f7 =
     [ "filtro_historico.h", "filtro__historico_8h.html", "filtro__historico_8h" ],
     [ "filtro_ocorrencia.cpp", "filtro__ocorrencia_8cpp.html", null ],
     [ "filtro_ocorrencia.h", "filtro__ocorrencia_8h.html", "filtro__ocorrencia_8h" ],
+    [ "handle_body.h", "handle__body_8h.html", "handle__body_8h" ],
+    [ "handle_body_apoio.h", "handle__body__apoio_8h.html", "handle__body__apoio_8h" ],
     [ "ocorrencia.cpp", "ocorrencia_8cpp.html", null ],
     [ "ocorrencia.h", "ocorrencia_8h.html", "ocorrencia_8h" ],
     [ "pendencia_sla.cpp", "pendencia__sla_8cpp.html", null ],

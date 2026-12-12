@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['fim_5f_0',['fim_',['../classFiltroHistorico.html#a7f5eb96ccb7cb42a227c4be625a080ee',1,'FiltroHistorico::fim_'],['../classFiltroOcorrencia.html#a1397d76dbc3b030c32a2aaf6ee422e51',1,'FiltroOcorrencia::fim_']]],
-  ['foto_5f_1',['foto_',['../classDadosOcorrencia.html#ac5fed62c737b5e9fdaa41c4fe7f2190d',1,'DadosOcorrencia::foto_'],['../classExecucaoOS.html#a27e7b2fd85931c51ecd982053a77d218',1,'ExecucaoOS::foto_']]]
+  ['fim_5f_0',['fim_',['../classFiltroHistoricoBody.html#a8b35bdfb6846a54c75d4f7a9d11216ee',1,'FiltroHistoricoBody::fim_'],['../classFiltroOcorrenciaBody.html#a0dfed4756ab4277d24abbd7a624c2b7e',1,'FiltroOcorrenciaBody::fim_']]],
+  ['foto_5f_1',['foto_',['../classDadosOcorrenciaBody.html#a17a0607988b55b8b7b2a6858b9f5d67e',1,'DadosOcorrenciaBody::foto_'],['../classExecucaoOSBody.html#afe1e672816daa88f84db2c7bc82fd479',1,'ExecucaoOSBody::foto_']]]
 ];

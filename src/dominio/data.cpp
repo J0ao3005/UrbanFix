@@ -2,31 +2,80 @@
 
 #include <cstdio>
 
+// ------------------------------------------------------------------ corpo (DataBody)
+
 // Construtor padrão: data nula.
-Data::Data() : ano_(0), mes_(0), dia_(0) {}
+DataBody::DataBody() : ano_(0), mes_(0), dia_(0) {}
 
 // Construtor com ano, mês e dia.
-Data::Data(int ano, int mes, int dia) : ano_(ano), mes_(mes), dia_(dia) {}
+DataBody::DataBody(int ano, int mes, int dia) : ano_(ano), mes_(mes), dia_(dia) {}
 
-// Construtor de cópia (profunda: copia os três campos).
-Data::Data(const Data& outra) : ano_(outra.ano_), mes_(outra.mes_), dia_(outra.dia_) {}
+// Destrutor: nada a liberar.
+DataBody::~DataBody() {}
 
-// Atribuição com proteção contra auto-atribuição.
+int DataBody::year() const { return ano_; }
+int DataBody::month() const { return mes_; }
+int DataBody::day() const { return dia_; }
+
+// Data existente no calendário e dentro da faixa suportada.
+bool DataBody::valid() const {
+    if (ano_ < 1900 || ano_ > 2999) return false;
+    if (mes_ < 1 || mes_ > 12) return false;
+    return dia_ >= 1 && dia_ <= Data::daysInMonth(ano_, mes_);
+}
+
+bool DataBody::isNull() const { return ano_ == 0 && mes_ == 0 && dia_ == 0; }
+
+int DataBody::key() const { return ano_ * 10000 + mes_ * 100 + dia_; }
+
+// Dias desde 01/01/1970 pelo algoritmo "days from civil" (calendário gregoriano).
+long DataBody::toDays() const {
+    long y = ano_ - (mes_ <= 2 ? 1 : 0);
+    long era = (y >= 0 ? y : y - 399) / 400;
+    long yoe = y - era * 400;
+    long mp = mes_ + (mes_ > 2 ? -3 : 9);
+    long doy = (153 * mp + 2) / 5 + dia_ - 1;
+    long doe = yoe * 365 + yoe / 4 - yoe / 100 + doy;
+    return era * 146097 + doe - 719468;
+}
+
+// Texto dd/mm/aaaa.
+std::string DataBody::toString() const {
+    char buf[16];
+    std::sprintf(buf, "%02d/%02d/%04d", dia_, mes_, ano_);
+    return std::string(buf);
+}
+
+bool DataBody::operator==(const DataBody& outra) const { return key() == outra.key(); }
+bool DataBody::operator!=(const DataBody& outra) const { return key() != outra.key(); }
+bool DataBody::operator<(const DataBody& outra) const { return key() < outra.key(); }
+bool DataBody::operator<=(const DataBody& outra) const { return key() <= outra.key(); }
+
+// ------------------------------------------------------------------ handle (Data)
+
+// Construtor padrão: o Handle<DataBody> cria o corpo padrão (data nula).
+Data::Data() : Handle<DataBody>() {}
+
+// Construtor com ano, mês e dia: troca o corpo padrão pelo corpo com os valores.
+Data::Data(int ano, int mes, int dia) : Handle<DataBody>() {
+    trocarCorpo(pImpl_, new DataBody(ano, mes, dia));
+}
+
+// Construtor de cópia: o Handle<DataBody> compartilha o corpo e conta mais uma referência.
+Data::Data(const Data& outra) : Handle<DataBody>(outra) {}
+
+// Atribuição: o Handle<DataBody> troca o corpo com a contagem de referências correta.
 Data& Data::operator=(const Data& outra) {
-    if (this != &outra) {
-        ano_ = outra.ano_;
-        mes_ = outra.mes_;
-        dia_ = outra.dia_;
-    }
+    Handle<DataBody>::operator=(outra);
     return *this;
 }
 
-// Destrutor: nada a liberar.
+// Destrutor: o Handle<DataBody> solta a referência (o corpo some com a última).
 Data::~Data() {}
 
-int Data::year() const { return ano_; }
-int Data::month() const { return mes_; }
-int Data::day() const { return dia_; }
+int Data::year() const { return pImpl_->year(); }
+int Data::month() const { return pImpl_->month(); }
+int Data::day() const { return pImpl_->day(); }
 
 // Dias do mês, considerando ano bissexto em fevereiro.
 int Data::daysInMonth(int ano, int mes) {
@@ -39,39 +88,16 @@ int Data::daysInMonth(int ano, int mes) {
     return dias[mes - 1];
 }
 
-// Data existente no calendário e dentro da faixa suportada.
-bool Data::valid() const {
-    if (ano_ < 1900 || ano_ > 2999) return false;
-    if (mes_ < 1 || mes_ > 12) return false;
-    return dia_ >= 1 && dia_ <= daysInMonth(ano_, mes_);
-}
+bool Data::valid() const { return pImpl_->valid(); }
+bool Data::isNull() const { return pImpl_->isNull(); }
+int Data::key() const { return pImpl_->key(); }
+long Data::toDays() const { return pImpl_->toDays(); }
+std::string Data::toString() const { return pImpl_->toString(); }
 
-bool Data::isNull() const { return ano_ == 0 && mes_ == 0 && dia_ == 0; }
-
-int Data::key() const { return ano_ * 10000 + mes_ * 100 + dia_; }
-
-// Dias desde 01/01/1970 pelo algoritmo "days from civil" (calendário gregoriano).
-long Data::toDays() const {
-    long y = ano_ - (mes_ <= 2 ? 1 : 0);
-    long era = (y >= 0 ? y : y - 399) / 400;
-    long yoe = y - era * 400;
-    long mp = mes_ + (mes_ > 2 ? -3 : 9);
-    long doy = (153 * mp + 2) / 5 + dia_ - 1;
-    long doe = yoe * 365 + yoe / 4 - yoe / 100 + doy;
-    return era * 146097 + doe - 719468;
-}
-
-// Texto dd/mm/aaaa.
-std::string Data::toString() const {
-    char buf[16];
-    std::sprintf(buf, "%02d/%02d/%04d", dia_, mes_, ano_);
-    return std::string(buf);
-}
-
-bool Data::operator==(const Data& outra) const { return key() == outra.key(); }
-bool Data::operator!=(const Data& outra) const { return key() != outra.key(); }
-bool Data::operator<(const Data& outra) const { return key() < outra.key(); }
-bool Data::operator<=(const Data& outra) const { return key() <= outra.key(); }
+bool Data::operator==(const Data& outra) const { return *pImpl_ == *outra.pImpl_; }
+bool Data::operator!=(const Data& outra) const { return *pImpl_ != *outra.pImpl_; }
+bool Data::operator<(const Data& outra) const { return *pImpl_ < *outra.pImpl_; }
+bool Data::operator<=(const Data& outra) const { return *pImpl_ <= *outra.pImpl_; }
 
 // Data de hoje pelo relógio local.
 Data Data::today() {

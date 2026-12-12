@@ -2,9 +2,37 @@
 #define URBANFIX_FILTRO_HISTORICO_H
 
 #include "data.h"
+#include "handle_body.h"
+#include "handle_body_apoio.h"
 
-// Filtro do histórico de OS e do percentual de SLA (cópia profunda).
-class FiltroHistorico {
+// CORPO (Body) de FiltroHistorico: guarda os critérios da consulta. Lado "implementação" do
+// idioma Handle-Body; o cliente usa a classe FiltroHistorico (o handle), que delega a este corpo.
+class FiltroHistoricoBody : public Body {
+public:
+    /** Construtor (também é o padrão, usado pelo Handle). Saída: filtro com esses critérios. */
+    explicit FiltroHistoricoBody(const Data& inicio = Data(), const Data& fim = Data(),
+                                 int idCidadao = 0, int idEquipe = 0);
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma. */
+    virtual ~FiltroHistoricoBody();
+
+    Data start() const;
+    Data end() const;
+    int citizenId() const;
+    int teamId() const;
+
+private:
+    FiltroHistoricoBody(const FiltroHistoricoBody&);             // cópia proibida (o handle compartilha o corpo)
+    FiltroHistoricoBody& operator=(const FiltroHistoricoBody&);  // atribuição proibida
+
+    Data inicio_;
+    Data fim_;
+    int idCidadao_;
+    int idEquipe_;
+};
+
+// Filtro do histórico de OS e do percentual de SLA.
+// HANDLE do idioma Handle-Body (template Handle<T>): a cópia compartilha o corpo FiltroHistoricoBody.
+class FiltroHistorico : public Handle<FiltroHistoricoBody> {
 public:
     // ---------------- forma canônica ----------------
 
@@ -19,13 +47,13 @@ public:
     explicit FiltroHistorico(const Data& inicio = Data(), const Data& fim = Data(),
                              int idCidadao = 0, int idEquipe = 0);
 
-    /** Construtor de cópia. Entrada: outro filtro. Saída: cópia independente. */
+    /** Construtor de cópia. Entrada: outro filtro. Saída: filtro que compartilha o corpo do outro (valor imutável, equivale a uma cópia independente). */
     FiltroHistorico(const FiltroHistorico& outro);
 
     /** Atribuição. Entrada: outro filtro. Saída: referência a este filtro, igual ao outro. */
     FiltroHistorico& operator=(const FiltroHistorico& outro);
 
-    /** Destrutor. Entradas: nenhuma. Saída: nenhuma. */
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (libera o corpo quando for a última referência). */
     virtual ~FiltroHistorico();
 
     // ---------------- consultas ----------------
@@ -38,12 +66,6 @@ public:
     int citizenId() const;
     /** Entradas: nenhuma. Saída: equipe filtrada (0 = escopo da sessão). */
     int teamId() const;
-
-private:
-    Data inicio_;
-    Data fim_;
-    int idCidadao_;
-    int idEquipe_;
 };
 
 #endif

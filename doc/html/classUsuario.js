@@ -9,7 +9,5 @@ var classUsuario =
     [ "name", "classUsuario.html#a1b80b6d8d44889fa606005750e7a035d", null ],
     [ "operator=", "classUsuario.html#a68abc396eee27afd78b93980da2d7123", null ],
     [ "role", "classUsuario.html#af46b3a2c3e3cb7c6e4ab3eb5aa63a34e", null ],
-    [ "teamId", "classUsuario.html#ac576a6a3f0d80ce3bd46d8564d8d32b9", null ],
-    [ "dados_", "classUsuario.html#a2f429ad761a909f28e58bac9ba84e816", null ],
-    [ "id_", "classUsuario.html#af37032f6b39a3dbafd8dff749af3bc7f", null ]
+    [ "teamId", "classUsuario.html#ac576a6a3f0d80ce3bd46d8564d8d32b9", null ]
 ];

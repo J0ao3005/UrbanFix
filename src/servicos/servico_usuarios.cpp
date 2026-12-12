@@ -4,17 +4,19 @@
 #include "i_repositorio.h"
 #include "utilitarios.h"
 
+// ------------------------------------------------------------------ corpo (ServicoUsuariosBody)
+
 // Construtor padrão.
-ServicoUsuarios::ServicoUsuarios() : IServico(), IServicoUsuarios(), Servico(), regras_() {}
+ServicoUsuariosBody::ServicoUsuariosBody() : ServicoBody(), regras_() {}
 
 // Destrutor: as regras pertencem à aplicação.
-ServicoUsuarios::~ServicoUsuarios() {}
+ServicoUsuariosBody::~ServicoUsuariosBody() {}
 
 // Guarda a referência à regra.
-void ServicoUsuarios::add(const Regra<DadosUsuario>& regra) { regras_.push_back(&regra); }
+void ServicoUsuariosBody::add(const Regra<DadosUsuario>& regra) { regras_.push_back(&regra); }
 
 // Cadastra o usuário depois de todas as validações.
-bool ServicoUsuarios::registrar(const DadosUsuario& dados, Usuario& usuario, int idSessao) {
+bool ServicoUsuariosBody::registrar(const DadosUsuario& dados, Usuario& usuario, int idSessao) {
     // 1) sessão de Administrador
     const Usuario* solicitante = user(idSessao);
     if (!solicitante || solicitante->role() != Papel::ADMINISTRADOR) return false;
@@ -47,4 +49,25 @@ bool ServicoUsuarios::registrar(const DadosUsuario& dados, Usuario& usuario, int
     repo.addUser(novo);
     usuario = novo;
     return true;
+}
+
+// ------------------------------------------------------------------ handle (ServicoUsuarios)
+
+// Construtor padrão: troca o corpo de Servico pelo ServicoUsuariosBody.
+ServicoUsuarios::ServicoUsuarios() : IServico(), IServicoUsuarios(), Servico() {
+    trocarCorpo(pImpl_, new ServicoUsuariosBody());
+}
+
+// Destrutor: o Handle<ServicoBody> solta a referência (as regras pertencem à aplicação).
+ServicoUsuarios::~ServicoUsuarios() {}
+
+// O corpo criado no construtor é sempre um ServicoUsuariosBody.
+ServicoUsuariosBody* ServicoUsuarios::corpo() const {
+    return static_cast<ServicoUsuariosBody*>(pImpl_);
+}
+
+void ServicoUsuarios::add(const Regra<DadosUsuario>& regra) { corpo()->add(regra); }
+
+bool ServicoUsuarios::registrar(const DadosUsuario& dados, Usuario& usuario, int idSessao) {
+    return corpo()->registrar(dados, usuario, idSessao);
 }

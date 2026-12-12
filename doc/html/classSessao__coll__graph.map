@@ -1,13 +1,39 @@
 <map id="Sessao" name="Sessao">
-<area shape="rect" id="Node000001" title=" " alt="" coords="82,1563,185,1769"/>
-<area shape="rect" id="Node000002" href="$classUsuario.html" title=" " alt="" coords="82,1216,185,1490"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="134,1487,136,1546,131,1545,132,1492"/>
-<area shape="rect" id="Node000003" href="$classDadosUsuario.html" title=" " alt="" coords="64,870,203,1143"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="133,1141,136,1200,131,1199,133,1146"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="31,412,107,484"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="71,481,83,641,104,846,106,853,100,854,99,846,78,641,71,487"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="5,5,133,95"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="69,107,72,412,67,412,69,112"/>
-<area shape="rect" id="Node000006" href="$classData.html" title=" " alt="" coords="131,144,264,752"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="180,749,170,846,169,854,164,853,165,846,179,755"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="579,3753,682,3959"/>
+<area shape="rect" id="Node000002" href="$classHandle.html" title=" " alt="" coords="548,3586,714,3703"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="632,3716,633,3754,628,3751,629,3721"/>
+<area shape="rect" id="Node000003" href="$classSessaoBody.html" title=" " alt="" coords="467,3329,594,3513"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="572,3511,600,3571,595,3570,571,3516"/>
+<area shape="rect" id="Node000004" href="$classBody.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G..." alt="" coords="30,5,133,212"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="46,228,21,356,12,427,8,497,8,3121,12,3158,22,3192,38,3223,60,3251,86,3276,116,3299,185,3337,261,3366,337,3387,408,3402,470,3412,465,3415,407,3407,336,3392,259,3371,183,3342,113,3304,83,3281,56,3255,34,3226,17,3194,6,3159,3,3121,3,497,6,426,16,355,47,223"/>
+<area shape="rect" id="Node000007" href="$classUsuarioBody.html" title=" " alt="" coords="344,2493,475,2744"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="70,229,63,357,59,497,59,2284,61,2313,67,2340,89,2390,122,2436,164,2477,210,2513,257,2543,346,2590,342,2592,255,2548,207,2517,160,2481,118,2440,84,2393,62,2341,55,2313,53,2284,53,497,58,356,70,224"/>
+<area shape="rect" id="Node000010" href="$classDadosUsuarioBody.html" title=" " alt="" coords="169,1656,341,1907"/>
+<area shape="poly" id="edge11_Node000010_Node000004" title=" " alt="" coords="93,224,105,356,109,497,109,1258,112,1311,118,1364,140,1470,169,1569,201,1656,196,1657,164,1571,134,1471,113,1365,106,1311,104,1258,104,497,100,357,93,229"/>
+<area shape="rect" id="Node000015" href="$classDataBody.html" title=" " alt="" coords="163,261,277,735"/>
+<area shape="poly" id="edge17_Node000015_Node000004" title=" " alt="" coords="123,223,166,337,160,338,123,228"/>
+<area shape="rect" id="Node000005" href="$classUsuario.html" title=" " alt="" coords="479,2983,582,3256"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="532,3254,533,3313,528,3312,530,3259"/>
+<area shape="rect" id="Node000006" href="$classHandle.html" title=" " alt="" coords="446,2817,616,2934"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="531,2946,533,2984,528,2982,530,2951"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="468,2741,499,2801,493,2802,468,2746"/>
+<area shape="rect" id="Node000008" href="$classDadosUsuario.html" title=" " alt="" coords="340,2146,479,2420"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="410,2417,412,2476,407,2476,409,2422"/>
+<area shape="rect" id="Node000009" href="$classHandle.html" title=" " alt="" coords="304,1980,515,2097"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="410,2109,412,2147,407,2146,409,2114"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="330,1904,369,1965,363,1966,330,1909"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="170,1220,246,1293"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="208,1290,213,1440,218,1536,227,1632,228,1639,223,1639,222,1632,213,1536,208,1441,208,1295"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="144,822,272,912"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="208,924,211,1221,205,1221,208,929"/>
+<area shape="rect" id="Node000013" href="$classData.html" title=" " alt="" coords="270,975,402,1538"/>
+<area shape="poly" id="edge14_Node000010_Node000013" title=" " alt="" coords="305,1541,293,1632,292,1640,287,1639,288,1632,306,1536"/>
+<area shape="rect" id="Node000014" href="$classHandle.html" title=" " alt="" coords="295,808,446,925"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="364,938,364,975,358,975,364,943"/>
+<area shape="poly" id="edge16_Node000014_Node000015" title=" " alt="" coords="246,733,271,783,286,804,281,805,267,786,247,738"/>
+<area shape="rect" id="Node000016" href="$classHandle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;..." alt="" coords="515,428,618,568"/>
+<area shape="poly" id="edge21_Node000002_Node000016" title=" " alt="" coords="628,553,684,613,738,687,760,729,778,773,790,819,795,865,795,3423,787,3471,766,3515,737,3555,705,3589,702,3584,733,3551,761,3512,782,3469,789,3422,789,866,785,819,773,775,755,731,733,690,680,616,629,558"/>
+<area shape="poly" id="edge20_Node000006_Node000016" title=" " alt="" coords="597,579,618,642,635,713,648,789,653,865,653,2620,646,2675,628,2728,604,2777,578,2818,573,2815,599,2774,623,2726,641,2674,648,2619,648,866,643,790,630,714,613,644,597,584"/>
+<area shape="poly" id="edge19_Node000009_Node000016" title=" " alt="" coords="545,585,508,762,488,868,473,975,458,1124,452,1250,454,1466,456,1570,454,1681,447,1808,431,1956,426,1981,421,1980,425,1956,442,1807,449,1681,450,1570,448,1466,447,1250,453,1123,467,974,483,868,503,761,546,580"/>
+<area shape="poly" id="edge18_Node000014_Node000016" title=" " alt="" coords="503,558,468,598,428,647,393,701,366,760,361,784,361,809,356,809,356,783,361,759,388,699,424,644,464,594,506,553"/>
 </map>

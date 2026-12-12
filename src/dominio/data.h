@@ -4,10 +4,50 @@
 #include <ctime>
 #include <string>
 
+#include "handle_body.h"
+#include "handle_body_apoio.h"
+
+// CORPO (Body) de Data: guarda ano, mês e dia e implementa as operações de instância.
+// Lado "implementação" do idioma Handle-Body: o cliente usa a classe Data (o handle),
+// que só delega a este corpo. Os corpos são compartilhados pela contagem de referências
+// de Body; como não há operação que altere uma data, o compartilhamento é invisível.
+class DataBody : public Body {
+public:
+    /** Construtor padrão (usado pelo Handle<DataBody>). Saída: data nula (0/0/0). */
+    DataBody();
+    /** Construtor com valores. Entradas: ano, mês e dia. Saída: corpo com esses valores. */
+    DataBody(int ano, int mes, int dia);
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma. */
+    virtual ~DataBody();
+
+    int year() const;
+    int month() const;
+    int day() const;
+    bool valid() const;
+    bool isNull() const;
+    int key() const;
+    long toDays() const;
+    std::string toString() const;
+
+    bool operator==(const DataBody& outra) const;
+    bool operator!=(const DataBody& outra) const;
+    bool operator<(const DataBody& outra) const;
+    bool operator<=(const DataBody& outra) const;
+
+private:
+    DataBody(const DataBody&);             // cópia proibida (o handle compartilha o corpo)
+    DataBody& operator=(const DataBody&);  // atribuição proibida
+
+    int ano_;
+    int mes_;
+    int dia_;
+};
+
 // Data do calendário (dia, mês, ano). Data() é a "data nula", usada nos filtros
 // para indicar "sem limite". Também concentra as conversões de horário (HH:MM)
 // e de instantes (time_t, em segundos), usados nos prazos e no tempo de resolução.
-class Data {
+// HANDLE do idioma Handle-Body (template Handle<T>): a cópia compartilha o corpo DataBody.
+class Data : public Handle<DataBody> {
 public:
     // ---------------- forma canônica ----------------
 
@@ -21,13 +61,13 @@ public:
      */
     Data(int ano, int mes, int dia);
 
-    /** Construtor de cópia. Entrada: outra data. Saída: cópia independente (profunda). */
+    /** Construtor de cópia. Entrada: outra data. Saída: data que compartilha o corpo da outra (valor imutável, equivale a uma cópia independente). */
     Data(const Data& outra);
 
     /** Atribuição. Entrada: outra data. Saída: referência a esta data, agora igual à outra. */
     Data& operator=(const Data& outra);
 
-    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (não há recursos alocados). */
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (libera o corpo quando for a última referência). */
     virtual ~Data();
 
     // ---------------- consultas ----------------
@@ -90,11 +130,6 @@ public:
 
     /** Entradas: nenhuma. Saída: instante atual em segundos, na mesma escala de timestamp(). */
     static std::time_t now();
-
-private:
-    int ano_;
-    int mes_;
-    int dia_;
 };
 
 #endif
