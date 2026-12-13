@@ -1,13 +1,14 @@
 var indexSectionsWithContent =
 {
-  0: "35678abcdefghijklmnopqrstuvwy~à—",
+  0: "356789abcdefghijklmnopqrstuvwy~à—",
   1: "abcdefhioprsu",
   2: "ps",
   3: "acdefhimoprsu",
   4: "abcdefghiklmnopqrstuvwy~",
   5: "acdefghijlmnoprstuv",
-  6: "m",
-  7: "35678abcdefhilmnopqrstuwà—"
+  6: "s",
+  7: "m",
+  8: "356789abcdefhilmnopqrstuwà—"
 };
 
 var indexSectionNames =
@@ -18,8 +19,9 @@ var indexSectionNames =
   3: "files",
   4: "functions",
   5: "variables",
-  6: "defines",
-  7: "pages"
+  6: "related",
+  7: "defines",
+  8: "pages"
 };
 
 var indexSectionLabels =
@@ -30,7 +32,8 @@ var indexSectionLabels =
   3: "Ficheiros",
   4: "Funções",
   5: "Variáveis",
-  6: "Macros",
-  7: "Páginas"
+  6: "Amigos",
+  7: "Macros",
+  8: "Páginas"
 };
 

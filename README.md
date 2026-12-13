@@ -1,4 +1,8 @@
-# UrbanFix — Sprints 3 a 8
+# UrbanFix — Sprints 3 a 9
+
+**Sprint 9:** padrão **Composite**: um `Sistema` pode ser formado por outros sistemas, em quantos níveis
+forem necessários (`src/api/i_sistema.h`, `src/servicos/sistema_composto.*` e `sistema_equipe.*`), com
+teste unitário em `test/unit/unit_Composite.h/.cpp`. Veja a seção "Sprint 9" abaixo.
 
 **Sprint 8:** idioma **Handle-Body (Bridge)** aplicado a todas as classes concretas, com o template
 fornecido pelo professor (`src/dominio/handle_body.h`, sem alterar a lógica; só foi retirado o `<T>` redundante dos construtores e do destrutor, que o g++ 14 aponta como inválido no C++20) e um teste unitário
@@ -51,6 +55,20 @@ UrbanFix/
 └── Makefile                     compila o componente bin/libUrbanFix.a e liga o produto e os testes a ele
 ```
 
+## Sprint 9 — Composite
+
+Um sistema pode ser formado por subsistemas, em quantos níveis forem necessários.
+
+| Papel no padrão | Classe |
+|---|---|
+| Componente | `Sistema` (`src/api/i_sistema.h`): `getName`, `getValue` (ocorrências ativas), `contem` |
+| Folha | `SistemaEquipe` / `SistemaEquipeBody` |
+| Composto | `ISistemaComposto` (`add`, `remove`, `size`), em `SistemaComposto` / `SistemaCompostoBody` |
+
+Cada sistema pertence a no máximo um composto, e ciclos são recusados. A `FabricaUrbanFix` cria e destrói os
+sistemas. Cadastre uma folha por equipe, pois duas folhas da mesma equipe contariam as mesmas ocorrências.
+Testes: `test/unit/unit_Composite.h/.cpp`.
+
 ## Sprint 8 — Idioma Handle-Body (Bridge)
 
 ### Como foi aplicado
@@ -68,6 +86,7 @@ Cada classe concreta virou um par **handle + corpo** (`X` e `XBody`, no mesmo `.
 | Referência / mutáveis | `Sessao`, `ExecucaoOS`, `PendenciaSLA`, `Colecao<T>`, `Iterador<T>` → `...Body` |
 | Serviços | `Servico` → `ServicoBody`; `ServicoUsuarios`, `ServicoOcorrencias`, `ServicoOrdensServico` → corpos que herdam de `ServicoBody` |
 | Demais | `RegraCapacidadeEquipe`, `Repositorio` (singleton), `FabricaUrbanFix` → `...Body` |
+| Fachada da DLL | `NucleoUrbanFixImpl` → `NucleoUrbanFixImplBody` (`core/src/nucleo_urbanfix_impl.cpp`), testada em `tests/tst_urbanfix.cpp` |
 
 ### Faz sentido aplicar às interfaces?
 
@@ -214,7 +233,8 @@ Convenção do enunciado, seguida à risca:
 | Interfaces | `Regra` (3), `Consulta` (3), `IRepositorio` (25), `IServico` (4), `IServicoUsuarios` (4), `IServicoOcorrencias` (5), `IServicoOrdensServico` (11), `IFabricaUrbanFix` (7) | 62 |
 | Classes concretas | `RegraCapacidadeEquipe` (5), `Repositorio` (26), `Servico` (6), `ServicoUsuarios` (4), `ServicoOcorrencias` (5), `ServicoOrdensServico` (11), `FabricaUrbanFix` (7) | 64 |
 | Handle-Body (Sprint 8) | `HandleBody` (16) | 16 |
-| **Total** | 29 classes + funções globais + HandleBody | **289** |
+| Composite (Sprint 9) | `Composite` (8) | 8 |
+| **Total** | 29 classes + funções globais + HandleBody + Composite | **297** |
 
 Os métodos privados (`ServicoOrdensServico::prepare`, `commit` e `history`) são cobertos pelos testes dos
 métodos públicos que os chamam; os protegidos de `Servico` (`session`, `user`) são testados por uma subclasse
@@ -258,7 +278,7 @@ Copy-Item "core\release\UrbanFixCore.dll" "tests\release\"
 O núcleo e os testes compilam sem avisos em C++98, C++11 e C++17 (g++ e clang++, `-Wall -Wextra -pedantic`)
 e passam limpos com AddressSanitizer/UBSan.
 
-## Design Patterns (Sprints 5 a 8)
+## Design Patterns (Sprints 5 a 9)
 
 A análise detalhada está em `doc/design_patterns.md`. Os principais padrões aplicados são:
 

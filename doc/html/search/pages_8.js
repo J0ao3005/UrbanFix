@@ -1,17 +1,17 @@
 var searchData=
 [
-  ['das_20funções_0',['Comentários das funções',['../index.html#autotoc_md18',1,'']]],
-  ['de_20código_20doxygen_1',['Documentação de código (Doxygen)',['../index.html#autotoc_md17',1,'']]],
-  ['de_20console_20linux_20ou_20windows_20mingw_2',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md14',1,'']]],
-  ['de_20implementação_3',['Decisões de implementação',['../index.html#autotoc_md22',1,'']]],
-  ['decisões_4',['Decisões',['../index.html#autotoc_md5',1,'']]],
-  ['decisões_20de_20implementação_5',['Decisões de implementação',['../index.html#autotoc_md22',1,'']]],
-  ['definida_20por_20interfaces_6',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md11',1,'']]],
-  ['design_20patterns_20sprints_205_20a_208_7',['Design Patterns (Sprints 5 a 8)',['../index.html#autotoc_md16',1,'']]],
-  ['dll_20windows_20mingw_8',['Arquitetura Qt / DLL (Windows / MinGW)',['../index.html#autotoc_md15',1,'']]],
-  ['do_20repositório_9',['Estrutura do repositório',['../index.html#autotoc_md1',1,'']]],
-  ['do_20template_10',['Teste unitário do uso do template',['../index.html#autotoc_md6',1,'']]],
-  ['do_20uso_20do_20template_11',['Teste unitário do uso do template',['../index.html#autotoc_md6',1,'']]],
-  ['documentação_20de_20código_20doxygen_12',['Documentação de código (Doxygen)',['../index.html#autotoc_md17',1,'']]],
-  ['doxygen_13',['Documentação de código (Doxygen)',['../index.html#autotoc_md17',1,'']]]
+  ['código_20doxygen_0',['Documentação de código (Doxygen)',['../index.html#autotoc_md18',1,'']]],
+  ['camadas_1',['Camadas',['../index.html#autotoc_md9',1,'']]],
+  ['camadas_3a_20componentização_20fábricas_2',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md8',1,'']]],
+  ['canônica_3',['Forma canônica',['../index.html#autotoc_md21',1,'']]],
+  ['com_20o_20uml_20revisado_4',['Correspondência com o UML revisado',['../index.html#autotoc_md20',1,'']]],
+  ['comentários_20das_20funções_5',['Comentários das funções',['../index.html#autotoc_md19',1,'']]],
+  ['como_20compilar_20e_20rodar_6',['Como compilar e rodar',['../index.html#autotoc_md14',1,'']]],
+  ['como_20foi_20aplicado_7',['Como foi aplicado',['../index.html#autotoc_md4',1,'']]],
+  ['compilar_20e_20rodar_8',['Como compilar e rodar',['../index.html#autotoc_md14',1,'']]],
+  ['componente_9',['Componente',['../index.html#autotoc_md10',1,'']]],
+  ['componentização_20fábricas_10',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md8',1,'']]],
+  ['composite_11',['Sprint 9 — Composite',['../index.html#autotoc_md2',1,'']]],
+  ['console_20linux_20ou_20windows_20mingw_12',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md15',1,'']]],
+  ['correspondência_20com_20o_20uml_20revisado_13',['Correspondência com o UML revisado',['../index.html#autotoc_md20',1,'']]]
 ];

@@ -22,6 +22,8 @@ var hierarchy =
         [ "ServicoUsuariosBody", "classServicoUsuariosBody.html", null ]
       ] ],
       [ "SessaoBody", "classSessaoBody.html", null ],
+      [ "SistemaCompostoBody", "classSistemaCompostoBody.html", null ],
+      [ "SistemaEquipeBody", "classSistemaEquipeBody.html", null ],
       [ "UsuarioBody", "classUsuarioBody.html", null ]
     ] ],
     [ "CenarioTeste", "structCenarioTeste.html", null ],
@@ -95,6 +97,12 @@ var hierarchy =
     [ "Handle&lt; SessaoBody &gt;", "classHandle.html", [
       [ "Sessao", "classSessao.html", null ]
     ] ],
+    [ "Handle&lt; SistemaCompostoBody &gt;", "classHandle.html", [
+      [ "SistemaComposto", "classSistemaComposto.html", null ]
+    ] ],
+    [ "Handle&lt; SistemaEquipeBody &gt;", "classHandle.html", [
+      [ "SistemaEquipe", "classSistemaEquipe.html", null ]
+    ] ],
     [ "Handle&lt; UsuarioBody &gt;", "classHandle.html", [
       [ "Usuario", "classUsuario.html", null ]
     ] ],
@@ -116,5 +124,11 @@ var hierarchy =
     [ "Regra&lt; T &gt;", "classRegra.html", null ],
     [ "Regra&lt; DadosOcorrencia &gt;", "classRegra.html", [
       [ "RegraCapacidadeEquipe", "classRegraCapacidadeEquipe.html", null ]
+    ] ],
+    [ "Sistema", "classSistema.html", [
+      [ "ISistemaComposto", "classISistemaComposto.html", [
+        [ "SistemaComposto", "classSistemaComposto.html", null ]
+      ] ],
+      [ "SistemaEquipe", "classSistemaEquipe.html", null ]
     ] ]
 ];

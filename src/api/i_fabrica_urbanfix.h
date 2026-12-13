@@ -6,6 +6,7 @@
 #include "i_servico_ordens_servico.h"
 #include "i_servico_usuarios.h"
 #include "regra.h"
+#include "i_sistema.h"
 
 // INTERFACE da FÁBRICA ABSTRATA do componente UrbanFix (Sprint 7).
 // É o ÚNICO ponto de entrada da camada de apresentação no componente: o cliente
@@ -49,6 +50,18 @@ public:
      * Saída: referência à nova regra (pertence à fábrica; válida enquanto ela existir).
      */
     virtual Regra<DadosOcorrencia>& criarRegraCapacidadeEquipe(int maxAtivas, int maxPesadosDia) = 0;
+
+    /**
+     * Cria um subsistema simples (folha do Composite, Sprint 9).
+     * Entradas: nome e id da equipe. Saída: referência (pertence à fábrica).
+     */
+    virtual Sistema& criarSistemaEquipe(const std::string& nome, int idEquipe) = 0;
+
+    /**
+     * Cria um sistema composto, sem subsistemas.
+     * Entrada: nome. Saída: referência (pertence à fábrica).
+     */
+    virtual ISistemaComposto& criarSistemaComposto(const std::string& nome) = 0;
 
     /**
      * Entradas: nenhuma.

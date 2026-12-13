@@ -7,6 +7,8 @@ var classFabricaUrbanFix =
     [ "criarServicoOcorrencias", "classFabricaUrbanFix.html#ae57e1f8f530babca0778a5166a5d3a72", null ],
     [ "criarServicoOrdensServico", "classFabricaUrbanFix.html#ad0f568c8ccf6ae3eeebf46a9274439b8", null ],
     [ "criarServicoUsuarios", "classFabricaUrbanFix.html#aaefb9e60b92d42eca472e3846443fad1", null ],
+    [ "criarSistemaComposto", "classFabricaUrbanFix.html#af2bccffc83d831c4e159df6d219b87d2", null ],
+    [ "criarSistemaEquipe", "classFabricaUrbanFix.html#ab4ec28105a7a1f0d0c2f9820fdfd0845", null ],
     [ "operator=", "classFabricaUrbanFix.html#a9745ceae16b0218c50cc6fbae081ac56", null ],
     [ "quantidadeObjetos", "classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd", null ]
 ];

@@ -51,6 +51,10 @@ var searchData=
   ['_7eservicousuariosbody_48',['~ServicoUsuariosBody',['../classServicoUsuariosBody.html#a1cfc5cf9babca49daf3efa69f9c04ee6',1,'ServicoUsuariosBody']]],
   ['_7esessao_49',['~Sessao',['../classSessao.html#af74dde32ac81620274eca5c3cca207c2',1,'Sessao']]],
   ['_7esessaobody_50',['~SessaoBody',['../classSessaoBody.html#a85cb6945d482f07481938254491566d1',1,'SessaoBody']]],
-  ['_7eusuario_51',['~Usuario',['../classUsuario.html#ab4096b0b8300ecb47b10c555fb09c997',1,'Usuario']]],
-  ['_7eusuariobody_52',['~UsuarioBody',['../classUsuarioBody.html#a4b9ef75345cee33ce5cbd340f9b1bd1d',1,'UsuarioBody']]]
+  ['_7esistema_51',['~Sistema',['../classSistema.html#aa53b0baee2e4c18db35de56a0333347b',1,'Sistema']]],
+  ['_7esistemacomposto_52',['~SistemaComposto',['../classSistemaComposto.html#af2d6ada29e1b3cb762c9fe4cc77f3c39',1,'SistemaComposto']]],
+  ['_7esistemacompostobody_53',['~SistemaCompostoBody',['../classSistemaCompostoBody.html#a2ef3044962f0eecef6521eead6b84f6d',1,'SistemaCompostoBody']]],
+  ['_7esistemaequipe_54',['~SistemaEquipe',['../classSistemaEquipe.html#aa7fcf734ad0e65f66c397e4c3864a8e7',1,'SistemaEquipe']]],
+  ['_7eusuario_55',['~Usuario',['../classUsuario.html#ab4096b0b8300ecb47b10c555fb09c997',1,'Usuario']]],
+  ['_7eusuariobody_56',['~UsuarioBody',['../classUsuarioBody.html#a4b9ef75345cee33ce5cbd340f9b1bd1d',1,'UsuarioBody']]]
 ];

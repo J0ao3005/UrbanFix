@@ -6,6 +6,8 @@
 #include "handle_body.h"
 #include "handle_body_apoio.h"
 #include "i_fabrica_urbanfix.h"
+#include "sistema_composto.h"
+#include "sistema_equipe.h"
 
 // CORPO (Body) de FabricaUrbanFix: guarda um ponteiro para cada objeto criado (composição:
 // é o dono) e os destrói no destrutor, na ordem inversa da criação. Usa as funções de
@@ -22,6 +24,8 @@ public:
     IServicoOcorrencias& criarServicoOcorrencias();
     IServicoOrdensServico& criarServicoOrdensServico();
     Regra<DadosOcorrencia>& criarRegraCapacidadeEquipe(int maxAtivas, int maxPesadosDia);
+    Sistema& criarSistemaEquipe(const std::string& nome, int idEquipe);
+    ISistemaComposto& criarSistemaComposto(const std::string& nome);
     int quantidadeObjetos() const;
 
 private:
@@ -32,6 +36,7 @@ private:
     struct Objeto {
         IServico* servico;                // não nulo se o objeto for um serviço
         Regra<DadosOcorrencia>* regra;    // não nulo se o objeto for uma regra
+        Sistema* sistema;                 // não nulo se o objeto for um sistema
     };
 
     std::vector<Objeto> objetos_;  // em ordem de criação
@@ -62,6 +67,12 @@ public:
      * Saída: nova RegraCapacidadeEquipe, vista pela interface Regra (pertence à fábrica).
      */
     virtual Regra<DadosOcorrencia>& criarRegraCapacidadeEquipe(int maxAtivas, int maxPesadosDia);
+
+    /** Entradas: nome e id da equipe. Saída: nova folha do Composite (pertence à fábrica). */
+    virtual Sistema& criarSistemaEquipe(const std::string& nome, int idEquipe);
+
+    /** Entrada: nome. Saída: novo SistemaComposto (pertence à fábrica). */
+    virtual ISistemaComposto& criarSistemaComposto(const std::string& nome);
 
     /** Entradas: nenhuma. Saída: quantidade de objetos que pertencem à fábrica. */
     virtual int quantidadeObjetos() const;
