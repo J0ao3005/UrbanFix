@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['repositório_0',['Estrutura do repositório',['../index.html#autotoc_md1',1,'']]],
-  ['revisado_1',['Correspondência com o UML revisado',['../index.html#autotoc_md14',1,'']]],
-  ['rodar_2',['Como compilar e rodar',['../index.html#autotoc_md8',1,'']]]
+  ['o_20uml_20revisado_0',['Correspondência com o UML revisado',['../index.html#autotoc_md19',1,'']]],
+  ['ou_20windows_20mingw_1',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md14',1,'']]]
 ];

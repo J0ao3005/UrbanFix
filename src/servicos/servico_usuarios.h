@@ -9,14 +9,38 @@
 #include "servico.h"
 #include "usuario.h"
 
+// CORPO (Body) de ServicoUsuarios: implementa o cadastro de usuários e guarda as regras
+// plugadas. Herda de ServicoBody a guarda das sessões. Lado "implementação" do idioma
+// Handle-Body; o ServicoUsuarios (handle) delega a este corpo.
+class ServicoUsuariosBody : public ServicoBody {
+public:
+    /** Construtor padrão. Entradas: nenhuma. Saída: corpo sem sessões e sem regras. */
+    ServicoUsuariosBody();
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (não destrói as regras). */
+    virtual ~ServicoUsuariosBody();
+
+    using ServicoBody::add;  // add(const Sessao&): int
+
+    bool registrar(const DadosUsuario& dados, Usuario& usuario, int idSessao);
+    void add(const Regra<DadosUsuario>& regra);
+
+private:
+    ServicoUsuariosBody(const ServicoUsuariosBody&);             // cópia proibida
+    ServicoUsuariosBody& operator=(const ServicoUsuariosBody&);  // atribuição proibida
+
+    std::vector<const Regra<DadosUsuario>*> regras_;
+};
+
 // CLASSE CONCRETA da interface IServicoUsuarios: cadastro de usuários (somente
-// Administrador). Herda de Servico a guarda das sessões. Cópia proibida.
+// Administrador). Herda de Servico a guarda das sessões. É o HANDLE do idioma Handle-Body
+// (template Handle<T>): no construtor troca o corpo de Servico por um ServicoUsuariosBody
+// e delega a ele. Cópia proibida.
 class ServicoUsuarios : public IServicoUsuarios, public Servico {
 public:
     /** Construtor padrão. Entradas: nenhuma. Saída: serviço sem sessões e sem regras. */
     ServicoUsuarios();
 
-    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (não destrói as regras). */
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (não destrói as regras; libera o corpo). */
     virtual ~ServicoUsuarios();
 
     using Servico::add;  // add(const Sessao&): int
@@ -50,7 +74,8 @@ private:
     ServicoUsuarios(const ServicoUsuarios&);             // cópia proibida
     ServicoUsuarios& operator=(const ServicoUsuarios&);  // atribuição proibida
 
-    std::vector<const Regra<DadosUsuario>*> regras_;
+    /** Entradas: nenhuma. Saída: o corpo, visto como ServicoUsuariosBody. */
+    ServicoUsuariosBody* corpo() const;
 };
 
 #endif

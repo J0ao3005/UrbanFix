@@ -14,13 +14,5 @@ var classDadosOcorrencia =
     [ "teamId", "classDadosOcorrencia.html#aafe94969ceb7f4fbf41f2aa551278f8e", null ],
     [ "title", "classDadosOcorrencia.html#a10cf1c97c4436943821b7c9f9bfcffe5", null ],
     [ "validStartTime", "classDadosOcorrencia.html#a9d4701ef7977302922cc60eeb3d9533e", null ],
-    [ "weight", "classDadosOcorrencia.html#aefdee6c1a9ee45aba433874690514c06", null ],
-    [ "categoria_", "classDadosOcorrencia.html#acf8801ea95090cfed727a411504b1b18", null ],
-    [ "data_", "classDadosOcorrencia.html#aeaf9d54b01d30ac607f5097ac53acade", null ],
-    [ "foto_", "classDadosOcorrencia.html#ac5fed62c737b5e9fdaa41c4fe7f2190d", null ],
-    [ "horario_", "classDadosOcorrencia.html#a6c1d4af5aca172efb80018326cf84e15", null ],
-    [ "idEquipe_", "classDadosOcorrencia.html#aa54360802d6fe288947663e9d0c10f62", null ],
-    [ "local_", "classDadosOcorrencia.html#a523f0b5a18a719afdaf8513d6ff913e0", null ],
-    [ "porte_", "classDadosOcorrencia.html#ab7eac2af6055874289817469ca402ea2", null ],
-    [ "titulo_", "classDadosOcorrencia.html#a57dd19f570f763dea2eeaa1eb29a23f2", null ]
+    [ "weight", "classDadosOcorrencia.html#aefdee6c1a9ee45aba433874690514c06", null ]
 ];

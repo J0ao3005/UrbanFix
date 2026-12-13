@@ -3,14 +3,44 @@
 
 #include <vector>
 
+#include "handle_body.h"
+#include "handle_body_apoio.h"
 #include "i_fabrica_urbanfix.h"
 
-// CLASSE CONCRETA da fábrica abstrata IFabricaUrbanFix (camada de serviços).
-// Guarda um ponteiro para cada objeto criado (composição: a fábrica é a dona) e
-// os destrói no destrutor, na ordem inversa da criação. Usa as funções de
+// CORPO (Body) de FabricaUrbanFix: guarda um ponteiro para cada objeto criado (composição:
+// é o dono) e os destrói no destrutor, na ordem inversa da criação. Usa as funções de
 // fabricação da camada de serviços (fabrica.h) para instanciar as classes concretas.
-// Cópia proibida.
-class FabricaUrbanFix : public IFabricaUrbanFix {
+// Lado "implementação" do idioma Handle-Body; a FabricaUrbanFix (handle) delega a este corpo.
+class FabricaUrbanFixBody : public Body {
+public:
+    /** Construtor padrão (usado pelo Handle). Entradas: nenhuma. Saída: corpo sem objetos. */
+    FabricaUrbanFixBody();
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (destrói todos os objetos criados). */
+    virtual ~FabricaUrbanFixBody();
+
+    IServicoUsuarios& criarServicoUsuarios();
+    IServicoOcorrencias& criarServicoOcorrencias();
+    IServicoOrdensServico& criarServicoOrdensServico();
+    Regra<DadosOcorrencia>& criarRegraCapacidadeEquipe(int maxAtivas, int maxPesadosDia);
+    int quantidadeObjetos() const;
+
+private:
+    FabricaUrbanFixBody(const FabricaUrbanFixBody&);             // cópia proibida
+    FabricaUrbanFixBody& operator=(const FabricaUrbanFixBody&);  // atribuição proibida
+
+    /** Um objeto criado, guardado pelo tipo base que sabe destruí-lo. */
+    struct Objeto {
+        IServico* servico;                // não nulo se o objeto for um serviço
+        Regra<DadosOcorrencia>* regra;    // não nulo se o objeto for uma regra
+    };
+
+    std::vector<Objeto> objetos_;  // em ordem de criação
+};
+
+// CLASSE CONCRETA da fábrica abstrata IFabricaUrbanFix (camada de serviços).
+// É o HANDLE do idioma Handle-Body (template Handle<T>): o FabricaUrbanFixBody é o dono dos
+// objetos criados e é destruído junto com a fábrica. Cópia proibida.
+class FabricaUrbanFix : public IFabricaUrbanFix, public Handle<FabricaUrbanFixBody> {
 public:
     /** Construtor padrão. Entradas: nenhuma. Saída: fábrica sem objetos. */
     FabricaUrbanFix();
@@ -39,14 +69,6 @@ public:
 private:
     FabricaUrbanFix(const FabricaUrbanFix&);             // cópia proibida
     FabricaUrbanFix& operator=(const FabricaUrbanFix&);  // atribuição proibida
-
-    /** Um objeto criado, guardado pelo tipo base que sabe destruí-lo. */
-    struct Objeto {
-        IServico* servico;                // não nulo se o objeto for um serviço
-        Regra<DadosOcorrencia>* regra;    // não nulo se o objeto for uma regra
-    };
-
-    std::vector<Objeto> objetos_;  // em ordem de criação
 };
 
 #endif

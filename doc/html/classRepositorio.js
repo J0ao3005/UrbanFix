@@ -27,11 +27,5 @@ var classRepositorio =
     [ "teamExists", "classRepositorio.html#ad57c3ee22d6cdbb2a1a2bece125715d0", null ],
     [ "updateOccurrenceStatus", "classRepositorio.html#ab3e1a64bffcc463e69d30d9b142ba00d", null ],
     [ "updatePendingSlaStatus", "classRepositorio.html#a8f66c209cc65315b34d81962afa35028", null ],
-    [ "users", "classRepositorio.html#a3227a2a85fa799c0555fd9f5ddfcda4e", null ],
-    [ "alertas_", "classRepositorio.html#aacda35d41f36428347467f8e571520c7", null ],
-    [ "execucoesOS_", "classRepositorio.html#ab277b11d802cf6dcc2be3a0095aea279", null ],
-    [ "ocorrencias_", "classRepositorio.html#adef5c4a290f36789137631e70bf64ff0", null ],
-    [ "pendenciasSLA_", "classRepositorio.html#af43a566af107121b43d5dfd4cf2c1201", null ],
-    [ "proximoId_", "classRepositorio.html#a173b5ce78bd71c67231121db45b39a61", null ],
-    [ "usuarios_", "classRepositorio.html#a82a53705ae4347af8f1253831a77dfc3", null ]
+    [ "users", "classRepositorio.html#a3227a2a85fa799c0555fd9f5ddfcda4e", null ]
 ];

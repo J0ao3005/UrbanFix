@@ -1,5 +1,6 @@
 var fabrica__urbanfix_8h =
 [
-    [ "FabricaUrbanFix", "classFabricaUrbanFix.html", "classFabricaUrbanFix" ],
-    [ "FabricaUrbanFix::Objeto", "structFabricaUrbanFix_1_1Objeto.html", "structFabricaUrbanFix_1_1Objeto" ]
+    [ "FabricaUrbanFixBody", "classFabricaUrbanFixBody.html", "classFabricaUrbanFixBody" ],
+    [ "FabricaUrbanFixBody::Objeto", "structFabricaUrbanFixBody_1_1Objeto.html", "structFabricaUrbanFixBody_1_1Objeto" ],
+    [ "FabricaUrbanFix", "classFabricaUrbanFix.html", "classFabricaUrbanFix" ]
 ];

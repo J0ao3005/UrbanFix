@@ -9,6 +9,5 @@ var classColecao =
     [ "iterator", "classColecao.html#a76308abe31b3e2830e7ce774887b89e5", null ],
     [ "operator=", "classColecao.html#a6b0ceb9c181a06628bdf5ed8c8f5558a", null ],
     [ "set", "classColecao.html#a9c5923add62d77ff44c98f6ccb8ad6df", null ],
-    [ "size", "classColecao.html#a115b0e7923ad5f0822fbbc61b03c1121", null ],
-    [ "itens_", "classColecao.html#afeabe88c2d5bf4ea2ef4c46afc9da702", null ]
+    [ "size", "classColecao.html#a115b0e7923ad5f0822fbbc61b03c1121", null ]
 ];

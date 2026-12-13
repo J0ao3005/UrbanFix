@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['horario_5f_0',['horario_',['../classDadosOcorrencia.html#a6c1d4af5aca172efb80018326cf84e15',1,'DadosOcorrencia::horario_'],['../classExecucaoOS.html#af351111cb8e80cc4fb1c059f409132c8',1,'ExecucaoOS::horario_']]],
+  ['horario_5f_0',['horario_',['../classDadosOcorrenciaBody.html#a73e590aa6e5ef01e724b10439c2d50f3',1,'DadosOcorrenciaBody::horario_'],['../classExecucaoOSBody.html#ac40576693d29ce3abab4713f9fb28506',1,'ExecucaoOSBody::horario_']]],
   ['horas_1',['HORAS',['../namespaceSla.html#a9d607243edf8172e9ca6196f6f21dd34',1,'Sla']]]
 ];

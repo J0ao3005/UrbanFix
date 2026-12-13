@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 1048;
+var viewWidth = 1051;
 var viewHeight = 345;
 var sectionId = 'dynsection-1';
 </script>
@@ -102,51 +102,32 @@ var sectionId = 'dynsection-1';
 </a>
 </g>
 </g>
-<!-- Node11 -->
-<g id="Node000011" class="node">
-<title>Node11</title>
-<g id="a_Node000011"><a xlink:href="unit__RegraCapacidadeEquipe_8cpp.html#a283700895525aa7e639da3aa4275ab11" target="_top" xlink:title=" ">
+<!-- Node12 -->
+<g id="Node000012" class="node">
+<title>Node12</title>
+<g id="a_Node000012"><a xlink:href="unit__RegraCapacidadeEquipe_8cpp.html#a283700895525aa7e639da3aa4275ab11" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="370.25,-189.5 211.75,-189.5 211.75,-156 370.25,-156 370.25,-189.5"/>
 <text xml:space="preserve" text-anchor="start" x="219.75" y="-176" font-family="Helvetica,sans-Serif" font-size="10.00">unit_RegraCapacidadeEquipe</text>
 <text xml:space="preserve" text-anchor="middle" x="291" y="-163.25" font-family="Helvetica,sans-Serif" font-size="10.00">_constructor</text>
 </a>
 </g>
 </g>
-<!-- Node1&#45;&gt;Node11 -->
-<g id="edge10_Node000001_Node000011" class="edge">
-<title>Node1&#45;&gt;Node11</title>
-<g id="a_edge10_Node000001_Node000011"><a xlink:title=" ">
+<!-- Node1&#45;&gt;Node12 -->
+<g id="edge11_Node000001_Node000012" class="edge">
+<title>Node1&#45;&gt;Node12</title>
+<g id="a_edge11_Node000001_Node000012"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M176.21,-158.04C184.14,-159.07 192.18,-160.1 200.12,-161.13"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="199.41,-164.57 209.78,-162.38 200.31,-157.63 199.41,-164.57"/>
-</a>
-</g>
-</g>
-<!-- Node14 -->
-<g id="Node000014" class="node">
-<title>Node14</title>
-<g id="a_Node000014"><a xlink:href="unit__RegraCapacidadeEquipe_8cpp.html#a02c14c3654385f522609eef3cb828a56" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="370.25,-137.5 211.75,-137.5 211.75,-104 370.25,-104 370.25,-137.5"/>
-<text xml:space="preserve" text-anchor="start" x="219.75" y="-124" font-family="Helvetica,sans-Serif" font-size="10.00">unit_RegraCapacidadeEquipe</text>
-<text xml:space="preserve" text-anchor="middle" x="291" y="-111.25" font-family="Helvetica,sans-Serif" font-size="10.00">_destructor</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node14 -->
-<g id="edge13_Node000001_Node000014" class="edge">
-<title>Node1&#45;&gt;Node14</title>
-<g id="a_edge13_Node000001_Node000014"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M176.21,-135.46C184.14,-134.43 192.18,-133.4 200.12,-132.37"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="200.31,-135.87 209.78,-131.12 199.41,-128.93 200.31,-135.87"/>
 </a>
 </g>
 </g>
 <!-- Node15 -->
 <g id="Node000015" class="node">
 <title>Node15</title>
-<g id="a_Node000015"><a xlink:href="unit__RegraCapacidadeEquipe_8cpp.html#a2f69c48a93eb3c403ffe3a4ead290777" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="370.25,-85.5 211.75,-85.5 211.75,-52 370.25,-52 370.25,-85.5"/>
-<text xml:space="preserve" text-anchor="start" x="219.75" y="-72" font-family="Helvetica,sans-Serif" font-size="10.00">unit_RegraCapacidadeEquipe</text>
-<text xml:space="preserve" text-anchor="middle" x="291" y="-59.25" font-family="Helvetica,sans-Serif" font-size="10.00">_maxActive</text>
+<g id="a_Node000015"><a xlink:href="unit__RegraCapacidadeEquipe_8cpp.html#a02c14c3654385f522609eef3cb828a56" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="370.25,-137.5 211.75,-137.5 211.75,-104 370.25,-104 370.25,-137.5"/>
+<text xml:space="preserve" text-anchor="start" x="219.75" y="-124" font-family="Helvetica,sans-Serif" font-size="10.00">unit_RegraCapacidadeEquipe</text>
+<text xml:space="preserve" text-anchor="middle" x="291" y="-111.25" font-family="Helvetica,sans-Serif" font-size="10.00">_destructor</text>
 </a>
 </g>
 </g>
@@ -154,18 +135,18 @@ var sectionId = 'dynsection-1';
 <g id="edge14_Node000001_Node000015" class="edge">
 <title>Node1&#45;&gt;Node15</title>
 <g id="a_edge14_Node000001_Node000015"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M127.3,-129.56C151.36,-119.03 183.14,-105.54 211.75,-94.75 216.32,-93.03 221.06,-91.3 225.84,-89.61"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="226.62,-93.04 234.91,-86.45 224.32,-86.43 226.62,-93.04"/>
+<path fill="none" stroke="#63b8ff" d="M176.21,-135.46C184.14,-134.43 192.18,-133.4 200.12,-132.37"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="200.31,-135.87 209.78,-131.12 199.41,-128.93 200.31,-135.87"/>
 </a>
 </g>
 </g>
 <!-- Node16 -->
 <g id="Node000016" class="node">
 <title>Node16</title>
-<g id="a_Node000016"><a xlink:href="unit__RegraCapacidadeEquipe_8cpp.html#af92534598c429d62a519b0ac7bbcd698" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="370.25,-33.5 211.75,-33.5 211.75,0 370.25,0 370.25,-33.5"/>
-<text xml:space="preserve" text-anchor="start" x="219.75" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">unit_RegraCapacidadeEquipe</text>
-<text xml:space="preserve" text-anchor="middle" x="291" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">_maxHeavyPerDay</text>
+<g id="a_Node000016"><a xlink:href="unit__RegraCapacidadeEquipe_8cpp.html#a2f69c48a93eb3c403ffe3a4ead290777" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="370.25,-85.5 211.75,-85.5 211.75,-52 370.25,-52 370.25,-85.5"/>
+<text xml:space="preserve" text-anchor="start" x="219.75" y="-72" font-family="Helvetica,sans-Serif" font-size="10.00">unit_RegraCapacidadeEquipe</text>
+<text xml:space="preserve" text-anchor="middle" x="291" y="-59.25" font-family="Helvetica,sans-Serif" font-size="10.00">_maxActive</text>
 </a>
 </g>
 </g>
@@ -173,6 +154,25 @@ var sectionId = 'dynsection-1';
 <g id="edge15_Node000001_Node000016" class="edge">
 <title>Node1&#45;&gt;Node16</title>
 <g id="a_edge15_Node000001_Node000016"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M127.3,-129.56C151.36,-119.03 183.14,-105.54 211.75,-94.75 216.32,-93.03 221.06,-91.3 225.84,-89.61"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="226.62,-93.04 234.91,-86.45 224.32,-86.43 226.62,-93.04"/>
+</a>
+</g>
+</g>
+<!-- Node17 -->
+<g id="Node000017" class="node">
+<title>Node17</title>
+<g id="a_Node000017"><a xlink:href="unit__RegraCapacidadeEquipe_8cpp.html#af92534598c429d62a519b0ac7bbcd698" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="370.25,-33.5 211.75,-33.5 211.75,0 370.25,0 370.25,-33.5"/>
+<text xml:space="preserve" text-anchor="start" x="219.75" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">unit_RegraCapacidadeEquipe</text>
+<text xml:space="preserve" text-anchor="middle" x="291" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">_maxHeavyPerDay</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node17 -->
+<g id="edge16_Node000001_Node000017" class="edge">
+<title>Node1&#45;&gt;Node17</title>
+<g id="a_edge16_Node000001_Node000017"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M104.81,-129.68C126.87,-106.96 168.86,-66.83 211.75,-42.75 214.41,-41.26 217.17,-39.83 219.99,-38.48"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="221.31,-41.72 229.04,-34.47 218.48,-35.32 221.31,-41.72"/>
 </a>
@@ -289,9 +289,10 @@ var sectionId = 'dynsection-1';
 <!-- Node10 -->
 <g id="Node000010" class="node">
 <title>Node10</title>
-<g id="a_Node000010"><a xlink:href="classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="1039.5,-220.12 900.5,-220.12 900.5,-199.38 1039.5,-199.38 1039.5,-220.12"/>
-<text xml:space="preserve" text-anchor="middle" x="970" y="-206.62" font-family="Helvetica,sans-Serif" font-size="10.00">IRepositorio::IRepositorio</text>
+<g id="a_Node000010"><a xlink:href="classHandle.html#a6a72028918adf79c0ff8d9996e5e4107" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1042.5,-249.5 900.5,-249.5 900.5,-216 1042.5,-216 1042.5,-249.5"/>
+<text xml:space="preserve" text-anchor="start" x="908.5" y="-236" font-family="Helvetica,sans-Serif" font-size="10.00">Handle&lt; RepositorioBody</text>
+<text xml:space="preserve" text-anchor="middle" x="971.5" y="-223.25" font-family="Helvetica,sans-Serif" font-size="10.00"> &gt;::Handle</text>
 </a>
 </g>
 </g>
@@ -299,44 +300,62 @@ var sectionId = 'dynsection-1';
 <g id="edge9_Node000009_Node000010" class="edge">
 <title>Node9&#45;&gt;Node10</title>
 <g id="a_edge9_Node000009_Node000010"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M864.73,-209.75C872.6,-209.75 880.71,-209.75 888.76,-209.75"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="888.56,-213.25 898.56,-209.75 888.56,-206.25 888.56,-213.25"/>
+<path fill="none" stroke="#63b8ff" d="M864.82,-218.58C872.65,-219.63 880.72,-220.71 888.74,-221.78"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="888.14,-225.24 898.52,-223.1 889.07,-218.3 888.14,-225.24"/>
 </a>
 </g>
 </g>
-<!-- Node12 -->
-<g id="Node000012" class="node">
-<title>Node12</title>
-<g id="a_Node000012"><a xlink:href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="540.75,-181.5 406.25,-181.5 406.25,-148 540.75,-148 540.75,-181.5"/>
-<text xml:space="preserve" text-anchor="start" x="414.25" y="-168" font-family="Helvetica,sans-Serif" font-size="10.00">RegraCapacidadeEquipe</text>
-<text xml:space="preserve" text-anchor="middle" x="473.5" y="-155.25" font-family="Helvetica,sans-Serif" font-size="10.00">::maxActive</text>
+<!-- Node11 -->
+<g id="Node000011" class="node">
+<title>Node11</title>
+<g id="a_Node000011"><a xlink:href="classIRepositorio.html#a39f6710625f2073d870acfa95a085ff9" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1041,-198.12 902,-198.12 902,-177.38 1041,-177.38 1041,-198.12"/>
+<text xml:space="preserve" text-anchor="middle" x="971.5" y="-184.62" font-family="Helvetica,sans-Serif" font-size="10.00">IRepositorio::IRepositorio</text>
 </a>
 </g>
 </g>
-<!-- Node11&#45;&gt;Node12 -->
-<g id="edge11_Node000011_Node000012" class="edge">
-<title>Node11&#45;&gt;Node12</title>
-<g id="a_edge11_Node000011_Node000012"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M370.64,-169.26C378.56,-168.91 386.6,-168.56 394.5,-168.21"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="394.62,-171.71 404.46,-167.77 394.31,-164.71 394.62,-171.71"/>
+<!-- Node9&#45;&gt;Node11 -->
+<g id="edge10_Node000009_Node000011" class="edge">
+<title>Node9&#45;&gt;Node11</title>
+<g id="a_edge10_Node000009_Node000011"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M864.82,-201.31C873.22,-200.23 881.9,-199.12 890.5,-198.01"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="890.76,-201.51 900.23,-196.76 889.87,-194.56 890.76,-201.51"/>
 </a>
 </g>
 </g>
 <!-- Node13 -->
 <g id="Node000013" class="node">
 <title>Node13</title>
-<g id="a_Node000013"><a xlink:href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438" target="_top" xlink:title=" ">
+<g id="a_Node000013"><a xlink:href="classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="540.75,-181.5 406.25,-181.5 406.25,-148 540.75,-148 540.75,-181.5"/>
+<text xml:space="preserve" text-anchor="start" x="414.25" y="-168" font-family="Helvetica,sans-Serif" font-size="10.00">RegraCapacidadeEquipe</text>
+<text xml:space="preserve" text-anchor="middle" x="473.5" y="-155.25" font-family="Helvetica,sans-Serif" font-size="10.00">::maxActive</text>
+</a>
+</g>
+</g>
+<!-- Node12&#45;&gt;Node13 -->
+<g id="edge12_Node000012_Node000013" class="edge">
+<title>Node12&#45;&gt;Node13</title>
+<g id="a_edge12_Node000012_Node000013"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M370.64,-169.26C378.56,-168.91 386.6,-168.56 394.5,-168.21"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="394.62,-171.71 404.46,-167.77 394.31,-164.71 394.62,-171.71"/>
+</a>
+</g>
+</g>
+<!-- Node14 -->
+<g id="Node000014" class="node">
+<title>Node14</title>
+<g id="a_Node000014"><a xlink:href="classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="#666666" points="540.75,-129.5 406.25,-129.5 406.25,-96 540.75,-96 540.75,-129.5"/>
 <text xml:space="preserve" text-anchor="start" x="414.25" y="-116" font-family="Helvetica,sans-Serif" font-size="10.00">RegraCapacidadeEquipe</text>
 <text xml:space="preserve" text-anchor="middle" x="473.5" y="-103.25" font-family="Helvetica,sans-Serif" font-size="10.00">::maxHeavyPerDay</text>
 </a>
 </g>
 </g>
-<!-- Node11&#45;&gt;Node13 -->
-<g id="edge12_Node000011_Node000013" class="edge">
-<title>Node11&#45;&gt;Node13</title>
-<g id="a_edge12_Node000011_Node000013"><a xlink:title=" ">
+<!-- Node12&#45;&gt;Node14 -->
+<g id="edge13_Node000012_Node000014" class="edge">
+<title>Node12&#45;&gt;Node14</title>
+<g id="a_edge13_Node000012_Node000014"><a xlink:title=" ">
 <path fill="none" stroke="#63b8ff" d="M343.77,-155.55C352.61,-152.61 361.69,-149.59 370.25,-146.75 383.08,-142.49 396.81,-137.92 409.92,-133.56"/>
 <polygon fill="#63b8ff" stroke="#63b8ff" points="410.92,-136.92 419.31,-130.44 408.72,-130.27 410.92,-136.92"/>
 </a>

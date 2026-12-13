@@ -1,4 +1,8 @@
-# UrbanFix — Sprints 3 a 7
+# UrbanFix — Sprints 3 a 8
+
+**Sprint 8:** idioma **Handle-Body (Bridge)** aplicado a todas as classes concretas, com o template
+fornecido pelo professor (`src/dominio/handle_body.h`, sem alterar a lógica; só foi retirado o `<T>` redundante dos construtores e do destrutor, que o g++ 14 aponta como inválido no C++20) e um teste unitário
+do seu uso (`test/unit/unit_HandleBody.h/.cpp`). Veja a seção "Sprint 8" abaixo.
 
 **Sprint 7:** **arquitetura em camadas** (`src/api`, `src/dominio`, `src/servicos`, `src/persistencia` e a
 apresentação em `src/main.cpp`), **componentização** (o núcleo é compilado uma vez na biblioteca
@@ -35,7 +39,7 @@ UrbanFix/
 ├── src/                         núcleo do produto, organizado em CAMADAS (Sprint 7)
 │   ├── main.cpp                 apresentação: aplicação de console (só vê api e dominio)
 │   ├── api/                     interfaces dos serviços, Regra, Consulta e a fábrica abstrata IFabricaUrbanFix
-│   ├── dominio/                 objetos de valor (Data, Usuario, Ocorrencia...), Colecao e utilitarios
+│   ├── dominio/                 objetos de valor (Data, Usuario, Ocorrencia...), Colecao, utilitarios e o template handle_body.h (Sprint 8)
 │   ├── servicos/                classes concretas dos serviços, regra de capacidade e fábricas concretas
 │   ├── persistencia/            IRepositorio e o singleton Repositorio
 │   └── urbanfix.pri             lista única dos arquivos do componente (usada pelo core.pro)
@@ -46,6 +50,68 @@ UrbanFix/
 ├── Doxyfile                     configuração do Doxygen e Graphviz
 └── Makefile                     compila o componente bin/libUrbanFix.a e liga o produto e os testes a ele
 ```
+
+## Sprint 8 — Idioma Handle-Body (Bridge)
+
+### Como foi aplicado
+
+Cada classe concreta virou um par **handle + corpo** (`X` e `XBody`, no mesmo `.h/.cpp`):
+
+* `XBody : public Body` guarda os dados e contém a implementação (o código que antes estava em `X`).
+* `X : public Handle<XBody>` mantém a mesma API pública de antes e só delega ao corpo (`pImpl_`).
+  Copiar ou atribuir um handle divide o corpo e conta uma referência; o corpo é destruído com a última.
+* Os clientes (`main.cpp`, testes, GUI e DLL) continuam usando `X` com os mesmos nomes e métodos.
+
+| Grupo | Classes (handle → corpo) |
+|---|---|
+| Valores | `Data`, `DadosUsuario`, `Usuario`, `DadosOcorrencia`, `Ocorrencia`, `Alerta`, `FiltroOcorrencia`, `FiltroHistorico`, `FiltroAlerta` → `...Body` |
+| Referência / mutáveis | `Sessao`, `ExecucaoOS`, `PendenciaSLA`, `Colecao<T>`, `Iterador<T>` → `...Body` |
+| Serviços | `Servico` → `ServicoBody`; `ServicoUsuarios`, `ServicoOcorrencias`, `ServicoOrdensServico` → corpos que herdam de `ServicoBody` |
+| Demais | `RegraCapacidadeEquipe`, `Repositorio` (singleton), `FabricaUrbanFix` → `...Body` |
+
+### Faz sentido aplicar às interfaces?
+
+**Não.** `IServico*`, `IRepositorio`, `IFabricaUrbanFix`, `Regra<T>` e `Consulta<T, F>` não têm dados nem
+implementação: não há nada para separar em corpo. Elas são o lado da *abstração*: o **handle concreto herda
+da interface e do `Handle<Corpo>`**, como no exemplo do professor (`SystemHandle : System`):
+
+```cpp
+class ServicoUsuarios : public IServicoUsuarios, public Servico /* Servico : Handle<ServicoBody> */
+class Repositorio     : public IRepositorio,     public Handle<RepositorioBody>
+class FabricaUrbanFix : public IFabricaUrbanFix, public Handle<FabricaUrbanFixBody>
+```
+
+Assim o cliente continua vendo só a interface; o handle a implementa por delegação ao corpo.
+
+### Decisões
+
+* **A lógica do template não foi alterada** (só saiu o `<T>` redundante de `Handle<T>()`, `~Handle<T>()` e do construtor de cópia). Ele só cria o corpo padrão (`new T`); por isso os construtores com
+  argumentos usam `trocarCorpo(pImpl_, new XBody(...))`, de `handle_body_apoio.h`, que troca o corpo
+  padrão pelo corpo com os valores.
+* **Copy-on-write nas classes que mudam** (`ExecucaoOS::attach`, `PendenciaSLA::setStatus`,
+  `Colecao::add/set`, `Iterador::next`): `separarCorpo(pImpl_)` dá ao handle um corpo próprio quando o
+  corpo é dividido. Assim a cópia continua com semântica de valor (alterar uma não altera a outra) e os
+  testes anteriores seguem valendo. As demais classes não têm operação de alteração, então dividir o
+  corpo é invisível.
+* **Serviços, `Repositorio` e fábrica:** cópia continua proibida. Os serviços derivados trocam o corpo de
+  `Servico` por um corpo derivado (`ServicoUsuariosBody` etc.) e usam um `static_cast` interno.
+* **`Body::attach()` e `ExecucaoOS::attach(idEquipe, quando)`:** o método do domínio esconderia o do
+  template; `ExecucaoOSBody` tem `using Body::attach;` para o `Handle` continuar contando referências.
+
+### Teste unitário do uso do template
+
+`test/unit/unit_HandleBody.cpp` (16 testes, chamados por `run_unit_tests_HandleBody()`), no roteiro do
+`main.cpp` do professor (contadores de corpos criados/destruídos, `s3 = s4`, auto-atribuição, blocos `{}`):
+
+* **Template:** construtor, cópia, atribuição, destrutor, `trocarCorpo` e `separarCorpo`, com um corpo que conta
+  criações e destruições.
+* **Classes do UrbanFix:** corpo dividido na cópia/atribuição (por uma "sonda", subclasse que lê `pImpl_`),
+  copy-on-write de `ExecucaoOS`, `PendenciaSLA`, `Colecao` e `Iterador`, itens da `Colecao` destruídos uma
+  única vez, handles dentro do `Repositorio`, e serviços/regra/fábrica como handles dos seus corpos.
+* **Exemplo do professor:** `unit_HandleBody_system` refaz o `System`/`SystemHandle` do `.rar` com o template
+  (`SystemHandle : public System, public Handle<SystemBody>`), com os contadores `numHandleCreated`,
+  `numHandleDeleted`, `numBodyCreated` e `numBodyDeleted` e o roteiro do `main.cpp` (`*s1 = *s2`, `s3 = s4`,
+  `s3 = s3` e o bloco `{}`). É a resposta direta à pergunta "como aplicar o template à interface System".
 
 ## Sprint 7 — Arquitetura em camadas: componentização + fábricas
 
@@ -147,7 +213,8 @@ Convenção do enunciado, seguida à risca:
 | Objetos de valor | `Data` (22), `DadosUsuario` (9), `Usuario` (9), `Sessao` (6), `DadosOcorrencia` (14), `Ocorrencia` (10), `ExecucaoOS` (12), `PendenciaSLA` (9), `Alerta` (6), `FiltroOcorrencia` (8), `FiltroHistorico` (8), `FiltroAlerta` (4), `Colecao` (10), `Iterador` (6) | 133 |
 | Interfaces | `Regra` (3), `Consulta` (3), `IRepositorio` (25), `IServico` (4), `IServicoUsuarios` (4), `IServicoOcorrencias` (5), `IServicoOrdensServico` (11), `IFabricaUrbanFix` (7) | 62 |
 | Classes concretas | `RegraCapacidadeEquipe` (5), `Repositorio` (26), `Servico` (6), `ServicoUsuarios` (4), `ServicoOcorrencias` (5), `ServicoOrdensServico` (11), `FabricaUrbanFix` (7) | 64 |
-| **Total** | 29 classes + funções globais | **273** |
+| Handle-Body (Sprint 8) | `HandleBody` (16) | 16 |
+| **Total** | 29 classes + funções globais + HandleBody | **289** |
 
 Os métodos privados (`ServicoOrdensServico::prepare`, `commit` e `history`) são cobertos pelos testes dos
 métodos públicos que os chamam; os protegidos de `Servico` (`session`, `user`) são testados por uma subclasse
@@ -191,10 +258,11 @@ Copy-Item "core\release\UrbanFixCore.dll" "tests\release\"
 O núcleo e os testes compilam sem avisos em C++98, C++11 e C++17 (g++ e clang++, `-Wall -Wextra -pedantic`)
 e passam limpos com AddressSanitizer/UBSan.
 
-## Design Patterns (Sprints 5 a 7)
+## Design Patterns (Sprints 5 a 8)
 
 A análise detalhada está em `doc/design_patterns.md`. Os principais padrões aplicados são:
 
+* **Handle-Body / Bridge (Sprint 8):** `Handle<T>` e `Body` (`src/dominio/handle_body.h`), aplicados em todas as classes concretas (`X` é o handle, `XBody` é o corpo).
 * **Camadas (Layers) e Abstract Factory (Sprint 7):** `src/api`, `src/dominio`, `src/servicos`, `src/persistencia`; `IFabricaUrbanFix` / `FabricaUrbanFix`.
 * **Interface / Implementação + Fábrica (Sprint 6):** `src/api/i_*.h`, `src/servicos/fabrica.h` e `repositorio()`.
 * **Singleton:** `Repositorio` (`src/persistencia/repositorio.*`) como fonte única dos dados em memória.

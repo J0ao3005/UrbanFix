@@ -1,4 +1,4 @@
-# Análise de Design Patterns — UrbanFix (Sprints 5 a 7)
+# Análise de Design Patterns — UrbanFix (Sprints 5 a 8)
 
 Este documento descreve os padrões de projeto aplicados na arquitetura em camadas do **UrbanFix** (`core/` como DLL, `gui/` em Qt Widgets e `tests/` em QTest), detalhando a motivação arquitetural e as classes concretas do repositório.
 
@@ -81,3 +81,19 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
 | **Serviços / Persistência / Domínio** | `src/servicos/`, `src/persistencia/`, `src/dominio/` | Regras de negócio, armazenamento e objetos de valor (componente `libUrbanFix.a` / `UrbanFixCore.dll`) | Layers, Singleton, Strategy, Iterator, Value Object |
 | **Domínio e Serviços** | `core/src/` (`UrbanFixCore.dll`) | Regras de negócio, sessões, SLA e armazenamento | Singleton, Strategy/Specification, Iterator, Value Object |
 | **Qualidade / Automação** | `tests/` (`UrbanFixGuiTests.exe`) | Testes automatizados de DLL e GUI via `QTest` | Consome a mesma fronteira `INucleoUrbanFix` |
+
+## 10. Handle-Body / Bridge (Sprint 8)
+* **Onde está aplicado:** em todas as classes concretas de `src/dominio`, `src/persistencia` e
+  `src/servicos`. O template `Handle<T>` e a classe `Body` (contagem de referências) estão em
+  `src/dominio/handle_body.h`, fornecido pelo professor e usado sem alterações. Cada classe `X` é o
+  *handle* (`X : public Handle<XBody>`) e `XBody : public Body` é o *corpo*, no mesmo `.h/.cpp`.
+* **Como funciona:** o handle mantém a API pública e delega ao corpo (`pImpl_`). Copiar ou atribuir um
+  handle divide o corpo e soma uma referência; o corpo some junto com o último handle. Os construtores com
+  argumentos usam `trocarCorpo` e as classes que se alteram (`ExecucaoOS`, `PendenciaSLA`, `Colecao`,
+  `Iterador`) usam `separarCorpo` (copy-on-write), ambas em `handle_body_apoio.h`.
+* **Interfaces:** não recebem corpo, pois não têm dados nem implementação. O handle concreto herda da
+  interface e do `Handle<Corpo>` (por exemplo, `ServicoUsuarios : IServicoUsuarios, Servico`).
+* **Motivação:** separar a abstração usada pelos clientes da implementação, que pode mudar sem afetar
+  quem usa a classe, e tornar barata a cópia dos objetos de valor guardados em vetores e coleções.
+* **Teste:** `test/unit/unit_HandleBody.cpp` (inclui o exemplo `System`/`SystemHandle` do professor).
+

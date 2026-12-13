@@ -7,7 +7,5 @@ var classServico =
     [ "operator=", "classServico.html#afa0fc21047d46c87c102b7fab484dce1", null ],
     [ "remove", "classServico.html#a5a22e13df30b551ad7d9e54139e95917", null ],
     [ "session", "classServico.html#a19a646435fc7dfebaaed8232b4c48d78", null ],
-    [ "user", "classServico.html#aa9a81491ebf55c0019eec38e33aeec9a", null ],
-    [ "proximoIdSessao_", "classServico.html#aba46e5801a2e44924190ef0eeb8b24b0", null ],
-    [ "sessoes_", "classServico.html#ae69a77fc0d8587c3e6d80aa56d0548ad", null ]
+    [ "user", "classServico.html#aa9a81491ebf55c0019eec38e33aeec9a", null ]
 ];

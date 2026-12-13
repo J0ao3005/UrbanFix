@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['nascimento_5f_0',['nascimento_',['../classDadosUsuario.html#a75885edda3cac6f356406b21a8e218a3',1,'DadosUsuario']]],
-  ['nome_5f_1',['nome_',['../classDadosUsuario.html#af2399532096fef950b0c5e40edefa357',1,'DadosUsuario']]]
+  ['nascimento_5f_0',['nascimento_',['../classDadosUsuarioBody.html#acd73cf2e7079b6705af4990b1e957f9f',1,'DadosUsuarioBody']]],
+  ['nome_5f_1',['nome_',['../classDadosUsuarioBody.html#a0a4c58b8ecaaf362ba2789fe2a3eca8b',1,'DadosUsuarioBody']]]
 ];

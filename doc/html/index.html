@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>UrbanFix: UrbanFix — Sprints 3 a 7</title>
+<title>UrbanFix: UrbanFix — Sprints 3 a 8</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 7</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 8</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -89,10 +89,11 @@ $(function(){initNavTree('index.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">UrbanFix — Sprints 3 a 7 </div></div>
+  <div class="headertitle"><div class="title">UrbanFix — Sprints 3 a 8 </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_README"></a></p>
+<p><b>Sprint 8:</b> idioma <b>Handle-Body (Bridge)</b> aplicado a todas as classes concretas, com o template fornecido pelo professor (<span class="tt"><a class="el" href="handle__body_8h.html">src/dominio/handle_body.h</a></span>, sem alterar a lógica; só foi retirado o <span class="tt">&lt;T&gt;</span> redundante dos construtores e do destrutor, que o g++ 14 aponta como inválido no C++20) e um teste unitário do seu uso (<span class="tt"><a class="el" href="unit__HandleBody_8h.html">test/unit/unit_HandleBody.h</a>/.cpp</span>). Veja a seção "Sprint 8" abaixo.</p>
 <p><b>Sprint 7:</b> <b>arquitetura em camadas</b> (<span class="tt">src/api</span>, <span class="tt">src/dominio</span>, <span class="tt">src/servicos</span>, <span class="tt">src/persistencia</span> e a apresentação em <span class="tt"><a class="el" href="src_2main_8cpp.html">src/main.cpp</a></span>), <b>componentização</b> (o núcleo é compilado uma vez na biblioteca <span class="tt">bin/libUrbanFix.a</span> e na DLL <span class="tt">UrbanFixCore</span>, a partir do mesmo código) e <b>fábricas</b> (fábrica abstrata <span class="tt"><a class="el" href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a></span>, dona de todos os serviços que cria).</p>
 <p><b>Sprint 6:</b> API definida por <b>interfaces separadas das classes concretas</b> (<span class="tt">src/api/i_*.h</span> + fábrica em <span class="tt"><a class="el" href="fabrica_8h.html">src/servicos/fabrica.h</a></span>) e <b>testes unitários por classe e por método</b> (<span class="tt">test/unit/unit_&lt;Classe&gt;.h/.cpp</span>).</p>
 <p>Arquitetura em camadas com <b>DLL (<span class="tt">UrbanFixCore.dll</span>)</b>, <b>interface gráfica em Qt Widgets (<span class="tt">UrbanFixGUI.exe</span>)</b>, <b>testes automatizados com <span class="tt">QTest</span> (<span class="tt">UrbanFixGuiTests.exe</span>)</b> e <b>documentação de Design Patterns</b>, além das classes concretas na <b>forma canônica</b>, <b>testes funcionais</b> e <b>documentação em Doxygen</b> do núcleo do UrbanFix (Sistema Integrado de Logística para Reparos Públicos).</p>
@@ -118,7 +119,7 @@ Estrutura do repositório</h1>
 <div class="line">├── src/                         núcleo do produto, organizado em CAMADAS (Sprint 7)</div>
 <div class="line">│   ├── main.cpp                 apresentação: aplicação de console (só vê api e dominio)</div>
 <div class="line">│   ├── api/                     interfaces dos serviços, Regra, Consulta e a fábrica abstrata IFabricaUrbanFix</div>
-<div class="line">│   ├── dominio/                 objetos de valor (Data, Usuario, Ocorrencia...), Colecao e utilitarios</div>
+<div class="line">│   ├── dominio/                 objetos de valor (Data, Usuario, Ocorrencia...), Colecao, utilitarios e o template handle_body.h (Sprint 8)</div>
 <div class="line">│   ├── servicos/                classes concretas dos serviços, regra de capacidade e fábricas concretas</div>
 <div class="line">│   ├── persistencia/            IRepositorio e o singleton Repositorio</div>
 <div class="line">│   └── urbanfix.pri             lista única dos arquivos do componente (usada pelo core.pro)</div>
@@ -129,8 +130,61 @@ Estrutura do repositório</h1>
 <div class="line">├── Doxyfile                     configuração do Doxygen e Graphviz</div>
 <div class="line">└── Makefile                     compila o componente bin/libUrbanFix.a e liga o produto e os testes a ele</div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
-Sprint 7 — Arquitetura em camadas: componentização + fábricas</h1>
+Sprint 8 — Idioma Handle-Body (Bridge)</h1>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Como foi aplicado</h2>
+<p>Cada classe concreta virou um par <b>handle + corpo</b> (<span class="tt">X</span> e <span class="tt">XBody</span>, no mesmo <span class="tt">.h/.cpp</span>):</p>
+<ul>
+<li><span class="tt">XBody : public <a class="el" href="classBody.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a></span> guarda os dados e contém a implementação (o código que antes estava em <span class="tt">X</span>).</li>
+<li><span class="tt">X : public <a class="el" href="classHandle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a>&lt;XBody&gt;</span> mantém a mesma API pública de antes e só delega ao corpo (<span class="tt">pImpl_</span>). Copiar ou atribuir um handle divide o corpo e conta uma referência; o corpo é destruído com a última.</li>
+<li>Os clientes (<span class="tt">main.cpp</span>, testes, GUI e DLL) continuam usando <span class="tt">X</span> com os mesmos nomes e métodos.</li>
+</ul>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Grupo  </th><th class="markdownTableHeadNone">Classes (handle → corpo)  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Valores  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classData.html">Data</a></span>, <span class="tt"><a class="el" href="classDadosUsuario.html">DadosUsuario</a></span>, <span class="tt"><a class="el" href="classUsuario.html">Usuario</a></span>, <span class="tt"><a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a></span>, <span class="tt"><a class="el" href="classOcorrencia.html">Ocorrencia</a></span>, <span class="tt"><a class="el" href="classAlerta.html">Alerta</a></span>, <span class="tt"><a class="el" href="classFiltroOcorrencia.html">FiltroOcorrencia</a></span>, <span class="tt"><a class="el" href="classFiltroHistorico.html">FiltroHistorico</a></span>, <span class="tt"><a class="el" href="classFiltroAlerta.html">FiltroAlerta</a></span> → <span class="tt">...<a class="el" href="classBody.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a></span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Referência / mutáveis  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classSessao.html">Sessao</a></span>, <span class="tt"><a class="el" href="classExecucaoOS.html">ExecucaoOS</a></span>, <span class="tt"><a class="el" href="classPendenciaSLA.html">PendenciaSLA</a></span>, <span class="tt"><a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;</span>, <span class="tt"><a class="el" href="classIterador.html">Iterador</a>&lt;T&gt;</span> → <span class="tt">...<a class="el" href="classBody.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a></span>  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">Serviços  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classServico.html">Servico</a></span> → <span class="tt"><a class="el" href="classServicoBody.html">ServicoBody</a></span>; <span class="tt"><a class="el" href="classServicoUsuarios.html">ServicoUsuarios</a></span>, <span class="tt"><a class="el" href="classServicoOcorrencias.html">ServicoOcorrencias</a></span>, <span class="tt"><a class="el" href="classServicoOrdensServico.html">ServicoOrdensServico</a></span> → corpos que herdam de <span class="tt"><a class="el" href="classServicoBody.html">ServicoBody</a></span>  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">Demais  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a></span>, <span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span> (singleton), <span class="tt"><a class="el" href="classFabricaUrbanFix.html">FabricaUrbanFix</a></span> → <span class="tt">...<a class="el" href="classBody.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a></span>  </td></tr>
+</table>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Faz sentido aplicar às interfaces?</h2>
+<p><b>Não.</b> <span class="tt">IServico*</span>, <span class="tt"><a class="el" href="classIRepositorio.html">IRepositorio</a></span>, <span class="tt"><a class="el" href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a></span>, <span class="tt"><a class="el" href="classRegra.html">Regra</a>&lt;T&gt;</span> e <span class="tt"><a class="el" href="classConsulta.html">Consulta</a>&lt;T, F&gt;</span> não têm dados nem implementação: não há nada para separar em corpo. Elas são o lado da <em>abstração</em>: o <b>handle concreto herda da interface e do <span class="tt"><a class="el" href="classHandle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a>&lt;Corpo&gt;</span></b>, como no exemplo do professor (<span class="tt">SystemHandle : System</span>):</p>
+<div class="fragment"><div class="line"><span class="keyword">class </span><a class="code hl_class" href="classServicoUsuarios.html">ServicoUsuarios</a> : <span class="keyword">public</span> <a class="code hl_class" href="classIServicoUsuarios.html">IServicoUsuarios</a>, <span class="keyword">public</span> <a class="code hl_class" href="classServico.html">Servico</a> <span class="comment">/* Servico : Handle&lt;ServicoBody&gt; */</span></div>
+<div class="line">class <a class="code hl_class" href="classRepositorio.html">Repositorio</a>     : <span class="keyword">public</span> <a class="code hl_class" href="classIRepositorio.html">IRepositorio</a>,     <span class="keyword">public</span> <a class="code hl_class" href="classHandle.html">Handle</a>&lt;RepositorioBody&gt;</div>
+<div class="line">class <a class="code hl_class" href="classFabricaUrbanFix.html">FabricaUrbanFix</a> : <span class="keyword">public</span> <a class="code hl_class" href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a>, <span class="keyword">public</span> <a class="code hl_class" href="classHandle.html">Handle</a>&lt;FabricaUrbanFixBody&gt;</div>
+<div class="ttc" id="aclassFabricaUrbanFix_html"><div class="ttname"><a href="classFabricaUrbanFix.html">FabricaUrbanFix</a></div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8h_source.html#l00043">fabrica_urbanfix.h:43</a></div></div>
+<div class="ttc" id="aclassHandle_html"><div class="ttname"><a href="classHandle.html">Handle</a></div><div class="ttdoc">The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...</div><div class="ttdef"><b>Definição</b> <a href="handle__body_8h_source.html#l00020">handle_body.h:21</a></div></div>
+<div class="ttc" id="aclassIFabricaUrbanFix_html"><div class="ttname"><a href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a></div><div class="ttdef"><b>Definição</b> <a href="i__fabrica__urbanfix_8h_source.html#l00020">i_fabrica_urbanfix.h:20</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html"><div class="ttname"><a href="classIRepositorio.html">IRepositorio</a></div><div class="ttdef"><b>Definição</b> <a href="i__repositorio_8h_source.html#l00019">i_repositorio.h:19</a></div></div>
+<div class="ttc" id="aclassIServicoUsuarios_html"><div class="ttname"><a href="classIServicoUsuarios.html">IServicoUsuarios</a></div><div class="ttdef"><b>Definição</b> <a href="i__servico__usuarios_8h_source.html#l00012">i_servico_usuarios.h:12</a></div></div>
+<div class="ttc" id="aclassRepositorio_html"><div class="ttname"><a href="classRepositorio.html">Repositorio</a></div><div class="ttdef"><b>Definição</b> <a href="repositorio_8h_source.html#l00065">repositorio.h:65</a></div></div>
+<div class="ttc" id="aclassServicoUsuarios_html"><div class="ttname"><a href="classServicoUsuarios.html">ServicoUsuarios</a></div><div class="ttdef"><b>Definição</b> <a href="servico__usuarios_8h_source.html#l00038">servico_usuarios.h:38</a></div></div>
+<div class="ttc" id="aclassServico_html"><div class="ttname"><a href="classServico.html">Servico</a></div><div class="ttdef"><b>Definição</b> <a href="servico_8h_source.html#l00039">servico.h:39</a></div></div>
+</div><!-- fragment --><p>Assim o cliente continua vendo só a interface; o handle a implementa por delegação ao corpo.</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Decisões</h2>
+<ul>
+<li><b>A lógica do template não foi alterada</b> (só saiu o <span class="tt">&lt;T&gt;</span> redundante de <span class="tt"><a class="el" href="classHandle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a>&lt;T&gt;()</span>, <span class="tt">~Handle&lt;T&gt;()</span> e do construtor de cópia). Ele só cria o corpo padrão (<span class="tt">new T</span>); por isso os construtores com argumentos usam <span class="tt">trocarCorpo(pImpl_, new XBody(...))</span>, de <span class="tt"><a class="el" href="handle__body__apoio_8h.html">handle_body_apoio.h</a></span>, que troca o corpo padrão pelo corpo com os valores.</li>
+<li><b>Copy-on-write nas classes que mudam</b> (<span class="tt"><a class="el" href="classExecucaoOS.html#a11320ff614379c3877912e41c02d800a">ExecucaoOS::attach</a></span>, <span class="tt"><a class="el" href="classPendenciaSLA.html#acc507f92eaf503ac39ec19f24430c587">PendenciaSLA::setStatus</a></span>, <span class="tt"><a class="el" href="classColecao.html#a47f3df618798f7af27380d773bdd8dc1">Colecao::add</a>/set</span>, <span class="tt"><a class="el" href="classIterador.html#a76eaed5fdf0844cb6d5baed6fd5dc0f6">Iterador::next</a></span>): <span class="tt">separarCorpo(pImpl_)</span> dá ao handle um corpo próprio quando o corpo é dividido. Assim a cópia continua com semântica de valor (alterar uma não altera a outra) e os testes anteriores seguem valendo. As demais classes não têm operação de alteração, então dividir o corpo é invisível.</li>
+<li><b>Serviços, <span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span> e fábrica:</b> cópia continua proibida. Os serviços derivados trocam o corpo de <span class="tt"><a class="el" href="classServico.html">Servico</a></span> por um corpo derivado (<span class="tt"><a class="el" href="classServicoUsuariosBody.html">ServicoUsuariosBody</a></span> etc.) e usam um <span class="tt">static_cast</span> interno.</li>
+<li><b><span class="tt"><a class="el" href="classBody.html#a5d53322c76a6952d096cb7564ac86db1" title="Increases the number of references to this object.">Body::attach()</a></span> e <span class="tt">ExecucaoOS::attach(idEquipe, quando)</span>:</b> o método do domínio esconderia o do template; <span class="tt"><a class="el" href="classExecucaoOSBody.html">ExecucaoOSBody</a></span> tem <span class="tt">using <a class="el" href="classBody.html#a5d53322c76a6952d096cb7564ac86db1" title="Increases the number of references to this object.">Body::attach</a>;</span> para o <span class="tt"><a class="el" href="classHandle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a></span> continuar contando referências.</li>
+</ul>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Teste unitário do uso do template</h2>
+<p><span class="tt"><a class="el" href="unit__HandleBody_8cpp.html">test/unit/unit_HandleBody.cpp</a></span> (16 testes, chamados por <span class="tt"><a class="el" href="unit__HandleBody_8cpp.html#ae65ba8996d9e43ced8d9e3c7c6385288">run_unit_tests_HandleBody()</a></span>), no roteiro do <span class="tt">main.cpp</span> do professor (contadores de corpos criados/destruídos, <span class="tt">s3 = s4</span>, auto-atribuição, blocos <span class="tt">{}</span>):</p>
+<ul>
+<li><b>Template:</b> construtor, cópia, atribuição, destrutor, <span class="tt"><a class="el" href="handle__body__apoio_8h.html#a7237c8af327c0dcc6df8015d9dc55b4c">trocarCorpo</a></span> e <span class="tt"><a class="el" href="handle__body__apoio_8h.html#ad6832f77957b9efd4bc0fed7bf593ee6">separarCorpo</a></span>, com um corpo que conta criações e destruições.</li>
+<li><b>Classes do UrbanFix:</b> corpo dividido na cópia/atribuição (por uma "sonda", subclasse que lê <span class="tt">pImpl_</span>), copy-on-write de <span class="tt"><a class="el" href="classExecucaoOS.html">ExecucaoOS</a></span>, <span class="tt"><a class="el" href="classPendenciaSLA.html">PendenciaSLA</a></span>, <span class="tt"><a class="el" href="classColecao.html">Colecao</a></span> e <span class="tt"><a class="el" href="classIterador.html">Iterador</a></span>, itens da <span class="tt"><a class="el" href="classColecao.html">Colecao</a></span> destruídos uma única vez, handles dentro do <span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span>, e serviços/regra/fábrica como handles dos seus corpos.</li>
+<li><b>Exemplo do professor:</b> <span class="tt"><a class="el" href="unit__HandleBody_8cpp.html#ad070017d068ab7c5ce37865ca679a9b1">unit_HandleBody_system</a></span> refaz o <span class="tt">System</span>/<span class="tt">SystemHandle</span> do <span class="tt">.rar</span> com o template (<span class="tt">SystemHandle : public System, public <a class="el" href="classHandle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a>&lt;SystemBody&gt;</span>), com os contadores <span class="tt">numHandleCreated</span>, <span class="tt">numHandleDeleted</span>, <span class="tt">numBodyCreated</span> e <span class="tt">numBodyDeleted</span> e o roteiro do <span class="tt">main.cpp</span> (<span class="tt">*s1 = *s2</span>, <span class="tt">s3 = s4</span>, <span class="tt">s3 = s3</span> e o bloco <span class="tt">{}</span>). É a resposta direta à pergunta "como aplicar o template à interface System".</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Sprint 7 — Arquitetura em camadas: componentização + fábricas</h1>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
 Camadas</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -147,13 +201,13 @@ Camadas</h2>
 <td class="markdownTableBodyNone">Domínio  </td><td class="markdownTableBodyNone"><span class="tt">src/dominio</span>  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classData.html">Data</a></span>, <span class="tt"><a class="el" href="classUsuario.html">Usuario</a></span>, <span class="tt"><a class="el" href="classOcorrencia.html">Ocorrencia</a></span>, filtros, <span class="tt"><a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;</span>, <span class="tt">utilitarios</span>  </td><td class="markdownTableBodyNone">domínio  </td></tr>
 </table>
 <p>As dependências só descem. O <span class="tt">Makefile</span> compila <b>cada camada só com os caminhos de include permitidos</b>: se a apresentação tentar incluir <span class="tt"><a class="el" href="servico__usuarios_8h.html">servico_usuarios.h</a></span> ou <span class="tt"><a class="el" href="repositorio_8h.html">repositorio.h</a></span>, a compilação falha. Para isso, o console deixou de consultar o repositório: o detalhe de um alerta agora vem da API, pelo novo método <span class="tt">IServicoOrdensServico::pendingSla(idPendencia, pendencia, idSessao)</span>.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
 Componente</h2>
 <ul>
 <li>As camadas de domínio, persistência e serviços formam o <b>componente</b> do núcleo. O <span class="tt">Makefile</span> o compila <b>uma única vez</b> na biblioteca <b><span class="tt">bin/libUrbanFix.a</span></b>; <span class="tt">bin/urbanfix</span>, <span class="tt">bin/funcional_tests</span> e <span class="tt">bin/unit_tests</span> apenas fazem a ligação com ela (<span class="tt">-Lbin -lUrbanFix</span>).</li>
 <li>O módulo Qt <span class="tt">core/</span> gera a DLL <b><span class="tt">UrbanFixCore</span></b> a partir <b>do mesmo código</b>: <span class="tt">core/core.pro</span> inclui <span class="tt">src/urbanfix.pri</span>, que lista os arquivos das camadas. A cópia de <span class="tt">src/</span> que existia em <span class="tt">core/src/</span> foi removida; lá ficou só a fachada <span class="tt">nucleo_urbanfix_impl.cpp</span>.</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
 Fábricas</h2>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -176,15 +230,13 @@ Fábricas</h2>
 <div class="line">ocorrencias.<a class="code hl_function" href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">add</a>(fabrica-&gt;<a class="code hl_function" href="classIFabricaUrbanFix.html#a61e38efba8f62463cbed5fa5a2d7818a">criarRegraCapacidadeEquipe</a>(5, 1));</div>
 <div class="line"><span class="comment">// ... usa os serviços pelas interfaces ...</span></div>
 <div class="line"><span class="keyword">delete</span> fabrica;   <span class="comment">// destrói os serviços e a regra</span></div>
-<div class="ttc" id="aclassIFabricaUrbanFix_html"><div class="ttname"><a href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a></div><div class="ttdef"><b>Definição</b> <a href="i__fabrica__urbanfix_8h_source.html#l00020">i_fabrica_urbanfix.h:20</a></div></div>
 <div class="ttc" id="aclassIFabricaUrbanFix_html_a11bab62f98d7acf5527bc4a94af42e81"><div class="ttname"><a href="classIFabricaUrbanFix.html#a11bab62f98d7acf5527bc4a94af42e81">IFabricaUrbanFix::criarServicoOcorrencias</a></div><div class="ttdeci">virtual IServicoOcorrencias &amp; criarServicoOcorrencias()=0</div></div>
 <div class="ttc" id="aclassIFabricaUrbanFix_html_a32a20cd01e18f794d9ee6500659bc0e5"><div class="ttname"><a href="classIFabricaUrbanFix.html#a32a20cd01e18f794d9ee6500659bc0e5">IFabricaUrbanFix::criarServicoUsuarios</a></div><div class="ttdeci">virtual IServicoUsuarios &amp; criarServicoUsuarios()=0</div></div>
 <div class="ttc" id="aclassIFabricaUrbanFix_html_a61e38efba8f62463cbed5fa5a2d7818a"><div class="ttname"><a href="classIFabricaUrbanFix.html#a61e38efba8f62463cbed5fa5a2d7818a">IFabricaUrbanFix::criarRegraCapacidadeEquipe</a></div><div class="ttdeci">virtual Regra&lt; DadosOcorrencia &gt; &amp; criarRegraCapacidadeEquipe(int maxAtivas, int maxPesadosDia)=0</div></div>
 <div class="ttc" id="aclassIServicoOcorrencias_html"><div class="ttname"><a href="classIServicoOcorrencias.html">IServicoOcorrencias</a></div><div class="ttdef"><b>Definição</b> <a href="i__servico__ocorrencias_8h_source.html#l00015">i_servico_ocorrencias.h:16</a></div></div>
 <div class="ttc" id="aclassIServicoOcorrencias_html_ade7702fd2e75d256c8842931373b0821"><div class="ttname"><a href="classIServicoOcorrencias.html#ade7702fd2e75d256c8842931373b0821">IServicoOcorrencias::add</a></div><div class="ttdeci">virtual void add(const Regra&lt; DadosOcorrencia &gt; &amp;regra)=0</div></div>
-<div class="ttc" id="aclassIServicoUsuarios_html"><div class="ttname"><a href="classIServicoUsuarios.html">IServicoUsuarios</a></div><div class="ttdef"><b>Definição</b> <a href="i__servico__usuarios_8h_source.html#l00012">i_servico_usuarios.h:12</a></div></div>
-<div class="ttc" id="ai__fabrica__urbanfix_8h_html_aa84d9686b9b7a04296bfe7e05c8e2439"><div class="ttname"><a href="i__fabrica__urbanfix_8h.html#aa84d9686b9b7a04296bfe7e05c8e2439">criarFabricaUrbanFix</a></div><div class="ttdeci">IFabricaUrbanFix * criarFabricaUrbanFix()</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00048">fabrica_urbanfix.cpp:48</a></div></div>
-</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+<div class="ttc" id="ai__fabrica__urbanfix_8h_html_aa84d9686b9b7a04296bfe7e05c8e2439"><div class="ttname"><a href="i__fabrica__urbanfix_8h.html#aa84d9686b9b7a04296bfe7e05c8e2439">criarFabricaUrbanFix</a></div><div class="ttdeci">IFabricaUrbanFix * criarFabricaUrbanFix()</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00074">fabrica_urbanfix.cpp:74</a></div></div>
+</div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
 Sprint 6 — API definida por interfaces</h1>
 <p>Cada parte da API com comportamento tem uma <b>interface</b> (classe abstrata, só métodos virtuais puros, cópia proibida) separada da <b>classe concreta</b> que a implementa. Os clientes — <span class="tt"><a class="el" href="src_2main_8cpp.html">src/main.cpp</a></span>, os testes funcionais e a fachada da DLL (<span class="tt">NucleoUrbanFixImpl</span>) — incluem <b>somente as interfaces</b> e obtêm os objetos pela fábrica.</p>
 <table class="markdownTable">
@@ -213,7 +265,7 @@ Sprint 6 — API definida por interfaces</h1>
 <li><b>Objetos de valor continuam concretos</b> (<span class="tt"><a class="el" href="classData.html">Data</a></span>, <span class="tt"><a class="el" href="classDadosUsuario.html">DadosUsuario</a></span>, <span class="tt"><a class="el" href="classUsuario.html">Usuario</a></span>, <span class="tt"><a class="el" href="classSessao.html">Sessao</a></span>, <span class="tt"><a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a></span>, <span class="tt"><a class="el" href="classOcorrencia.html">Ocorrencia</a></span>, <span class="tt"><a class="el" href="classExecucaoOS.html">ExecucaoOS</a></span>, <span class="tt"><a class="el" href="classPendenciaSLA.html">PendenciaSLA</a></span>, <span class="tt"><a class="el" href="classAlerta.html">Alerta</a></span>, filtros, <span class="tt"><a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;</span>, <span class="tt"><a class="el" href="classIterador.html">Iterador</a>&lt;T&gt;</span>), conforme a tabela 3.3 do Projeto da API: são copiados por valor e devolvidos dentro de <span class="tt"><a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;</span>, o que uma classe abstrata não permite.</li>
 <li>As verificações repetidas nos serviços viraram <b>funções globais</b> em <span class="tt"><a class="el" href="utilitarios_8h.html">utilitarios.h</a></span> (<span class="tt"><a class="el" href="utilitarios_8cpp.html#aded9a9d3af008e0d90f3189f82f55dd0">dentroDoPeriodo</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#a41fe2e1440ea0fc30f6b81feda2043cf">visaoTotal</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#a26f576e89ed957c1fbceefc8439fd15b">papelCadastravel</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#aef573b14276b2853c6498a64537c6a2c">papelComEquipe</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#ab064e0fe8cbf6b0c13477feba2e4bb07">porteValido</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#a6adbf30a21ad01e30eb3e8cb4680be9c">situacaoExecucaoValida</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#a464db3811e0d390f3c3df7c8af0a9ee8">aparar</a></span>, <span class="tt"><a class="el" href="utilitarios_8cpp.html#afd9ff0c048b33c8424a9eb3f1f2a0132">textoParaData</a></span>), usadas pelos serviços, pelo console e pela DLL.</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
 Testes unitários (Sprints 6 e 7)</h1>
 <p>Convenção do enunciado, seguida à risca:</p>
 <ul>
@@ -238,12 +290,14 @@ Testes unitários (Sprints 6 e 7)</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Classes concretas  </td><td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a></span> (5), <span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span> (26), <span class="tt"><a class="el" href="classServico.html">Servico</a></span> (6), <span class="tt"><a class="el" href="classServicoUsuarios.html">ServicoUsuarios</a></span> (4), <span class="tt"><a class="el" href="classServicoOcorrencias.html">ServicoOcorrencias</a></span> (5), <span class="tt"><a class="el" href="classServicoOrdensServico.html">ServicoOrdensServico</a></span> (11), <span class="tt"><a class="el" href="classFabricaUrbanFix.html">FabricaUrbanFix</a></span> (7)  </td><td class="markdownTableBodyNone">64  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><b>Total</b>  </td><td class="markdownTableBodyNone">29 classes + funções globais  </td><td class="markdownTableBodyNone"><b>273</b>  </td></tr>
+<td class="markdownTableBodyNone">Handle-Body (Sprint 8)  </td><td class="markdownTableBodyNone"><span class="tt">HandleBody</span> (16)  </td><td class="markdownTableBodyNone">16  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><b>Total</b>  </td><td class="markdownTableBodyNone">29 classes + funções globais + HandleBody  </td><td class="markdownTableBodyNone"><b>289</b>  </td></tr>
 </table>
-<p>Os métodos privados (<span class="tt"><a class="el" href="classServicoOrdensServico.html#af5e8b44cfb3d5acc7714caa66ec743b5">ServicoOrdensServico::prepare</a></span>, <span class="tt">commit</span> e <span class="tt">history</span>) são cobertos pelos testes dos métodos públicos que os chamam; os protegidos de <span class="tt"><a class="el" href="classServico.html">Servico</a></span> (<span class="tt">session</span>, <span class="tt">user</span>) são testados por uma subclasse de teste. Cada <span class="tt">.cpp</span> de teste começa com <span class="tt">#undef NDEBUG</span>, para que os <span class="tt">assert</span> nunca sejam desligados.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+<p>Os métodos privados (<span class="tt">ServicoOrdensServico::prepare</span>, <span class="tt">commit</span> e <span class="tt">history</span>) são cobertos pelos testes dos métodos públicos que os chamam; os protegidos de <span class="tt"><a class="el" href="classServico.html">Servico</a></span> (<span class="tt">session</span>, <span class="tt">user</span>) são testados por uma subclasse de teste. Cada <span class="tt">.cpp</span> de teste começa com <span class="tt">#undef NDEBUG</span>, para que os <span class="tt">assert</span> nunca sejam desligados.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
 Como compilar e rodar</h1>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
 Núcleo, produto e testes de console (Linux ou Windows/MinGW)</h2>
 <div class="fragment"><div class="line">make                   # compila o componente bin/libUrbanFix.a e os três executáveis   (Windows: mingw32-make)</div>
 <div class="line">make lib               # compila só o componente</div>
@@ -252,7 +306,7 @@ Núcleo, produto e testes de console (Linux ou Windows/MinGW)</h2>
 <div class="line">make test              # roda os dois</div>
 <div class="line">./bin/urbanfix         # aplicação (opção 4 carrega usuários de demonstração)</div>
 <div class="line">make clean             # apaga os executáveis</div>
-</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+</div><!-- fragment --><h2 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
 Arquitetura Qt / DLL (Windows / MinGW)</h2>
 <p>O qmake gera o Makefile com outro nome (<span class="tt">Makefile.qt</span>, ignorado pelo Git), para não sobrescrever o <span class="tt">Makefile</span> do núcleo:</p>
 <div class="fragment"><div class="line"># Na raiz do repositório</div>
@@ -269,10 +323,11 @@ Arquitetura Qt / DLL (Windows / MinGW)</h2>
 <div class="line"># Rodar a interface gráfica</div>
 <div class="line">.\gui\release\UrbanFixGUI.exe</div>
 </div><!-- fragment --><p>O núcleo e os testes compilam sem avisos em C++98, C++11 e C++17 (g++ e clang++, <span class="tt">-Wall -Wextra -pedantic</span>) e passam limpos com AddressSanitizer/UBSan.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
-Design Patterns (Sprints 5 a 7)</h1>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+Design Patterns (Sprints 5 a 8)</h1>
 <p>A análise detalhada está em <span class="tt">doc/design_patterns.md</span>. Os principais padrões aplicados são:</p>
 <ul>
+<li><b>Handle-Body / Bridge (Sprint 8):</b> <span class="tt"><a class="el" href="classHandle.html" title="The classes Handle and Body implements the &quot;bridge&quot; design pattern (also known as &quot;handle/body idiom&quot;...">Handle</a>&lt;T&gt;</span> e <span class="tt"><a class="el" href="classBody.html" title="The class Implementation was implemented based on the class teCounted writed by Ricardo Cartaxo and G...">Body</a></span> (<span class="tt"><a class="el" href="handle__body_8h.html">src/dominio/handle_body.h</a></span>), aplicados em todas as classes concretas (<span class="tt">X</span> é o handle, <span class="tt">XBody</span> é o corpo).</li>
 <li><b>Camadas (Layers) e Abstract Factory (Sprint 7):</b> <span class="tt">src/api</span>, <span class="tt">src/dominio</span>, <span class="tt">src/servicos</span>, <span class="tt">src/persistencia</span>; <span class="tt"><a class="el" href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a></span> / <span class="tt"><a class="el" href="classFabricaUrbanFix.html">FabricaUrbanFix</a></span>.</li>
 <li><b>Interface / Implementação + Fábrica (Sprint 6):</b> <span class="tt">src/api/i_*.h</span>, <span class="tt"><a class="el" href="fabrica_8h.html">src/servicos/fabrica.h</a></span> e <span class="tt"><a class="el" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio()</a></span>.</li>
 <li><b>Singleton:</b> <span class="tt"><a class="el" href="classRepositorio.html">Repositorio</a></span> (<span class="tt">src/persistencia/repositorio.*</span>) como fonte única dos dados em memória.</li>
@@ -283,15 +338,15 @@ Design Patterns (Sprints 5 a 7)</h1>
 <li><b>Observer:</b> sinais e slots do Qt conectando controles do <span class="tt">mainwindow.ui</span> aos slots da <span class="tt">MainWindow</span>.</li>
 <li><b>DTO e Value Object:</b> structs <span class="tt">Dto*</span> na fronteira da DLL e objetos de valor imutáveis/copiáveis no domínio (<span class="tt"><a class="el" href="classDadosUsuario.html">DadosUsuario</a></span>, <span class="tt"><a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a></span>, <span class="tt"><a class="el" href="classData.html">Data</a></span>, filtros).</li>
 </ul>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
 Documentação de código (Doxygen)</h1>
 <p>A documentação HTML com os gráficos de dependência de arquivos (<span class="tt">#include</span> / dependentes), hierarquia/herança de classes, colaboração e chamadas é gerada com <b>Doxygen</b> e <b>Graphviz (<span class="tt">dot</span>)</b>:</p>
 <div class="fragment"><div class="line">doxygen Doxyfile</div>
 </div><!-- fragment --><p>A saída fica em <span class="tt">doc/html/index.html</span> (e a hierarquia gráfica completa das classes em <span class="tt">doc/html/inherits.html</span>).</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md18"></a>
 Comentários das funções</h1>
 <p>Toda função declarada nos cabeçalhos (<span class="tt">.h</span>) tem um comentário descrevendo o que faz, suas <b>Entradas</b> (parâmetros; os de saída por referência estão marcados como "(saída)") e sua <b>Saída</b> (retorno e efeitos). Nos <span class="tt">.cpp</span>, cada definição tem uma linha de comentário e os passos das validações estão numerados.</p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md19"></a>
 Correspondência com o UML revisado</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -317,7 +372,7 @@ Correspondência com o UML revisado</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt"><a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;</span> com <span class="tt">itens: vector&lt;T&gt;</span>  </td><td class="markdownTableBodyNone">Cópia profunda; <span class="tt"><a class="el" href="classIterador.html">Iterador</a>&lt;T&gt;</span> com <span class="tt">col: const <a class="el" href="classColecao.html">Colecao</a>&lt;T&gt;*</span> (rasa)  </td></tr>
 </table>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md20"></a>
 Forma canônica</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -337,7 +392,7 @@ Forma canônica</h1>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone"><a class="el" href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a>, <a class="el" href="classFabricaUrbanFix.html">FabricaUrbanFix</a>  </td><td class="markdownTableBodyNone">Proibida  </td><td class="markdownTableBodyNone">Dona dos objetos criados: copiar a fábrica duplicaria a posse  </td></tr>
 </table>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md21"></a>
 Testes funcionais e automatizados</h1>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -351,7 +406,7 @@ Testes funcionais e automatizados</h1>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><span class="tt">TstUrbanFix</span> (<span class="tt">QTest</span>)  </td><td class="markdownTableBodyNone">Operações da <span class="tt">UrbanFixCore.dll</span> e interações de GUI (<span class="tt">QTest::keyClicks</span>, <span class="tt">QTest::mouseClick</span>, atualização de tabela e bloqueio por perfil/sessão)  </td></tr>
 </table>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md22"></a>
 Decisões de implementação</h1>
 <ul>
 <li><b>Capacidade é regra do cliente</b> (<span class="tt"><a class="el" href="classRegraCapacidadeEquipe.html">RegraCapacidadeEquipe</a></span>, seção 3.2 e UML), plugada com <span class="tt">ocorrencias.add(regra)</span>. A <b>exclusividade</b> (o mesmo endereço + categoria não pode estar ativo em duas filas; só a equipe da ocorrência registra a OS) fica no núcleo.</li>

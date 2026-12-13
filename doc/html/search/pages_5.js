@@ -1,15 +1,10 @@
 var searchData=
 [
-  ['código_20doxygen_0',['Documentação de código (Doxygen)',['../index.html#autotoc_md12',1,'']]],
-  ['camadas_1',['Camadas',['../index.html#autotoc_md3',1,'']]],
-  ['camadas_3a_20componentização_20fábricas_2',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md2',1,'']]],
-  ['canônica_3',['Forma canônica',['../index.html#autotoc_md15',1,'']]],
-  ['com_20o_20uml_20revisado_4',['Correspondência com o UML revisado',['../index.html#autotoc_md14',1,'']]],
-  ['comentários_20das_20funções_5',['Comentários das funções',['../index.html#autotoc_md13',1,'']]],
-  ['como_20compilar_20e_20rodar_6',['Como compilar e rodar',['../index.html#autotoc_md8',1,'']]],
-  ['compilar_20e_20rodar_7',['Como compilar e rodar',['../index.html#autotoc_md8',1,'']]],
-  ['componente_8',['Componente',['../index.html#autotoc_md4',1,'']]],
-  ['componentização_20fábricas_9',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md2',1,'']]],
-  ['console_20linux_20ou_20windows_20mingw_10',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md9',1,'']]],
-  ['correspondência_20com_20o_20uml_20revisado_11',['Correspondência com o UML revisado',['../index.html#autotoc_md14',1,'']]]
+  ['a_208_0',['a 8',['../index.html#autotoc_md16',1,'Design Patterns (Sprints 5 a 8)'],['../index.html',1,'UrbanFix — Sprints 3 a 8']]],
+  ['api_20definida_20por_20interfaces_1',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md11',1,'']]],
+  ['aplicado_2',['Como foi aplicado',['../index.html#autotoc_md3',1,'']]],
+  ['aplicar_20às_20interfaces_3',['Faz sentido aplicar às interfaces?',['../index.html#autotoc_md4',1,'']]],
+  ['arquitetura_20em_20camadas_3a_20componentização_20fábricas_4',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md7',1,'']]],
+  ['arquitetura_20qt_20dll_20windows_20mingw_5',['Arquitetura Qt / DLL (Windows / MinGW)',['../index.html#autotoc_md15',1,'']]],
+  ['automatizados_6',['Testes funcionais e automatizados',['../index.html#autotoc_md21',1,'']]]
 ];

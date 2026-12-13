@@ -1,23 +1,35 @@
 #include "alerta.h"
 
+// ------------------------------------------------------------------ corpo (AlertaBody)
+
 // Construtor (padrão quando chamado sem argumentos).
-Alerta::Alerta(int idDestinatario, int idPendenciaSLA)
+AlertaBody::AlertaBody(int idDestinatario, int idPendenciaSLA)
     : idDest_(idDestinatario), idPendSLA_(idPendenciaSLA) {}
 
-// Construtor de cópia (profunda).
-Alerta::Alerta(const Alerta& outro) : idDest_(outro.idDest_), idPendSLA_(outro.idPendSLA_) {}
+// Destrutor: nada a liberar.
+AlertaBody::~AlertaBody() {}
 
-// Atribuição com proteção contra auto-atribuição.
+int AlertaBody::recipientId() const { return idDest_; }
+int AlertaBody::pendingSlaId() const { return idPendSLA_; }
+
+// ------------------------------------------------------------------ handle (Alerta)
+
+// Construtor (padrão quando chamado sem argumentos): troca o corpo padrão pelo corpo com os valores.
+Alerta::Alerta(int idDestinatario, int idPendenciaSLA) : Handle<AlertaBody>() {
+    trocarCorpo(pImpl_, new AlertaBody(idDestinatario, idPendenciaSLA));
+}
+
+// Construtor de cópia: compartilha o corpo (mais uma referência).
+Alerta::Alerta(const Alerta& outro) : Handle<AlertaBody>(outro) {}
+
+// Atribuição: o Handle<AlertaBody> cuida da contagem de referências e da auto-atribuição.
 Alerta& Alerta::operator=(const Alerta& outro) {
-    if (this != &outro) {
-        idDest_ = outro.idDest_;
-        idPendSLA_ = outro.idPendSLA_;
-    }
+    Handle<AlertaBody>::operator=(outro);
     return *this;
 }
 
-// Destrutor: nada a liberar.
+// Destrutor: o Handle<AlertaBody> solta a referência.
 Alerta::~Alerta() {}
 
-int Alerta::recipientId() const { return idDest_; }
-int Alerta::pendingSlaId() const { return idPendSLA_; }
+int Alerta::recipientId() const { return pImpl_->recipientId(); }
+int Alerta::pendingSlaId() const { return pImpl_->pendingSlaId(); }

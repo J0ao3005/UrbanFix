@@ -4,18 +4,20 @@
 #include "i_repositorio.h"
 #include "utilitarios.h"
 
+// ------------------------------------------------------------------ corpo (ServicoOcorrenciasBody)
+
 // Construtor padrão.
-ServicoOcorrencias::ServicoOcorrencias() : IServico(), IServicoOcorrencias(), Servico(), regras_() {}
+ServicoOcorrenciasBody::ServicoOcorrenciasBody() : ServicoBody(), regras_() {}
 
 // Destrutor: as regras pertencem à aplicação.
-ServicoOcorrencias::~ServicoOcorrencias() {}
+ServicoOcorrenciasBody::~ServicoOcorrenciasBody() {}
 
 // Guarda a referência à regra.
-void ServicoOcorrencias::add(const Regra<DadosOcorrencia>& r) { regras_.push_back(&r); }
+void ServicoOcorrenciasBody::add(const Regra<DadosOcorrencia>& r) { regras_.push_back(&r); }
 
 // Registra a ocorrência depois de todas as validações.
-bool ServicoOcorrencias::registrar(const DadosOcorrencia& dados, Ocorrencia& ocorrencia,
-                                   int idSessao) {
+bool ServicoOcorrenciasBody::registrar(const DadosOcorrencia& dados, Ocorrencia& ocorrencia,
+                                       int idSessao) {
     IRepositorio& repo = repositorio();
 
     // 1) sessão de Cidadão cadastrado
@@ -47,7 +49,7 @@ bool ServicoOcorrencias::registrar(const DadosOcorrencia& dados, Ocorrencia& oco
 }
 
 // Consulta respeitando o escopo do papel.
-Colecao<Ocorrencia> ServicoOcorrencias::query(const FiltroOcorrencia& f, int idSessao) {
+Colecao<Ocorrencia> ServicoOcorrenciasBody::query(const FiltroOcorrencia& f, int idSessao) {
     Colecao<Ocorrencia> resultado;
     const Usuario* u = user(idSessao);
     if (!u) return resultado;
@@ -69,4 +71,30 @@ Colecao<Ocorrencia> ServicoOcorrencias::query(const FiltroOcorrencia& f, int idS
         resultado.add(oc);
     }
     return resultado;
+}
+
+// ------------------------------------------------------------------ handle (ServicoOcorrencias)
+
+// Construtor padrão: troca o corpo de Servico pelo ServicoOcorrenciasBody.
+ServicoOcorrencias::ServicoOcorrencias() : IServico(), IServicoOcorrencias(), Servico() {
+    trocarCorpo(pImpl_, new ServicoOcorrenciasBody());
+}
+
+// Destrutor: o Handle<ServicoBody> solta a referência (as regras pertencem à aplicação).
+ServicoOcorrencias::~ServicoOcorrencias() {}
+
+// O corpo criado no construtor é sempre um ServicoOcorrenciasBody.
+ServicoOcorrenciasBody* ServicoOcorrencias::corpo() const {
+    return static_cast<ServicoOcorrenciasBody*>(pImpl_);
+}
+
+void ServicoOcorrencias::add(const Regra<DadosOcorrencia>& r) { corpo()->add(r); }
+
+bool ServicoOcorrencias::registrar(const DadosOcorrencia& dados, Ocorrencia& ocorrencia,
+                                   int idSessao) {
+    return corpo()->registrar(dados, ocorrencia, idSessao);
+}
+
+Colecao<Ocorrencia> ServicoOcorrencias::query(const FiltroOcorrencia& f, int idSessao) {
+    return corpo()->query(f, idSessao);
 }

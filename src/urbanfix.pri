@@ -1,4 +1,4 @@
-# UrbanFix - componente do núcleo (Sprint 7)
+# UrbanFix - componente do núcleo (Sprints 7 e 8)
 # Lista ÚNICA dos arquivos do componente, compartilhada pelo qmake (core/core.pro).
 # O Makefile da raiz usa as mesmas pastas, então os dois builds compilam o mesmo código.
 #
@@ -29,6 +29,8 @@ HEADERS += \
     $$PWD/dominio/filtro_alerta.h \
     $$PWD/dominio/filtro_historico.h \
     $$PWD/dominio/filtro_ocorrencia.h \
+    $$PWD/dominio/handle_body.h \
+    $$PWD/dominio/handle_body_apoio.h \
     $$PWD/dominio/ocorrencia.h \
     $$PWD/dominio/pendencia_sla.h \
     $$PWD/dominio/sessao.h \

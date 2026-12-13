@@ -10,14 +10,39 @@
 #include "regra.h"
 #include "servico.h"
 
+// CORPO (Body) de ServicoOcorrencias: implementa o cadastro e a consulta de ocorrências e
+// guarda as regras plugadas. Herda de ServicoBody a guarda das sessões. Lado "implementação"
+// do idioma Handle-Body; o ServicoOcorrencias (handle) delega a este corpo.
+class ServicoOcorrenciasBody : public ServicoBody {
+public:
+    /** Construtor padrão. Entradas: nenhuma. Saída: corpo sem sessões e sem regras. */
+    ServicoOcorrenciasBody();
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (não destrói as regras). */
+    virtual ~ServicoOcorrenciasBody();
+
+    using ServicoBody::add;  // add(const Sessao&): int
+
+    bool registrar(const DadosOcorrencia& dados, Ocorrencia& ocorrencia, int idSessao);
+    Colecao<Ocorrencia> query(const FiltroOcorrencia& f, int idSessao);
+    void add(const Regra<DadosOcorrencia>& r);
+
+private:
+    ServicoOcorrenciasBody(const ServicoOcorrenciasBody&);             // cópia proibida
+    ServicoOcorrenciasBody& operator=(const ServicoOcorrenciasBody&);  // atribuição proibida
+
+    std::vector<const Regra<DadosOcorrencia>*> regras_;
+};
+
 // CLASSE CONCRETA da interface IServicoOcorrencias: cadastro e consulta de
-// ocorrências urbanas. Herda de Servico a guarda das sessões. Cópia proibida.
+// ocorrências urbanas. Herda de Servico a guarda das sessões. É o HANDLE do idioma
+// Handle-Body (template Handle<T>): no construtor troca o corpo de Servico por um
+// ServicoOcorrenciasBody e delega a ele. Cópia proibida.
 class ServicoOcorrencias : public IServicoOcorrencias, public Servico {
 public:
     /** Construtor padrão. Entradas: nenhuma. Saída: serviço sem sessões e sem regras. */
     ServicoOcorrencias();
 
-    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (não destrói as regras). */
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (não destrói as regras; libera o corpo). */
     virtual ~ServicoOcorrencias();
 
     using Servico::add;  // add(const Sessao&): int
@@ -62,7 +87,8 @@ private:
     ServicoOcorrencias(const ServicoOcorrencias&);             // cópia proibida
     ServicoOcorrencias& operator=(const ServicoOcorrencias&);  // atribuição proibida
 
-    std::vector<const Regra<DadosOcorrencia>*> regras_;
+    /** Entradas: nenhuma. Saída: o corpo, visto como ServicoOcorrenciasBody. */
+    ServicoOcorrenciasBody* corpo() const;
 };
 
 #endif

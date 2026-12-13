@@ -6,6 +6,5 @@ var classSessao =
     [ "~Sessao", "classSessao.html#af74dde32ac81620274eca5c3cca207c2", null ],
     [ "operator=", "classSessao.html#ad0d603189130697c771f2cce8f4f90f5", null ],
     [ "user", "classSessao.html#a9bf0dddbec070119ddd7a1ee1936b535", null ],
-    [ "valid", "classSessao.html#aa230be54704fe04c37a75c311263996c", null ],
-    [ "usuario_", "classSessao.html#af8ddc806dad1af2b3fbe10a9260ed65f", null ]
+    [ "valid", "classSessao.html#aa230be54704fe04c37a75c311263996c", null ]
 ];

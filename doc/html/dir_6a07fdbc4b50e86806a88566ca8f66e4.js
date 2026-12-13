@@ -25,6 +25,8 @@ var dir_6a07fdbc4b50e86806a88566ca8f66e4 =
     [ "unit_FiltroHistorico.h", "unit__FiltroHistorico_8h.html", "unit__FiltroHistorico_8h" ],
     [ "unit_FiltroOcorrencia.cpp", "unit__FiltroOcorrencia_8cpp.html", "unit__FiltroOcorrencia_8cpp" ],
     [ "unit_FiltroOcorrencia.h", "unit__FiltroOcorrencia_8h.html", "unit__FiltroOcorrencia_8h" ],
+    [ "unit_HandleBody.cpp", "unit__HandleBody_8cpp.html", "unit__HandleBody_8cpp" ],
+    [ "unit_HandleBody.h", "unit__HandleBody_8h.html", "unit__HandleBody_8h" ],
     [ "unit_IFabricaUrbanFix.cpp", "unit__IFabricaUrbanFix_8cpp.html", "unit__IFabricaUrbanFix_8cpp" ],
     [ "unit_IFabricaUrbanFix.h", "unit__IFabricaUrbanFix_8h.html", "unit__IFabricaUrbanFix_8h" ],
     [ "unit_IRepositorio.cpp", "unit__IRepositorio_8cpp.html", "unit__IRepositorio_8cpp" ],

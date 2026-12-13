@@ -11,15 +11,60 @@
 #include "ocorrencia.h"
 #include "servico.h"
 
+// CORPO (Body) de ServicoOrdensServico: implementa a execução de Ordens de Serviço, o
+// histórico, o SLA e os alertas. Herda de ServicoBody a guarda das sessões. Lado
+// "implementação" do idioma Handle-Body; o ServicoOrdensServico (handle) delega a este corpo.
+// Os métodos privados (prepare, commit e history) ficam aqui, escondidos do cliente.
+class ServicoOrdensServicoBody : public ServicoBody {
+public:
+    /** Construtor padrão. Entradas: nenhuma. Saída: corpo sem sessões. */
+    ServicoOrdensServicoBody();
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma. */
+    virtual ~ServicoOrdensServicoBody();
+
+    Colecao<Ocorrencia> listPending(int idEquipe, int idSessao) const;
+    bool record(int idOc, const ExecucaoOS& exec, int idSessao);
+    bool record(int idEq, const Colecao<ExecucaoOS>& lista, int idSessao);
+    bool resolutionTime(int idOc, int& minutos, int idSessao) const;
+    Colecao<ExecucaoOS> query(const FiltroHistorico& f, int idSessao);
+    bool slaPercentage(const FiltroHistorico& f, double& perc, int idSessao);
+    bool generatePendingAlerts(int idSessao);
+    Colecao<Alerta> query(const FiltroAlerta& f, int idSessao);
+    bool pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const;
+
+private:
+    ServicoOrdensServicoBody(const ServicoOrdensServicoBody&);             // cópia proibida
+    ServicoOrdensServicoBody& operator=(const ServicoOrdensServicoBody&);  // atribuição proibida
+
+    /**
+     * Valida uma execução e monta a versão a gravar.
+     * Entradas: equipe (usuário em sessão), idOc, exec e pronta (saída).
+     * Saída: true se válida (pronta recebe situação final, equipe e instante).
+     */
+    bool prepare(const Usuario& equipe, int idOc, const ExecucaoOS& exec, ExecucaoOS& pronta) const;
+
+    /** Grava a execução pronta e atualiza a situação da ocorrência. Entrada: execução. Saída: nenhuma. */
+    void commit(const ExecucaoOS& pronta);
+
+    /**
+     * Histórico com o escopo do papel.
+     * Entradas: f, idSessao e permitido (saída: false se o pedido estiver fora do escopo).
+     * Saída: execuções encontradas.
+     */
+    Colecao<ExecucaoOS> history(const FiltroHistorico& f, int idSessao, bool& permitido) const;
+};
+
 // CLASSE CONCRETA da interface IServicoOrdensServico: execução de Ordens de
 // Serviço, histórico, SLA e alertas (implementa o contrato Consulta duas vezes:
-// histórico e alertas). Herda de Servico a guarda das sessões. Cópia proibida.
+// histórico e alertas). Herda de Servico a guarda das sessões. É o HANDLE do idioma
+// Handle-Body (template Handle<T>): no construtor troca o corpo de Servico por um
+// ServicoOrdensServicoBody e delega a ele. Cópia proibida.
 class ServicoOrdensServico : public IServicoOrdensServico, public Servico {
 public:
     /** Construtor padrão. Entradas: nenhuma. Saída: serviço sem sessões. */
     ServicoOrdensServico();
 
-    /** Destrutor. Entradas: nenhuma. Saída: nenhuma. */
+    /** Destrutor. Entradas: nenhuma. Saída: nenhuma (libera o corpo). */
     virtual ~ServicoOrdensServico();
 
     /**
@@ -113,22 +158,8 @@ private:
     ServicoOrdensServico(const ServicoOrdensServico&);             // cópia proibida
     ServicoOrdensServico& operator=(const ServicoOrdensServico&);  // atribuição proibida
 
-    /**
-     * Valida uma execução e monta a versão a gravar.
-     * Entradas: equipe (usuário em sessão), idOc, exec e pronta (saída).
-     * Saída: true se válida (pronta recebe situação final, equipe e instante).
-     */
-    bool prepare(const Usuario& equipe, int idOc, const ExecucaoOS& exec, ExecucaoOS& pronta) const;
-
-    /** Grava a execução pronta e atualiza a situação da ocorrência. Entrada: execução. Saída: nenhuma. */
-    void commit(const ExecucaoOS& pronta);
-
-    /**
-     * Histórico com o escopo do papel.
-     * Entradas: f, idSessao e permitido (saída: false se o pedido estiver fora do escopo).
-     * Saída: execuções encontradas.
-     */
-    Colecao<ExecucaoOS> history(const FiltroHistorico& f, int idSessao, bool& permitido) const;
+    /** Entradas: nenhuma. Saída: o corpo, visto como ServicoOrdensServicoBody. */
+    ServicoOrdensServicoBody* corpo() const;
 };
 
 #endif
