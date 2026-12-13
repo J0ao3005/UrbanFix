@@ -1,4 +1,6 @@
-# UrbanFix — Sprints 3 a 8
+# UrbanFix — Sprints 3 a 9
+
+**Sprint 9:** padrão estrutural **Composite** (*sistemas formados por sistemas*) aplicado ao modelo de domínio e serviços (permitindo compor ocorrências, ordens de serviço ou unidades operacionais em estruturas hierárquicas tratadas uniformemente pela mesma interface), integrado à fachada da biblioteca `UrbanFixCore` e validado por testes unitários e funcionais específicos (`test/unit/` e `test/funcional/`). Veja a seção "Sprint 9" abaixo.
 
 **Sprint 8:** idioma **Handle-Body (Bridge)** aplicado a todas as classes concretas, com o template
 fornecido pelo professor (`src/dominio/handle_body.h`, sem alterar a lógica; só foi retirado o `<T>` redundante dos construtores e do destrutor, que o g++ 14 aponta como inválido no C++20) e um teste unitário
@@ -50,6 +52,39 @@ UrbanFix/
 ├── Doxyfile                     configuração do Doxygen e Graphviz
 └── Makefile                     compila o componente bin/libUrbanFix.a e liga o produto e os testes a ele
 ```
+
+## Sprint 9 — Padrão estrutural Composite (Sistemas formados por Sistemas)
+
+### Como foi aplicado
+
+O padrão **Composite** permite organizar equipes de campo e unidades operacionais em uma hierarquia em árvore tratada uniformemente pela interface `Sistema` (`src/api/i_sistema.h`), inspirada na interface `System` do professor (`getName()` / `getValue()`):
+
+- **`Sistema` (Componente, `src/api/i_sistema.h`):** contrato base comum a qualquer nó da árvore. Expõe `getName()`, `getValue()` (total de ocorrências ativas com situação `"Confirmada"` no próprio nó e recursivamente nos subsistemas) e `contem(const Sistema& outro)` (verifica pertinência na subárvore).
+- **`SistemaEquipe` (Folha / *Leaf*, `sistema_equipe.h/.cpp`):** implementa `Sistema` representando uma unidade simples vinculada a um `idEquipe`; seu `getValue()` consulta diretamente `repositorio().countActiveByTeam(pImpl_->idEquipe_)`, enquanto `contem(outro)` verifica apenas identidade (`&outro == this`).
+- **`ISistemaComposto` / `SistemaComposto` (Composto / *Composite*, `sistema_composto.h/.cpp`):** estende `Sistema` acrescentando operações de montagem e consulta da hierarquia (`add(Sistema&)`, `remove(Sistema&)` e `size()`), delegando `getValue()` (soma recursiva dos filhos) e `contem()` aos subsistemas armazenados em `filhos_`.
+
+| Papel (GoF) | Interface / Classe | Responsabilidade |
+|---|---|---|
+| **Component** | `Sistema` (`src/api/i_sistema.h`) | Contrato uniforme (`getName`, `getValue`, `contem`) e vínculo interno com o pai (`pai()`, `definirPai()`) |
+| **Leaf** | `SistemaEquipe` (`sistema_equipe.h/.cpp`) | Subsistema simples vinculado a um `idEquipe` concreto; `getValue()` consulta `countActiveByTeam` |
+| **Composite** | `ISistemaComposto` / `SistemaComposto` (`sistema_composto.h/.cpp`) | Nó agregador (`add`, `remove`, `size`) que soma `getValue()` de toda a subárvore |
+| **Factory** | `IFabricaUrbanFix` / `FabricaUrbanFix` (`fabrica_urbanfix.h/.cpp`) | Cria e detém a posse de folhas (`criarSistemaEquipe`) e compostos (`criarSistemaComposto`) |
+
+### Integração com Handle-Body e Fábrica Abstrata
+
+- **Identidade de árvore e cópia proibida:** ao contrário dos objetos de valor da Sprint 8, cada nó da hierarquia possui identidade única na árvore (`Sistema(const Sistema&)` e `operator=` são privados). Os handles concretos (`SistemaEquipe` e `SistemaComposto`) herdam da respectiva interface (`Sistema` / `ISistemaComposto`) e de `Handle<...Body>`, encapsulando `nome_`, `pai_`, `idEquipe_` (`SistemaEquipeBody`) e `filhos_` (`SistemaCompostoBody`).
+- **Posse centralizada na fábrica:** `IFabricaUrbanFix` recebeu os métodos `criarSistemaEquipe(nome, idEquipe)` e `criarSistemaComposto(nome)`. Em `FabricaUrbanFixBody`, `struct Objeto` passou a armazenar também `Sistema* sistema`, destruindo os sistemas na ordem inversa da criação e contabilizando-os em `quantidadeObjetos()`.
+
+### Decisões e garantias estruturais
+
+- **Garantia estrita de árvore (sem ciclos ou múltiplos pais):** `SistemaCompostoBody::add(const Sistema& dono, Sistema& filho)` retorna `false` se o filho já possuir um composto pai (`filho.pai() != 0`, evitando contagem duplicada) ou se a inserção formar um ciclo (`filho.contem(dono)`).
+- **Remoção automática no destrutor:** tanto `~SistemaEquipe()` quanto `~SistemaComposto()` chamam `pImpl_->pai_->remove(*this)` caso pertençam a um composto, e `~SistemaCompostoBody()` limpa o ponteiro `definirPai(0)` de todos os filhos remanescentes, evitando ponteiros pendentes na hierarquia.
+- **Consultas polimórficas:** clientes percorrem toda a estrutura chamando apenas `getName()` e `getValue()`, sem distinguir se o objeto é uma equipe isolada (`SistemaEquipe`) ou uma regional composta por múltiplos níveis (`SistemaComposto`).
+
+### Testes automatizados
+
+- **Testes unitários (`test/unit/`):** validam criação via `IFabricaUrbanFix`, cálculo recursivo de `getValue()` em múltiplos níveis, busca em profundidade com `contem()`, bloqueio de ciclos e de pai duplicado em `add()`, remoção com `remove()` e desvinculação automática ao destruir um filho ou composto.
+- **Testes funcionais (`test/funcional/`):** exercitam cenários completos de cadastro de ocorrências em equipes distintas e consolidação hierárquica por setores/regionais através da interface `Sistema`.
 
 ## Sprint 8 — Idioma Handle-Body (Bridge)
 
