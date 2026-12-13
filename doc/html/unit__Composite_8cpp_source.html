@@ -1,0 +1,298 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/unit/unit_Composite.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 9</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('unit__Composite_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">unit_Composite.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="unit__Composite_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="unit__Composite_8h.html">unit_Composite.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="cenario__teste_8h.html">cenario_teste.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="constantes_8h.html">constantes.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="fabrica__urbanfix_8h.html">fabrica_urbanfix.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="repositorio_8h.html">repositorio.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &quot;<a class="code" href="sistema__composto_8h.html">sistema_composto.h</a>&quot;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="sistema__equipe_8h.html">sistema_equipe.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keywordtype">void</span> ocorrencias(<span class="keywordtype">int</span> idEquipe, <span class="keywordtype">int</span> n) {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <a class="code hl_class" href="classIRepositorio.html">IRepositorio</a>&amp; repo = <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>();</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; n; ++i)</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>        repo.<a class="code hl_function" href="classIRepositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">addOccurrence</a>(<a class="code hl_class" href="classOcorrencia.html">Ocorrencia</a>(repo.<a class="code hl_function" href="classIRepositorio.html#a113263df2eaad169e13ecf71db3f7103">newId</a>(), 1,</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>                                      <a class="code hl_function" href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a>(<span class="stringliteral">&quot;Rua A&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(2026, 12, 10), <a class="code hl_variable" href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a>, idEquipe),</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>                                      <a class="code hl_variable" href="namespaceSituacaoOcorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a>));</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>}</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">struct </span>Arvore {</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    SistemaEquipe pavimentacao, drenagem, iluminacao;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    SistemaComposto infraestrutura, urbanfix;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    Arvore()</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        : pavimentacao(<span class="stringliteral">&quot;Pavimentacao&quot;</span>, 1), drenagem(<span class="stringliteral">&quot;Drenagem&quot;</span>, 2), iluminacao(<span class="stringliteral">&quot;Iluminacao&quot;</span>, 3),</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>          infraestrutura(<span class="stringliteral">&quot;Infraestrutura&quot;</span>), urbanfix(<span class="stringliteral">&quot;UrbanFix&quot;</span>) {</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>        <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        ocorrencias(1, 3);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        ocorrencias(2, 2);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        ocorrencias(3, 4);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        assert(infraestrutura.add(pavimentacao) &amp;&amp; infraestrutura.add(drenagem));</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        assert(urbanfix.add(infraestrutura) &amp;&amp; urbanfix.add(iluminacao));</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    }</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>};</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}  <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="foldopen" id="foldopen00042" data-start="{" data-end="}">
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="unit__Composite_8cpp.html#af49ec8d8ce8d5ad87722ce1c1517d99d">   42</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Composite_8cpp.html#af49ec8d8ce8d5ad87722ce1c1517d99d">unit_Composite_folha</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <a class="code hl_class" href="classSistemaEquipe.html">SistemaEquipe</a> s(<span class="stringliteral">&quot;Drenagem&quot;</span>, 2);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    assert(s.<a class="code hl_function" href="classSistemaEquipe.html#a5383f772d43951584ab8a91896e33568">getName</a>() == <span class="stringliteral">&quot;Drenagem&quot;</span> &amp;&amp; s.<a class="code hl_function" href="classSistemaEquipe.html#abc95af4773334e39873e6d01f30e44b0">getValue</a>() == 0);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    ocorrencias(2, 2);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    assert(s.<a class="code hl_function" href="classSistemaEquipe.html#abc95af4773334e39873e6d01f30e44b0">getValue</a>() == 2 &amp;&amp; s.<a class="code hl_function" href="classSistemaEquipe.html#a180ec3584b8ec0017cab89cb9d44610f">contem</a>(s));</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>}</div>
+</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="unit__Composite_8cpp.html#ae39d684fad4c90c11902850173519bbd">   50</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Composite_8cpp.html#ae39d684fad4c90c11902850173519bbd">unit_Composite_tresNiveis</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    Arvore a;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    assert(a.infraestrutura.<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 5);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    assert(a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 9);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="comment">// o cliente usa folha e composto do mesmo jeito, só pela interface</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keyword">const</span> <a class="code hl_class" href="classSistema.html">Sistema</a>* todos[] = {&amp;a.pavimentacao, &amp;a.infraestrutura, &amp;a.urbanfix};</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> esperado[] = {3, 5, 9};</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; 3; ++i) assert(todos[i]-&gt;getValue() == esperado[i]);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    assert(a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#a1a6695927fa72ecdf1f6e3d9e2aa67d2">contem</a>(a.drenagem) &amp;&amp; !a.infraestrutura.<a class="code hl_function" href="classSistemaComposto.html#a1a6695927fa72ecdf1f6e3d9e2aa67d2">contem</a>(a.iluminacao));</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    ocorrencias(1, 1);  <span class="comment">// mudança na folha aparece em todos os níveis acima</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    assert(a.infraestrutura.<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 6 &amp;&amp; a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 10);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>}</div>
+</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="foldopen" id="foldopen00063" data-start="{" data-end="}">
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="unit__Composite_8cpp.html#a2c356814ce5364473fae32a64dad72de">   63</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Composite_8cpp.html#a2c356814ce5364473fae32a64dad72de">unit_Composite_compostoVazio</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <a class="code hl_class" href="classSistemaComposto.html">SistemaComposto</a> s(<span class="stringliteral">&quot;Vazio&quot;</span>);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    assert(s.<a class="code hl_function" href="classSistemaComposto.html#ad146eee90136b68a502b835572f34cd3">size</a>() == 0 &amp;&amp; s.<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 0 &amp;&amp; s.<a class="code hl_function" href="classSistemaComposto.html#a0343793f81a4be326d18ad51dea8a635">getName</a>() == <span class="stringliteral">&quot;Vazio&quot;</span>);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>}</div>
+</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="foldopen" id="foldopen00068" data-start="{" data-end="}">
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="unit__Composite_8cpp.html#a1a30d5ee6a420c7b608c4e27ba6aef35">   68</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Composite_8cpp.html#a1a30d5ee6a420c7b608c4e27ba6aef35">unit_Composite_recusaCiclo</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <a class="code hl_class" href="classSistemaComposto.html">SistemaComposto</a> a(<span class="stringliteral">&quot;A&quot;</span>), b(<span class="stringliteral">&quot;B&quot;</span>), c(<span class="stringliteral">&quot;C&quot;</span>);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    assert(a.add(b) &amp;&amp; b.add(c));</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    assert(!a.add(a));  <span class="comment">// dentro de si mesmo</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    assert(!c.<a class="code hl_function" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">add</a>(a));  <span class="comment">// indiretamente</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    assert(!b.add(a));</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    assert(c.<a class="code hl_function" href="classSistemaComposto.html#ad146eee90136b68a502b835572f34cd3">size</a>() == 0 &amp;&amp; b.size() == 1);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>}</div>
+</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="foldopen" id="foldopen00077" data-start="{" data-end="}">
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="unit__Composite_8cpp.html#a2a4604d006b60a0b871dad050cc55897">   77</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Composite_8cpp.html#a2a4604d006b60a0b871dad050cc55897">unit_Composite_recusaRepetido</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    Arvore a;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    assert(!a.infraestrutura.<a class="code hl_function" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">add</a>(a.drenagem));  <span class="comment">// mesmo pai</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    assert(!a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">add</a>(a.drenagem));        <span class="comment">// já está em um nível abaixo</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <a class="code hl_class" href="classSistemaComposto.html">SistemaComposto</a> outro(<span class="stringliteral">&quot;Outro&quot;</span>);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    assert(!outro.<a class="code hl_function" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">add</a>(a.drenagem));             <span class="comment">// já pertence a outro sistema</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    assert(a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 9);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>}</div>
+</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
+<div class="foldopen" id="foldopen00086" data-start="{" data-end="}">
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="unit__Composite_8cpp.html#a7d1b7033e99c7802c79e01524e5558a1">   86</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Composite_8cpp.html#a7d1b7033e99c7802c79e01524e5558a1">unit_Composite_remove</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    Arvore a;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>    assert(!a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#a55136c88ead50050a0a8a0200b4c3bdc">remove</a>(a.drenagem));  <span class="comment">// não é filho direto</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    assert(a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#a55136c88ead50050a0a8a0200b4c3bdc">remove</a>(a.infraestrutura));</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    assert(a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 4 &amp;&amp; a.infraestrutura.<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 5);</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    assert(a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">add</a>(a.infraestrutura) &amp;&amp; a.urbanfix.<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 9);  <span class="comment">// pode voltar</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>}</div>
+</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="}">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="unit__Composite_8cpp.html#a53a770cef393391c226d803fac506875">   94</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Composite_8cpp.html#a53a770cef393391c226d803fac506875">unit_Composite_destruicaoEmQualquerOrdem</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    ocorrencias(1, 2);</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <a class="code hl_class" href="classSistemaComposto.html">SistemaComposto</a>* pai = <span class="keyword">new</span> <a class="code hl_class" href="classSistemaComposto.html">SistemaComposto</a>(<span class="stringliteral">&quot;Pai&quot;</span>);</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <a class="code hl_class" href="classSistemaComposto.html">SistemaComposto</a>* meio = <span class="keyword">new</span> <a class="code hl_class" href="classSistemaComposto.html">SistemaComposto</a>(<span class="stringliteral">&quot;Meio&quot;</span>);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    <a class="code hl_class" href="classSistemaEquipe.html">SistemaEquipe</a>* folha = <span class="keyword">new</span> <a class="code hl_class" href="classSistemaEquipe.html">SistemaEquipe</a>(<span class="stringliteral">&quot;Folha&quot;</span>, 1);</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    assert(pai-&gt;<a class="code hl_function" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">add</a>(*meio) &amp;&amp; meio-&gt;<a class="code hl_function" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">add</a>(*folha));</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>    <span class="keyword">delete</span> meio;  <span class="comment">// do meio: sai do pai e libera a folha</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    assert(pai-&gt;<a class="code hl_function" href="classSistemaComposto.html#ad146eee90136b68a502b835572f34cd3">size</a>() == 0 &amp;&amp; pai-&gt;<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 0);</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    assert(pai-&gt;<a class="code hl_function" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">add</a>(*folha) &amp;&amp; pai-&gt;<a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">getValue</a>() == 2);</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <span class="keyword">delete</span> folha;  <span class="comment">// a folha sai sozinha do pai</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    assert(pai-&gt;<a class="code hl_function" href="classSistemaComposto.html#ad146eee90136b68a502b835572f34cd3">size</a>() == 0);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    <span class="keyword">delete</span> pai;</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>}</div>
+</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
+<div class="foldopen" id="foldopen00109" data-start="{" data-end="}">
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="unit__Composite_8cpp.html#acb215e1dcf89948fa01c46bd688c6fda">  109</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Composite_8cpp.html#acb215e1dcf89948fa01c46bd688c6fda">unit_Composite_fabrica</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    ocorrencias(1, 1);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    <a class="code hl_class" href="classFabricaUrbanFix.html">FabricaUrbanFix</a> f;</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <a class="code hl_class" href="classISistemaComposto.html">ISistemaComposto</a>&amp; raiz = f.<a class="code hl_function" href="classFabricaUrbanFix.html#af2bccffc83d831c4e159df6d219b87d2">criarSistemaComposto</a>(<span class="stringliteral">&quot;UrbanFix&quot;</span>);  <span class="comment">// raiz criada primeiro</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <a class="code hl_class" href="classISistemaComposto.html">ISistemaComposto</a>&amp; meio = f.<a class="code hl_function" href="classFabricaUrbanFix.html#af2bccffc83d831c4e159df6d219b87d2">criarSistemaComposto</a>(<span class="stringliteral">&quot;Infraestrutura&quot;</span>);</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <a class="code hl_class" href="classSistema.html">Sistema</a>&amp; folha = f.<a class="code hl_function" href="classFabricaUrbanFix.html#ab4ec28105a7a1f0d0c2f9820fdfd0845">criarSistemaEquipe</a>(<span class="stringliteral">&quot;Pavimentacao&quot;</span>, 1);</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    assert(raiz.<a class="code hl_function" href="classISistemaComposto.html#adcd21bfe3dddf7e0069647733fe04343">add</a>(meio) &amp;&amp; meio.<a class="code hl_function" href="classISistemaComposto.html#adcd21bfe3dddf7e0069647733fe04343">add</a>(folha));</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    assert(f.<a class="code hl_function" href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">quantidadeObjetos</a>() == 3 &amp;&amp; raiz.<a class="code hl_function" href="classSistema.html#ab334c8c97f161b7e032d069d61fc114e">getValue</a>() == 1);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>}  <span class="comment">// a fábrica destrói os três</span></div>
+</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span> </div>
+<div class="foldopen" id="foldopen00120" data-start="{" data-end="}">
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno"><a class="line" href="unit__Composite_8cpp.html#aba1d91aa206a45b46d65256f3bfdc4b1">  120</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="unit__Composite_8cpp.html#aba1d91aa206a45b46d65256f3bfdc4b1">run_unit_tests_Composite</a>(<span class="keywordtype">void</span>) {</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    <a class="code hl_function" href="unit__Composite_8cpp.html#af49ec8d8ce8d5ad87722ce1c1517d99d">unit_Composite_folha</a>();</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <a class="code hl_function" href="unit__Composite_8cpp.html#ae39d684fad4c90c11902850173519bbd">unit_Composite_tresNiveis</a>();</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    <a class="code hl_function" href="unit__Composite_8cpp.html#a2c356814ce5364473fae32a64dad72de">unit_Composite_compostoVazio</a>();</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <a class="code hl_function" href="unit__Composite_8cpp.html#a1a30d5ee6a420c7b608c4e27ba6aef35">unit_Composite_recusaCiclo</a>();</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <a class="code hl_function" href="unit__Composite_8cpp.html#a2a4604d006b60a0b871dad050cc55897">unit_Composite_recusaRepetido</a>();</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <a class="code hl_function" href="unit__Composite_8cpp.html#a7d1b7033e99c7802c79e01524e5558a1">unit_Composite_remove</a>();</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <a class="code hl_function" href="unit__Composite_8cpp.html#a53a770cef393391c226d803fac506875">unit_Composite_destruicaoEmQualquerOrdem</a>();</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    <a class="code hl_function" href="unit__Composite_8cpp.html#acb215e1dcf89948fa01c46bd688c6fda">unit_Composite_fabrica</a>();</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;  [ok] Composite (8 testes)&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>}</div>
+</div>
+<div class="ttc" id="acenario__teste_8cpp_html_ab0b0dc3ebbece911058c56e6704a0adb"><div class="ttname"><a href="cenario__teste_8cpp.html#ab0b0dc3ebbece911058c56e6704a0adb">dadosOcorrencia</a></div><div class="ttdeci">DadosOcorrencia dadosOcorrencia(const std::string &amp;local, const Data &amp;data, const std::string &amp;porte, int equipe, const std::string &amp;categoria, const std::string &amp;foto, const std::string &amp;horario)</div><div class="ttdef"><b>Definição</b> <a href="cenario__teste_8cpp_source.html#l00029">cenario_teste.cpp:29</a></div></div>
+<div class="ttc" id="acenario__teste_8h_html"><div class="ttname"><a href="cenario__teste_8h.html">cenario_teste.h</a></div></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00050">data.h:50</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html"><div class="ttname"><a href="classFabricaUrbanFix.html">FabricaUrbanFix</a></div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8h_source.html#l00048">fabrica_urbanfix.h:48</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html_ab4ec28105a7a1f0d0c2f9820fdfd0845"><div class="ttname"><a href="classFabricaUrbanFix.html#ab4ec28105a7a1f0d0c2f9820fdfd0845">FabricaUrbanFix::criarSistemaEquipe</a></div><div class="ttdeci">virtual Sistema &amp; criarSistemaEquipe(const std::string &amp;nome, int idEquipe)</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00086">fabrica_urbanfix.cpp:86</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html_aebf95804abc2c600fdece1386a5c85dd"><div class="ttname"><a href="classFabricaUrbanFix.html#aebf95804abc2c600fdece1386a5c85dd">FabricaUrbanFix::quantidadeObjetos</a></div><div class="ttdeci">virtual int quantidadeObjetos() const</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00094">fabrica_urbanfix.cpp:94</a></div></div>
+<div class="ttc" id="aclassFabricaUrbanFix_html_af2bccffc83d831c4e159df6d219b87d2"><div class="ttname"><a href="classFabricaUrbanFix.html#af2bccffc83d831c4e159df6d219b87d2">FabricaUrbanFix::criarSistemaComposto</a></div><div class="ttdeci">virtual ISistemaComposto &amp; criarSistemaComposto(const std::string &amp;nome)</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00090">fabrica_urbanfix.cpp:90</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html"><div class="ttname"><a href="classIRepositorio.html">IRepositorio</a></div><div class="ttdef"><b>Definição</b> <a href="i__repositorio_8h_source.html#l00019">i_repositorio.h:19</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html_a113263df2eaad169e13ecf71db3f7103"><div class="ttname"><a href="classIRepositorio.html#a113263df2eaad169e13ecf71db3f7103">IRepositorio::newId</a></div><div class="ttdeci">virtual int newId()=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a60d027ea0129006fdc2036baf0ff5ada"><div class="ttname"><a href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear</a></div><div class="ttdeci">virtual void clear()=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_abd3a4707c7f1a2e3a18c4e365fe298d5"><div class="ttname"><a href="classIRepositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">IRepositorio::addOccurrence</a></div><div class="ttdeci">virtual void addOccurrence(const Ocorrencia &amp;ocorrencia)=0</div></div>
+<div class="ttc" id="aclassISistemaComposto_html"><div class="ttname"><a href="classISistemaComposto.html">ISistemaComposto</a></div><div class="ttdef"><b>Definição</b> <a href="i__sistema_8h_source.html#l00039">i_sistema.h:39</a></div></div>
+<div class="ttc" id="aclassISistemaComposto_html_adcd21bfe3dddf7e0069647733fe04343"><div class="ttname"><a href="classISistemaComposto.html#adcd21bfe3dddf7e0069647733fe04343">ISistemaComposto::add</a></div><div class="ttdeci">virtual bool add(Sistema &amp;filho)=0</div></div>
+<div class="ttc" id="aclassOcorrencia_html"><div class="ttname"><a href="classOcorrencia.html">Ocorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8h_source.html#l00044">ocorrencia.h:44</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html"><div class="ttname"><a href="classSistemaComposto.html">SistemaComposto</a></div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8h_source.html#l00035">sistema_composto.h:35</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a0343793f81a4be326d18ad51dea8a635"><div class="ttname"><a href="classSistemaComposto.html#a0343793f81a4be326d18ad51dea8a635">SistemaComposto::getName</a></div><div class="ttdeci">virtual std::string getName() const</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00050">sistema_composto.cpp:50</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a177d7defeddea79a2b55aad8e1f1594b"><div class="ttname"><a href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">SistemaComposto::getValue</a></div><div class="ttdeci">virtual int getValue() const</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00051">sistema_composto.cpp:51</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a1a6695927fa72ecdf1f6e3d9e2aa67d2"><div class="ttname"><a href="classSistemaComposto.html#a1a6695927fa72ecdf1f6e3d9e2aa67d2">SistemaComposto::contem</a></div><div class="ttdeci">virtual bool contem(const Sistema &amp;outro) const</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00053">sistema_composto.cpp:53</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a55136c88ead50050a0a8a0200b4c3bdc"><div class="ttname"><a href="classSistemaComposto.html#a55136c88ead50050a0a8a0200b4c3bdc">SistemaComposto::remove</a></div><div class="ttdeci">virtual bool remove(Sistema &amp;filho)</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00048">sistema_composto.cpp:48</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_ad146eee90136b68a502b835572f34cd3"><div class="ttname"><a href="classSistemaComposto.html#ad146eee90136b68a502b835572f34cd3">SistemaComposto::size</a></div><div class="ttdeci">virtual int size() const</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00049">sistema_composto.cpp:49</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_ad8025292ea6261230c7a6124ac4f3aa6"><div class="ttname"><a href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">SistemaComposto::add</a></div><div class="ttdeci">virtual bool add(Sistema &amp;filho)</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8cpp_source.html#l00047">sistema_composto.cpp:47</a></div></div>
+<div class="ttc" id="aclassSistemaEquipe_html"><div class="ttname"><a href="classSistemaEquipe.html">SistemaEquipe</a></div><div class="ttdef"><b>Definição</b> <a href="sistema__equipe_8h_source.html#l00023">sistema_equipe.h:23</a></div></div>
+<div class="ttc" id="aclassSistemaEquipe_html_a180ec3584b8ec0017cab89cb9d44610f"><div class="ttname"><a href="classSistemaEquipe.html#a180ec3584b8ec0017cab89cb9d44610f">SistemaEquipe::contem</a></div><div class="ttdeci">virtual bool contem(const Sistema &amp;outro) const</div><div class="ttdef"><b>Definição</b> <a href="sistema__equipe_8cpp_source.html#l00018">sistema_equipe.cpp:18</a></div></div>
+<div class="ttc" id="aclassSistemaEquipe_html_a5383f772d43951584ab8a91896e33568"><div class="ttname"><a href="classSistemaEquipe.html#a5383f772d43951584ab8a91896e33568">SistemaEquipe::getName</a></div><div class="ttdeci">virtual std::string getName() const</div><div class="ttdef"><b>Definição</b> <a href="sistema__equipe_8cpp_source.html#l00014">sistema_equipe.cpp:14</a></div></div>
+<div class="ttc" id="aclassSistemaEquipe_html_abc95af4773334e39873e6d01f30e44b0"><div class="ttname"><a href="classSistemaEquipe.html#abc95af4773334e39873e6d01f30e44b0">SistemaEquipe::getValue</a></div><div class="ttdeci">virtual int getValue() const</div><div class="ttdef"><b>Definição</b> <a href="sistema__equipe_8cpp_source.html#l00016">sistema_equipe.cpp:16</a></div></div>
+<div class="ttc" id="aclassSistema_html"><div class="ttname"><a href="classSistema.html">Sistema</a></div><div class="ttdef"><b>Definição</b> <a href="i__sistema_8h_source.html#l00012">i_sistema.h:12</a></div></div>
+<div class="ttc" id="aclassSistema_html_ab334c8c97f161b7e032d069d61fc114e"><div class="ttname"><a href="classSistema.html#ab334c8c97f161b7e032d069d61fc114e">Sistema::getValue</a></div><div class="ttdeci">virtual int getValue() const =0</div></div>
+<div class="ttc" id="aconstantes_8h_html"><div class="ttname"><a href="constantes_8h.html">constantes.h</a></div></div>
+<div class="ttc" id="afabrica__urbanfix_8h_html"><div class="ttname"><a href="fabrica__urbanfix_8h.html">fabrica_urbanfix.h</a></div></div>
+<div class="ttc" id="ai__repositorio_8h_html_aec1a8408721134b98f4be92ff398816f"><div class="ttname"><a href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a></div><div class="ttdeci">IRepositorio &amp; repositorio()</div><div class="ttdef"><b>Definição</b> <a href="repositorio_8cpp_source.html#l00166">repositorio.cpp:166</a></div></div>
+<div class="ttc" id="anamespacePorte_html_af720c9e0b8f64b4ee6ceb5cba3daefc4"><div class="ttname"><a href="namespacePorte.html#af720c9e0b8f64b4ee6ceb5cba3daefc4">Porte::LEVE</a></div><div class="ttdeci">const std::string LEVE</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00029">constantes.h:29</a></div></div>
+<div class="ttc" id="anamespaceSituacaoOcorrencia_html_a9bd9b82d3dc130ee523b6c85c117e947"><div class="ttname"><a href="namespaceSituacaoOcorrencia.html#a9bd9b82d3dc130ee523b6c85c117e947">SituacaoOcorrencia::CONFIRMADA</a></div><div class="ttdeci">const std::string CONFIRMADA</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00017">constantes.h:17</a></div></div>
+<div class="ttc" id="arepositorio_8h_html"><div class="ttname"><a href="repositorio_8h.html">repositorio.h</a></div></div>
+<div class="ttc" id="asistema__composto_8h_html"><div class="ttname"><a href="sistema__composto_8h.html">sistema_composto.h</a></div></div>
+<div class="ttc" id="asistema__equipe_8h_html"><div class="ttname"><a href="sistema__equipe_8h.html">sistema_equipe.h</a></div></div>
+<div class="ttc" id="aunit__Composite_8cpp_html_a1a30d5ee6a420c7b608c4e27ba6aef35"><div class="ttname"><a href="unit__Composite_8cpp.html#a1a30d5ee6a420c7b608c4e27ba6aef35">unit_Composite_recusaCiclo</a></div><div class="ttdeci">void unit_Composite_recusaCiclo(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00068">unit_Composite.cpp:68</a></div></div>
+<div class="ttc" id="aunit__Composite_8cpp_html_a2a4604d006b60a0b871dad050cc55897"><div class="ttname"><a href="unit__Composite_8cpp.html#a2a4604d006b60a0b871dad050cc55897">unit_Composite_recusaRepetido</a></div><div class="ttdeci">void unit_Composite_recusaRepetido(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00077">unit_Composite.cpp:77</a></div></div>
+<div class="ttc" id="aunit__Composite_8cpp_html_a2c356814ce5364473fae32a64dad72de"><div class="ttname"><a href="unit__Composite_8cpp.html#a2c356814ce5364473fae32a64dad72de">unit_Composite_compostoVazio</a></div><div class="ttdeci">void unit_Composite_compostoVazio(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00063">unit_Composite.cpp:63</a></div></div>
+<div class="ttc" id="aunit__Composite_8cpp_html_a53a770cef393391c226d803fac506875"><div class="ttname"><a href="unit__Composite_8cpp.html#a53a770cef393391c226d803fac506875">unit_Composite_destruicaoEmQualquerOrdem</a></div><div class="ttdeci">void unit_Composite_destruicaoEmQualquerOrdem(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00094">unit_Composite.cpp:94</a></div></div>
+<div class="ttc" id="aunit__Composite_8cpp_html_a7d1b7033e99c7802c79e01524e5558a1"><div class="ttname"><a href="unit__Composite_8cpp.html#a7d1b7033e99c7802c79e01524e5558a1">unit_Composite_remove</a></div><div class="ttdeci">void unit_Composite_remove(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00086">unit_Composite.cpp:86</a></div></div>
+<div class="ttc" id="aunit__Composite_8cpp_html_aba1d91aa206a45b46d65256f3bfdc4b1"><div class="ttname"><a href="unit__Composite_8cpp.html#aba1d91aa206a45b46d65256f3bfdc4b1">run_unit_tests_Composite</a></div><div class="ttdeci">void run_unit_tests_Composite(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00120">unit_Composite.cpp:120</a></div></div>
+<div class="ttc" id="aunit__Composite_8cpp_html_acb215e1dcf89948fa01c46bd688c6fda"><div class="ttname"><a href="unit__Composite_8cpp.html#acb215e1dcf89948fa01c46bd688c6fda">unit_Composite_fabrica</a></div><div class="ttdeci">void unit_Composite_fabrica(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00109">unit_Composite.cpp:109</a></div></div>
+<div class="ttc" id="aunit__Composite_8cpp_html_ae39d684fad4c90c11902850173519bbd"><div class="ttname"><a href="unit__Composite_8cpp.html#ae39d684fad4c90c11902850173519bbd">unit_Composite_tresNiveis</a></div><div class="ttdeci">void unit_Composite_tresNiveis(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00050">unit_Composite.cpp:50</a></div></div>
+<div class="ttc" id="aunit__Composite_8cpp_html_af49ec8d8ce8d5ad87722ce1c1517d99d"><div class="ttname"><a href="unit__Composite_8cpp.html#af49ec8d8ce8d5ad87722ce1c1517d99d">unit_Composite_folha</a></div><div class="ttdeci">void unit_Composite_folha(void)</div><div class="ttdef"><b>Definição</b> <a href="#l00042">unit_Composite.cpp:42</a></div></div>
+<div class="ttc" id="aunit__Composite_8h_html"><div class="ttname"><a href="unit__Composite_8h.html">unit_Composite.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_6a07fdbc4b50e86806a88566ca8f66e4.html">unit</a></li><li class="navelem"><a href="unit__Composite_8cpp.html">unit_Composite.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -13,5 +13,9 @@ var dir_4daaa68401ba710d3cea2ea94efbecdd =
     [ "servico_ordens_servico.cpp", "servico__ordens__servico_8cpp.html", null ],
     [ "servico_ordens_servico.h", "servico__ordens__servico_8h.html", "servico__ordens__servico_8h" ],
     [ "servico_usuarios.cpp", "servico__usuarios_8cpp.html", null ],
-    [ "servico_usuarios.h", "servico__usuarios_8h.html", "servico__usuarios_8h" ]
+    [ "servico_usuarios.h", "servico__usuarios_8h.html", "servico__usuarios_8h" ],
+    [ "sistema_composto.cpp", "sistema__composto_8cpp.html", null ],
+    [ "sistema_composto.h", "sistema__composto_8h.html", "sistema__composto_8h" ],
+    [ "sistema_equipe.cpp", "sistema__equipe_8cpp.html", null ],
+    [ "sistema_equipe.h", "sistema__equipe_8h.html", "sistema__equipe_8h" ]
 ];

@@ -45,6 +45,9 @@
 // uso do idioma Handle-Body (template Handle<T> / Body)
 #include "unit_HandleBody.h"
 
+// padrão Composite (Sprint 9)
+#include "unit_Composite.h"
+
 /**
  * Executa todos os testes unitários.
  * Entradas: nenhuma.
@@ -88,6 +91,7 @@ int main() {
     run_unit_tests_FabricaUrbanFix();
 
     run_unit_tests_HandleBody();
+    run_unit_tests_Composite();
 
     std::cout << "\nTodos os testes unitarios passaram." << std::endl;
     return 0;

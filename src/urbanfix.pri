@@ -18,6 +18,7 @@ HEADERS += \
     $$PWD/api/i_servico_ocorrencias.h \
     $$PWD/api/i_servico_ordens_servico.h \
     $$PWD/api/i_servico_usuarios.h \
+    $$PWD/api/i_sistema.h \
     $$PWD/api/regra.h \
     $$PWD/dominio/alerta.h \
     $$PWD/dominio/colecao.h \
@@ -44,7 +45,9 @@ HEADERS += \
     $$PWD/servicos/servico.h \
     $$PWD/servicos/servico_ocorrencias.h \
     $$PWD/servicos/servico_ordens_servico.h \
-    $$PWD/servicos/servico_usuarios.h
+    $$PWD/servicos/servico_usuarios.h \
+    $$PWD/servicos/sistema_composto.h \
+    $$PWD/servicos/sistema_equipe.h
 
 SOURCES += \
     $$PWD/dominio/alerta.cpp \
@@ -67,4 +70,6 @@ SOURCES += \
     $$PWD/servicos/servico.cpp \
     $$PWD/servicos/servico_ocorrencias.cpp \
     $$PWD/servicos/servico_ordens_servico.cpp \
-    $$PWD/servicos/servico_usuarios.cpp
+    $$PWD/servicos/servico_usuarios.cpp \
+    $$PWD/servicos/sistema_composto.cpp \
+    $$PWD/servicos/sistema_equipe.cpp

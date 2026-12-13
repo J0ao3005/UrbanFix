@@ -1,4 +1,4 @@
-# Análise de Design Patterns — UrbanFix (Sprints 5 a 8)
+# Análise de Design Patterns — UrbanFix (Sprints 5 a 9)
 
 Este documento descreve os padrões de projeto aplicados na arquitetura em camadas do **UrbanFix** (`core/` como DLL, `gui/` em Qt Widgets e `tests/` em QTest), detalhando a motivação arquitetural e as classes concretas do repositório.
 
@@ -85,7 +85,7 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
 ## 10. Handle-Body / Bridge (Sprint 8)
 * **Onde está aplicado:** em todas as classes concretas de `src/dominio`, `src/persistencia` e
   `src/servicos`. O template `Handle<T>` e a classe `Body` (contagem de referências) estão em
-  `src/dominio/handle_body.h`, fornecido pelo professor e usado sem alterações. Cada classe `X` é o
+  `src/dominio/handle_body.h`, fornecido pelo professor; a lógica não foi alterada (só saiu o `<T>` redundante de construtores e destrutor, inválido no C++20). Cada classe `X` é o
   *handle* (`X : public Handle<XBody>`) e `XBody : public Body` é o *corpo*, no mesmo `.h/.cpp`.
 * **Como funciona:** o handle mantém a API pública e delega ao corpo (`pImpl_`). Copiar ou atribuir um
   handle divide o corpo e soma uma referência; o corpo some junto com o último handle. Os construtores com
@@ -96,4 +96,21 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
 * **Motivação:** separar a abstração usada pelos clientes da implementação, que pode mudar sem afetar
   quem usa a classe, e tornar barata a cópia dos objetos de valor guardados em vetores e coleções.
 * **Teste:** `test/unit/unit_HandleBody.cpp` (inclui o exemplo `System`/`SystemHandle` do professor).
+
+## 11. Composite (Sprint 9)
+* **Onde está aplicado:** `Sistema` (`src/api/i_sistema.h`) é o *componente*; `SistemaEquipe`
+  (`src/servicos/sistema_equipe.*`) é a *folha*, o subsistema de uma equipe de campo; `SistemaComposto`
+  (`src/servicos/sistema_composto.*`, interface `ISistemaComposto`) é o *composto*, que guarda outros
+  `Sistema`, folhas ou compostos, em quantos níveis forem necessários.
+* **Como funciona:** o cliente trata qualquer sistema pela interface `Sistema`. `getValue()` de uma folha
+  conta as ocorrências ativas da sua equipe; o de um composto soma, recursivamente, o `getValue()` dos
+  subsistemas. `add` recusa um sistema que já pertence a outro composto ou que formaria ciclo, então a
+  estrutura é sempre uma árvore.
+* **Junto com os padrões anteriores:** folha e composto também seguem o Handle-Body da Sprint 8
+  (`SistemaEquipeBody`, `SistemaCompostoBody`) e são criados pela fábrica abstrata da Sprint 7
+  (`criarSistemaEquipe`, `criarSistemaComposto`), que é dona deles.
+* **Motivação:** montar sistemas de sistemas (por exemplo, cidade → regiões → equipes) e consultá-los
+  todos do mesmo jeito, sem o cliente precisar saber se está falando com um sistema simples ou composto.
+* **Teste:** `test/unit/unit_Composite.cpp` (folha, três níveis, composto vazio, ciclo, repetido,
+  remoção, destruição em qualquer ordem e criação pela fábrica).
 

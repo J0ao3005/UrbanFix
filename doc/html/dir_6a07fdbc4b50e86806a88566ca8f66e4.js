@@ -7,6 +7,8 @@ var dir_6a07fdbc4b50e86806a88566ca8f66e4 =
     [ "unit_Alerta.h", "unit__Alerta_8h.html", "unit__Alerta_8h" ],
     [ "unit_Colecao.cpp", "unit__Colecao_8cpp.html", "unit__Colecao_8cpp" ],
     [ "unit_Colecao.h", "unit__Colecao_8h.html", "unit__Colecao_8h" ],
+    [ "unit_Composite.cpp", "unit__Composite_8cpp.html", "unit__Composite_8cpp" ],
+    [ "unit_Composite.h", "unit__Composite_8h.html", "unit__Composite_8h" ],
     [ "unit_Consulta.cpp", "unit__Consulta_8cpp.html", "unit__Consulta_8cpp" ],
     [ "unit_Consulta.h", "unit__Consulta_8h.html", "unit__Consulta_8h" ],
     [ "unit_DadosOcorrencia.cpp", "unit__DadosOcorrencia_8cpp.html", "unit__DadosOcorrencia_8cpp" ],

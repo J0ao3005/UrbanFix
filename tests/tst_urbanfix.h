@@ -12,6 +12,7 @@ private slots:
     void dllRegistraOcorrenciaEExecutaOS();
     void guiRegistraOcorrenciaAtualizaTabela();
     void guiBloqueiaExecucaoSemEquipeValida();
+    void handleBodyCicloDeVidaDaFachada();
 };
 
 #endif // TST_URBANFIX_H

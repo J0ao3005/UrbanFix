@@ -120,4 +120,24 @@ void TstUrbanFix::guiBloqueiaExecucaoSemEquipeValida() {
     QCOMPARE(tabelaHistorico->rowCount(), 0);
 }
 
+// Handle-Body na fachada da DLL (Sprint 8). O body fica escondido na DLL, então o teste
+// observa o efeito: cada handle tem o seu body, e destruir um não afeta o outro.
+void TstUrbanFix::handleBodyCicloDeVidaDaFachada() {
+    INucleoUrbanFix *a = criarNucleoUrbanFix();
+    INucleoUrbanFix *b = criarNucleoUrbanFix();
+    QVERIFY(a != nullptr && b != nullptr && a != b);
+
+    // a sessão pertence ao body de "a": o body de "b" não a conhece
+    const int sessaoA = a->abrirSessaoSistema();
+    QVERIFY(a->gerarAlertasPendencia(sessaoA));
+    QVERIFY(!b->gerarAlertasPendencia(sessaoA));
+
+    destruirNucleoUrbanFix(a);                    // libera o handle, o body e as sessões dele
+
+    const int sessaoB = b->abrirSessaoSistema();
+    QVERIFY(sessaoB > 0);
+    QVERIFY(b->gerarAlertasPendencia(sessaoB));
+    destruirNucleoUrbanFix(b);
+}
+
 QTEST_MAIN(TstUrbanFix)

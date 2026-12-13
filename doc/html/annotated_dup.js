@@ -30,6 +30,7 @@ var annotated_dup =
     [ "IServicoOcorrencias", "classIServicoOcorrencias.html", "classIServicoOcorrencias" ],
     [ "IServicoOrdensServico", "classIServicoOrdensServico.html", "classIServicoOrdensServico" ],
     [ "IServicoUsuarios", "classIServicoUsuarios.html", "classIServicoUsuarios" ],
+    [ "ISistemaComposto", "classISistemaComposto.html", "classISistemaComposto" ],
     [ "Iterador", "classIterador.html", "classIterador" ],
     [ "IteradorBody", "classIteradorBody.html", "classIteradorBody" ],
     [ "Ocorrencia", "classOcorrencia.html", "classOcorrencia" ],
@@ -51,6 +52,11 @@ var annotated_dup =
     [ "ServicoUsuariosBody", "classServicoUsuariosBody.html", "classServicoUsuariosBody" ],
     [ "Sessao", "classSessao.html", "classSessao" ],
     [ "SessaoBody", "classSessaoBody.html", "classSessaoBody" ],
+    [ "Sistema", "classSistema.html", "classSistema" ],
+    [ "SistemaComposto", "classSistemaComposto.html", "classSistemaComposto" ],
+    [ "SistemaCompostoBody", "classSistemaCompostoBody.html", "classSistemaCompostoBody" ],
+    [ "SistemaEquipe", "classSistemaEquipe.html", "classSistemaEquipe" ],
+    [ "SistemaEquipeBody", "classSistemaEquipeBody.html", "classSistemaEquipeBody" ],
     [ "Usuario", "classUsuario.html", "classUsuario" ],
     [ "UsuarioBody", "classUsuarioBody.html", "classUsuarioBody" ]
 ];
