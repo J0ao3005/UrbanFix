@@ -1,0 +1,28 @@
+<map id="core/include/i_nucleo_urbanfix.h" name="core/include/i_nucleo_urbanfix.h">
+<area shape="rect" id="Node000001" title="Fronteira pública do componente de LÓGICA DE NEGÓCIO (DLL UrbanFixCore)." alt="" coords="419,5,577,50"/>
+<area shape="rect" id="Node000002" href="$framework__urbanfix_8h.html" title="INVERSÃO DE CONTROLE em tempo de compilação: o framework UrbanFix (Sprint 10)." alt="" coords="16,98,191,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="403,53,193,101,191,96,406,48"/>
+<area shape="rect" id="Node000006" href="$nucleo__urbanfix__impl_8cpp.html" title="Implementação da fachada INucleoUrbanFix (DLL UrbanFixCore, lógica de negócio)." alt="" coords="215,98,394,143"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="436,58,352,100,350,95,440,56"/>
+<area shape="rect" id="Node000007" href="$janela__principal_8h.html" title="Fronteira pública do componente de APRESENTAÇÃO (DLL UrbanFixGUI)." alt="" coords="418,106,578,134"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="500,63,500,107,496,105,497,68"/>
+<area shape="rect" id="Node000008" href="$mainwindow_8h.html" title="Janela principal do UrbanFix (componente de APRESENTAÇÃO, DLL UrbanFixGUI)." alt="" coords="490,191,629,218"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="556,56,577,75,593,97,598,123,593,149,583,173,571,192,568,188,578,170,588,147,593,123,588,99,573,78,555,62"/>
+<area shape="rect" id="Node000011" href="$tst__aceitacao_8h.html" title="Testes de ACEITAÇÃO no nível da GUI (QTest), escritos como cenários BDD." alt="" coords="653,106,810,134"/>
+<area shape="poly" id="edge12_Node000001_Node000011" title=" " alt="" coords="568,53,700,106,695,106,568,59"/>
+<area shape="rect" id="Node000003" href="$aplicacao__urbanfix_8h.html" title="A aplicação UrbanFix: ganchos do framework e RAIZ DE COMPOSIÇÃO das 3 camadas." alt="" coords="241,191,424,218"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="179,146,298,189,294,191,178,151"/>
+<area shape="rect" id="Node000005" href="$tst__componentes_8cpp.html" title="Testes das DLLs UrbanFixDados e UrbanFixCore e do FrameworkUrbanFix." alt="" coords="5,191,202,218"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="105,156,106,191,101,189,102,161"/>
+<area shape="rect" id="Node000004" href="$app_2main_8cpp.html" title="Ponto de entrada do executável UrbanFix (exe + 3 DLLs)." alt="" coords="278,266,388,294"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="335,232,335,268,331,264,331,236"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="460,141,360,193,358,188,455,142"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="518,144,552,191,547,190,516,149"/>
+<area shape="rect" id="Node000009" href="$mainwindow_8cpp.html" title="Comportamento da janela principal (componente de apresentação)." alt="" coords="442,266,597,294"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="547,231,528,268,525,264,543,234"/>
+<area shape="rect" id="Node000010" href="$tst__aceitacao_8cpp.html" title="Cenários BDD de aceitação executados na GUI com QTest." alt="" coords="620,266,792,294"/>
+<area shape="poly" id="edge10_Node000008_Node000010" title=" " alt="" coords="600,223,683,266,678,266,599,228"/>
+<area shape="poly" id="edge14_Node000011_Node000010" title=" " alt="" coords="729,148,710,268,706,264,725,151"/>
+<area shape="rect" id="Node000012" href="$tests_2main_8cpp.html" title="Executa as duas suítes QTest: componentes e aceitação da GUI." alt="" coords="744,191,861,218"/>
+<area shape="poly" id="edge13_Node000011_Node000012" title=" " alt="" coords="754,144,794,191,789,190,752,148"/>
+</map>

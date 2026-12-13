@@ -9,6 +9,7 @@
 #include "constantes.h"
 #include "i_repositorio.h"
 #include "repositorio.h"
+#include "acesso_dados_memoria.h"
 
 // Testes da INTERFACE IRepositorio: cada operação é chamada SOMENTE pela interface
 // (IRepositorio&, obtida pela função global repositorio()), verificando o contrato
@@ -196,11 +197,41 @@ void unit_IRepositorio_hasOpenPending(void) {
     i.clear();
 }
 
+void unit_IRepositorio_setStorage(void) {
+    IRepositorio& i = r();
+    AcessoDadosMemoria fechado(false);
+    assert(!i.setStorage(&fechado));  // banco que não abriu é recusado
+
+    AcessoDadosMemoria db;
+    assert(i.setStorage(&db));
+    i.addUser(Usuario(i.newId(), DadosUsuario("Ana", Data(1990, 1, 1), "Comunidade", Papel::CIDADAO)));
+    assert(db.usuarios().listar().size() == 1 && db.usuarios().listar()[0].nome == "Ana");
+
+    // reconectar o mesmo banco recarrega o que foi gravado
+    i.setStorage(0);
+    i.clear();
+    assert(i.users().empty() && i.setStorage(&db) && i.users().size() == 1);
+    assert(i.setStorage(0));
+    i.clear();
+}
+
+void unit_IRepositorio_storage(void) {
+    IRepositorio& i = r();
+    assert(i.storage() == 0);
+    AcessoDadosMemoria db;
+    i.setStorage(&db);
+    assert(i.storage() == &db);
+    i.setStorage(0);
+    assert(i.storage() == 0);
+}
+
 void run_unit_tests_IRepositorio(void) {
     unit_IRepositorio_constructor();
     unit_IRepositorio_destructor();
     unit_IRepositorio_clear();
     unit_IRepositorio_newId();
+    unit_IRepositorio_setStorage();
+    unit_IRepositorio_storage();
     unit_IRepositorio_users();
     unit_IRepositorio_occurrences();
     unit_IRepositorio_executions();
@@ -222,5 +253,5 @@ void run_unit_tests_IRepositorio(void) {
     unit_IRepositorio_teamExists();
     unit_IRepositorio_hasActiveService();
     unit_IRepositorio_hasOpenPending();
-    aprovado("IRepositorio", 25);
+    aprovado("IRepositorio", 27);
 }

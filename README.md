@@ -1,4 +1,11 @@
-# UrbanFix — Sprints 3 a 9
+# UrbanFix — Sprints 3 a 10
+
+**Sprint 10 (segunda medição):** **exe + 3 DLLs** fracamente acopladas, uma por camada
+(`UrbanFixDados` acesso a dados, `UrbanFixCore` lógica de negócio, `UrbanFixGUI` apresentação),
+ligadas por **injeção de dependência**; **inversão de controle em tempo de compilação** (framework em
+template que controla o fluxo e é customizado por ganchos CRTP e por uma classe de política);
+**banco relacional SQLite** com **Data Mapper**; testes de aceitação **BDD** no nível funcional
+(`make bdd`) e **QTest** no nível da GUI. Veja a seção "Sprint 10" abaixo.
 
 **Sprint 9:** padrão **Composite**: um `Sistema` pode ser formado por outros sistemas, em quantos níveis
 forem necessários (`src/api/i_sistema.h`, `src/servicos/sistema_composto.*` e `sistema_equipe.*`), com
@@ -16,7 +23,7 @@ apresentação em `src/main.cpp`), **componentização** (o núcleo é compilado
 **Sprint 6:** API definida por **interfaces separadas das classes concretas** (`src/api/i_*.h` + fábrica em
 `src/servicos/fabrica.h`) e **testes unitários por classe e por método** (`test/unit/unit_<Classe>.h/.cpp`).
 
-Arquitetura em camadas com **DLL (`UrbanFixCore.dll`)**, **interface gráfica em Qt Widgets (`UrbanFixGUI.exe`)**, **testes automatizados com `QTest` (`UrbanFixGuiTests.exe`)** e **documentação de Design Patterns**, além das classes concretas na **forma canônica**, **testes funcionais** e **documentação em Doxygen** do núcleo do UrbanFix (Sistema Integrado de Logística para Reparos Públicos).
+Arquitetura em 3 camadas com **executável `UrbanFix.exe` + DLLs `UrbanFixDados`, `UrbanFixCore` e `UrbanFixGUI`**, **interface gráfica em Qt Widgets (Qt Designer)**, **banco SQLite**, **testes automatizados com `QTest` (`UrbanFixGuiTests.exe`) e BDD** e **documentação de Design Patterns**, além das classes concretas na **forma canônica**, **testes funcionais** e **documentação em Doxygen** do núcleo do UrbanFix (Sistema Integrado de Logística para Reparos Públicos).
 
 Autores: João Vitor Coelho Oliveira, Samara Paloma Lopes Augusto Ribeiro,
 Luiza Oliveira Magalhães de Souza, Lourrane Lindsay Alves Evaristo.
@@ -25,35 +32,111 @@ Luiza Oliveira Magalhães de Souza, Lourrane Lindsay Alves Evaristo.
 
 ```text
 UrbanFix/
-├── Urbanfix.pro                 projeto unificado qmake (TEMPLATE = subdirs: core, gui, tests)
-├── bin/                         componente libUrbanFix.a e executáveis (urbanfix, funcional_tests, unit_tests)
-├── core/                        módulo de núcleo (gera UrbanFixCore.dll e libUrbanFixCore.a)
-│   ├── include/                 interface pública desacoplada (i_nucleo_urbanfix.h, urbanfix_global.h)
+├── Urbanfix.pro                 projeto qmake (subdirs: dados, core, gui, app, tests)
+├── componentes.pri              ligação com as 3 DLLs (usado por app/ e tests/)
+├── dados/                       DLL UrbanFixDados - ACESSO A DADOS (Sprint 10)
+│   ├── include/                 fronteira: fabrica_acesso_dados.h (criarAcessoDadosSqlite)
+│   ├── src/                     ConexaoBanco (singleton), Data Mappers (mapeadores_sql), AcessoDadosSqlite
+│   └── dados.pro                Qt SQL (QSQLITE); não conhece o negócio
+├── core/                        DLL UrbanFixCore - LÓGICA DE NEGÓCIO
+│   ├── include/                 fronteira: i_nucleo_urbanfix.h (fachada e DTOs) e framework_urbanfix.h (IoC)
 │   ├── src/                     só a fachada da DLL (nucleo_urbanfix_impl.cpp)
-│   └── core.pro                 qmake da DLL: inclui ../src/urbanfix.pri (camadas, sem cópia)
-├── gui/                         módulo de interface gráfica em Qt Widgets (UrbanFixGUI.exe)
-│   ├── mainwindow.ui            telas em abas criadas no Qt Designer
-│   ├── mainwindow.h/.cpp        conexão de sinais/slots e atualização de tabelas/SLA/alertas
-│   ├── main.cpp                 ponto de entrada da aplicação desktop
-│   └── gui.pro                  configuração qmake da GUI
-├── tests/                       módulo de testes automatizados com QTest (UrbanFixGuiTests.exe)
-│   ├── tst_urbanfix.h/.cpp      casos de teste da DLL e interação de GUI
-│   └── tests.pro                configuração qmake com testlib
+│   └── core.pro                 inclui ../src/urbanfix.pri (camadas, sem cópia)
+├── gui/                         DLL UrbanFixGUI - APRESENTAÇÃO
+│   ├── mainwindow.ui            telas em abas criadas no Qt Designer (inclui a aba Sistemas)
+│   ├── mainwindow.h/.cpp        janela; recebe o núcleo INJETADO no construtor
+│   ├── janela_principal.h       fronteira: criarJanelaPrincipal(nucleo)
+│   └── gui.pro                  não é ligada à DLL de negócio (só usa a interface)
+├── app/                         EXECUTÁVEL UrbanFix (raiz de composição)
+│   ├── aplicacao_urbanfix.h     ganchos do framework: cria os dados, apresenta a janela
+│   ├── politica_ouro_preto.h    regras escolhidas em tempo de compilação
+│   └── main.cpp                 entrega o controle ao framework
+├── tests/                       QTest (UrbanFixGuiTests)
+│   ├── tst_componentes.*        DLLs de dados e de negócio e o framework
+│   ├── tst_aceitacao.*          cenários BDD de aceitação executados na GUI
+│   └── bdd_qtest.h              passos Dado/Quando/Entao
 ├── doc/                         documentação HTML/Doxygen e design_patterns.md
-├── src/                         núcleo do produto, organizado em CAMADAS (Sprint 7)
-│   ├── main.cpp                 apresentação: aplicação de console (só vê api e dominio)
-│   ├── api/                     interfaces dos serviços, Regra, Consulta e a fábrica abstrata IFabricaUrbanFix
-│   ├── dominio/                 objetos de valor (Data, Usuario, Ocorrencia...), Colecao, utilitarios e o template handle_body.h (Sprint 8)
-│   ├── servicos/                classes concretas dos serviços, regra de capacidade e fábricas concretas
-│   ├── persistencia/            IRepositorio e o singleton Repositorio
-│   └── urbanfix.pri             lista única dos arquivos do componente (usada pelo core.pro)
+├── src/                         código do negócio, organizado em CAMADAS (Sprint 7)
+│   ├── main.cpp                 apresentação de console (só vê api e dominio)
+│   ├── api/                     interfaces dos serviços, Regra, Consulta, Sistema e a fábrica abstrata
+│   ├── dominio/                 objetos de valor (Data, Usuario, Ocorrencia...), Colecao, handle_body.h
+│   ├── servicos/                serviços, regra de capacidade, Composite e fábricas concretas
+│   ├── persistencia/            IRepositorio/Repositorio, i_acesso_dados.h (contrato com a DLL de dados)
+│   │                            e conversor_registros (entidade <-> registro)
+│   └── urbanfix.pri             lista única dos arquivos do negócio (usada pelo core.pro)
 ├── test/
+│   ├── apoio/                   acesso_dados_memoria.h (dublê do banco para os testes sem Qt)
+│   ├── bdd/                     cenários BDD funcionais: features/*.feature (Gherkin) + passos em C++
 │   ├── funcional/               main.cpp, funcional_tests.h, funcional_tests.cpp
-│   └── unit/                    main.cpp, unit_tests.h/.cpp (funções globais),
-│                                unit_<Classe>.h/.cpp (uma dupla por classe), cenario_teste.h/.cpp
+│   └── unit/                    unit_tests.h/.cpp (funções globais), unit_<Classe>.h/.cpp, cenario_teste.h/.cpp
 ├── Doxyfile                     configuração do Doxygen e Graphviz
-└── Makefile                     compila o componente bin/libUrbanFix.a e liga o produto e os testes a ele
+└── Makefile                     negócio sem Qt: bin/libUrbanFix.a, produto de console e testes (unit, funcional, bdd)
 ```
+
+## Sprint 10 — Arquitetura em 3 camadas, IoC, injeção e banco de dados
+
+### Critérios da segunda medição
+
+| Critério | Onde está |
+|---|---|
+| 1. Documentação de código completa | Doxygen em todos os módulos (`Doxyfile`: `src test core dados gui app tests`); cada classe, método e arquivo novo tem `\file`/`\brief` e Entradas/Saída |
+| 2. Interfaces gráficas funcionais | `gui/mainwindow.ui` (Qt Designer): sessão, ocorrências, OS/SLA/alertas, usuários e a nova aba **Sistemas (Composite)** |
+| 3. Interfaces de código separadas | `src/api/i_*.h`, `src/persistencia/i_repositorio.h`, `src/persistencia/i_acesso_dados.h`, `core/include/i_nucleo_urbanfix.h`, `gui/janela_principal.h` |
+| 4. Inversão de controle em tempo de compilação | `core/include/framework_urbanfix.h`: `FrameworkUrbanFix<Aplicacao, Politica>` controla o fluxo; a aplicação customiza por ganchos (CRTP) e pela política (`app/politica_ouro_preto.h`), validada por `static_assert` |
+| 5. Injeção de objetos, 3 camadas em exe + 3 DLLs | `UrbanFix` (exe) → `UrbanFixDados` injetado em `UrbanFixCore` (`criarNucleoUrbanFixCom`) → núcleo injetado em `UrbanFixGUI` (`criarJanelaPrincipal`) |
+| 6. Patterns | Singleton (`ConexaoBanco`, `Repositorio`), Abstract Factory (`IFabricaUrbanFix`) e Factory Method (fronteiras das DLLs), Composite (`Sistema`), **Data Mapper** (`IMapeador<R>`, `MapeadorSql<R>`) |
+| 7. Banco relacional | SQLite pelo Qt SQL (`QSQLITE`), 5 tabelas com chaves primárias e estrangeiras (`dados/src/conexao_banco.cpp`) |
+| 8a. BDD no nível funcional | `test/bdd/features/*.feature` (Gherkin em português) + `make bdd` (11 cenários, 37 passos) |
+| 8b. QTest no nível de aceitação (GUI) | `tests/tst_aceitacao.cpp`: 7 cenários Dado/Quando/Então dirigindo a janela, com banco SQLite temporário |
+
+### As 3 camadas e a injeção
+
+```text
+              UrbanFix.exe  (app/: raiz de composição, FrameworkUrbanFix)
+              |  cria            |  injeta dados + regras       |  injeta o núcleo
+              v                  v                              v
+   UrbanFixDados.dll  <----  UrbanFixCore.dll  <-----------  UrbanFixGUI.dll
+   (IAcessoDados)            (INucleoUrbanFix)                (janela Qt)
+   SQLite, Data Mappers      serviços, regras, Composite      Qt Designer
+```
+
+* **Fraco acoplamento:** cada DLL só conhece **interfaces** das outras. A DLL de negócio não é ligada à de
+  dados (só usa `IAcessoDados`), e a DLL de apresentação não é ligada à de negócio (só usa
+  `INucleoUrbanFix`, por chamadas virtuais). Só o executável conhece as três.
+* **Injeção:** o acesso a dados entra no núcleo por `criarNucleoUrbanFixCom(dados, regras)` e, dentro dele, no
+  repositório por `IRepositorio::setStorage(dados)`; o núcleo entra na janela pelo construtor
+  `MainWindow(INucleoUrbanFix*)`.
+* **Persistência:** o `Repositorio` continua sendo a área de trabalho das regras; ao receber o banco ele
+  carrega tudo e, a cada gravação, grava também no banco (os ids continuam depois do maior id salvo).
+
+### Inversão de controle em tempo de compilação
+
+```cpp
+// app/aplicacao_urbanfix.h
+class AplicacaoUrbanFix : public FrameworkUrbanFix<AplicacaoUrbanFix, PoliticaOuroPreto> {
+public:
+    IAcessoDados* criarAcessoDados();          // gancho: o banco desta aplicação
+    void liberarAcessoDados(IAcessoDados*);   // gancho
+    int apresentar(INucleoUrbanFix& nucleo);  // gancho obrigatório: a janela
+};
+```
+
+O `executar()` do framework decide a ordem (criar dados → criar o núcleo com os dados e as regras injetados →
+preparar dados → apresentar → liberar). Tudo é resolvido pelo compilador: sem o gancho obrigatório
+`apresentar` o programa não compila, e uma política inválida (por exemplo `PRAZO_SLA_HORAS = 0`) é recusada
+por `static_assert`. Trocar a política (5 ativas / 1 pesado / 48 h) muda as regras do núcleo sem mexer nele.
+
+### Banco de dados
+
+| Tabela | Chave | Data Mapper |
+|---|---|---|
+| `usuarios` | `id` | `MapeadorUsuarios` |
+| `ocorrencias` | `id` (FK `id_cidadao`) | `MapeadorOcorrencias` |
+| `execucoes` | `id_ocorrencia` (FK) | `MapeadorExecucoes` |
+| `pendencias_sla` | `id` | `MapeadorPendencias` |
+| `alertas` | `id_destinatario` + `id_pendencia` | `MapeadorAlertas` |
+
+O arquivo padrão é `urbanfix.db`, na pasta do executável (ou o informado: `UrbanFix meu.db`).
 
 ## Sprint 9 — Composite
 
@@ -86,7 +169,7 @@ Cada classe concreta virou um par **handle + corpo** (`X` e `XBody`, no mesmo `.
 | Referência / mutáveis | `Sessao`, `ExecucaoOS`, `PendenciaSLA`, `Colecao<T>`, `Iterador<T>` → `...Body` |
 | Serviços | `Servico` → `ServicoBody`; `ServicoUsuarios`, `ServicoOcorrencias`, `ServicoOrdensServico` → corpos que herdam de `ServicoBody` |
 | Demais | `RegraCapacidadeEquipe`, `Repositorio` (singleton), `FabricaUrbanFix` → `...Body` |
-| Fachada da DLL | `NucleoUrbanFixImpl` → `NucleoUrbanFixImplBody` (`core/src/nucleo_urbanfix_impl.cpp`), testada em `tests/tst_urbanfix.cpp` |
+| Fachada da DLL | `NucleoUrbanFixImpl` → `NucleoUrbanFixImplBody` (`core/src/nucleo_urbanfix_impl.cpp`), testada em `tests/tst_componentes.cpp` |
 
 ### Faz sentido aplicar às interfaces?
 
@@ -210,7 +293,7 @@ e a fachada da DLL (`NucleoUrbanFixImpl`) — incluem **somente as interfaces** 
   `visaoTotal`, `papelCadastravel`, `papelComEquipe`, `porteValido`, `situacaoExecucaoValida`, `aparar`,
   `textoParaData`), usadas pelos serviços, pelo console e pela DLL.
 
-## Testes unitários (Sprints 6 e 7)
+## Testes unitários (Sprints 6 a 10)
 
 Convenção do enunciado, seguida à risca:
 
@@ -228,13 +311,13 @@ Convenção do enunciado, seguida à risca:
 
 | Grupo | Arquivos `unit_*.cpp` | Testes |
 |---|---|---|
-| Funções globais | `unit_tests` | 14 |
+| Funções globais | `unit_tests` (inclui a conversão entidade <-> registro) | 22 |
 | Objetos de valor | `Data` (22), `DadosUsuario` (9), `Usuario` (9), `Sessao` (6), `DadosOcorrencia` (14), `Ocorrencia` (10), `ExecucaoOS` (12), `PendenciaSLA` (9), `Alerta` (6), `FiltroOcorrencia` (8), `FiltroHistorico` (8), `FiltroAlerta` (4), `Colecao` (10), `Iterador` (6) | 133 |
-| Interfaces | `Regra` (3), `Consulta` (3), `IRepositorio` (25), `IServico` (4), `IServicoUsuarios` (4), `IServicoOcorrencias` (5), `IServicoOrdensServico` (11), `IFabricaUrbanFix` (7) | 62 |
-| Classes concretas | `RegraCapacidadeEquipe` (5), `Repositorio` (26), `Servico` (6), `ServicoUsuarios` (4), `ServicoOcorrencias` (5), `ServicoOrdensServico` (11), `FabricaUrbanFix` (7) | 64 |
+| Interfaces | `Regra` (3), `Consulta` (3), `IRepositorio` (27), `IServico` (4), `IServicoUsuarios` (4), `IServicoOcorrencias` (5), `IServicoOrdensServico` (13), `IFabricaUrbanFix` (7) | 66 |
+| Classes concretas | `RegraCapacidadeEquipe` (5), `Repositorio` (28), `Servico` (6), `ServicoUsuarios` (4), `ServicoOcorrencias` (5), `ServicoOrdensServico` (13), `FabricaUrbanFix` (7) | 68 |
 | Handle-Body (Sprint 8) | `HandleBody` (16) | 16 |
 | Composite (Sprint 9) | `Composite` (8) | 8 |
-| **Total** | 29 classes + funções globais + HandleBody + Composite | **297** |
+| **Total** | 29 classes + funções globais + HandleBody + Composite | **313** |
 
 Os métodos privados (`ServicoOrdensServico::prepare`, `commit` e `history`) são cobertos pelos testes dos
 métodos públicos que os chamam; os protegidos de `Servico` (`session`, `user`) são testados por uma subclasse
@@ -242,52 +325,58 @@ de teste. Cada `.cpp` de teste começa com `#undef NDEBUG`, para que os `assert`
 
 ## Como compilar e rodar
 
-### Núcleo, produto e testes de console (Linux ou Windows/MinGW)
+### Negócio, produto de console e testes sem Qt (Linux ou Windows/MinGW)
 
 ```bash
-make                   # compila o componente bin/libUrbanFix.a e os três executáveis   (Windows: mingw32-make)
-make lib               # compila só o componente
-make unit              # roda os testes unitários
-make funcional         # roda os testes funcionais
-make test              # roda os dois
-./bin/urbanfix         # aplicação (opção 4 carrega usuários de demonstração)
+make                   # compila bin/libUrbanFix.a, o produto de console e os testes   (Windows: mingw32-make)
+make unit              # testes unitários
+make funcional         # testes funcionais
+make bdd               # cenários BDD (Dado/Quando/Então) de test/bdd/features
+make test              # roda os três
+./bin/urbanfix         # aplicação de console (opção 4 carrega usuários de demonstração)
 make clean             # apaga os executáveis
 ```
 
-### Arquitetura Qt / DLL (Windows / MinGW)
+### Aplicação Qt: exe + 3 DLLs e QTest
 
-O qmake gera o Makefile com outro nome (`Makefile.qt`, ignorado pelo Git), para não sobrescrever o
-`Makefile` do núcleo:
+O qmake gera o Makefile com outro nome (`Makefile.qt`), para não sobrescrever o `Makefile` acima.
 
-```powershell
-# Na raiz do repositório
-qmake -o Makefile.qt Urbanfix.pro
-mingw32-make -f Makefile.qt
+Linux (Qt 6; com Qt 5 use `qmake`):
 
-# Copiar a DLL gerada para as pastas de execução da GUI e dos testes
-Copy-Item "core\release\UrbanFixCore.dll" "gui\release\"
-Copy-Item "core\release\UrbanFixCore.dll" "tests\release\"
-
-# Rodar a suíte automatizada QTest
-.\tests\release\UrbanFixGuiTests.exe
-
-# Rodar a interface gráfica
-.\gui\release\UrbanFixGUI.exe
+```bash
+mkdir -p ~/build-urbanfix && cd ~/build-urbanfix
+qmake6 -o Makefile.qt /caminho/do/UrbanFix/Urbanfix.pro
+make -f Makefile.qt -j4
+QT_QPA_PLATFORM=offscreen ./tests/UrbanFixGuiTests   # QTest (sem abrir janelas)
+./app/UrbanFix                                        # aplicação
 ```
 
-O núcleo e os testes compilam sem avisos em C++98, C++11 e C++17 (g++ e clang++, `-Wall -Wextra -pedantic`)
+Windows (MinGW): as três DLLs são copiadas para a pasta do executável e dos testes automaticamente.
+
+```powershell
+qmake -o Makefile.qt Urbanfix.pro
+mingw32-make -f Makefile.qt
+.\tests\release\UrbanFixGuiTests.exe
+.\app\release\UrbanFix.exe
+```
+
+O negócio e os testes sem Qt compilam sem avisos em C++98, C++11, C++17 e C++20 (g++ e clang++, `-Wall -Wextra -pedantic`)
 e passam limpos com AddressSanitizer/UBSan.
 
-## Design Patterns (Sprints 5 a 9)
+## Design Patterns (Sprints 5 a 10)
 
 A análise detalhada está em `doc/design_patterns.md`. Os principais padrões aplicados são:
 
+* **Inversão de controle e injeção de dependência (Sprint 10):** `FrameworkUrbanFix<Aplicacao, Politica>` (Template Method por CRTP + política em tempo de compilação) e a injeção dados → negócio → apresentação.
+* **Data Mapper (Sprint 10):** `IMapeador<R>` / `MapeadorSql<R>` e um mapeador por tabela (`dados/src/mapeadores_sql.*`); a conversão entidade <-> registro fica em `src/persistencia/conversor_registros.*`.
+* **Singleton (Sprint 10):** `ConexaoBanco` (`dados/src/conexao_banco.*`), a única conexão com o SQLite.
+* **Composite (Sprint 9):** `Sistema`, `SistemaEquipe` e `SistemaComposto`; exibido na aba Sistemas da GUI.
 * **Handle-Body / Bridge (Sprint 8):** `Handle<T>` e `Body` (`src/dominio/handle_body.h`), aplicados em todas as classes concretas (`X` é o handle, `XBody` é o corpo).
 * **Camadas (Layers) e Abstract Factory (Sprint 7):** `src/api`, `src/dominio`, `src/servicos`, `src/persistencia`; `IFabricaUrbanFix` / `FabricaUrbanFix`.
 * **Interface / Implementação + Fábrica (Sprint 6):** `src/api/i_*.h`, `src/servicos/fabrica.h` e `repositorio()`.
-* **Singleton:** `Repositorio` (`src/persistencia/repositorio.*`) como fonte única dos dados em memória.
+* **Singleton:** `Repositorio` (`src/persistencia/repositorio.*`) como área de trabalho única das regras (grava no banco injetado).
 * **Facade:** `INucleoUrbanFix` (`core/include/i_nucleo_urbanfix.h`) e `NucleoUrbanFixImpl` (`core/src/nucleo_urbanfix_impl.cpp`) orquestrando os serviços sem vazar tipos internos para a `gui/` ou `tests/`.
-* **Factory Method:** `criarNucleoUrbanFix()` e `destruirNucleoUrbanFix(...)` exportados com `extern "C"` na fronteira da DLL.
+* **Factory Method:** `criarAcessoDadosSqlite`, `criarNucleoUrbanFix(Com)` e `criarJanelaPrincipal`, as funções de criação exportadas na fronteira de cada DLL.
 * **Strategy / Specification:** `Regra<T>` e `RegraCapacidadeEquipe` (`src/servicos/regra_capacidade_equipe.*`), plugada em `ServicoOcorrencias`.
 * **Iterator:** `Colecao<T>` e `Iterador<T>` (`src/dominio/colecao.h`) sobre os resultados de `Consulta<T, F>`.
 * **Observer:** sinais e slots do Qt conectando controles do `mainwindow.ui` aos slots da `MainWindow`.
@@ -345,7 +434,9 @@ comentário e os passos das validações estão numerados.
 | `cadastroFuncionalTest()` | Cadastrar usuário (CT-01/02), Cadastrar ocorrência (CT-01/02: RegraCapacidadeEquipe, exclusividade, foto/horário), Consultar ocorrência (CT-01/02) |
 | `atendimentoFuncionalTest()` | Registrar execução de OS (CT-01/02, lote tudo-ou-nada, exclusividade da equipe), Consultar histórico e SLA (CT-01: 75,0; CT-02: outro cidadão) |
 | `complexFuncionalTest()` | Alertar sobre pendência de SLA (CT-01/02), duas regras plugadas, várias equipes e gestores, pendência externa, encerramento de sessões |
-| `TstUrbanFix` (`QTest`) | Operações da `UrbanFixCore.dll` e interações de GUI (`QTest::keyClicks`, `QTest::mouseClick`, atualização de tabela e bloqueio por perfil/sessão) |
+| Cenários BDD (`make bdd`) | `test/bdd/features/*.feature`: registro de ocorrências, OS e SLA, sistemas (Composite) e persistência (Data Mapper) |
+| `TstComponentes` (`QTest`) | DLL de dados (Data Mappers no SQLite real, conexão única), núcleo com banco injetado, Handle-Body da fachada e o framework de IoC |
+| `TstAceitacao` (`QTest`) | Cenários Dado/Quando/Então na GUI (`QTest::keyClicks`, `QTest::mouseClick`): registrar ocorrência, persistência ao reabrir, regra de capacidade injetada, execução de OS e SLA, bloqueio por papel, árvore de sistemas e cadastro de usuário |
 
 ## Decisões de implementação
 

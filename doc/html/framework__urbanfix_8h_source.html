@@ -1,0 +1,196 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de core/include/framework_urbanfix.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('framework__urbanfix_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">framework_urbanfix.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="framework__urbanfix_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef URBANFIX_FRAMEWORK_URBANFIX_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define URBANFIX_FRAMEWORK_URBANFIX_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#include &quot;<a class="code" href="i__nucleo__urbanfix_8h.html">i_nucleo_urbanfix.h</a>&quot;</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="};">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="structPoliticaPadrao.html">   35</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structPoliticaPadrao.html">PoliticaPadrao</a> {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="structPoliticaPadrao.html#a98b3a5999c17cdf48e2ba76d577b127c">   36</a></span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="structPoliticaPadrao.html#a98b3a5999c17cdf48e2ba76d577b127c">MAX_ATIVAS_POR_EQUIPE</a> = 5;  </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="structPoliticaPadrao.html#ac58c3009bb56ccbccef39ac038f54b24">   37</a></span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="structPoliticaPadrao.html#ac58c3009bb56ccbccef39ac038f54b24">MAX_PESADOS_POR_DIA</a> = 1;    </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="structPoliticaPadrao.html#a282aa2341554bdaad57deec6d214f8b9">   38</a></span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="structPoliticaPadrao.html#a282aa2341554bdaad57deec6d214f8b9">PRAZO_SLA_HORAS</a> = 48;       </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>};</div>
+</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> Aplicacao, <span class="keyword">class</span> Politica = PoliticaPadrao&gt;</div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="};">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classFrameworkUrbanFix.html">   50</a></span><span class="keyword">class </span><a class="code hl_function" href="classFrameworkUrbanFix.html#a39d389fa2f38c6cac462ad1aeece28e2">FrameworkUrbanFix</a> {</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keyword">static_assert</span>(Politica::MAX_ATIVAS_POR_EQUIPE &gt; 0,</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>                  <span class="stringliteral">&quot;Politica invalida: cada equipe precisa aceitar pelo menos 1 ocorrencia ativa&quot;</span>);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <span class="keyword">static_assert</span>(Politica::MAX_PESADOS_POR_DIA &gt;= 0 &amp;&amp;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>                      Politica::MAX_PESADOS_POR_DIA &lt;= Politica::MAX_ATIVAS_POR_EQUIPE,</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>                  <span class="stringliteral">&quot;Politica invalida: servicos pesados por dia entre 0 e o maximo de ativas&quot;</span>);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keyword">static_assert</span>(Politica::PRAZO_SLA_HORAS &gt; 0 &amp;&amp; Politica::PRAZO_SLA_HORAS &lt;= 720,</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>                  <span class="stringliteral">&quot;Politica invalida: prazo de SLA entre 1 e 720 horas&quot;</span>);</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span><span class="keyword">public</span>:</div>
+<div class="foldopen" id="foldopen00069" data-start="{" data-end="}">
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="classFrameworkUrbanFix.html#aa8e7c5060c045b6579235ecaff372027">   69</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classFrameworkUrbanFix.html#aa8e7c5060c045b6579235ecaff372027">executar</a>() {</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>        Aplicacao&amp; app = <span class="keyword">static_cast&lt;</span>Aplicacao&amp;<span class="keyword">&gt;</span>(*this);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        <a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* dados = app.criarAcessoDados();</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        <span class="keyword">const</span> <a class="code hl_struct" href="structConfiguracaoRegras.html">ConfiguracaoRegras</a> regras = <a class="code hl_function" href="classFrameworkUrbanFix.html#a2e3f2f3470da9286bd5edc86fdd0ca46">regrasDaPolitica</a>();</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>        <a class="code hl_class" href="classINucleoUrbanFix.html">INucleoUrbanFix</a>* nucleo = <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#ad89f3629054e4170c7ca4c5c559e1ece">criarNucleoUrbanFixCom</a>(dados, &amp;regras);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="keywordtype">int</span> codigo = 1;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keywordflow">if</span> (nucleo) {</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>            app.prepararDados(*nucleo);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>            codigo = app.apresentar(*nucleo);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>        }</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>        <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a>(nucleo);</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>        app.liberarAcessoDados(dados);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>        <span class="keywordflow">return</span> codigo;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    }</div>
+</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span></div>
+<div class="foldopen" id="foldopen00087" data-start="{" data-end="}">
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="classFrameworkUrbanFix.html#a2e3f2f3470da9286bd5edc86fdd0ca46">   87</a></span>    <span class="keyword">static</span> <a class="code hl_struct" href="structConfiguracaoRegras.html">ConfiguracaoRegras</a> <a class="code hl_function" href="classFrameworkUrbanFix.html#a2e3f2f3470da9286bd5edc86fdd0ca46">regrasDaPolitica</a>() {</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>        <a class="code hl_struct" href="structConfiguracaoRegras.html">ConfiguracaoRegras</a> r;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        r.<a class="code hl_variable" href="structConfiguracaoRegras.html#acc085dff223cf8a61fbf27a5a0e3f07a">maxAtivasPorEquipe</a> = Politica::MAX_ATIVAS_POR_EQUIPE;</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        r.<a class="code hl_variable" href="structConfiguracaoRegras.html#a51f48dca58dd6ebfaf4f7e644d26b7af">maxPesadosPorDia</a> = Politica::MAX_PESADOS_POR_DIA;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        r.<a class="code hl_variable" href="structConfiguracaoRegras.html#ab5038235b0e5d5a33e26283492735719">prazoSlaHoras</a> = Politica::PRAZO_SLA_HORAS;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>        <span class="keywordflow">return</span> r;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    }</div>
+</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    <span class="comment">// ---------------- ganchos opcionais (padrões do framework) ----------------</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <span class="comment">// A aplicação &quot;sobrescreve&quot; um gancho declarando um método de mesmo nome.</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="classFrameworkUrbanFix.html#a35ba080cea72797f747a367e3540e91d">   99</a></span>    <a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* <a class="code hl_function" href="classFrameworkUrbanFix.html#a35ba080cea72797f747a367e3540e91d">criarAcessoDados</a>() { <span class="keywordflow">return</span> <span class="keyword">nullptr</span>; }</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span></div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="classFrameworkUrbanFix.html#afee378b986f20985c15d2202dd79823e">  102</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classFrameworkUrbanFix.html#afee378b986f20985c15d2202dd79823e">prepararDados</a>(<a class="code hl_class" href="classINucleoUrbanFix.html">INucleoUrbanFix</a>&amp; nucleo) { nucleo.<a class="code hl_function" href="classINucleoUrbanFix.html#a62f0d21057ddb7ea9adcecdfba27c9a9">inicializarDadosIniciais</a>(); }</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="classFrameworkUrbanFix.html#a6b1e7b0b53556081113676a78f0eb164">  105</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="classFrameworkUrbanFix.html#a6b1e7b0b53556081113676a78f0eb164">liberarAcessoDados</a>(<a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* <span class="comment">/*dados*/</span>) {}</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="classFrameworkUrbanFix.html#a39d389fa2f38c6cac462ad1aeece28e2">  109</a></span>    <a class="code hl_function" href="classFrameworkUrbanFix.html#a39d389fa2f38c6cac462ad1aeece28e2">FrameworkUrbanFix</a>() {}</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>};</div>
+</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="preprocessor">#endif </span><span class="comment">// URBANFIX_FRAMEWORK_URBANFIX_H</span></div>
+<div class="ttc" id="aclassFrameworkUrbanFix_html_a2e3f2f3470da9286bd5edc86fdd0ca46"><div class="ttname"><a href="classFrameworkUrbanFix.html#a2e3f2f3470da9286bd5edc86fdd0ca46">FrameworkUrbanFix::regrasDaPolitica</a></div><div class="ttdeci">static ConfiguracaoRegras regrasDaPolitica()</div><div class="ttdef"><b>Definição</b> <a href="#l00087">framework_urbanfix.h:87</a></div></div>
+<div class="ttc" id="aclassFrameworkUrbanFix_html_a35ba080cea72797f747a367e3540e91d"><div class="ttname"><a href="classFrameworkUrbanFix.html#a35ba080cea72797f747a367e3540e91d">FrameworkUrbanFix::criarAcessoDados</a></div><div class="ttdeci">IAcessoDados * criarAcessoDados()</div><div class="ttdef"><b>Definição</b> <a href="#l00099">framework_urbanfix.h:99</a></div></div>
+<div class="ttc" id="aclassFrameworkUrbanFix_html_a39d389fa2f38c6cac462ad1aeece28e2"><div class="ttname"><a href="classFrameworkUrbanFix.html#a39d389fa2f38c6cac462ad1aeece28e2">FrameworkUrbanFix::FrameworkUrbanFix</a></div><div class="ttdeci">FrameworkUrbanFix()</div><div class="ttdef"><b>Definição</b> <a href="#l00109">framework_urbanfix.h:109</a></div></div>
+<div class="ttc" id="aclassFrameworkUrbanFix_html_a6b1e7b0b53556081113676a78f0eb164"><div class="ttname"><a href="classFrameworkUrbanFix.html#a6b1e7b0b53556081113676a78f0eb164">FrameworkUrbanFix::liberarAcessoDados</a></div><div class="ttdeci">void liberarAcessoDados(IAcessoDados *)</div><div class="ttdef"><b>Definição</b> <a href="#l00105">framework_urbanfix.h:105</a></div></div>
+<div class="ttc" id="aclassFrameworkUrbanFix_html_aa8e7c5060c045b6579235ecaff372027"><div class="ttname"><a href="classFrameworkUrbanFix.html#aa8e7c5060c045b6579235ecaff372027">FrameworkUrbanFix::executar</a></div><div class="ttdeci">int executar()</div><div class="ttdef"><b>Definição</b> <a href="#l00069">framework_urbanfix.h:69</a></div></div>
+<div class="ttc" id="aclassFrameworkUrbanFix_html_afee378b986f20985c15d2202dd79823e"><div class="ttname"><a href="classFrameworkUrbanFix.html#afee378b986f20985c15d2202dd79823e">FrameworkUrbanFix::prepararDados</a></div><div class="ttdeci">void prepararDados(INucleoUrbanFix &amp;nucleo)</div><div class="ttdef"><b>Definição</b> <a href="#l00102">framework_urbanfix.h:102</a></div></div>
+<div class="ttc" id="aclassIAcessoDados_html"><div class="ttname"><a href="classIAcessoDados.html">IAcessoDados</a></div><div class="ttdoc">Componente de ACESSO A DADOS visto pela lógica de negócio.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00135">i_acesso_dados.h:135</a></div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html"><div class="ttname"><a href="classINucleoUrbanFix.html">INucleoUrbanFix</a></div><div class="ttdoc">FACHADA do componente de negócio (o que a apresentação pode pedir).</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00114">i_nucleo_urbanfix.h:114</a></div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a62f0d21057ddb7ea9adcecdfba27c9a9"><div class="ttname"><a href="classINucleoUrbanFix.html#a62f0d21057ddb7ea9adcecdfba27c9a9">INucleoUrbanFix::inicializarDadosIniciais</a></div><div class="ttdeci">virtual void inicializarDadosIniciais()=0</div></div>
+<div class="ttc" id="ai__nucleo__urbanfix_8h_html"><div class="ttname"><a href="i__nucleo__urbanfix_8h.html">i_nucleo_urbanfix.h</a></div><div class="ttdoc">Fronteira pública do componente de LÓGICA DE NEGÓCIO (DLL UrbanFixCore).</div></div>
+<div class="ttc" id="ai__nucleo__urbanfix_8h_html_a1ec6c5d4147703a0818b68a734afb45b"><div class="ttname"><a href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a></div><div class="ttdeci">URBANFIX_EXPORT void destruirNucleoUrbanFix(INucleoUrbanFix *instancia)</div><div class="ttdef"><b>Definição</b> <a href="nucleo__urbanfix__impl_8cpp_source.html#l00612">nucleo_urbanfix_impl.cpp:612</a></div></div>
+<div class="ttc" id="ai__nucleo__urbanfix_8h_html_ad89f3629054e4170c7ca4c5c559e1ece"><div class="ttname"><a href="i__nucleo__urbanfix_8h.html#ad89f3629054e4170c7ca4c5c559e1ece">criarNucleoUrbanFixCom</a></div><div class="ttdeci">URBANFIX_EXPORT INucleoUrbanFix * criarNucleoUrbanFixCom(IAcessoDados *dados, const ConfiguracaoRegras *regras)</div><div class="ttdef"><b>Definição</b> <a href="nucleo__urbanfix__impl_8cpp_source.html#l00607">nucleo_urbanfix_impl.cpp:607</a></div></div>
+<div class="ttc" id="astructConfiguracaoRegras_html"><div class="ttname"><a href="structConfiguracaoRegras.html">ConfiguracaoRegras</a></div><div class="ttdoc">Regras de negócio escolhidas pela APLICAÇÃO e injetadas no núcleo.</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00102">i_nucleo_urbanfix.h:102</a></div></div>
+<div class="ttc" id="astructConfiguracaoRegras_html_a51f48dca58dd6ebfaf4f7e644d26b7af"><div class="ttname"><a href="structConfiguracaoRegras.html#a51f48dca58dd6ebfaf4f7e644d26b7af">ConfiguracaoRegras::maxPesadosPorDia</a></div><div class="ttdeci">int maxPesadosPorDia</div><div class="ttdoc">serviços pesados por equipe por dia</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00104">i_nucleo_urbanfix.h:104</a></div></div>
+<div class="ttc" id="astructConfiguracaoRegras_html_ab5038235b0e5d5a33e26283492735719"><div class="ttname"><a href="structConfiguracaoRegras.html#ab5038235b0e5d5a33e26283492735719">ConfiguracaoRegras::prazoSlaHoras</a></div><div class="ttdeci">int prazoSlaHoras</div><div class="ttdoc">prazo do SLA de resolução</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00105">i_nucleo_urbanfix.h:105</a></div></div>
+<div class="ttc" id="astructConfiguracaoRegras_html_acc085dff223cf8a61fbf27a5a0e3f07a"><div class="ttname"><a href="structConfiguracaoRegras.html#acc085dff223cf8a61fbf27a5a0e3f07a">ConfiguracaoRegras::maxAtivasPorEquipe</a></div><div class="ttdeci">int maxAtivasPorEquipe</div><div class="ttdoc">ocorrências ativas por equipe</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00103">i_nucleo_urbanfix.h:103</a></div></div>
+<div class="ttc" id="astructPoliticaPadrao_html"><div class="ttname"><a href="structPoliticaPadrao.html">PoliticaPadrao</a></div><div class="ttdoc">Política de regras padrão do UrbanFix (valores do DER).</div><div class="ttdef"><b>Definição</b> <a href="#l00035">framework_urbanfix.h:35</a></div></div>
+<div class="ttc" id="astructPoliticaPadrao_html_a282aa2341554bdaad57deec6d214f8b9"><div class="ttname"><a href="structPoliticaPadrao.html#a282aa2341554bdaad57deec6d214f8b9">PoliticaPadrao::PRAZO_SLA_HORAS</a></div><div class="ttdeci">static const int PRAZO_SLA_HORAS</div><div class="ttdoc">prazo do SLA de resolução</div><div class="ttdef"><b>Definição</b> <a href="#l00038">framework_urbanfix.h:38</a></div></div>
+<div class="ttc" id="astructPoliticaPadrao_html_a98b3a5999c17cdf48e2ba76d577b127c"><div class="ttname"><a href="structPoliticaPadrao.html#a98b3a5999c17cdf48e2ba76d577b127c">PoliticaPadrao::MAX_ATIVAS_POR_EQUIPE</a></div><div class="ttdeci">static const int MAX_ATIVAS_POR_EQUIPE</div><div class="ttdoc">ocorrências ativas por equipe</div><div class="ttdef"><b>Definição</b> <a href="#l00036">framework_urbanfix.h:36</a></div></div>
+<div class="ttc" id="astructPoliticaPadrao_html_ac58c3009bb56ccbccef39ac038f54b24"><div class="ttname"><a href="structPoliticaPadrao.html#ac58c3009bb56ccbccef39ac038f54b24">PoliticaPadrao::MAX_PESADOS_POR_DIA</a></div><div class="ttdeci">static const int MAX_PESADOS_POR_DIA</div><div class="ttdoc">serviços pesados por equipe por dia</div><div class="ttdef"><b>Definição</b> <a href="#l00037">framework_urbanfix.h:37</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_4270bfced15e0e73154b13468c7c9ad9.html">core</a></li><li class="navelem"><a href="dir_24d671cfcbc5d5238a6bd565a49d198f.html">include</a></li><li class="navelem"><a href="framework__urbanfix_8h.html">framework_urbanfix.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

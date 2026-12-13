@@ -142,6 +142,26 @@ void unit_IServicoOrdensServico_pendingSla(void) {
     delete s;
 }
 
+void unit_IServicoOrdensServico_setSlaHours(void) {
+    CenarioTeste c;
+    IServicoOrdensServico* s = criarServicoOrdensServico();
+    int id = s->add(c.sCarlos);
+    assert(!s->setSlaHours(0) && s->setSlaHours(24));
+    int oc = abrir(c.joao, "Rua A", Data(2026, 10, 13));  // aberta às 10:15
+    // 26 h depois: dentro de 48 h, mas fora do prazo de 24 h escolhido
+    assert(s->record(oc, ExecucaoOS(oc, SituacaoExecucao::CONCLUIDA, "f.jpg", Data(2026, 10, 14), "12:15"), id));
+    assert(repositorio().findExecution(oc)->status() == SituacaoExecucao::CONCLUIDA_ATRASO);
+    delete s;
+}
+
+void unit_IServicoOrdensServico_slaHours(void) {
+    IServicoOrdensServico* s = criarServicoOrdensServico();
+    assert(s->slaHours() == 48);
+    s->setSlaHours(12);
+    assert(s->slaHours() == 12);
+    delete s;
+}
+
 void run_unit_tests_IServicoOrdensServico(void) {
     unit_IServicoOrdensServico_constructor();
     unit_IServicoOrdensServico_destructor();
@@ -154,5 +174,7 @@ void run_unit_tests_IServicoOrdensServico(void) {
     unit_IServicoOrdensServico_generatePendingAlerts();
     unit_IServicoOrdensServico_queryAlertas();
     unit_IServicoOrdensServico_pendingSla();
-    aprovado("IServicoOrdensServico", 11);
+    unit_IServicoOrdensServico_setSlaHours();
+    unit_IServicoOrdensServico_slaHours();
+    aprovado("IServicoOrdensServico", 13);
 }

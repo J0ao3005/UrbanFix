@@ -1,5 +1,6 @@
 var hierarchy =
 [
+    [ "Bdd", "classBdd.html", null ],
     [ "Body", "classBody.html", [
       [ "AlertaBody", "classAlertaBody.html", null ],
       [ "ColecaoBody< T >", "classColecaoBody.html", null ],
@@ -27,6 +28,8 @@ var hierarchy =
       [ "UsuarioBody", "classUsuarioBody.html", null ]
     ] ],
     [ "CenarioTeste", "structCenarioTeste.html", null ],
+    [ "ConexaoBanco", "classConexaoBanco.html", null ],
+    [ "ConfiguracaoRegras", "structConfiguracaoRegras.html", null ],
     [ "Consulta&lt; T, F &gt;", "classConsulta.html", null ],
     [ "Consulta&lt; Alerta, FiltroAlerta &gt;", "classConsulta.html", [
       [ "IServicoOrdensServico", "classIServicoOrdensServico.html", [
@@ -40,6 +43,17 @@ var hierarchy =
       [ "IServicoOcorrencias", "classIServicoOcorrencias.html", [
         [ "ServicoOcorrencias", "classServicoOcorrencias.html", null ]
       ] ]
+    ] ],
+    [ "DtoAlerta", "structDtoAlerta.html", null ],
+    [ "DtoDadosOcorrencia", "structDtoDadosOcorrencia.html", null ],
+    [ "DtoDadosUsuario", "structDtoDadosUsuario.html", null ],
+    [ "DtoExecucaoOS", "structDtoExecucaoOS.html", null ],
+    [ "DtoNoSistema", "structDtoNoSistema.html", null ],
+    [ "DtoOcorrencia", "structDtoOcorrencia.html", null ],
+    [ "DtoUsuario", "structDtoUsuario.html", null ],
+    [ "FrameworkUrbanFix&lt; Aplicacao, Politica &gt;", "classFrameworkUrbanFix.html", null ],
+    [ "FrameworkUrbanFix&lt; AplicacaoUrbanFix, PoliticaOuroPreto &gt;", "classFrameworkUrbanFix.html", [
+      [ "AplicacaoUrbanFix", "classAplicacaoUrbanFix.html", null ]
     ] ],
     [ "Handle&lt; T &gt;", "classHandle.html", null ],
     [ "Handle&lt; AlertaBody &gt;", "classHandle.html", [
@@ -106,9 +120,48 @@ var hierarchy =
     [ "Handle&lt; UsuarioBody &gt;", "classHandle.html", [
       [ "Usuario", "classUsuario.html", null ]
     ] ],
+    [ "IAcessoDados", "classIAcessoDados.html", [
+      [ "AcessoDadosMemoria", "classAcessoDadosMemoria.html", null ],
+      [ "AcessoDadosSqlite", "classAcessoDadosSqlite.html", null ]
+    ] ],
     [ "IFabricaUrbanFix", "classIFabricaUrbanFix.html", [
       [ "FabricaUrbanFix", "classFabricaUrbanFix.html", null ]
     ] ],
+    [ "IMapeador&lt; R &gt;", "classIMapeador.html", [
+      [ "MapeadorMemoria< R >", "classMapeadorMemoria.html", null ],
+      [ "MapeadorSql< R >", "classMapeadorSql.html", null ]
+    ] ],
+    [ "IMapeador&lt; RegistroAlerta &gt;", "classIMapeador.html", [
+      [ "MapeadorMemoria< RegistroAlerta >", "classMapeadorMemoria.html", null ],
+      [ "MapeadorSql< RegistroAlerta >", "classMapeadorSql.html", [
+        [ "MapeadorAlertas", "classMapeadorAlertas.html", null ]
+      ] ]
+    ] ],
+    [ "IMapeador&lt; RegistroExecucao &gt;", "classIMapeador.html", [
+      [ "MapeadorMemoria< RegistroExecucao >", "classMapeadorMemoria.html", null ],
+      [ "MapeadorSql< RegistroExecucao >", "classMapeadorSql.html", [
+        [ "MapeadorExecucoes", "classMapeadorExecucoes.html", null ]
+      ] ]
+    ] ],
+    [ "IMapeador&lt; RegistroOcorrencia &gt;", "classIMapeador.html", [
+      [ "MapeadorMemoria< RegistroOcorrencia >", "classMapeadorMemoria.html", null ],
+      [ "MapeadorSql< RegistroOcorrencia >", "classMapeadorSql.html", [
+        [ "MapeadorOcorrencias", "classMapeadorOcorrencias.html", null ]
+      ] ]
+    ] ],
+    [ "IMapeador&lt; RegistroPendencia &gt;", "classIMapeador.html", [
+      [ "MapeadorMemoria< RegistroPendencia >", "classMapeadorMemoria.html", null ],
+      [ "MapeadorSql< RegistroPendencia >", "classMapeadorSql.html", [
+        [ "MapeadorPendencias", "classMapeadorPendencias.html", null ]
+      ] ]
+    ] ],
+    [ "IMapeador&lt; RegistroUsuario &gt;", "classIMapeador.html", [
+      [ "MapeadorMemoria< RegistroUsuario >", "classMapeadorMemoria.html", null ],
+      [ "MapeadorSql< RegistroUsuario >", "classMapeadorSql.html", [
+        [ "MapeadorUsuarios", "classMapeadorUsuarios.html", null ]
+      ] ]
+    ] ],
+    [ "INucleoUrbanFix", "classINucleoUrbanFix.html", null ],
     [ "IRepositorio", "classIRepositorio.html", [
       [ "Repositorio", "classRepositorio.html", null ]
     ] ],
@@ -120,7 +173,22 @@ var hierarchy =
       ] ],
       [ "Servico", "classServico.html", null ]
     ] ],
+    [ "Mundo", "classMundo.html", null ],
     [ "FabricaUrbanFixBody::Objeto", "structFabricaUrbanFixBody_1_1Objeto.html", null ],
+    [ "PoliticaOuroPreto", "structPoliticaOuroPreto.html", null ],
+    [ "PoliticaPadrao", "structPoliticaPadrao.html", null ],
+    [ "QMainWindow", null, [
+      [ "MainWindow", "classMainWindow.html", null ]
+    ] ],
+    [ "QObject", null, [
+      [ "TstAceitacao", "classTstAceitacao.html", null ],
+      [ "TstComponentes", "classTstComponentes.html", null ]
+    ] ],
+    [ "RegistroAlerta", "structRegistroAlerta.html", null ],
+    [ "RegistroExecucao", "structRegistroExecucao.html", null ],
+    [ "RegistroOcorrencia", "structRegistroOcorrencia.html", null ],
+    [ "RegistroPendencia", "structRegistroPendencia.html", null ],
+    [ "RegistroUsuario", "structRegistroUsuario.html", null ],
     [ "Regra&lt; T &gt;", "classRegra.html", null ],
     [ "Regra&lt; DadosOcorrencia &gt;", "classRegra.html", [
       [ "RegraCapacidadeEquipe", "classRegraCapacidadeEquipe.html", null ]

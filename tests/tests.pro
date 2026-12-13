@@ -1,3 +1,8 @@
+# UrbanFixGuiTests - QTest (Sprint 10)
+#   TstComponentes : DLLs de dados e de negócio e o framework de inversão de controle
+#   TstAceitacao   : cenários BDD de aceitação executados na GUI
+# Os testes montam a aplicação como o executável: dados -> negócio -> janela, por injeção.
+
 QT += core gui widgets testlib
 TEMPLATE = app
 CONFIG += c++17 console
@@ -5,16 +10,14 @@ CONFIG -= app_bundle
 
 TARGET = UrbanFixGuiTests
 
-INCLUDEPATH += $$PWD/../core/include $$PWD/../gui
-LIBS += -L$$OUT_PWD/../core/release -lUrbanFixCore
+include($$PWD/../componentes.pri)
 
 HEADERS += \
-    ../gui/mainwindow.h \
-    tst_urbanfix.h
+    bdd_qtest.h \
+    tst_componentes.h \
+    tst_aceitacao.h
 
 SOURCES += \
-    ../gui/mainwindow.cpp \
-    tst_urbanfix.cpp
-
-FORMS += \
-    ../gui/mainwindow.ui
+    main.cpp \
+    tst_componentes.cpp \
+    tst_aceitacao.cpp

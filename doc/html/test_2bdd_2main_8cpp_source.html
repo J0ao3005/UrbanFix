@@ -1,0 +1,135 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/bdd/main.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('test_2bdd_2main_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">main.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="test_2bdd_2main_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="bdd_8h.html">bdd.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;<a class="code" href="cenarios_8h.html">cenarios.h</a>&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="}">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="test_2bdd_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">   12</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="src_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>() {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>    <a class="code hl_function" href="cenarios_8cpp.html#a6373f0073efcaec0340d960f595ffbaf">funcionalidadeRegistroOcorrencias</a>();</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <a class="code hl_function" href="cenarios_8cpp.html#a3f7e51865add3aa02529f8828f9b8942">funcionalidadeOrdensServico</a>();</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <a class="code hl_function" href="cenarios_8cpp.html#a7fc2b858a3cbc58c671f63688b5ef868">funcionalidadeSistemas</a>();</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <a class="code hl_function" href="cenarios_8cpp.html#a8bda78c8380ebf13b87b505c405b02c7">funcionalidadePersistencia</a>();</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span> &lt;&lt; <a class="code hl_function" href="classBdd.html#ada61b5c7d7c91d988f0179e275e3f5fe">Bdd::cenarios</a>() &lt;&lt; <span class="stringliteral">&quot; cenarios (&quot;</span> &lt;&lt; <a class="code hl_function" href="classBdd.html#aa809df112758d76b0001a58e8b3f1c51">Bdd::passos</a>()</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>              &lt;&lt; <span class="stringliteral">&quot; passos) aprovados.&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    std::cout &lt;&lt; <span class="stringliteral">&quot;Todos os cenarios BDD passaram.&quot;</span> &lt;&lt; std::endl;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>}</div>
+</div>
+<div class="ttc" id="abdd_8h_html"><div class="ttname"><a href="bdd_8h.html">bdd.h</a></div><div class="ttdoc">Mini-framework de BDD (Behavior-Driven Development) para os testes funcionais.</div></div>
+<div class="ttc" id="acenarios_8cpp_html_a3f7e51865add3aa02529f8828f9b8942"><div class="ttname"><a href="cenarios_8cpp.html#a3f7e51865add3aa02529f8828f9b8942">funcionalidadeOrdensServico</a></div><div class="ttdeci">void funcionalidadeOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="cenarios_8cpp_source.html#l00080">cenarios.cpp:80</a></div></div>
+<div class="ttc" id="acenarios_8cpp_html_a6373f0073efcaec0340d960f595ffbaf"><div class="ttname"><a href="cenarios_8cpp.html#a6373f0073efcaec0340d960f595ffbaf">funcionalidadeRegistroOcorrencias</a></div><div class="ttdeci">void funcionalidadeRegistroOcorrencias()</div><div class="ttdef"><b>Definição</b> <a href="cenarios_8cpp_source.html#l00022">cenarios.cpp:22</a></div></div>
+<div class="ttc" id="acenarios_8cpp_html_a7fc2b858a3cbc58c671f63688b5ef868"><div class="ttname"><a href="cenarios_8cpp.html#a7fc2b858a3cbc58c671f63688b5ef868">funcionalidadeSistemas</a></div><div class="ttdeci">void funcionalidadeSistemas()</div><div class="ttdef"><b>Definição</b> <a href="cenarios_8cpp_source.html#l00139">cenarios.cpp:139</a></div></div>
+<div class="ttc" id="acenarios_8cpp_html_a8bda78c8380ebf13b87b505c405b02c7"><div class="ttname"><a href="cenarios_8cpp.html#a8bda78c8380ebf13b87b505c405b02c7">funcionalidadePersistencia</a></div><div class="ttdeci">void funcionalidadePersistencia()</div><div class="ttdef"><b>Definição</b> <a href="cenarios_8cpp_source.html#l00182">cenarios.cpp:182</a></div></div>
+<div class="ttc" id="acenarios_8h_html"><div class="ttname"><a href="cenarios_8h.html">cenarios.h</a></div><div class="ttdoc">Uma função por funcionalidade (arquivo .feature); cada uma executa os seus cenários.</div></div>
+<div class="ttc" id="aclassBdd_html_aa809df112758d76b0001a58e8b3f1c51"><div class="ttname"><a href="classBdd.html#aa809df112758d76b0001a58e8b3f1c51">Bdd::passos</a></div><div class="ttdeci">static int &amp; passos()</div><div class="ttdef"><b>Definição</b> <a href="bdd_8h_source.html#l00046">bdd.h:46</a></div></div>
+<div class="ttc" id="aclassBdd_html_ada61b5c7d7c91d988f0179e275e3f5fe"><div class="ttname"><a href="classBdd.html#ada61b5c7d7c91d988f0179e275e3f5fe">Bdd::cenarios</a></div><div class="ttdeci">static int &amp; cenarios()</div><div class="ttdef"><b>Definição</b> <a href="bdd_8h_source.html#l00041">bdd.h:41</a></div></div>
+<div class="ttc" id="asrc_2main_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="src_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definição</b> <a href="src_2main_8cpp_source.html#l00358">main.cpp:358</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_49b2eb3535bdd37f8a51d1d52df6dbb1.html">bdd</a></li><li class="navelem"><a href="test_2bdd_2main_8cpp.html">main.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de src/persistencia/i_acesso_dados.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('i__acesso__dados_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">i_acesso_dados.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="i__acesso__dados_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef URBANFIX_I_ACESSO_DADOS_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define URBANFIX_I_ACESSO_DADOS_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="structRegistroUsuario.html">   23</a></span><span class="keyword">struct </span><a class="code hl_function" href="structRegistroUsuario.html#a0d59e0f4191117a25df79a50b39e5894">RegistroUsuario</a> {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="structRegistroUsuario.html#a91bc7f748b06e9f6c874fcb4293f0eb6">   24</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroUsuario.html#a91bc7f748b06e9f6c874fcb4293f0eb6">id</a>;                  </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="structRegistroUsuario.html#aac8674c75e64965ad7e93e1db1d0a68f">   25</a></span>    std::string <a class="code hl_variable" href="structRegistroUsuario.html#aac8674c75e64965ad7e93e1db1d0a68f">nome</a>;        </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="structRegistroUsuario.html#a600e2a4ec8a0f2aa45f8454a2cb91d9c">   26</a></span>    std::string <a class="code hl_variable" href="structRegistroUsuario.html#a600e2a4ec8a0f2aa45f8454a2cb91d9c">nascimento</a>;  </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="structRegistroUsuario.html#a52bf755ea7eedbc016f956eb99dda09b">   27</a></span>    std::string <a class="code hl_variable" href="structRegistroUsuario.html#a52bf755ea7eedbc016f956eb99dda09b">vinculo</a>;     </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="structRegistroUsuario.html#a539863012b8a8b992bcd2bf4e4ed9e19">   28</a></span>    std::string <a class="code hl_variable" href="structRegistroUsuario.html#a539863012b8a8b992bcd2bf4e4ed9e19">papel</a>;       </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="structRegistroUsuario.html#a09f6cc184984f715ab178566813e182e">   29</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroUsuario.html#a09f6cc184984f715ab178566813e182e">idEquipe</a>;            </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="structRegistroUsuario.html#a0d59e0f4191117a25df79a50b39e5894">   32</a></span>    <a class="code hl_function" href="structRegistroUsuario.html#a0d59e0f4191117a25df79a50b39e5894">RegistroUsuario</a>() : <a class="code hl_variable" href="structRegistroUsuario.html#a91bc7f748b06e9f6c874fcb4293f0eb6">id</a>(0), <a class="code hl_variable" href="structRegistroUsuario.html#aac8674c75e64965ad7e93e1db1d0a68f">nome</a>(), <a class="code hl_variable" href="structRegistroUsuario.html#a600e2a4ec8a0f2aa45f8454a2cb91d9c">nascimento</a>(), <a class="code hl_variable" href="structRegistroUsuario.html#a52bf755ea7eedbc016f956eb99dda09b">vinculo</a>(), <a class="code hl_variable" href="structRegistroUsuario.html#a539863012b8a8b992bcd2bf4e4ed9e19">papel</a>(), <a class="code hl_variable" href="structRegistroUsuario.html#a09f6cc184984f715ab178566813e182e">idEquipe</a>(0) {}</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>};</div>
+</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="};">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html">   36</a></span><span class="keyword">struct </span><a class="code hl_function" href="structRegistroOcorrencia.html#ac7de9fae3061786beade1511ac4a6ae9">RegistroOcorrencia</a> {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#a4c4e51dbcd2bef423643a75b33b29005">   37</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroOcorrencia.html#a4c4e51dbcd2bef423643a75b33b29005">id</a>;                 </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#a9d7911163b5f6e428067853d8faf8537">   38</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroOcorrencia.html#a9d7911163b5f6e428067853d8faf8537">idCidadao</a>;          </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#a0b6e3235d973411296753a7ed0e9ea71">   39</a></span>    std::string <a class="code hl_variable" href="structRegistroOcorrencia.html#a0b6e3235d973411296753a7ed0e9ea71">titulo</a>;     </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#ab115294dd81e5b87017ea0a7232a836f">   40</a></span>    std::string <a class="code hl_variable" href="structRegistroOcorrencia.html#ab115294dd81e5b87017ea0a7232a836f">data</a>;       </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#a3a019b0dbf2bf0034224825c727a2306">   41</a></span>    std::string <a class="code hl_variable" href="structRegistroOcorrencia.html#a3a019b0dbf2bf0034224825c727a2306">horario</a>;    </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#a528b791686d39bc0ef74e0eb09df7538">   42</a></span>    std::string <a class="code hl_variable" href="structRegistroOcorrencia.html#a528b791686d39bc0ef74e0eb09df7538">local</a>;      </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#ad40a71577f081afbd06ff79b403e4acb">   43</a></span>    std::string <a class="code hl_variable" href="structRegistroOcorrencia.html#ad40a71577f081afbd06ff79b403e4acb">foto</a>;       </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#adfbbf171b4ce374d39abbe63d26b61b8">   44</a></span>    std::string <a class="code hl_variable" href="structRegistroOcorrencia.html#adfbbf171b4ce374d39abbe63d26b61b8">categoria</a>;  </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#aa6fd8bf034c51f9b6753f6a75ff20633">   45</a></span>    std::string <a class="code hl_variable" href="structRegistroOcorrencia.html#aa6fd8bf034c51f9b6753f6a75ff20633">porte</a>;      </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#ae56dc8bbe5870c4e6dbfa57ed6ea5841">   46</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroOcorrencia.html#ae56dc8bbe5870c4e6dbfa57ed6ea5841">idEquipe</a>;           </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#aeddbb31e8cfeda14b28bafd8515b0717">   47</a></span>    std::string <a class="code hl_variable" href="structRegistroOcorrencia.html#aeddbb31e8cfeda14b28bafd8515b0717">situacao</a>;   </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span></div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="}">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="structRegistroOcorrencia.html#ac7de9fae3061786beade1511ac4a6ae9">   50</a></span>    <a class="code hl_function" href="structRegistroOcorrencia.html#ac7de9fae3061786beade1511ac4a6ae9">RegistroOcorrencia</a>()</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        : <a class="code hl_variable" href="structRegistroOcorrencia.html#a4c4e51dbcd2bef423643a75b33b29005">id</a>(0), <a class="code hl_variable" href="structRegistroOcorrencia.html#a9d7911163b5f6e428067853d8faf8537">idCidadao</a>(0), <a class="code hl_variable" href="structRegistroOcorrencia.html#a0b6e3235d973411296753a7ed0e9ea71">titulo</a>(), <a class="code hl_variable" href="structRegistroOcorrencia.html#ab115294dd81e5b87017ea0a7232a836f">data</a>(), <a class="code hl_variable" href="structRegistroOcorrencia.html#a3a019b0dbf2bf0034224825c727a2306">horario</a>(), <a class="code hl_variable" href="structRegistroOcorrencia.html#a528b791686d39bc0ef74e0eb09df7538">local</a>(), <a class="code hl_variable" href="structRegistroOcorrencia.html#ad40a71577f081afbd06ff79b403e4acb">foto</a>(), <a class="code hl_variable" href="structRegistroOcorrencia.html#adfbbf171b4ce374d39abbe63d26b61b8">categoria</a>(),</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>          <a class="code hl_variable" href="structRegistroOcorrencia.html#aa6fd8bf034c51f9b6753f6a75ff20633">porte</a>(), <a class="code hl_variable" href="structRegistroOcorrencia.html#ae56dc8bbe5870c4e6dbfa57ed6ea5841">idEquipe</a>(0), <a class="code hl_variable" href="structRegistroOcorrencia.html#aeddbb31e8cfeda14b28bafd8515b0717">situacao</a>() {}</div>
+</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>};</div>
+</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span></div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="};">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="structRegistroExecucao.html">   56</a></span><span class="keyword">struct </span><a class="code hl_function" href="structRegistroExecucao.html#a755004ed9e15d9184aa674564d5f2f19">RegistroExecucao</a> {</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="structRegistroExecucao.html#aa32d5bdad9db537cdb364fb3782dbfd9">   57</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroExecucao.html#aa32d5bdad9db537cdb364fb3782dbfd9">idOcorrencia</a>;       </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="structRegistroExecucao.html#a8ac5fafb1950aaec36f37210f544201f">   58</a></span>    std::string <a class="code hl_variable" href="structRegistroExecucao.html#a8ac5fafb1950aaec36f37210f544201f">situacao</a>;   </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="structRegistroExecucao.html#a664e3ed56422954eb2f0a473dd17d2d6">   59</a></span>    std::string <a class="code hl_variable" href="structRegistroExecucao.html#a664e3ed56422954eb2f0a473dd17d2d6">foto</a>;       </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="structRegistroExecucao.html#a8a65d511fd3cdced70bfe0a2070b571a">   60</a></span>    std::string <a class="code hl_variable" href="structRegistroExecucao.html#a8a65d511fd3cdced70bfe0a2070b571a">data</a>;       </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="structRegistroExecucao.html#a7a6c0f71d1164d4cac2c00d93a02b744">   61</a></span>    std::string <a class="code hl_variable" href="structRegistroExecucao.html#a7a6c0f71d1164d4cac2c00d93a02b744">horario</a>;    </div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="structRegistroExecucao.html#a691b0b5795814578c0c0efd8b6f448ab">   62</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroExecucao.html#a691b0b5795814578c0c0efd8b6f448ab">idEquipe</a>;           </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="structRegistroExecucao.html#a78684de1b243b15207561e33d253456d">   63</a></span>    <span class="keywordtype">long</span> <a class="code hl_variable" href="structRegistroExecucao.html#a78684de1b243b15207561e33d253456d">registradaEm</a>;      </div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span></div>
+<div class="foldopen" id="foldopen00066" data-start="{" data-end="}">
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="structRegistroExecucao.html#a755004ed9e15d9184aa674564d5f2f19">   66</a></span>    <a class="code hl_function" href="structRegistroExecucao.html#a755004ed9e15d9184aa674564d5f2f19">RegistroExecucao</a>()</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        : <a class="code hl_variable" href="structRegistroExecucao.html#aa32d5bdad9db537cdb364fb3782dbfd9">idOcorrencia</a>(0), <a class="code hl_variable" href="structRegistroExecucao.html#a8ac5fafb1950aaec36f37210f544201f">situacao</a>(), <a class="code hl_variable" href="structRegistroExecucao.html#a664e3ed56422954eb2f0a473dd17d2d6">foto</a>(), <a class="code hl_variable" href="structRegistroExecucao.html#a8a65d511fd3cdced70bfe0a2070b571a">data</a>(), <a class="code hl_variable" href="structRegistroExecucao.html#a7a6c0f71d1164d4cac2c00d93a02b744">horario</a>(), <a class="code hl_variable" href="structRegistroExecucao.html#a691b0b5795814578c0c0efd8b6f448ab">idEquipe</a>(0), <a class="code hl_variable" href="structRegistroExecucao.html#a78684de1b243b15207561e33d253456d">registradaEm</a>(0) {}</div>
+</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>};</div>
+</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span></div>
+<div class="foldopen" id="foldopen00071" data-start="{" data-end="};">
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="structRegistroPendencia.html">   71</a></span><span class="keyword">struct </span><a class="code hl_function" href="structRegistroPendencia.html#ac5841f443f8e61970992326cb36efa45">RegistroPendencia</a> {</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="structRegistroPendencia.html#a5cb7d8b9c0b6fa96d7e4170909fb0a0f">   72</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroPendencia.html#a5cb7d8b9c0b6fa96d7e4170909fb0a0f">id</a>;               </div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="structRegistroPendencia.html#af848fc1af72075e6b0a0e7e7e2fa303b">   73</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroPendencia.html#af848fc1af72075e6b0a0e7e7e2fa303b">idOcorrencia</a>;     </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno"><a class="line" href="structRegistroPendencia.html#a715d5ac7f7272d51c029690cdecfdacf">   74</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroPendencia.html#a715d5ac7f7272d51c029690cdecfdacf">idEquipe</a>;         </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="structRegistroPendencia.html#a3cce3f59cc1ad8663d33004e5a1fd68f">   75</a></span>    std::string <a class="code hl_variable" href="structRegistroPendencia.html#a3cce3f59cc1ad8663d33004e5a1fd68f">estado</a>;   </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="structRegistroPendencia.html#ac5841f443f8e61970992326cb36efa45">   78</a></span>    <a class="code hl_function" href="structRegistroPendencia.html#ac5841f443f8e61970992326cb36efa45">RegistroPendencia</a>() : <a class="code hl_variable" href="structRegistroPendencia.html#a5cb7d8b9c0b6fa96d7e4170909fb0a0f">id</a>(0), <a class="code hl_variable" href="structRegistroPendencia.html#af848fc1af72075e6b0a0e7e7e2fa303b">idOcorrencia</a>(0), <a class="code hl_variable" href="structRegistroPendencia.html#a715d5ac7f7272d51c029690cdecfdacf">idEquipe</a>(0), <a class="code hl_variable" href="structRegistroPendencia.html#a3cce3f59cc1ad8663d33004e5a1fd68f">estado</a>() {}</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>};</div>
+</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span></div>
+<div class="foldopen" id="foldopen00082" data-start="{" data-end="};">
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="structRegistroAlerta.html">   82</a></span><span class="keyword">struct </span><a class="code hl_function" href="structRegistroAlerta.html#a85d398019d5dd4a1fd5615d9dccd906d">RegistroAlerta</a> {</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="structRegistroAlerta.html#a5a1fdd4e5160741346e551c04bbcdd36">   83</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroAlerta.html#a5a1fdd4e5160741346e551c04bbcdd36">idDestinatario</a>;  </div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="structRegistroAlerta.html#a3034d020b077b5f02658cce91dc50026">   84</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="structRegistroAlerta.html#a3034d020b077b5f02658cce91dc50026">idPendencia</a>;     </div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="structRegistroAlerta.html#a85d398019d5dd4a1fd5615d9dccd906d">   87</a></span>    <a class="code hl_function" href="structRegistroAlerta.html#a85d398019d5dd4a1fd5615d9dccd906d">RegistroAlerta</a>() : <a class="code hl_variable" href="structRegistroAlerta.html#a5a1fdd4e5160741346e551c04bbcdd36">idDestinatario</a>(0), <a class="code hl_variable" href="structRegistroAlerta.html#a3034d020b077b5f02658cce91dc50026">idPendencia</a>(0) {}</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>};</div>
+</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> R&gt;</div>
+<div class="foldopen" id="foldopen00097" data-start="{" data-end="};">
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="classIMapeador.html">   97</a></span><span class="keyword">class </span><a class="code hl_function" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador</a> {</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="classIMapeador.html#a2b340df0a5d5152ea6866f643dddd7c6">  100</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classIMapeador.html#a2b340df0a5d5152ea6866f643dddd7c6">~IMapeador</a>() {}</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="classIMapeador.html#aa1eb8bb99ae032100073923fe4b6cca3">  106</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIMapeador.html#aa1eb8bb99ae032100073923fe4b6cca3">inserir</a>(<span class="keyword">const</span> R&amp; registro) = 0;</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="classIMapeador.html#a58277e39fd3a01f34b0e488854ea186d">  112</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIMapeador.html#a58277e39fd3a01f34b0e488854ea186d">atualizar</a>(<span class="keyword">const</span> R&amp; registro) = 0;</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno"><a class="line" href="classIMapeador.html#a1b2ebd3e97dd56b812fb9f33f7f0c17e">  115</a></span>    <span class="keyword">virtual</span> std::vector&lt;R&gt; <a class="code hl_function" href="classIMapeador.html#a1b2ebd3e97dd56b812fb9f33f7f0c17e">listar</a>() <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno"><a class="line" href="classIMapeador.html#a5a461d572d2f76deab3021bd46d9a812">  118</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classIMapeador.html#a5a461d572d2f76deab3021bd46d9a812">removerTodos</a>() = 0;</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span> </div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno"><a class="line" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">  122</a></span>    <a class="code hl_function" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador</a>() {}</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span> </div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno"><a class="line" href="classIMapeador.html#a28d27ccd43c5d779eff55aaa833fa096">  125</a></span>    <a class="code hl_function" href="classIMapeador.html#a28d27ccd43c5d779eff55aaa833fa096">IMapeador</a>(<span class="keyword">const</span> <a class="code hl_function" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador</a>&amp;);             <span class="comment">// cópia proibida</span></div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno"><a class="line" href="classIMapeador.html#a5a829d8fbbc9c621c209ab04dcf3cab5">  126</a></span>    <a class="code hl_function" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador</a>&amp; <a class="code hl_function" href="classIMapeador.html#a5a829d8fbbc9c621c209ab04dcf3cab5">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador</a>&amp;);  <span class="comment">// atribuição proibida</span></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>};</div>
+</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span></div>
+<div class="foldopen" id="foldopen00135" data-start="{" data-end="};">
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno"><a class="line" href="classIAcessoDados.html">  135</a></span><span class="keyword">class </span><a class="code hl_function" href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">IAcessoDados</a> {</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#a63d5e9cb64ead926ed6a9273a68f6f6e">  138</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classIAcessoDados.html#a63d5e9cb64ead926ed6a9273a68f6f6e">~IAcessoDados</a>() {}</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#a8ef7a0ecbdca4dc8f42421648917e80d">  141</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIAcessoDados.html#a8ef7a0ecbdca4dc8f42421648917e80d">pronto</a>() <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span></div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#ae42d350e767de09720e77cfe16d24808">  144</a></span>    <span class="keyword">virtual</span> std::string <a class="code hl_function" href="classIAcessoDados.html#ae42d350e767de09720e77cfe16d24808">descricao</a>() <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#a93d7a7dd58b3b2461456aa82881eb792">  147</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classIMapeador.html">IMapeador&lt;RegistroUsuario&gt;</a>&amp; <a class="code hl_function" href="classIAcessoDados.html#a93d7a7dd58b3b2461456aa82881eb792">usuarios</a>() = 0;</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#a441526f2a929742992520e97e29bb4e9">  149</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classIMapeador.html">IMapeador&lt;RegistroOcorrencia&gt;</a>&amp; <a class="code hl_function" href="classIAcessoDados.html#a441526f2a929742992520e97e29bb4e9">ocorrencias</a>() = 0;</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#af2e0f6a6c208a8c929b9cc7cfdc6a869">  151</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classIMapeador.html">IMapeador&lt;RegistroExecucao&gt;</a>&amp; <a class="code hl_function" href="classIAcessoDados.html#af2e0f6a6c208a8c929b9cc7cfdc6a869">execucoes</a>() = 0;</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#ae30bebbd523a8e903b018becb0e4c7c1">  153</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classIMapeador.html">IMapeador&lt;RegistroPendencia&gt;</a>&amp; <a class="code hl_function" href="classIAcessoDados.html#ae30bebbd523a8e903b018becb0e4c7c1">pendencias</a>() = 0;</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#ae404a28ae9f536122e59bbaac211c193">  155</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classIMapeador.html">IMapeador&lt;RegistroAlerta&gt;</a>&amp; <a class="code hl_function" href="classIAcessoDados.html#ae404a28ae9f536122e59bbaac211c193">alertas</a>() = 0;</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span></div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#ab5075c0948bc6e0a73679d08b1da6a99">  158</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classIAcessoDados.html#ab5075c0948bc6e0a73679d08b1da6a99">limparTudo</a>() = 0;</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span> </div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">  162</a></span>    <a class="code hl_function" href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">IAcessoDados</a>() {}</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span> </div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#a849a5def759632ae599dd52a18c345fa">  165</a></span>    <a class="code hl_function" href="classIAcessoDados.html#a849a5def759632ae599dd52a18c345fa">IAcessoDados</a>(<span class="keyword">const</span> <a class="code hl_function" href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">IAcessoDados</a>&amp;);             <span class="comment">// cópia proibida</span></div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno"><a class="line" href="classIAcessoDados.html#a670f8b1c0439010ac05990901dee76ff">  166</a></span>    <a class="code hl_function" href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">IAcessoDados</a>&amp; <a class="code hl_function" href="classIAcessoDados.html#a670f8b1c0439010ac05990901dee76ff">operator=</a>(<span class="keyword">const</span> <a class="code hl_function" href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">IAcessoDados</a>&amp;);  <span class="comment">// atribuição proibida</span></div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>};</div>
+</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span> </div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclassIAcessoDados_html_a441526f2a929742992520e97e29bb4e9"><div class="ttname"><a href="classIAcessoDados.html#a441526f2a929742992520e97e29bb4e9">IAcessoDados::ocorrencias</a></div><div class="ttdeci">virtual IMapeador&lt; RegistroOcorrencia &gt; &amp; ocorrencias()=0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_a63d5e9cb64ead926ed6a9273a68f6f6e"><div class="ttname"><a href="classIAcessoDados.html#a63d5e9cb64ead926ed6a9273a68f6f6e">IAcessoDados::~IAcessoDados</a></div><div class="ttdeci">virtual ~IAcessoDados()</div><div class="ttdef"><b>Definição</b> <a href="#l00138">i_acesso_dados.h:138</a></div></div>
+<div class="ttc" id="aclassIAcessoDados_html_a670f8b1c0439010ac05990901dee76ff"><div class="ttname"><a href="classIAcessoDados.html#a670f8b1c0439010ac05990901dee76ff">IAcessoDados::operator=</a></div><div class="ttdeci">IAcessoDados &amp; operator=(const IAcessoDados &amp;)</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_a849a5def759632ae599dd52a18c345fa"><div class="ttname"><a href="classIAcessoDados.html#a849a5def759632ae599dd52a18c345fa">IAcessoDados::IAcessoDados</a></div><div class="ttdeci">IAcessoDados(const IAcessoDados &amp;)</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_a8ef7a0ecbdca4dc8f42421648917e80d"><div class="ttname"><a href="classIAcessoDados.html#a8ef7a0ecbdca4dc8f42421648917e80d">IAcessoDados::pronto</a></div><div class="ttdeci">virtual bool pronto() const =0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_a93d7a7dd58b3b2461456aa82881eb792"><div class="ttname"><a href="classIAcessoDados.html#a93d7a7dd58b3b2461456aa82881eb792">IAcessoDados::usuarios</a></div><div class="ttdeci">virtual IMapeador&lt; RegistroUsuario &gt; &amp; usuarios()=0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_ab5075c0948bc6e0a73679d08b1da6a99"><div class="ttname"><a href="classIAcessoDados.html#ab5075c0948bc6e0a73679d08b1da6a99">IAcessoDados::limparTudo</a></div><div class="ttdeci">virtual void limparTudo()=0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_abcb296294132acfbcb0f79259919b470"><div class="ttname"><a href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">IAcessoDados::IAcessoDados</a></div><div class="ttdeci">IAcessoDados()</div><div class="ttdef"><b>Definição</b> <a href="#l00162">i_acesso_dados.h:162</a></div></div>
+<div class="ttc" id="aclassIAcessoDados_html_ae30bebbd523a8e903b018becb0e4c7c1"><div class="ttname"><a href="classIAcessoDados.html#ae30bebbd523a8e903b018becb0e4c7c1">IAcessoDados::pendencias</a></div><div class="ttdeci">virtual IMapeador&lt; RegistroPendencia &gt; &amp; pendencias()=0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_ae404a28ae9f536122e59bbaac211c193"><div class="ttname"><a href="classIAcessoDados.html#ae404a28ae9f536122e59bbaac211c193">IAcessoDados::alertas</a></div><div class="ttdeci">virtual IMapeador&lt; RegistroAlerta &gt; &amp; alertas()=0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_ae42d350e767de09720e77cfe16d24808"><div class="ttname"><a href="classIAcessoDados.html#ae42d350e767de09720e77cfe16d24808">IAcessoDados::descricao</a></div><div class="ttdeci">virtual std::string descricao() const =0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_af2e0f6a6c208a8c929b9cc7cfdc6a869"><div class="ttname"><a href="classIAcessoDados.html#af2e0f6a6c208a8c929b9cc7cfdc6a869">IAcessoDados::execucoes</a></div><div class="ttdeci">virtual IMapeador&lt; RegistroExecucao &gt; &amp; execucoes()=0</div></div>
+<div class="ttc" id="aclassIMapeador_html"><div class="ttname"><a href="classIMapeador.html">IMapeador</a></div><div class="ttdoc">DATA MAPPER de uma tabela: move registros entre a memória e o banco.</div><div class="ttdef"><b>Definição</b> <a href="#l00097">i_acesso_dados.h:97</a></div></div>
+<div class="ttc" id="aclassIMapeador_html_a1b2ebd3e97dd56b812fb9f33f7f0c17e"><div class="ttname"><a href="classIMapeador.html#a1b2ebd3e97dd56b812fb9f33f7f0c17e">IMapeador::listar</a></div><div class="ttdeci">virtual std::vector&lt; R &gt; listar() const =0</div></div>
+<div class="ttc" id="aclassIMapeador_html_a28d27ccd43c5d779eff55aaa833fa096"><div class="ttname"><a href="classIMapeador.html#a28d27ccd43c5d779eff55aaa833fa096">IMapeador::IMapeador</a></div><div class="ttdeci">IMapeador(const IMapeador &amp;)</div></div>
+<div class="ttc" id="aclassIMapeador_html_a2b340df0a5d5152ea6866f643dddd7c6"><div class="ttname"><a href="classIMapeador.html#a2b340df0a5d5152ea6866f643dddd7c6">IMapeador::~IMapeador</a></div><div class="ttdeci">virtual ~IMapeador()</div><div class="ttdef"><b>Definição</b> <a href="#l00100">i_acesso_dados.h:100</a></div></div>
+<div class="ttc" id="aclassIMapeador_html_a51ec2b9b28c9f12b3cf2aae0938d5d1f"><div class="ttname"><a href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador::IMapeador</a></div><div class="ttdeci">IMapeador()</div><div class="ttdef"><b>Definição</b> <a href="#l00122">i_acesso_dados.h:122</a></div></div>
+<div class="ttc" id="aclassIMapeador_html_a58277e39fd3a01f34b0e488854ea186d"><div class="ttname"><a href="classIMapeador.html#a58277e39fd3a01f34b0e488854ea186d">IMapeador::atualizar</a></div><div class="ttdeci">virtual bool atualizar(const R &amp;registro)=0</div></div>
+<div class="ttc" id="aclassIMapeador_html_a5a461d572d2f76deab3021bd46d9a812"><div class="ttname"><a href="classIMapeador.html#a5a461d572d2f76deab3021bd46d9a812">IMapeador::removerTodos</a></div><div class="ttdeci">virtual void removerTodos()=0</div></div>
+<div class="ttc" id="aclassIMapeador_html_a5a829d8fbbc9c621c209ab04dcf3cab5"><div class="ttname"><a href="classIMapeador.html#a5a829d8fbbc9c621c209ab04dcf3cab5">IMapeador::operator=</a></div><div class="ttdeci">IMapeador &amp; operator=(const IMapeador &amp;)</div></div>
+<div class="ttc" id="aclassIMapeador_html_aa1eb8bb99ae032100073923fe4b6cca3"><div class="ttname"><a href="classIMapeador.html#aa1eb8bb99ae032100073923fe4b6cca3">IMapeador::inserir</a></div><div class="ttdeci">virtual bool inserir(const R &amp;registro)=0</div></div>
+<div class="ttc" id="astructRegistroAlerta_html_a3034d020b077b5f02658cce91dc50026"><div class="ttname"><a href="structRegistroAlerta.html#a3034d020b077b5f02658cce91dc50026">RegistroAlerta::idPendencia</a></div><div class="ttdeci">int idPendencia</div><div class="ttdoc">pendência de SLA que gerou o alerta</div><div class="ttdef"><b>Definição</b> <a href="#l00084">i_acesso_dados.h:84</a></div></div>
+<div class="ttc" id="astructRegistroAlerta_html_a5a1fdd4e5160741346e551c04bbcdd36"><div class="ttname"><a href="structRegistroAlerta.html#a5a1fdd4e5160741346e551c04bbcdd36">RegistroAlerta::idDestinatario</a></div><div class="ttdeci">int idDestinatario</div><div class="ttdoc">usuário que recebe o alerta</div><div class="ttdef"><b>Definição</b> <a href="#l00083">i_acesso_dados.h:83</a></div></div>
+<div class="ttc" id="astructRegistroAlerta_html_a85d398019d5dd4a1fd5615d9dccd906d"><div class="ttname"><a href="structRegistroAlerta.html#a85d398019d5dd4a1fd5615d9dccd906d">RegistroAlerta::RegistroAlerta</a></div><div class="ttdeci">RegistroAlerta()</div><div class="ttdef"><b>Definição</b> <a href="#l00087">i_acesso_dados.h:87</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html_a664e3ed56422954eb2f0a473dd17d2d6"><div class="ttname"><a href="structRegistroExecucao.html#a664e3ed56422954eb2f0a473dd17d2d6">RegistroExecucao::foto</a></div><div class="ttdeci">std::string foto</div><div class="ttdoc">foto de comprovação</div><div class="ttdef"><b>Definição</b> <a href="#l00059">i_acesso_dados.h:59</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html_a691b0b5795814578c0c0efd8b6f448ab"><div class="ttname"><a href="structRegistroExecucao.html#a691b0b5795814578c0c0efd8b6f448ab">RegistroExecucao::idEquipe</a></div><div class="ttdeci">int idEquipe</div><div class="ttdoc">equipe que executou</div><div class="ttdef"><b>Definição</b> <a href="#l00062">i_acesso_dados.h:62</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html_a755004ed9e15d9184aa674564d5f2f19"><div class="ttname"><a href="structRegistroExecucao.html#a755004ed9e15d9184aa674564d5f2f19">RegistroExecucao::RegistroExecucao</a></div><div class="ttdeci">RegistroExecucao()</div><div class="ttdef"><b>Definição</b> <a href="#l00066">i_acesso_dados.h:66</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html_a78684de1b243b15207561e33d253456d"><div class="ttname"><a href="structRegistroExecucao.html#a78684de1b243b15207561e33d253456d">RegistroExecucao::registradaEm</a></div><div class="ttdeci">long registradaEm</div><div class="ttdoc">instante do registro (segundos desde 1970)</div><div class="ttdef"><b>Definição</b> <a href="#l00063">i_acesso_dados.h:63</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html_a7a6c0f71d1164d4cac2c00d93a02b744"><div class="ttname"><a href="structRegistroExecucao.html#a7a6c0f71d1164d4cac2c00d93a02b744">RegistroExecucao::horario</a></div><div class="ttdeci">std::string horario</div><div class="ttdoc">horário do reparo (HH:MM ou vazio)</div><div class="ttdef"><b>Definição</b> <a href="#l00061">i_acesso_dados.h:61</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html_a8a65d511fd3cdced70bfe0a2070b571a"><div class="ttname"><a href="structRegistroExecucao.html#a8a65d511fd3cdced70bfe0a2070b571a">RegistroExecucao::data</a></div><div class="ttdeci">std::string data</div><div class="ttdoc">data do reparo (aaaa-mm-dd ou vazio)</div><div class="ttdef"><b>Definição</b> <a href="#l00060">i_acesso_dados.h:60</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html_a8ac5fafb1950aaec36f37210f544201f"><div class="ttname"><a href="structRegistroExecucao.html#a8ac5fafb1950aaec36f37210f544201f">RegistroExecucao::situacao</a></div><div class="ttdeci">std::string situacao</div><div class="ttdoc">Concluida, Concluida com Atraso ou Impedida.</div><div class="ttdef"><b>Definição</b> <a href="#l00058">i_acesso_dados.h:58</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html_aa32d5bdad9db537cdb364fb3782dbfd9"><div class="ttname"><a href="structRegistroExecucao.html#aa32d5bdad9db537cdb364fb3782dbfd9">RegistroExecucao::idOcorrencia</a></div><div class="ttdeci">int idOcorrencia</div><div class="ttdoc">chave primária: a ocorrência executada</div><div class="ttdef"><b>Definição</b> <a href="#l00057">i_acesso_dados.h:57</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_a0b6e3235d973411296753a7ed0e9ea71"><div class="ttname"><a href="structRegistroOcorrencia.html#a0b6e3235d973411296753a7ed0e9ea71">RegistroOcorrencia::titulo</a></div><div class="ttdeci">std::string titulo</div><div class="ttdoc">título informado</div><div class="ttdef"><b>Definição</b> <a href="#l00039">i_acesso_dados.h:39</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_a3a019b0dbf2bf0034224825c727a2306"><div class="ttname"><a href="structRegistroOcorrencia.html#a3a019b0dbf2bf0034224825c727a2306">RegistroOcorrencia::horario</a></div><div class="ttdeci">std::string horario</div><div class="ttdoc">horário da ocorrência (HH:MM)</div><div class="ttdef"><b>Definição</b> <a href="#l00041">i_acesso_dados.h:41</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_a4c4e51dbcd2bef423643a75b33b29005"><div class="ttname"><a href="structRegistroOcorrencia.html#a4c4e51dbcd2bef423643a75b33b29005">RegistroOcorrencia::id</a></div><div class="ttdeci">int id</div><div class="ttdoc">chave primária (protocolo)</div><div class="ttdef"><b>Definição</b> <a href="#l00037">i_acesso_dados.h:37</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_a528b791686d39bc0ef74e0eb09df7538"><div class="ttname"><a href="structRegistroOcorrencia.html#a528b791686d39bc0ef74e0eb09df7538">RegistroOcorrencia::local</a></div><div class="ttdeci">std::string local</div><div class="ttdoc">endereço</div><div class="ttdef"><b>Definição</b> <a href="#l00042">i_acesso_dados.h:42</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_a9d7911163b5f6e428067853d8faf8537"><div class="ttname"><a href="structRegistroOcorrencia.html#a9d7911163b5f6e428067853d8faf8537">RegistroOcorrencia::idCidadao</a></div><div class="ttdeci">int idCidadao</div><div class="ttdoc">usuário que registrou</div><div class="ttdef"><b>Definição</b> <a href="#l00038">i_acesso_dados.h:38</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_aa6fd8bf034c51f9b6753f6a75ff20633"><div class="ttname"><a href="structRegistroOcorrencia.html#aa6fd8bf034c51f9b6753f6a75ff20633">RegistroOcorrencia::porte</a></div><div class="ttdeci">std::string porte</div><div class="ttdoc">Leve ou Pesado.</div><div class="ttdef"><b>Definição</b> <a href="#l00045">i_acesso_dados.h:45</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_ab115294dd81e5b87017ea0a7232a836f"><div class="ttname"><a href="structRegistroOcorrencia.html#ab115294dd81e5b87017ea0a7232a836f">RegistroOcorrencia::data</a></div><div class="ttdeci">std::string data</div><div class="ttdoc">data da ocorrência (aaaa-mm-dd)</div><div class="ttdef"><b>Definição</b> <a href="#l00040">i_acesso_dados.h:40</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_ac7de9fae3061786beade1511ac4a6ae9"><div class="ttname"><a href="structRegistroOcorrencia.html#ac7de9fae3061786beade1511ac4a6ae9">RegistroOcorrencia::RegistroOcorrencia</a></div><div class="ttdeci">RegistroOcorrencia()</div><div class="ttdef"><b>Definição</b> <a href="#l00050">i_acesso_dados.h:50</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_ad40a71577f081afbd06ff79b403e4acb"><div class="ttname"><a href="structRegistroOcorrencia.html#ad40a71577f081afbd06ff79b403e4acb">RegistroOcorrencia::foto</a></div><div class="ttdeci">std::string foto</div><div class="ttdoc">arquivo da foto</div><div class="ttdef"><b>Definição</b> <a href="#l00043">i_acesso_dados.h:43</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_adfbbf171b4ce374d39abbe63d26b61b8"><div class="ttname"><a href="structRegistroOcorrencia.html#adfbbf171b4ce374d39abbe63d26b61b8">RegistroOcorrencia::categoria</a></div><div class="ttdeci">std::string categoria</div><div class="ttdoc">categoria do serviço</div><div class="ttdef"><b>Definição</b> <a href="#l00044">i_acesso_dados.h:44</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_ae56dc8bbe5870c4e6dbfa57ed6ea5841"><div class="ttname"><a href="structRegistroOcorrencia.html#ae56dc8bbe5870c4e6dbfa57ed6ea5841">RegistroOcorrencia::idEquipe</a></div><div class="ttdeci">int idEquipe</div><div class="ttdoc">equipe responsável</div><div class="ttdef"><b>Definição</b> <a href="#l00046">i_acesso_dados.h:46</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_aeddbb31e8cfeda14b28bafd8515b0717"><div class="ttname"><a href="structRegistroOcorrencia.html#aeddbb31e8cfeda14b28bafd8515b0717">RegistroOcorrencia::situacao</a></div><div class="ttdeci">std::string situacao</div><div class="ttdoc">situação atual</div><div class="ttdef"><b>Definição</b> <a href="#l00047">i_acesso_dados.h:47</a></div></div>
+<div class="ttc" id="astructRegistroPendencia_html_a3cce3f59cc1ad8663d33004e5a1fd68f"><div class="ttname"><a href="structRegistroPendencia.html#a3cce3f59cc1ad8663d33004e5a1fd68f">RegistroPendencia::estado</a></div><div class="ttdeci">std::string estado</div><div class="ttdoc">Aberta, Tratada...</div><div class="ttdef"><b>Definição</b> <a href="#l00075">i_acesso_dados.h:75</a></div></div>
+<div class="ttc" id="astructRegistroPendencia_html_a5cb7d8b9c0b6fa96d7e4170909fb0a0f"><div class="ttname"><a href="structRegistroPendencia.html#a5cb7d8b9c0b6fa96d7e4170909fb0a0f">RegistroPendencia::id</a></div><div class="ttdeci">int id</div><div class="ttdoc">chave primária</div><div class="ttdef"><b>Definição</b> <a href="#l00072">i_acesso_dados.h:72</a></div></div>
+<div class="ttc" id="astructRegistroPendencia_html_a715d5ac7f7272d51c029690cdecfdacf"><div class="ttname"><a href="structRegistroPendencia.html#a715d5ac7f7272d51c029690cdecfdacf">RegistroPendencia::idEquipe</a></div><div class="ttdeci">int idEquipe</div><div class="ttdoc">equipe responsável</div><div class="ttdef"><b>Definição</b> <a href="#l00074">i_acesso_dados.h:74</a></div></div>
+<div class="ttc" id="astructRegistroPendencia_html_ac5841f443f8e61970992326cb36efa45"><div class="ttname"><a href="structRegistroPendencia.html#ac5841f443f8e61970992326cb36efa45">RegistroPendencia::RegistroPendencia</a></div><div class="ttdeci">RegistroPendencia()</div><div class="ttdef"><b>Definição</b> <a href="#l00078">i_acesso_dados.h:78</a></div></div>
+<div class="ttc" id="astructRegistroPendencia_html_af848fc1af72075e6b0a0e7e7e2fa303b"><div class="ttname"><a href="structRegistroPendencia.html#af848fc1af72075e6b0a0e7e7e2fa303b">RegistroPendencia::idOcorrencia</a></div><div class="ttdeci">int idOcorrencia</div><div class="ttdoc">ocorrência pendente</div><div class="ttdef"><b>Definição</b> <a href="#l00073">i_acesso_dados.h:73</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a09f6cc184984f715ab178566813e182e"><div class="ttname"><a href="structRegistroUsuario.html#a09f6cc184984f715ab178566813e182e">RegistroUsuario::idEquipe</a></div><div class="ttdeci">int idEquipe</div><div class="ttdoc">equipe vinculada (0 = nenhuma)</div><div class="ttdef"><b>Definição</b> <a href="#l00029">i_acesso_dados.h:29</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a0d59e0f4191117a25df79a50b39e5894"><div class="ttname"><a href="structRegistroUsuario.html#a0d59e0f4191117a25df79a50b39e5894">RegistroUsuario::RegistroUsuario</a></div><div class="ttdeci">RegistroUsuario()</div><div class="ttdef"><b>Definição</b> <a href="#l00032">i_acesso_dados.h:32</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a52bf755ea7eedbc016f956eb99dda09b"><div class="ttname"><a href="structRegistroUsuario.html#a52bf755ea7eedbc016f956eb99dda09b">RegistroUsuario::vinculo</a></div><div class="ttdeci">std::string vinculo</div><div class="ttdoc">vínculo (Prefeitura, Comunidade...)</div><div class="ttdef"><b>Definição</b> <a href="#l00027">i_acesso_dados.h:27</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a539863012b8a8b992bcd2bf4e4ed9e19"><div class="ttname"><a href="structRegistroUsuario.html#a539863012b8a8b992bcd2bf4e4ed9e19">RegistroUsuario::papel</a></div><div class="ttdeci">std::string papel</div><div class="ttdoc">papel (Cidadao, Equipe de Campo, Gestor Publico...)</div><div class="ttdef"><b>Definição</b> <a href="#l00028">i_acesso_dados.h:28</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a600e2a4ec8a0f2aa45f8454a2cb91d9c"><div class="ttname"><a href="structRegistroUsuario.html#a600e2a4ec8a0f2aa45f8454a2cb91d9c">RegistroUsuario::nascimento</a></div><div class="ttdeci">std::string nascimento</div><div class="ttdoc">data de nascimento no formato aaaa-mm-dd</div><div class="ttdef"><b>Definição</b> <a href="#l00026">i_acesso_dados.h:26</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a91bc7f748b06e9f6c874fcb4293f0eb6"><div class="ttname"><a href="structRegistroUsuario.html#a91bc7f748b06e9f6c874fcb4293f0eb6">RegistroUsuario::id</a></div><div class="ttdeci">int id</div><div class="ttdoc">chave primária</div><div class="ttdef"><b>Definição</b> <a href="#l00024">i_acesso_dados.h:24</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_aac8674c75e64965ad7e93e1db1d0a68f"><div class="ttname"><a href="structRegistroUsuario.html#aac8674c75e64965ad7e93e1db1d0a68f">RegistroUsuario::nome</a></div><div class="ttdeci">std::string nome</div><div class="ttdoc">nome completo</div><div class="ttdef"><b>Definição</b> <a href="#l00025">i_acesso_dados.h:25</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_b3fb8c7210201f67a5e2e8278a664531.html">persistencia</a></li><li class="navelem"><a href="i__acesso__dados_8h.html">i_acesso_dados.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

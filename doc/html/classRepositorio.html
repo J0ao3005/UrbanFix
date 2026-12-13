@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 9</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -109,6 +109,8 @@ Diagrama de colaboração para Repositorio:</div>
 Membros públicos</h2></td></tr>
 <tr class="memitem:a99137c1ff2fe52e04ab87b05cea2b4b3" id="r_a99137c1ff2fe52e04ab87b05cea2b4b3"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a99137c1ff2fe52e04ab87b05cea2b4b3">clear</a> ()</td></tr>
 <tr class="memitem:ad17833f1155f6a766849f5adb4f343a7" id="r_ad17833f1155f6a766849f5adb4f343a7"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad17833f1155f6a766849f5adb4f343a7">newId</a> ()</td></tr>
+<tr class="memitem:ad93d0d2a5da545d494ac90a800e88dd1" id="r_ad93d0d2a5da545d494ac90a800e88dd1"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad93d0d2a5da545d494ac90a800e88dd1">setStorage</a> (<a class="el" href="classIAcessoDados.html">IAcessoDados</a> *dados)</td></tr>
+<tr class="memitem:af94d4919815168f15a51842a8d2f2330" id="r_af94d4919815168f15a51842a8d2f2330"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classIAcessoDados.html">IAcessoDados</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af94d4919815168f15a51842a8d2f2330">storage</a> () const</td></tr>
 <tr class="memitem:a3227a2a85fa799c0555fd9f5ddfcda4e" id="r_a3227a2a85fa799c0555fd9f5ddfcda4e"><td class="memItemLeft" align="right" valign="top">virtual const std::vector&lt; <a class="el" href="classUsuario.html">Usuario</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3227a2a85fa799c0555fd9f5ddfcda4e">users</a> () const</td></tr>
 <tr class="memitem:a3b0ca664908055dd0ce0ada2a612d5f1" id="r_a3b0ca664908055dd0ce0ada2a612d5f1"><td class="memItemLeft" align="right" valign="top">virtual const std::vector&lt; <a class="el" href="classOcorrencia.html">Ocorrencia</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b0ca664908055dd0ce0ada2a612d5f1">occurrences</a> () const</td></tr>
 <tr class="memitem:a220b34371ea178d54c496a1e2735e3ec" id="r_a220b34371ea178d54c496a1e2735e3ec"><td class="memItemLeft" align="right" valign="top">virtual const std::vector&lt; <a class="el" href="classExecucaoOS.html">ExecucaoOS</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a220b34371ea178d54c496a1e2735e3ec">executions</a> () const</td></tr>
@@ -161,7 +163,7 @@ Outros membros herdados</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
 <div class="textblock">
-<p class="definition">Definido na linha <a class="el" href="repositorio_8h_source.html#l00065">65</a> do ficheiro <a class="el" href="repositorio_8h_source.html">repositorio.h</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8h_source.html#l00068">68</a> do ficheiro <a class="el" href="repositorio_8h_source.html">repositorio.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentação dos Construtores &amp; Destrutor</h2>
 <a id="a43af9b5f7fea16cc97e16f6462217e72" name="a43af9b5f7fea16cc97e16f6462217e72"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a43af9b5f7fea16cc97e16f6462217e72">&#9670;&#160;</a></span>Repositorio() <span class="overload">[1/2]</span></h2>
@@ -187,11 +189,11 @@ Outros membros herdados</h2></td></tr>
 </div><div class="memdoc">
 <p>Construtor privado (singleton). Entradas: nenhuma. Saída: repositório vazio. </p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00154">154</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00223">223</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00026">Handle&lt; RepositorioBody &gt;::Handle()</a> e <a class="el" href="i__repositorio_8h_source.html#l00110">IRepositorio::IRepositorio()</a>.</p>
+<p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00026">Handle&lt; RepositorioBody &gt;::Handle()</a> e <a class="el" href="i__repositorio_8h_source.html#l00127">IRepositorio::IRepositorio()</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00160">instance()</a>, <a class="el" href="#ac26e27e4f14ef5f84bd83de28cd7506a">operator=()</a> e <a class="el" href="#a17813cc148a9f5efb593cbf7a1d01dbb">Repositorio()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00229">instance()</a>, <a class="el" href="#ac26e27e4f14ef5f84bd83de28cd7506a">operator=()</a> e <a class="el" href="#a17813cc148a9f5efb593cbf7a1d01dbb">Repositorio()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -228,7 +230,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00154">Repositorio()</a>.</p>
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00223">Repositorio()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -261,7 +263,7 @@ Grafo de chamadas desta função:</div>
 </div><div class="memdoc">
 <p>Destrutor privado: só a instância estática é destruída, ao fim do programa. </p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00157">157</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00226">226</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 </div>
 </div>
@@ -292,15 +294,15 @@ Grafo de chamadas desta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#aabad926580107f3111f2d7431fcf51c0">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00189">189</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00260">260</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00159">unit_Repositorio_addAlert()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00100">unit_Repositorio_alerts()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00161">unit_Repositorio_addAlert()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00102">unit_Repositorio_alerts()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a574a443a511578ce0d0a6fd6e2bd5059_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a574a443a511578ce0d0a6fd6e2bd5059_icgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -331,15 +333,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a8958b6cbba315630e459341760a8180b">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00184">184</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00255">255</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00134">unit_Repositorio_addExecution()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00086">unit_Repositorio_executions()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00211">unit_Repositorio_findExecution()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00136">unit_Repositorio_addExecution()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00088">unit_Repositorio_executions()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00213">unit_Repositorio_findExecution()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a2142c226f461566490e83b029bd54900_icgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a2142c226f461566490e83b029bd54900_icgraph.svg" width="100%" height="485"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -370,11 +372,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#abd3a4707c7f1a2e3a18c4e365fe298d5">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00180">180</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00251">251</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00116">unit_Repositorio_addOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00168">unit_Repositorio_countActiveByTeam()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00178">unit_Repositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00196">unit_Repositorio_findOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00230">unit_Repositorio_hasActiveService()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00079">unit_Repositorio_occurrences()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00123">unit_Repositorio_updateOccurrenceStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00118">unit_Repositorio_addOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00170">unit_Repositorio_countActiveByTeam()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00180">unit_Repositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00198">unit_Repositorio_findOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00232">unit_Repositorio_hasActiveService()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00081">unit_Repositorio_occurrences()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00125">unit_Repositorio_updateOccurrenceStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -409,15 +411,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a983e22060673f037f16625b32f9100b7">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00185">185</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00256">256</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00143">unit_Repositorio_addPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00204">unit_Repositorio_findPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00241">unit_Repositorio_hasOpenPending()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00093">unit_Repositorio_pendingSlas()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00150">unit_Repositorio_updatePendingSlaStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00145">unit_Repositorio_addPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00206">unit_Repositorio_findPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00243">unit_Repositorio_hasOpenPending()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00095">unit_Repositorio_pendingSlas()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00152">unit_Repositorio_updatePendingSlaStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ae5f7403ed931d20f555fb6228604ac2d_icgraph.svg" width="100%" height="548"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ae5f7403ed931d20f555fb6228604ac2d_icgraph.svg" width="100%" height="587"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -448,15 +450,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a7ccf71dad3e00ccad8c9b9d2f844d4f6">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00179">179</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00250">250</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00107">unit_Repositorio_addUser()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00188">unit_Repositorio_findUser()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00219">unit_Repositorio_teamExists()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00071">unit_Repositorio_users()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00109">unit_Repositorio_addUser()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00190">unit_Repositorio_findUser()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00221">unit_Repositorio_teamExists()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00073">unit_Repositorio_users()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a93b56e5bb205ee919cc06d104108c48b_icgraph.svg" width="100%" height="485"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a93b56e5bb205ee919cc06d104108c48b_icgraph.svg" width="100%" height="524"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -487,15 +489,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#ad8d0e4ebe51092322a39c5788bb26bd9">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00177">177</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00248">248</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00159">unit_Repositorio_addAlert()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00100">unit_Repositorio_alerts()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00161">unit_Repositorio_addAlert()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00102">unit_Repositorio_alerts()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00031">unit_Repositorio_constructor()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_acff2ca6865e94b3e749a51a764d52f63_icgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_acff2ca6865e94b3e749a51a764d52f63_icgraph.svg" width="100%" height="485"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -526,11 +528,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00170">170</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00239">239</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00159">unit_Repositorio_addAlert()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00134">unit_Repositorio_addExecution()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00116">unit_Repositorio_addOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00143">unit_Repositorio_addPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00107">unit_Repositorio_addUser()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00100">unit_Repositorio_alerts()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00168">unit_Repositorio_countActiveByTeam()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00178">unit_Repositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00086">unit_Repositorio_executions()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00211">unit_Repositorio_findExecution()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00196">unit_Repositorio_findOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00204">unit_Repositorio_findPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00188">unit_Repositorio_findUser()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00230">unit_Repositorio_hasActiveService()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00241">unit_Repositorio_hasOpenPending()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00065">unit_Repositorio_newId()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00079">unit_Repositorio_occurrences()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00093">unit_Repositorio_pendingSlas()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00219">unit_Repositorio_teamExists()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00123">unit_Repositorio_updateOccurrenceStatus()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00150">unit_Repositorio_updatePendingSlaStatus()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00071">unit_Repositorio_users()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00161">unit_Repositorio_addAlert()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00136">unit_Repositorio_addExecution()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00118">unit_Repositorio_addOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00145">unit_Repositorio_addPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00109">unit_Repositorio_addUser()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00102">unit_Repositorio_alerts()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00031">unit_Repositorio_constructor()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00170">unit_Repositorio_countActiveByTeam()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00180">unit_Repositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00088">unit_Repositorio_executions()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00213">unit_Repositorio_findExecution()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00198">unit_Repositorio_findOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00206">unit_Repositorio_findPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00190">unit_Repositorio_findUser()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00232">unit_Repositorio_hasActiveService()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00243">unit_Repositorio_hasOpenPending()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00067">unit_Repositorio_newId()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00081">unit_Repositorio_occurrences()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00095">unit_Repositorio_pendingSlas()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00307">unit_Repositorio_storage()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00221">unit_Repositorio_teamExists()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00125">unit_Repositorio_updateOccurrenceStatus()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00152">unit_Repositorio_updatePendingSlaStatus()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00073">unit_Repositorio_users()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -565,11 +567,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#ad518a358be2e6df8078b7894916494e8">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00191">191</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00262">262</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00168">unit_Repositorio_countActiveByTeam()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00170">unit_Repositorio_countActiveByTeam()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -608,15 +610,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#af3d28f8dd2d98a1563519b81c16b924e">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00192">192</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00263">263</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00178">unit_Repositorio_countHeavyByTeamAndDate()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00180">unit_Repositorio_countHeavyByTeamAndDate()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ad78208b11767f3170303f452c3f2a695_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ad78208b11767f3170303f452c3f2a695_icgraph.svg" width="100%" height="380"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -647,11 +649,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a97fc59ffdfa1a74342302ea427c747de">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00175">175</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00246">246</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00086">unit_Repositorio_executions()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00031">unit_Repositorio_constructor()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00088">unit_Repositorio_executions()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -686,15 +688,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#af3663d2ace058d609f3c261de7391fe6">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00199">199</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00270">270</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00134">unit_Repositorio_addExecution()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00211">unit_Repositorio_findExecution()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00136">unit_Repositorio_addExecution()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00213">unit_Repositorio_findExecution()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ae7bff06f3d50884d4801898c78760cd9_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ae7bff06f3d50884d4801898c78760cd9_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -725,11 +727,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00197">197</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00268">268</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00116">unit_Repositorio_addOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00196">unit_Repositorio_findOccurrence()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00123">unit_Repositorio_updateOccurrenceStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00118">unit_Repositorio_addOccurrence()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00198">unit_Repositorio_findOccurrence()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00125">unit_Repositorio_updateOccurrenceStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -764,11 +766,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a3f8e763a1c2a989ca744806cf09efc72">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00198">198</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00269">269</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00143">unit_Repositorio_addPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00204">unit_Repositorio_findPendingSla()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00150">unit_Repositorio_updatePendingSlaStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00145">unit_Repositorio_addPendingSla()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00206">unit_Repositorio_findPendingSla()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00152">unit_Repositorio_updatePendingSlaStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -803,11 +805,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a049dc8d534c9ba5a7cdfdb684757e23d">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00196">196</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00267">267</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00107">unit_Repositorio_addUser()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00188">unit_Repositorio_findUser()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00109">unit_Repositorio_addUser()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00190">unit_Repositorio_findUser()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -846,11 +848,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a2c15e588956091a20680a1a0164fcdec">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00203">203</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00274">274</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00230">unit_Repositorio_hasActiveService()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00232">unit_Repositorio_hasActiveService()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -885,15 +887,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#ab937855506a6c53e23da63a8b2f44025">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00206">206</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00277">277</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00241">unit_Repositorio_hasOpenPending()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00243">unit_Repositorio_hasOpenPending()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ab2628905fb422acfd9bd38a829209c5c_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ab2628905fb422acfd9bd38a829209c5c_icgraph.svg" width="100%" height="380"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -922,11 +924,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </div><div class="memdoc">
 <p>Entradas: nenhuma. Saída: referência à instância única do <a class="el" href="classRepositorio.html">Repositorio</a>. </p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00160">160</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00229">229</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00154">Repositorio()</a>.</p>
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00223">Repositorio()</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00166">repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00026">unit_IRepositorio_constructor()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00078">unit_repositorio()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00042">unit_Repositorio_instance()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00235">repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00027">unit_IRepositorio_constructor()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00079">unit_repositorio()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00044">unit_Repositorio_instance()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -966,15 +968,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a113263df2eaad169e13ecf71db3f7103">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00171">171</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00240">240</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00065">unit_Repositorio_newId()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00031">unit_Repositorio_constructor()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00067">unit_Repositorio_newId()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ad17833f1155f6a766849f5adb4f343a7_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ad17833f1155f6a766849f5adb4f343a7_icgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1005,15 +1007,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#ad8f7703e50bfdbdfa51664ac5125031b">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00174">174</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00245">245</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00079">unit_Repositorio_occurrences()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00031">unit_Repositorio_constructor()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00081">unit_Repositorio_occurrences()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a3b0ca664908055dd0ce0ada2a612d5f1_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a3b0ca664908055dd0ce0ada2a612d5f1_icgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1041,7 +1043,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00154">Repositorio()</a>.</p>
+<p class="reference">Referências <a class="el" href="repositorio_8cpp_source.html#l00223">Repositorio()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -1076,15 +1078,93 @@ Grafo de chamadas desta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a7a504e9d1db26fecb307905f41b82b22">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00176">176</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00247">247</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00093">unit_Repositorio_pendingSlas()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00031">unit_Repositorio_constructor()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00095">unit_Repositorio_pendingSlas()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a5f1751ed9d8fb9f30f04272286c3c866_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ad93d0d2a5da545d494ac90a800e88dd1" name="ad93d0d2a5da545d494ac90a800e88dd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad93d0d2a5da545d494ac90a800e88dd1">&#9670;&#160;</a></span>setStorage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Repositorio::setStorage </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classIAcessoDados.html">IAcessoDados</a> *</td>          <td class="paramname"><span class="paramname"><em>dados</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>INJEÇÃO do componente de acesso a dados. A partir daqui o repositório carrega o conteúdo do banco e grava nele cada alteração (a memória continua sendo a área de trabalho das regras). Sem armazenamento, o repositório funciona só em memória. Entrada: acesso a dados (não passa a pertencer ao repositório) ou 0 para desligar. Saída: true se o armazenamento foi aceito e carregado (ou desligado); false se ele não está pronto (nesse caso nada muda). </p>
+
+<p>Implementa <a class="el" href="classIRepositorio.html#adb05213e15eaae037bae5b72aab0f2a5">IRepositorio</a>.</p>
+
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00241">241</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00307">unit_Repositorio_storage()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ad93d0d2a5da545d494ac90a800e88dd1_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="af94d4919815168f15a51842a8d2f2330" name="af94d4919815168f15a51842a8d2f2330"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af94d4919815168f15a51842a8d2f2330">&#9670;&#160;</a></span>storage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classIAcessoDados.html">IAcessoDados</a> * Repositorio::storage </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Entradas: nenhuma. Saída: o armazenamento injetado (0 se só em memória). </p>
+
+<p>Implementa <a class="el" href="classIRepositorio.html#a738c876f51ed4fdc01babcd6d0ac3dbf">IRepositorio</a>.</p>
+
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00242">242</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00307">unit_Repositorio_storage()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_af94d4919815168f15a51842a8d2f2330_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1115,15 +1195,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a8cb9926d52187e6d5f841e872f57104e">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00202">202</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00273">273</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00219">unit_Repositorio_teamExists()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00221">unit_Repositorio_teamExists()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ad57c3ee22d6cdbb2a1a2bece125715d0_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ad57c3ee22d6cdbb2a1a2bece125715d0_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1158,15 +1238,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#ae59ecd3cabb35395ac60144afaa2567a">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00181">181</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00252">252</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00230">unit_Repositorio_hasActiveService()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00123">unit_Repositorio_updateOccurrenceStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00232">unit_Repositorio_hasActiveService()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00125">unit_Repositorio_updateOccurrenceStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ab3e1a64bffcc463e69d30d9b142ba00d_icgraph.svg" width="100%" height="394"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_ab3e1a64bffcc463e69d30d9b142ba00d_icgraph.svg" width="100%" height="432"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1201,15 +1281,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a456fcf48ceb7133992712220fe518d7c">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00186">186</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00257">257</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00241">unit_Repositorio_hasOpenPending()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00150">unit_Repositorio_updatePendingSlaStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00243">unit_Repositorio_hasOpenPending()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00152">unit_Repositorio_updatePendingSlaStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a8f66c209cc65315b34d81962afa35028_icgraph.svg" width="100%" height="394"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a8f66c209cc65315b34d81962afa35028_icgraph.svg" width="100%" height="432"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -1240,15 +1320,15 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIRepositorio.html#a44b445fd9e82f814efa0569f9cbdebf5">IRepositorio</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00173">173</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="repositorio_8cpp_source.html#l00244">244</a> do ficheiro <a class="el" href="repositorio_8cpp_source.html">repositorio.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; RepositorioBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00050">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00029">unit_Repositorio_constructor()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00071">unit_Repositorio_users()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Repositorio_8cpp_source.html#l00052">unit_Repositorio_clear()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00031">unit_Repositorio_constructor()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a> e <a class="el" href="unit__Repositorio_8cpp_source.html#l00073">unit_Repositorio_users()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a3227a2a85fa799c0555fd9f5ddfcda4e_icgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classRepositorio_a3227a2a85fa799c0555fd9f5ddfcda4e_icgraph.svg" width="100%" height="446"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

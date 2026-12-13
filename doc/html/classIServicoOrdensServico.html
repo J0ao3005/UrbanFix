@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 9</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -117,6 +117,8 @@ Membros públicos</h2></td></tr>
 <tr class="memitem:ad8835445f5ac48d3c7d46dda6cb85520" id="r_ad8835445f5ac48d3c7d46dda6cb85520"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8835445f5ac48d3c7d46dda6cb85520">generatePendingAlerts</a> (int idSessao)=0</td></tr>
 <tr class="memitem:ab886bf15f887eee57cdf359e27e05801" id="r_ab886bf15f887eee57cdf359e27e05801"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classColecao.html">Colecao</a>&lt; <a class="el" href="classAlerta.html">Alerta</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab886bf15f887eee57cdf359e27e05801">query</a> (const <a class="el" href="classFiltroAlerta.html">FiltroAlerta</a> &amp;filtro, int idSessao)=0</td></tr>
 <tr class="memitem:a91a45ca9e989d67e9c352186c2d4054f" id="r_a91a45ca9e989d67e9c352186c2d4054f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91a45ca9e989d67e9c352186c2d4054f">pendingSla</a> (int idPendencia, <a class="el" href="classPendenciaSLA.html">PendenciaSLA</a> &amp;pendencia, int idSessao) const =0</td></tr>
+<tr class="memitem:a74e6a0b8266867e636ffb4448e424491" id="r_a74e6a0b8266867e636ffb4448e424491"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74e6a0b8266867e636ffb4448e424491">setSlaHours</a> (int horas)=0</td></tr>
+<tr class="memitem:a6eb4e1804ba7321fb646bcf33986c8eb" id="r_a6eb4e1804ba7321fb646bcf33986c8eb"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6eb4e1804ba7321fb646bcf33986c8eb">slaHours</a> () const =0</td></tr>
 <tr class="inherit_header pub_methods_classIServico"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classIServico')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Membros públicos herdados de <a class="el" href="classIServico.html">IServico</a></td></tr>
 <tr class="memitem:adc95f3e52c3d5dc60e7adc9dfd120143 inherit pub_methods_classIServico" id="r_adc95f3e52c3d5dc60e7adc9dfd120143"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIServico.html#adc95f3e52c3d5dc60e7adc9dfd120143">~IServico</a> ()</td></tr>
 <tr class="memitem:a0cc734acf89e3e1fae54bca12f074ee4 inherit pub_methods_classIServico" id="r_a0cc734acf89e3e1fae54bca12f074ee4"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIServico.html#a0cc734acf89e3e1fae54bca12f074ee4">add</a> (const <a class="el" href="classSessao.html">Sessao</a> &amp;sessao)=0</td></tr>
@@ -190,9 +192,9 @@ Membros protegidos</h2></td></tr>
 </div><div class="memdoc">
 <p>Construtor protegido. Entradas: nenhuma. </p>
 
-<p class="definition">Definido na linha <a class="el" href="i__servico__ordens__servico_8h_source.html#l00100">100</a> do ficheiro <a class="el" href="i__servico__ordens__servico_8h_source.html">i_servico_ordens_servico.h</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="i__servico__ordens__servico_8h_source.html#l00110">110</a> do ficheiro <a class="el" href="i__servico__ordens__servico_8h_source.html">i_servico_ordens_servico.h</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00259">ServicoOrdensServico::ServicoOrdensServico()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00268">ServicoOrdensServico::ServicoOrdensServico()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -467,7 +469,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classServicoOrdensServico.html#ac52b06586d37b0da917fd9c9cf61081f">ServicoOrdensServico</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00088">unit_IServicoOrdensServico_queryHistorico()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00056">unit_IServicoOrdensServico_record()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00066">unit_IServicoOrdensServico_recordLote()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00077">unit_IServicoOrdensServico_resolutionTime()</a> e <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00100">unit_IServicoOrdensServico_slaPercentage()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00088">unit_IServicoOrdensServico_queryHistorico()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00056">unit_IServicoOrdensServico_record()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00066">unit_IServicoOrdensServico_recordLote()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00077">unit_IServicoOrdensServico_resolutionTime()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00145">unit_IServicoOrdensServico_setSlaHours()</a> e <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00100">unit_IServicoOrdensServico_slaPercentage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -520,6 +522,76 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 </div>
 </div>
+<a id="a74e6a0b8266867e636ffb4448e424491" name="a74e6a0b8266867e636ffb4448e424491"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74e6a0b8266867e636ffb4448e424491">&#9670;&#160;</a></span>setSlaHours()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IServicoOrdensServico::setSlaHours </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>horas</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Ajusta o prazo do SLA usado para decidir entre "Concluida" e "Concluida com Atraso" (Sprint 10: a regra é escolhida pela aplicação, veja <a class="el" href="classFrameworkUrbanFix.html" title="Framework do UrbanFix: dono do fluxo de inicialização (Template Method por CRTP).">FrameworkUrbanFix</a>). Entrada: horas (&gt; 0). Saída: true se aceitou; false se horas &lt;= 0 (o prazo não muda). </p>
+
+<p>Implementado em <a class="el" href="classServicoOrdensServico.html#a514d270f92ada3add03385f609196a5e">ServicoOrdensServico</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="cenarios_8cpp_source.html#l00080">funcionalidadeOrdensServico()</a>, <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00145">unit_IServicoOrdensServico_setSlaHours()</a> e <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00157">unit_IServicoOrdensServico_slaHours()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classIServicoOrdensServico_a74e6a0b8266867e636ffb4448e424491_icgraph.svg" width="100%" height="432"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a6eb4e1804ba7321fb646bcf33986c8eb" name="a6eb4e1804ba7321fb646bcf33986c8eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6eb4e1804ba7321fb646bcf33986c8eb">&#9670;&#160;</a></span>slaHours()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual int IServicoOrdensServico::slaHours </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Entradas: nenhuma. Saída: prazo do SLA em horas (48 se nunca foi ajustado). </p>
+
+<p>Implementado em <a class="el" href="classServicoOrdensServico.html#ae83b6a478f2c78dd10ca1a071847706c">ServicoOrdensServico</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00157">unit_IServicoOrdensServico_slaHours()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classIServicoOrdensServico_a6eb4e1804ba7321fb646bcf33986c8eb_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
 <a id="af87b0d57001fcd8d50e07b252e081087" name="af87b0d57001fcd8d50e07b252e081087"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af87b0d57001fcd8d50e07b252e081087">&#9670;&#160;</a></span>slaPercentage()</h2>
 
@@ -555,11 +627,11 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classServicoOrdensServico.html#a884928a8c010844a92efc261b73ef477">ServicoOrdensServico</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a> e <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00100">unit_IServicoOrdensServico_slaPercentage()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="cenarios_8cpp_source.html#l00080">funcionalidadeOrdensServico()</a> e <a class="el" href="unit__IServicoOrdensServico_8cpp_source.html#l00100">unit_IServicoOrdensServico_slaPercentage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classIServicoOrdensServico_af87b0d57001fcd8d50e07b252e081087_icgraph.svg" width="100%" height="419"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classIServicoOrdensServico_af87b0d57001fcd8d50e07b252e081087_icgraph.svg" width="100%" height="458"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>

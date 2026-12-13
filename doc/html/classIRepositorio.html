@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 9</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -110,6 +110,8 @@ Membros públicos</h2></td></tr>
 <tr class="memitem:a727803652c3a47e903e55f86b8d71d6d" id="r_a727803652c3a47e903e55f86b8d71d6d"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a727803652c3a47e903e55f86b8d71d6d">~IRepositorio</a> ()</td></tr>
 <tr class="memitem:a60d027ea0129006fdc2036baf0ff5ada" id="r_a60d027ea0129006fdc2036baf0ff5ada"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60d027ea0129006fdc2036baf0ff5ada">clear</a> ()=0</td></tr>
 <tr class="memitem:a113263df2eaad169e13ecf71db3f7103" id="r_a113263df2eaad169e13ecf71db3f7103"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a113263df2eaad169e13ecf71db3f7103">newId</a> ()=0</td></tr>
+<tr class="memitem:adb05213e15eaae037bae5b72aab0f2a5" id="r_adb05213e15eaae037bae5b72aab0f2a5"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb05213e15eaae037bae5b72aab0f2a5">setStorage</a> (<a class="el" href="classIAcessoDados.html">IAcessoDados</a> *dados)=0</td></tr>
+<tr class="memitem:a738c876f51ed4fdc01babcd6d0ac3dbf" id="r_a738c876f51ed4fdc01babcd6d0ac3dbf"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classIAcessoDados.html">IAcessoDados</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a738c876f51ed4fdc01babcd6d0ac3dbf">storage</a> () const =0</td></tr>
 <tr class="memitem:a44b445fd9e82f814efa0569f9cbdebf5" id="r_a44b445fd9e82f814efa0569f9cbdebf5"><td class="memItemLeft" align="right" valign="top">virtual const std::vector&lt; <a class="el" href="classUsuario.html">Usuario</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44b445fd9e82f814efa0569f9cbdebf5">users</a> () const =0</td></tr>
 <tr class="memitem:ad8f7703e50bfdbdfa51664ac5125031b" id="r_ad8f7703e50bfdbdfa51664ac5125031b"><td class="memItemLeft" align="right" valign="top">virtual const std::vector&lt; <a class="el" href="classOcorrencia.html">Ocorrencia</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8f7703e50bfdbdfa51664ac5125031b">occurrences</a> () const =0</td></tr>
 <tr class="memitem:a97fc59ffdfa1a74342302ea427c747de" id="r_a97fc59ffdfa1a74342302ea427c747de"><td class="memItemLeft" align="right" valign="top">virtual const std::vector&lt; <a class="el" href="classExecucaoOS.html">ExecucaoOS</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97fc59ffdfa1a74342302ea427c747de">executions</a> () const =0</td></tr>
@@ -143,7 +145,7 @@ Membros privados</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
 <div class="textblock">
-<p class="definition">Definido na linha <a class="el" href="i__repositorio_8h_source.html#l00019">19</a> do ficheiro <a class="el" href="i__repositorio_8h_source.html">i_repositorio.h</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="i__repositorio_8h_source.html#l00021">21</a> do ficheiro <a class="el" href="i__repositorio_8h_source.html">i_repositorio.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentação dos Construtores &amp; Destrutor</h2>
 <a id="a727803652c3a47e903e55f86b8d71d6d" name="a727803652c3a47e903e55f86b8d71d6d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a727803652c3a47e903e55f86b8d71d6d">&#9670;&#160;</a></span>~IRepositorio()</h2>
@@ -169,7 +171,7 @@ Membros privados</h2></td></tr>
 </div><div class="memdoc">
 <p>Destrutor virtual. Entradas: nenhuma. Saída: nenhuma. </p>
 
-<p class="definition">Definido na linha <a class="el" href="i__repositorio_8h_source.html#l00022">22</a> do ficheiro <a class="el" href="i__repositorio_8h_source.html">i_repositorio.h</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="i__repositorio_8h_source.html#l00024">24</a> do ficheiro <a class="el" href="i__repositorio_8h_source.html">i_repositorio.h</a>.</p>
 
 </div>
 </div>
@@ -197,9 +199,9 @@ Membros privados</h2></td></tr>
 </div><div class="memdoc">
 <p>Construtor protegido. Entradas: nenhuma. </p>
 
-<p class="definition">Definido na linha <a class="el" href="i__repositorio_8h_source.html#l00110">110</a> do ficheiro <a class="el" href="i__repositorio_8h_source.html">i_repositorio.h</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="i__repositorio_8h_source.html#l00127">127</a> do ficheiro <a class="el" href="i__repositorio_8h_source.html">i_repositorio.h</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="#a3c8b52ae6e06d0cf4eb9c325388c1f46">IRepositorio()</a>, <a class="el" href="#a429dbdb60a64c03ffcdffff9766fb885">operator=()</a> e <a class="el" href="repositorio_8cpp_source.html#l00154">Repositorio::Repositorio()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="#a3c8b52ae6e06d0cf4eb9c325388c1f46">IRepositorio()</a>, <a class="el" href="#a429dbdb60a64c03ffcdffff9766fb885">operator=()</a> e <a class="el" href="repositorio_8cpp_source.html#l00223">Repositorio::Repositorio()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -231,7 +233,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referências <a class="el" href="i__repositorio_8h_source.html#l00110">IRepositorio()</a>.</p>
+<p class="reference">Referências <a class="el" href="i__repositorio_8h_source.html#l00127">IRepositorio()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -267,7 +269,7 @@ Grafo de chamadas desta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a574a443a511578ce0d0a6fd6e2bd5059">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00138">unit_IRepositorio_addAlert()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00086">unit_IRepositorio_alerts()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00139">unit_IRepositorio_addAlert()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00087">unit_IRepositorio_alerts()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -302,7 +304,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a2142c226f461566490e83b029bd54900">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00078">ServicoOrdensServicoBody::commit()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00116">unit_IRepositorio_addExecution()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00072">unit_IRepositorio_executions()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00078">ServicoOrdensServicoBody::commit()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00117">unit_IRepositorio_addExecution()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00073">unit_IRepositorio_executions()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -337,7 +339,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a79349109b65f51de14a77db9bdfcd3b1">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00100">unit_IRepositorio_addOccurrence()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00144">unit_IRepositorio_countActiveByTeam()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00152">unit_IRepositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00183">unit_IRepositorio_hasActiveService()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00065">unit_IRepositorio_occurrences()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00107">unit_IRepositorio_updateOccurrenceStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00101">unit_IRepositorio_addOccurrence()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00145">unit_IRepositorio_countActiveByTeam()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00153">unit_IRepositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00184">unit_IRepositorio_hasActiveService()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00066">unit_IRepositorio_occurrences()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00108">unit_IRepositorio_updateOccurrenceStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -372,7 +374,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#ae5f7403ed931d20f555fb6228604ac2d">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00123">unit_IRepositorio_addPendingSla()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00191">unit_IRepositorio_hasOpenPending()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00079">unit_IRepositorio_pendingSlas()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00130">unit_IRepositorio_updatePendingSlaStatus()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00078">unit_repositorio()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00214">unit_ServicoOrdensServico_generatePendingAlerts()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00124">unit_IRepositorio_addPendingSla()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00192">unit_IRepositorio_hasOpenPending()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00080">unit_IRepositorio_pendingSlas()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00131">unit_IRepositorio_updatePendingSlaStatus()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00079">unit_repositorio()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00214">unit_ServicoOrdensServico_generatePendingAlerts()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -407,7 +409,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a93b56e5bb205ee919cc06d104108c48b">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__usuarios_8cpp_source.html#l00019">ServicoUsuariosBody::registrar()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00093">unit_IRepositorio_addUser()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00042">unit_IRepositorio_clear()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00175">unit_IRepositorio_teamExists()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00057">unit_IRepositorio_users()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__usuarios_8cpp_source.html#l00019">ServicoUsuariosBody::registrar()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00094">unit_IRepositorio_addUser()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00043">unit_IRepositorio_clear()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00200">unit_IRepositorio_setStorage()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00176">unit_IRepositorio_teamExists()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00058">unit_IRepositorio_users()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -442,7 +444,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#acff2ca6865e94b3e749a51a764d52f63">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00230">ServicoOrdensServicoBody::query()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00086">unit_IRepositorio_alerts()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00230">ServicoOrdensServicoBody::query()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00087">unit_IRepositorio_alerts()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -477,7 +479,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a99137c1ff2fe52e04ab87b05cea2b4b3">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00076">cadastroFuncionalTest()</a>, <a class="el" href="cenario__teste_8cpp_source.html#l00011">CenarioTeste::CenarioTeste()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="unit__Composite_8cpp_source.html#l00120">run_unit_tests_Composite()</a>, <a class="el" href="unit__Composite_8cpp_source.html#l00094">unit_Composite_destruicaoEmQualquerOrdem()</a>, <a class="el" href="unit__Composite_8cpp_source.html#l00109">unit_Composite_fabrica()</a>, <a class="el" href="unit__Composite_8cpp_source.html#l00042">unit_Composite_folha()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00138">unit_IRepositorio_addAlert()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00116">unit_IRepositorio_addExecution()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00100">unit_IRepositorio_addOccurrence()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00123">unit_IRepositorio_addPendingSla()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00093">unit_IRepositorio_addUser()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00086">unit_IRepositorio_alerts()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00042">unit_IRepositorio_clear()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00144">unit_IRepositorio_countActiveByTeam()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00152">unit_IRepositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00072">unit_IRepositorio_executions()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00183">unit_IRepositorio_hasActiveService()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00191">unit_IRepositorio_hasOpenPending()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00050">unit_IRepositorio_newId()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00065">unit_IRepositorio_occurrences()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00079">unit_IRepositorio_pendingSlas()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00175">unit_IRepositorio_teamExists()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00107">unit_IRepositorio_updateOccurrenceStatus()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00130">unit_IRepositorio_updatePendingSlaStatus()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00057">unit_IRepositorio_users()</a>, <a class="el" href="unit__IServicoUsuarios_8cpp_source.html#l00064">unit_IServicoUsuarios_add()</a>, <a class="el" href="unit__IServicoUsuarios_8cpp_source.html#l00049">unit_IServicoUsuarios_registrar()</a>, <a class="el" href="unit__RegraCapacidadeEquipe_8cpp_source.html#l00030">unit_RegraCapacidadeEquipe_allows()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00078">unit_repositorio()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00047">unit_ServicoUsuarios_add()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00029">unit_ServicoUsuarios_constructor()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00061">unit_ServicoUsuarios_registrar()</a> e <a class="el" href="cenario__teste_8cpp_source.html#l00027">CenarioTeste::~CenarioTeste()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00181">atendimentoFuncionalTest()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00076">cadastroFuncionalTest()</a>, <a class="el" href="cenario__teste_8cpp_source.html#l00011">CenarioTeste::CenarioTeste()</a>, <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="cenarios_8cpp_source.html#l00182">funcionalidadePersistencia()</a>, <a class="el" href="mundo_8cpp_source.html#l00015">Mundo::Mundo()</a>, <a class="el" href="unit__Composite_8cpp_source.html#l00120">run_unit_tests_Composite()</a>, <a class="el" href="unit__Composite_8cpp_source.html#l00094">unit_Composite_destruicaoEmQualquerOrdem()</a>, <a class="el" href="unit__Composite_8cpp_source.html#l00109">unit_Composite_fabrica()</a>, <a class="el" href="unit__Composite_8cpp_source.html#l00042">unit_Composite_folha()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00139">unit_IRepositorio_addAlert()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00117">unit_IRepositorio_addExecution()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00101">unit_IRepositorio_addOccurrence()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00124">unit_IRepositorio_addPendingSla()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00094">unit_IRepositorio_addUser()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00087">unit_IRepositorio_alerts()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00043">unit_IRepositorio_clear()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00145">unit_IRepositorio_countActiveByTeam()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00153">unit_IRepositorio_countHeavyByTeamAndDate()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00073">unit_IRepositorio_executions()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00184">unit_IRepositorio_hasActiveService()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00192">unit_IRepositorio_hasOpenPending()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00051">unit_IRepositorio_newId()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00066">unit_IRepositorio_occurrences()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00080">unit_IRepositorio_pendingSlas()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00200">unit_IRepositorio_setStorage()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00176">unit_IRepositorio_teamExists()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00108">unit_IRepositorio_updateOccurrenceStatus()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00131">unit_IRepositorio_updatePendingSlaStatus()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00058">unit_IRepositorio_users()</a>, <a class="el" href="unit__IServicoUsuarios_8cpp_source.html#l00064">unit_IServicoUsuarios_add()</a>, <a class="el" href="unit__IServicoUsuarios_8cpp_source.html#l00049">unit_IServicoUsuarios_registrar()</a>, <a class="el" href="unit__RegraCapacidadeEquipe_8cpp_source.html#l00030">unit_RegraCapacidadeEquipe_allows()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00079">unit_repositorio()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00047">unit_ServicoUsuarios_add()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00029">unit_ServicoUsuarios_constructor()</a>, <a class="el" href="unit__ServicoUsuarios_8cpp_source.html#l00061">unit_ServicoUsuarios_registrar()</a>, <a class="el" href="cenario__teste_8cpp_source.html#l00027">CenarioTeste::~CenarioTeste()</a> e <a class="el" href="mundo_8cpp_source.html#l00051">Mundo::~Mundo()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -512,7 +514,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#ab06c11deb64c59f1ff64162d88106e2f">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="regra__capacidade__equipe_8cpp_source.html#l00016">RegraCapacidadeEquipeBody::allows()</a>, <a class="el" href="sistema__equipe_8cpp_source.html#l00016">SistemaEquipe::getValue()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00144">unit_IRepositorio_countActiveByTeam()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="regra__capacidade__equipe_8cpp_source.html#l00016">RegraCapacidadeEquipeBody::allows()</a>, <a class="el" href="sistema__equipe_8cpp_source.html#l00016">SistemaEquipe::getValue()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00145">unit_IRepositorio_countActiveByTeam()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -551,7 +553,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#ad78208b11767f3170303f452c3f2a695">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="regra__capacidade__equipe_8cpp_source.html#l00016">RegraCapacidadeEquipeBody::allows()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00152">unit_IRepositorio_countHeavyByTeamAndDate()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="regra__capacidade__equipe_8cpp_source.html#l00016">RegraCapacidadeEquipeBody::allows()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00153">unit_IRepositorio_countHeavyByTeamAndDate()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -586,7 +588,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a220b34371ea178d54c496a1e2735e3ec">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00140">ServicoOrdensServicoBody::history()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00072">unit_IRepositorio_executions()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00140">ServicoOrdensServicoBody::history()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00073">unit_IRepositorio_executions()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -621,7 +623,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#ae7bff06f3d50884d4801898c78760cd9">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00038">ServicoOrdensServicoBody::prepare()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00119">ServicoOrdensServicoBody::resolutionTime()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00116">unit_IRepositorio_addExecution()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00071">unit_ServicoOrdensServico_record()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00038">ServicoOrdensServicoBody::prepare()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00119">ServicoOrdensServicoBody::resolutionTime()</a>, <a class="el" href="mundo_8cpp_source.html#l00076">Mundo::situacaoExecucao()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00117">unit_IRepositorio_addExecution()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00071">unit_ServicoOrdensServico_record()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -656,7 +658,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a888333f41a25463096cfa04b5844110c">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00140">ServicoOrdensServicoBody::history()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00038">ServicoOrdensServicoBody::prepare()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00119">ServicoOrdensServicoBody::resolutionTime()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00100">unit_IRepositorio_addOccurrence()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00107">unit_IRepositorio_updateOccurrenceStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="cenarios_8cpp_source.html#l00022">funcionalidadeRegistroOcorrencias()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00140">ServicoOrdensServicoBody::history()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00038">ServicoOrdensServicoBody::prepare()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00119">ServicoOrdensServicoBody::resolutionTime()</a>, <a class="el" href="mundo_8cpp_source.html#l00071">Mundo::situacao()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00101">unit_IRepositorio_addOccurrence()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00108">unit_IRepositorio_updateOccurrenceStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -691,7 +693,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#ab7cb52b21e7f64cfd30fbcfb18a7a7e3">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00245">ServicoOrdensServicoBody::pendingSla()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00230">ServicoOrdensServicoBody::query()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00123">unit_IRepositorio_addPendingSla()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00245">ServicoOrdensServicoBody::pendingSla()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00230">ServicoOrdensServicoBody::query()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00124">unit_IRepositorio_addPendingSla()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -726,7 +728,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a4eb447b3a79006ca77baa0718ff16228">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00093">unit_IRepositorio_addUser()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00094">unit_IRepositorio_addUser()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -765,7 +767,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a8d61667e6cd04de5989d654b25d49aad">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00183">unit_IRepositorio_hasActiveService()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00184">unit_IRepositorio_hasActiveService()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -800,7 +802,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#ab2628905fb422acfd9bd38a829209c5c">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00123">unit_IRepositorio_addPendingSla()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00191">unit_IRepositorio_hasOpenPending()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00130">unit_IRepositorio_updatePendingSlaStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00124">unit_IRepositorio_addPendingSla()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00192">unit_IRepositorio_hasOpenPending()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00131">unit_IRepositorio_updatePendingSlaStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -835,7 +837,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#ad17833f1155f6a766849f5adb4f343a7">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a>, <a class="el" href="servico__usuarios_8cpp_source.html#l00019">ServicoUsuariosBody::registrar()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00042">unit_IRepositorio_clear()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00050">unit_IRepositorio_newId()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a>, <a class="el" href="servico__usuarios_8cpp_source.html#l00019">ServicoUsuariosBody::registrar()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00043">unit_IRepositorio_clear()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00051">unit_IRepositorio_newId()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00200">unit_IRepositorio_setStorage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -870,7 +872,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a3b0ca664908055dd0ce0ada2a612d5f1">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00020">ServicoOrdensServicoBody::listPending()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00052">ServicoOcorrenciasBody::query()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00065">unit_IRepositorio_occurrences()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00020">ServicoOrdensServicoBody::listPending()</a>, <a class="el" href="servico__ocorrencias_8cpp_source.html#l00052">ServicoOcorrenciasBody::query()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00066">unit_IRepositorio_occurrences()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -902,7 +904,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referências <a class="el" href="i__repositorio_8h_source.html#l00110">IRepositorio()</a>.</p>
+<p class="reference">Referências <a class="el" href="i__repositorio_8h_source.html#l00127">IRepositorio()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -937,11 +939,81 @@ Grafo de chamadas desta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a5f1751ed9d8fb9f30f04272286c3c866">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00079">unit_IRepositorio_pendingSlas()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00214">unit_ServicoOrdensServico_generatePendingAlerts()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="funcional__tests_8cpp_source.html#l00296">complexFuncionalTest()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00080">unit_IRepositorio_pendingSlas()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00214">unit_ServicoOrdensServico_generatePendingAlerts()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classIRepositorio_a7a504e9d1db26fecb307905f41b82b22_icgraph.svg" width="100%" height="483"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="adb05213e15eaae037bae5b72aab0f2a5" name="adb05213e15eaae037bae5b72aab0f2a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb05213e15eaae037bae5b72aab0f2a5">&#9670;&#160;</a></span>setStorage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool IRepositorio::setStorage </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classIAcessoDados.html">IAcessoDados</a> *</td>          <td class="paramname"><span class="paramname"><em>dados</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>INJEÇÃO do componente de acesso a dados. A partir daqui o repositório carrega o conteúdo do banco e grava nele cada alteração (a memória continua sendo a área de trabalho das regras). Sem armazenamento, o repositório funciona só em memória. Entrada: acesso a dados (não passa a pertencer ao repositório) ou 0 para desligar. Saída: true se o armazenamento foi aceito e carregado (ou desligado); false se ele não está pronto (nesse caso nada muda). </p>
+
+<p>Implementado em <a class="el" href="classRepositorio.html#ad93d0d2a5da545d494ac90a800e88dd1">Repositorio</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="cenarios_8cpp_source.html#l00182">funcionalidadePersistencia()</a>, <a class="el" href="mundo_8cpp_source.html#l00015">Mundo::Mundo()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00200">unit_IRepositorio_setStorage()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00218">unit_IRepositorio_storage()</a> e <a class="el" href="mundo_8cpp_source.html#l00051">Mundo::~Mundo()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classIRepositorio_adb05213e15eaae037bae5b72aab0f2a5_icgraph.svg" width="100%" height="485"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a738c876f51ed4fdc01babcd6d0ac3dbf" name="a738c876f51ed4fdc01babcd6d0ac3dbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a738c876f51ed4fdc01babcd6d0ac3dbf">&#9670;&#160;</a></span>storage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="classIAcessoDados.html">IAcessoDados</a> * IRepositorio::storage </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Entradas: nenhuma. Saída: o armazenamento injetado (0 se só em memória). </p>
+
+<p>Implementado em <a class="el" href="classRepositorio.html#af94d4919815168f15a51842a8d2f2330">Repositorio</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit__IRepositorio_8cpp_source.html#l00218">unit_IRepositorio_storage()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classIRepositorio_a738c876f51ed4fdc01babcd6d0ac3dbf_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -972,7 +1044,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#ad57c3ee22d6cdbb2a1a2bece125715d0">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00175">unit_IRepositorio_teamExists()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ocorrencias_8cpp_source.html#l00019">ServicoOcorrenciasBody::registrar()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00176">unit_IRepositorio_teamExists()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -1011,7 +1083,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#ab3e1a64bffcc463e69d30d9b142ba00d">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00078">ServicoOrdensServicoBody::commit()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00107">unit_IRepositorio_updateOccurrenceStatus()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00057">unit_ServicoOrdensServico_listPending()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00078">ServicoOrdensServicoBody::commit()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00108">unit_IRepositorio_updateOccurrenceStatus()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00057">unit_ServicoOrdensServico_listPending()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -1050,7 +1122,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a8f66c209cc65315b34d81962afa35028">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00130">unit_IRepositorio_updatePendingSlaStatus()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="unit__HandleBody_8cpp_source.html#l00415">unit_HandleBody_repositorio()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00131">unit_IRepositorio_updatePendingSlaStatus()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -1085,7 +1157,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementado em <a class="el" href="classRepositorio.html#a3227a2a85fa799c0555fd9f5ddfcda4e">Repositorio</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="servico__usuarios_8cpp_source.html#l00019">ServicoUsuariosBody::registrar()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00042">unit_IRepositorio_clear()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00057">unit_IRepositorio_users()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>, <a class="el" href="servico__usuarios_8cpp_source.html#l00019">ServicoUsuariosBody::registrar()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00043">unit_IRepositorio_clear()</a>, <a class="el" href="unit__IRepositorio_8cpp_source.html#l00200">unit_IRepositorio_setStorage()</a> e <a class="el" href="unit__IRepositorio_8cpp_source.html#l00058">unit_IRepositorio_users()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">

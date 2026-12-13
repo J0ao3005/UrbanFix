@@ -1,0 +1,424 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de tests/tst_aceitacao.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('tst__aceitacao_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">tst_aceitacao.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="tst__aceitacao_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="tst__aceitacao_8h.html">tst_aceitacao.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;QApplication&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;QComboBox&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;QLabel&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;QLineEdit&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;QMessageBox&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;QPushButton&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;QSpinBox&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;QStatusBar&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;QTableWidget&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;QTimer&gt;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;QTreeWidget&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &lt;QtTest&gt;</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &quot;<a class="code" href="bdd__qtest_8h.html">bdd_qtest.h</a>&quot;</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="preprocessor">#include &quot;<a class="code" href="fabrica__acesso__dados_8h.html">fabrica_acesso_dados.h</a>&quot;</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="preprocessor">#include &quot;<a class="code" href="mainwindow_8h.html">mainwindow.h</a>&quot;</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> W&gt;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>W* widget(QWidget* janela, <span class="keyword">const</span> <span class="keywordtype">char</span>* nome) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    W* w = janela-&gt;findChild&lt;W*&gt;(nome);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keywordflow">if</span> (!w) qFatal(<span class="stringliteral">&quot;widget nao encontrado: %s&quot;</span>, nome);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keywordflow">return</span> w;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>}</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="keywordtype">void</span> clicar(QPushButton* botao) { QTest::mouseClick(botao, Qt::LeftButton); }</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span></div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="keywordtype">void</span> digitar(QLineEdit* campo, <span class="keyword">const</span> QString&amp; texto) {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    campo-&gt;clear();</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    QTest::keyClicks(campo, texto);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>}</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>}  <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="comment">// ------------------------------------------------------------------ montagem</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="foldopen" id="foldopen00048" data-start="{" data-end="}">
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#adb1cbad4b36bf8472844d7e98117f651">   48</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstAceitacao.html#adb1cbad4b36bf8472844d7e98117f651">TstAceitacao::init</a>() {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <a class="code hl_variable" href="classTstAceitacao.html#af73dceb86bc49747f4187b55042bc09c">pasta_</a> = <span class="keyword">new</span> QTemporaryDir();</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    QVERIFY(<a class="code hl_variable" href="classTstAceitacao.html#af73dceb86bc49747f4187b55042bc09c">pasta_</a>-&gt;isValid());</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_variable" href="classTstAceitacao.html#a0d598d334757690726d1bf275c36c481">regras_</a> = <a class="code hl_struct" href="structConfiguracaoRegras.html">ConfiguracaoRegras</a>();</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <a class="code hl_function" href="classTstAceitacao.html#a9a7a071bdc9199959ba5b95db5eea213">abrirAplicativo</a>(<a class="code hl_variable" href="classTstAceitacao.html#af73dceb86bc49747f4187b55042bc09c">pasta_</a>-&gt;filePath(<span class="stringliteral">&quot;aceitacao.db&quot;</span>));</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
+</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="foldopen" id="foldopen00055" data-start="{" data-end="}">
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#a6b60a414775a66c9260da73f8b038c16">   55</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstAceitacao.html#a6b60a414775a66c9260da73f8b038c16">TstAceitacao::cleanup</a>() {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <a class="code hl_function" href="classTstAceitacao.html#afb060380b76b6ebf28754d42b0163034">fecharAplicativo</a>();</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keyword">delete</span> <a class="code hl_variable" href="classTstAceitacao.html#af73dceb86bc49747f4187b55042bc09c">pasta_</a>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <a class="code hl_variable" href="classTstAceitacao.html#af73dceb86bc49747f4187b55042bc09c">pasta_</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>}</div>
+</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="comment">// Mesma montagem do executável: dados -&gt; núcleo (injetado) -&gt; janela (injetada).</span></div>
+<div class="foldopen" id="foldopen00062" data-start="{" data-end="}">
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#a9a7a071bdc9199959ba5b95db5eea213">   62</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classTstAceitacao.html#a9a7a071bdc9199959ba5b95db5eea213">TstAceitacao::abrirAplicativo</a>(<span class="keyword">const</span> QString&amp; arquivo) {</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <a class="code hl_variable" href="classTstAceitacao.html#acc078c4d77cc598853d80ffa468874ed">dados_</a> = <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a>(arquivo.toLocal8Bit().constData());</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    QVERIFY(<a class="code hl_variable" href="classTstAceitacao.html#acc078c4d77cc598853d80ffa468874ed">dados_</a> != <span class="keyword">nullptr</span> &amp;&amp; <a class="code hl_variable" href="classTstAceitacao.html#acc078c4d77cc598853d80ffa468874ed">dados_</a>-&gt;pronto());</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <a class="code hl_variable" href="classTstAceitacao.html#a8cf3f67af5379be4d386883803df0b3d">nucleo_</a> = <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#ad89f3629054e4170c7ca4c5c559e1ece">criarNucleoUrbanFixCom</a>(<a class="code hl_variable" href="classTstAceitacao.html#acc078c4d77cc598853d80ffa468874ed">dados_</a>, &amp;<a class="code hl_variable" href="classTstAceitacao.html#a0d598d334757690726d1bf275c36c481">regras_</a>);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    QVERIFY(<a class="code hl_variable" href="classTstAceitacao.html#a8cf3f67af5379be4d386883803df0b3d">nucleo_</a> != <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <a class="code hl_variable" href="classTstAceitacao.html#a8cf3f67af5379be4d386883803df0b3d">nucleo_</a>-&gt;inicializarDadosIniciais();</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a> = <span class="keyword">new</span> <a class="code hl_class" href="classMainWindow.html">MainWindow</a>(<a class="code hl_variable" href="classTstAceitacao.html#a8cf3f67af5379be4d386883803df0b3d">nucleo_</a>);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>-&gt;show();</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    QVERIFY(QTest::qWaitForWindowExposed(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>));</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>}</div>
+</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
+<div class="foldopen" id="foldopen00073" data-start="{" data-end="}">
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#afb060380b76b6ebf28754d42b0163034">   73</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classTstAceitacao.html#afb060380b76b6ebf28754d42b0163034">TstAceitacao::fecharAplicativo</a>() {</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keyword">delete</span> <a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a>(<a class="code hl_variable" href="classTstAceitacao.html#a8cf3f67af5379be4d386883803df0b3d">nucleo_</a>);</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <a class="code hl_variable" href="classTstAceitacao.html#a8cf3f67af5379be4d386883803df0b3d">nucleo_</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a>(<a class="code hl_variable" href="classTstAceitacao.html#acc078c4d77cc598853d80ffa468874ed">dados_</a>);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    <a class="code hl_variable" href="classTstAceitacao.html#acc078c4d77cc598853d80ffa468874ed">dados_</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>}</div>
+</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span> </div>
+<div class="foldopen" id="foldopen00082" data-start="{" data-end="}">
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#ab33018557f3eae66dfed01dbb5593018">   82</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classTstAceitacao.html#ab33018557f3eae66dfed01dbb5593018">TstAceitacao::entrarComo</a>(<span class="keyword">const</span> QString&amp; papel) {</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <span class="keyword">auto</span>* combo = widget&lt;QComboBox&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;comboSessaoUsuario&quot;</span>);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; combo-&gt;count(); ++i) {</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>        <span class="keywordflow">if</span> (combo-&gt;itemText(i).contains(papel)) {</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>            combo-&gt;setCurrentIndex(i);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>            clicar(widget&lt;QPushButton&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;btnTrocarSessao&quot;</span>));</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>        }</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    }</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    QFAIL(qPrintable(<span class="stringliteral">&quot;nenhum usuario com o papel &quot;</span> + papel));</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>}</div>
+</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="}">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">   94</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">TstAceitacao::registrarOcorrencia</a>(<span class="keyword">const</span> QString&amp; titulo, <span class="keyword">const</span> QString&amp; endereco) {</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    digitar(widget&lt;QLineEdit&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;inputOcTitulo&quot;</span>), titulo);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    digitar(widget&lt;QLineEdit&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;inputOcEndereco&quot;</span>), endereco);</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    clicar(widget&lt;QPushButton&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;btnRegistrarOcorrencia&quot;</span>));</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>}</div>
+</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span><span class="comment">// A caixa de aviso é modal: o timer a encontra quando ela abre, guarda o texto e a fecha.</span></div>
+<div class="foldopen" id="foldopen00101" data-start="{" data-end="}">
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#a1e2de359b2d84ebee41c72177232fc4e">  101</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classTstAceitacao.html#a1e2de359b2d84ebee41c72177232fc4e">TstAceitacao::fecharProximoAviso</a>(QString* texto) {</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    QTimer::singleShot(100, [texto]() {</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>        <span class="keywordflow">if</span> (<span class="keyword">auto</span>* aviso = qobject_cast&lt;QMessageBox*&gt;(QApplication::activeModalWidget())) {</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>            <span class="keywordflow">if</span> (texto) *texto = aviso-&gt;text();</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>            aviso-&gt;done(QMessageBox::Ok);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>        }</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    });</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>}</div>
+</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span> </div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="comment">// ------------------------------------------------------------------ registrar ocorrências</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span> </div>
+<div class="foldopen" id="foldopen00112" data-start="{" data-end="}">
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#a5127a0bde81f0d1ec707544f57d16104">  112</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstAceitacao.html#a5127a0bde81f0d1ec707544f57d16104">TstAceitacao::cidadaoRegistraOcorrenciaEElaApareceNaTabela</a>() {</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aa0b2e35df07f8bc87e74a04ff5c7b702">cenario</a>(<span class="stringliteral">&quot;cidadao registra uma ocorrencia e ela aparece na tabela&quot;</span>);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aca4f757b762a40a920c87599a7ff03d6">dado</a>(<span class="stringliteral">&quot;que o aplicativo abriu com a sessao do cidadao Joao Cidadao&quot;</span>);</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    QVERIFY(widget&lt;QLabel&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;labelUsuarioAtual&quot;</span>)-&gt;text().contains(<span class="stringliteral">&quot;Cidadao&quot;</span>));</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <span class="keyword">auto</span>* tabela = widget&lt;QTableWidget&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;tabelaOcorrencias&quot;</span>);</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    QCOMPARE(tabela-&gt;rowCount(), 0);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span> </div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>(<span class="stringliteral">&quot;ele informa titulo e endereco e clica em Registrar Ocorrencia&quot;</span>);</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">registrarOcorrencia</a>(<span class="stringliteral">&quot;Buraco na Rua Direita&quot;</span>, <span class="stringliteral">&quot;Rua Direita, 50&quot;</span>);</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <a class="code hl_function" href="bdd__qtest_8h.html#a8a69927c0032cb6087dfac9b01ae7a5d">entao</a>(<span class="stringliteral">&quot;a tabela mostra a ocorrencia com a situacao Confirmada&quot;</span>);</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    QCOMPARE(tabela-&gt;rowCount(), 1);</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    QCOMPARE(tabela-&gt;item(0, 1)-&gt;text(), QString(<span class="stringliteral">&quot;Buraco na Rua Direita&quot;</span>));</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    QCOMPARE(tabela-&gt;item(0, 3)-&gt;text(), QString(<span class="stringliteral">&quot;Rua Direita, 50&quot;</span>));</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    QCOMPARE(tabela-&gt;item(0, 7)-&gt;text(), QString(<span class="stringliteral">&quot;Confirmada&quot;</span>));</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aff9ea793a6a388644cacf526a4e53def">e</a>(<span class="stringliteral">&quot;a barra de status informa o protocolo gerado&quot;</span>);</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    QVERIFY(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>-&gt;statusBar()-&gt;currentMessage().contains(<span class="stringliteral">&quot;Protocolo&quot;</span>));</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>}</div>
+</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span> </div>
+<div class="foldopen" id="foldopen00131" data-start="{" data-end="}">
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#a113ddb42f3140a0da3d7e7c788a0cfec">  131</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstAceitacao.html#a113ddb42f3140a0da3d7e7c788a0cfec">TstAceitacao::ocorrenciaContinuaNoBancoAoReabrirOAplicativo</a>() {</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aa0b2e35df07f8bc87e74a04ff5c7b702">cenario</a>(<span class="stringliteral">&quot;a ocorrencia continua no banco depois de fechar e abrir o aplicativo&quot;</span>);</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aca4f757b762a40a920c87599a7ff03d6">dado</a>(<span class="stringliteral">&quot;que o cidadao registrou uma ocorrencia&quot;</span>);</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">registrarOcorrencia</a>(<span class="stringliteral">&quot;Lampada queimada&quot;</span>, <span class="stringliteral">&quot;Praca Tiradentes, 10&quot;</span>);</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    QCOMPARE(widget&lt;QTableWidget&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;tabelaOcorrencias&quot;</span>)-&gt;rowCount(), 1);</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span> </div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>(<span class="stringliteral">&quot;o aplicativo e fechado e aberto de novo sobre o mesmo arquivo SQLite&quot;</span>);</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    <span class="keyword">const</span> QString arquivo = <a class="code hl_variable" href="classTstAceitacao.html#af73dceb86bc49747f4187b55042bc09c">pasta_</a>-&gt;filePath(<span class="stringliteral">&quot;aceitacao.db&quot;</span>);</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    <a class="code hl_function" href="classTstAceitacao.html#afb060380b76b6ebf28754d42b0163034">fecharAplicativo</a>();</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    <a class="code hl_function" href="classTstAceitacao.html#a9a7a071bdc9199959ba5b95db5eea213">abrirAplicativo</a>(arquivo);</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span> </div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>    <a class="code hl_function" href="bdd__qtest_8h.html#a8a69927c0032cb6087dfac9b01ae7a5d">entao</a>(<span class="stringliteral">&quot;a ocorrencia aparece na tabela, lida do banco&quot;</span>);</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <span class="keyword">auto</span>* tabela = widget&lt;QTableWidget&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;tabelaOcorrencias&quot;</span>);</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    QCOMPARE(tabela-&gt;rowCount(), 1);</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    QCOMPARE(tabela-&gt;item(0, 1)-&gt;text(), QString(<span class="stringliteral">&quot;Lampada queimada&quot;</span>));</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aff9ea793a6a388644cacf526a4e53def">e</a>(<span class="stringliteral">&quot;o status da janela mostra que os dados estao no SQLite&quot;</span>);</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    QVERIFY(widget&lt;QLabel&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;labelStatusNucleo&quot;</span>)-&gt;text().contains(<span class="stringliteral">&quot;SQLite&quot;</span>));</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>}</div>
+</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span> </div>
+<div class="foldopen" id="foldopen00150" data-start="{" data-end="}">
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#aaaccb3e2a8ab1a4a0509356930f1567d">  150</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstAceitacao.html#aaaccb3e2a8ab1a4a0509356930f1567d">TstAceitacao::regraDeCapacidadeBloqueiaOcorrenciaExcedente</a>() {</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aa0b2e35df07f8bc87e74a04ff5c7b702">cenario</a>(<span class="stringliteral">&quot;a regra de capacidade escolhida pela aplicacao bloqueia o registro excedente&quot;</span>);</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aca4f757b762a40a920c87599a7ff03d6">dado</a>(<span class="stringliteral">&quot;que a aplicacao foi montada com no maximo 2 ocorrencias ativas por equipe&quot;</span>);</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    <a class="code hl_function" href="classTstAceitacao.html#afb060380b76b6ebf28754d42b0163034">fecharAplicativo</a>();</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    <a class="code hl_variable" href="classTstAceitacao.html#a0d598d334757690726d1bf275c36c481">regras_</a>.maxAtivasPorEquipe = 2;</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    <a class="code hl_function" href="classTstAceitacao.html#a9a7a071bdc9199959ba5b95db5eea213">abrirAplicativo</a>(<a class="code hl_variable" href="classTstAceitacao.html#af73dceb86bc49747f4187b55042bc09c">pasta_</a>-&gt;filePath(<span class="stringliteral">&quot;aceitacao.db&quot;</span>));</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aff9ea793a6a388644cacf526a4e53def">e</a>(<span class="stringliteral">&quot;o cidadao ja registrou 2 ocorrencias para a equipe 1&quot;</span>);</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">registrarOcorrencia</a>(<span class="stringliteral">&quot;Buraco 1&quot;</span>, <span class="stringliteral">&quot;Rua A, 1&quot;</span>);</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">registrarOcorrencia</a>(<span class="stringliteral">&quot;Buraco 2&quot;</span>, <span class="stringliteral">&quot;Rua B, 2&quot;</span>);</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    <span class="keyword">auto</span>* tabela = widget&lt;QTableWidget&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;tabelaOcorrencias&quot;</span>);</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>    QCOMPARE(tabela-&gt;rowCount(), 2);</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span> </div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>    <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>(<span class="stringliteral">&quot;ele tenta registrar a terceira&quot;</span>);</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>    QString aviso;</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>    <a class="code hl_function" href="classTstAceitacao.html#a1e2de359b2d84ebee41c72177232fc4e">fecharProximoAviso</a>(&amp;aviso);</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">registrarOcorrencia</a>(<span class="stringliteral">&quot;Buraco 3&quot;</span>, <span class="stringliteral">&quot;Rua C, 3&quot;</span>);</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span> </div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    <a class="code hl_function" href="bdd__qtest_8h.html#a8a69927c0032cb6087dfac9b01ae7a5d">entao</a>(<span class="stringliteral">&quot;o aplicativo avisa sobre o limite de capacidade da equipe&quot;</span>);</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    QVERIFY(aviso.contains(<span class="stringliteral">&quot;capacidade&quot;</span>));</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>    QVERIFY(aviso.contains(<span class="stringliteral">&quot;2 ativas&quot;</span>));</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aff9ea793a6a388644cacf526a4e53def">e</a>(<span class="stringliteral">&quot;a tabela continua com 2 ocorrencias&quot;</span>);</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    QCOMPARE(tabela-&gt;rowCount(), 2);</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>}</div>
+</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span> </div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span><span class="comment">// ------------------------------------------------------------------ ordens de serviço</span></div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span> </div>
+<div class="foldopen" id="foldopen00176" data-start="{" data-end="}">
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#a87b53d39c9ed2ebd10222f7d94e9d628">  176</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstAceitacao.html#a87b53d39c9ed2ebd10222f7d94e9d628">TstAceitacao::equipeExecutaOSEHistoricoMostraConclusao</a>() {</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aa0b2e35df07f8bc87e74a04ff5c7b702">cenario</a>(<span class="stringliteral">&quot;a equipe de campo executa a OS e o historico mostra a conclusao no SLA&quot;</span>);</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aca4f757b762a40a920c87599a7ff03d6">dado</a>(<span class="stringliteral">&quot;que o cidadao registrou uma ocorrencia em 05/12/2026 as 14:30 para a equipe 1&quot;</span>);</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">registrarOcorrencia</a>(<span class="stringliteral">&quot;Buraco na Rua Direita&quot;</span>, <span class="stringliteral">&quot;Rua Direita, 50&quot;</span>);</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>    <span class="keyword">auto</span>* spin = widget&lt;QSpinBox&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;spinOsProtocolo&quot;</span>);</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    QVERIFY(spin-&gt;value() &gt; 0);  <span class="comment">// a GUI ja sugere o protocolo recem-criado</span></div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span> </div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>    <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>(<span class="stringliteral">&quot;a Equipe de Campo entra e registra a execucao em 06/12/2026 as 10:00 com foto&quot;</span>);</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>    <a class="code hl_function" href="classTstAceitacao.html#ab33018557f3eae66dfed01dbb5593018">entrarComo</a>(<span class="stringliteral">&quot;Equipe de Campo&quot;</span>);</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>    digitar(widget&lt;QLineEdit&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;inputOsData&quot;</span>), <span class="stringliteral">&quot;06/12/2026&quot;</span>);</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>    digitar(widget&lt;QLineEdit&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;inputOsHorario&quot;</span>), <span class="stringliteral">&quot;10:00&quot;</span>);</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    clicar(widget&lt;QPushButton&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;btnRegistrarExecucaoOS&quot;</span>));</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span> </div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>    <a class="code hl_function" href="bdd__qtest_8h.html#a8a69927c0032cb6087dfac9b01ae7a5d">entao</a>(<span class="stringliteral">&quot;o historico de OS mostra a execucao como Concluida (dentro de 48 h)&quot;</span>);</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>    <span class="keyword">auto</span>* historico = widget&lt;QTableWidget&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;tabelaHistoricoOS&quot;</span>);</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>    QCOMPARE(historico-&gt;rowCount(), 1);</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    QCOMPARE(historico-&gt;item(0, 0)-&gt;text(), QString::number(spin-&gt;value()));</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    QCOMPARE(historico-&gt;item(0, 1)-&gt;text(), QString(<span class="stringliteral">&quot;Concluida&quot;</span>));</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aff9ea793a6a388644cacf526a4e53def">e</a>(<span class="stringliteral">&quot;o percentual de SLA cumprido e 100%&quot;</span>);</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span>    QVERIFY(widget&lt;QLabel&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;labelResumoSLA&quot;</span>)-&gt;text().contains(<span class="stringliteral">&quot;100.0%&quot;</span>));</div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aff9ea793a6a388644cacf526a4e53def">e</a>(<span class="stringliteral">&quot;a ocorrencia passa para Realizada&quot;</span>);</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    QCOMPARE(widget&lt;QTableWidget&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;tabelaOcorrencias&quot;</span>)-&gt;item(0, 7)-&gt;text(), QString(<span class="stringliteral">&quot;Realizada&quot;</span>));</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>}</div>
+</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span> </div>
+<div class="foldopen" id="foldopen00200" data-start="{" data-end="}">
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#a0b687bf25bdbc5a2b0fe8ef89046ed41">  200</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstAceitacao.html#a0b687bf25bdbc5a2b0fe8ef89046ed41">TstAceitacao::cidadaoNaoConsegueExecutarOS</a>() {</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aa0b2e35df07f8bc87e74a04ff5c7b702">cenario</a>(<span class="stringliteral">&quot;um cidadao nao consegue registrar execucao de OS&quot;</span>);</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aca4f757b762a40a920c87599a7ff03d6">dado</a>(<span class="stringliteral">&quot;que existe uma ocorrencia confirmada e a sessao e do cidadao&quot;</span>);</div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">registrarOcorrencia</a>(<span class="stringliteral">&quot;Buraco&quot;</span>, <span class="stringliteral">&quot;Rua Direita, 50&quot;</span>);</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span> </div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>(<span class="stringliteral">&quot;o cidadao clica em Registrar Execucao&quot;</span>);</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>    QString aviso;</div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>    <a class="code hl_function" href="classTstAceitacao.html#a1e2de359b2d84ebee41c72177232fc4e">fecharProximoAviso</a>(&amp;aviso);</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>    clicar(widget&lt;QPushButton&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;btnRegistrarExecucaoOS&quot;</span>));</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span> </div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>    <a class="code hl_function" href="bdd__qtest_8h.html#a8a69927c0032cb6087dfac9b01ae7a5d">entao</a>(<span class="stringliteral">&quot;o aplicativo recusa e explica que a sessao deve ser da Equipe de Campo&quot;</span>);</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    QVERIFY(aviso.contains(<span class="stringliteral">&quot;Equipe de Campo&quot;</span>));</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aff9ea793a6a388644cacf526a4e53def">e</a>(<span class="stringliteral">&quot;o historico de OS continua vazio&quot;</span>);</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>    QCOMPARE(widget&lt;QTableWidget&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;tabelaHistoricoOS&quot;</span>)-&gt;rowCount(), 0);</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>}</div>
+</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span> </div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span><span class="comment">// ------------------------------------------------------------------ sistemas (Composite)</span></div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span> </div>
+<div class="foldopen" id="foldopen00218" data-start="{" data-end="}">
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#aa0c3f7f8e160816d9d1d870e1caada98">  218</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstAceitacao.html#aa0c3f7f8e160816d9d1d870e1caada98">TstAceitacao::arvoreDeSistemasSomaAsOcorrenciasAtivas</a>() {</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aa0b2e35df07f8bc87e74a04ff5c7b702">cenario</a>(<span class="stringliteral">&quot;a arvore de sistemas soma as ocorrencias ativas de cada nivel&quot;</span>);</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aca4f757b762a40a920c87599a7ff03d6">dado</a>(<span class="stringliteral">&quot;que ha 2 ocorrencias ativas da equipe 1&quot;</span>);</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>    <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">registrarOcorrencia</a>(<span class="stringliteral">&quot;Buraco 1&quot;</span>, <span class="stringliteral">&quot;Rua A, 1&quot;</span>);</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>    <a class="code hl_function" href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">registrarOcorrencia</a>(<span class="stringliteral">&quot;Buraco 2&quot;</span>, <span class="stringliteral">&quot;Rua B, 2&quot;</span>);</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span> </div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>    <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>(<span class="stringliteral">&quot;o usuario clica em Atualizar Sistemas&quot;</span>);</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>    clicar(widget&lt;QPushButton&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;btnAtualizarSistemas&quot;</span>));</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span> </div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span>    <a class="code hl_function" href="bdd__qtest_8h.html#a8a69927c0032cb6087dfac9b01ae7a5d">entao</a>(<span class="stringliteral">&quot;a prefeitura, a regional e a equipe 1 mostram 2 ocorrencias ativas&quot;</span>);</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>    <span class="keyword">auto</span>* arvore = widget&lt;QTreeWidget&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;arvoreSistemas&quot;</span>);</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>    QCOMPARE(arvore-&gt;topLevelItemCount(), 1);</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>    QTreeWidgetItem* prefeitura = arvore-&gt;topLevelItem(0);</div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>    QVERIFY(prefeitura-&gt;text(0).contains(<span class="stringliteral">&quot;Prefeitura&quot;</span>));</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>    QCOMPARE(prefeitura-&gt;text(1), QString(<span class="stringliteral">&quot;2&quot;</span>));</div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>    QTreeWidgetItem* regional = prefeitura-&gt;child(0);</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>    QCOMPARE(regional-&gt;text(1), QString(<span class="stringliteral">&quot;2&quot;</span>));</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>    QTreeWidgetItem* equipe = regional-&gt;child(0);</div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>    QVERIFY(equipe-&gt;text(0).contains(<span class="stringliteral">&quot;Equipe 1&quot;</span>));</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>    QCOMPARE(equipe-&gt;text(1), QString(<span class="stringliteral">&quot;2&quot;</span>));</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>}</div>
+</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span> </div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span><span class="comment">// ------------------------------------------------------------------ administração</span></div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span> </div>
+<div class="foldopen" id="foldopen00242" data-start="{" data-end="}">
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno"><a class="line" href="classTstAceitacao.html#a41d19d7bb3022088658287f2109f91fe">  242</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstAceitacao.html#a41d19d7bb3022088658287f2109f91fe">TstAceitacao::administradorCadastraUsuario</a>() {</div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aa0b2e35df07f8bc87e74a04ff5c7b702">cenario</a>(<span class="stringliteral">&quot;o administrador cadastra um usuario pela aba de usuarios&quot;</span>);</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aca4f757b762a40a920c87599a7ff03d6">dado</a>(<span class="stringliteral">&quot;que o Administrador entrou no aplicativo&quot;</span>);</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>    <a class="code hl_function" href="classTstAceitacao.html#ab33018557f3eae66dfed01dbb5593018">entrarComo</a>(<span class="stringliteral">&quot;Administrador&quot;</span>);</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>    <span class="keyword">auto</span>* tabela = widget&lt;QTableWidget&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;tabelaUsuarios&quot;</span>);</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>    <span class="keyword">auto</span>* combo = widget&lt;QComboBox&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;comboSessaoUsuario&quot;</span>);</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> linhasAntes = tabela-&gt;rowCount();</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> opcoesAntes = combo-&gt;count();</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span> </div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>(<span class="stringliteral">&quot;ele preenche o nome Maria Souza como Cidadao e clica em Cadastrar Usuario&quot;</span>);</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    digitar(widget&lt;QLineEdit&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;inputUsrNome&quot;</span>), <span class="stringliteral">&quot;Maria Souza&quot;</span>);</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>    widget&lt;QComboBox&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;comboUsrPapel&quot;</span>)-&gt;setCurrentText(<span class="stringliteral">&quot;Cidadao&quot;</span>);</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>    widget&lt;QSpinBox&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;spinUsrEquipe&quot;</span>)-&gt;setValue(0);</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>    clicar(widget&lt;QPushButton&gt;(<a class="code hl_variable" href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">janela_</a>, <span class="stringliteral">&quot;btnCadastrarUsuario&quot;</span>));</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span> </div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>    <a class="code hl_function" href="bdd__qtest_8h.html#a8a69927c0032cb6087dfac9b01ae7a5d">entao</a>(<span class="stringliteral">&quot;a tabela de usuarios ganha a linha de Maria Souza&quot;</span>);</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>    QCOMPARE(tabela-&gt;rowCount(), linhasAntes + 1);</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>    QCOMPARE(tabela-&gt;item(linhasAntes, 1)-&gt;text(), QString(<span class="stringliteral">&quot;Maria Souza&quot;</span>));</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>    <a class="code hl_function" href="bdd__qtest_8h.html#aff9ea793a6a388644cacf526a4e53def">e</a>(<span class="stringliteral">&quot;ela ja pode ser escolhida para abrir sessao&quot;</span>);</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>    QCOMPARE(combo-&gt;count(), opcoesAntes + 1);</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>}</div>
+</div>
+<div class="ttc" id="abdd__qtest_8h_html"><div class="ttname"><a href="bdd__qtest_8h.html">bdd_qtest.h</a></div><div class="ttdoc">Passos BDD (Dado / Quando / Então) para os testes QTest.</div></div>
+<div class="ttc" id="abdd__qtest_8h_html_a8a69927c0032cb6087dfac9b01ae7a5d"><div class="ttname"><a href="bdd__qtest_8h.html#a8a69927c0032cb6087dfac9b01ae7a5d">entao</a></div><div class="ttdeci">void entao(const char *frase)</div><div class="ttdef"><b>Definição</b> <a href="bdd__qtest_8h_source.html#l00021">bdd_qtest.h:21</a></div></div>
+<div class="ttc" id="abdd__qtest_8h_html_aa0b2e35df07f8bc87e74a04ff5c7b702"><div class="ttname"><a href="bdd__qtest_8h.html#aa0b2e35df07f8bc87e74a04ff5c7b702">cenario</a></div><div class="ttdeci">void cenario(const char *frase)</div><div class="ttdef"><b>Definição</b> <a href="bdd__qtest_8h_source.html#l00015">bdd_qtest.h:15</a></div></div>
+<div class="ttc" id="abdd__qtest_8h_html_ab67322c1403a9927384ab9838e8079b6"><div class="ttname"><a href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a></div><div class="ttdeci">void quando(const char *frase)</div><div class="ttdef"><b>Definição</b> <a href="bdd__qtest_8h_source.html#l00019">bdd_qtest.h:19</a></div></div>
+<div class="ttc" id="abdd__qtest_8h_html_aca4f757b762a40a920c87599a7ff03d6"><div class="ttname"><a href="bdd__qtest_8h.html#aca4f757b762a40a920c87599a7ff03d6">dado</a></div><div class="ttdeci">void dado(const char *frase)</div><div class="ttdef"><b>Definição</b> <a href="bdd__qtest_8h_source.html#l00017">bdd_qtest.h:17</a></div></div>
+<div class="ttc" id="abdd__qtest_8h_html_aff9ea793a6a388644cacf526a4e53def"><div class="ttname"><a href="bdd__qtest_8h.html#aff9ea793a6a388644cacf526a4e53def">e</a></div><div class="ttdeci">void e(const char *frase)</div><div class="ttdef"><b>Definição</b> <a href="bdd__qtest_8h_source.html#l00023">bdd_qtest.h:23</a></div></div>
+<div class="ttc" id="aclassMainWindow_html"><div class="ttname"><a href="classMainWindow.html">MainWindow</a></div><div class="ttdoc">Janela principal: sessão, ocorrências, ordens de serviço, usuários e a árvore de sistemas (Composite)...</div><div class="ttdef"><b>Definição</b> <a href="mainwindow_8h_source.html#l00027">mainwindow.h:27</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a0b687bf25bdbc5a2b0fe8ef89046ed41"><div class="ttname"><a href="classTstAceitacao.html#a0b687bf25bdbc5a2b0fe8ef89046ed41">TstAceitacao::cidadaoNaoConsegueExecutarOS</a></div><div class="ttdeci">void cidadaoNaoConsegueExecutarOS()</div><div class="ttdef"><b>Definição</b> <a href="#l00200">tst_aceitacao.cpp:200</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a0d598d334757690726d1bf275c36c481"><div class="ttname"><a href="classTstAceitacao.html#a0d598d334757690726d1bf275c36c481">TstAceitacao::regras_</a></div><div class="ttdeci">ConfiguracaoRegras regras_</div><div class="ttdoc">regras injetadas no núcleo</div><div class="ttdef"><b>Definição</b> <a href="tst__aceitacao_8h_source.html#l00073">tst_aceitacao.h:73</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a113ddb42f3140a0da3d7e7c788a0cfec"><div class="ttname"><a href="classTstAceitacao.html#a113ddb42f3140a0da3d7e7c788a0cfec">TstAceitacao::ocorrenciaContinuaNoBancoAoReabrirOAplicativo</a></div><div class="ttdeci">void ocorrenciaContinuaNoBancoAoReabrirOAplicativo()</div><div class="ttdef"><b>Definição</b> <a href="#l00131">tst_aceitacao.cpp:131</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a1e2de359b2d84ebee41c72177232fc4e"><div class="ttname"><a href="classTstAceitacao.html#a1e2de359b2d84ebee41c72177232fc4e">TstAceitacao::fecharProximoAviso</a></div><div class="ttdeci">void fecharProximoAviso(QString *texto)</div><div class="ttdef"><b>Definição</b> <a href="#l00101">tst_aceitacao.cpp:101</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a41d19d7bb3022088658287f2109f91fe"><div class="ttname"><a href="classTstAceitacao.html#a41d19d7bb3022088658287f2109f91fe">TstAceitacao::administradorCadastraUsuario</a></div><div class="ttdeci">void administradorCadastraUsuario()</div><div class="ttdef"><b>Definição</b> <a href="#l00242">tst_aceitacao.cpp:242</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a5127a0bde81f0d1ec707544f57d16104"><div class="ttname"><a href="classTstAceitacao.html#a5127a0bde81f0d1ec707544f57d16104">TstAceitacao::cidadaoRegistraOcorrenciaEElaApareceNaTabela</a></div><div class="ttdeci">void cidadaoRegistraOcorrenciaEElaApareceNaTabela()</div><div class="ttdef"><b>Definição</b> <a href="#l00112">tst_aceitacao.cpp:112</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a6b60a414775a66c9260da73f8b038c16"><div class="ttname"><a href="classTstAceitacao.html#a6b60a414775a66c9260da73f8b038c16">TstAceitacao::cleanup</a></div><div class="ttdeci">void cleanup()</div><div class="ttdef"><b>Definição</b> <a href="#l00055">tst_aceitacao.cpp:55</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a87b53d39c9ed2ebd10222f7d94e9d628"><div class="ttname"><a href="classTstAceitacao.html#a87b53d39c9ed2ebd10222f7d94e9d628">TstAceitacao::equipeExecutaOSEHistoricoMostraConclusao</a></div><div class="ttdeci">void equipeExecutaOSEHistoricoMostraConclusao()</div><div class="ttdef"><b>Definição</b> <a href="#l00176">tst_aceitacao.cpp:176</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a8cf3f67af5379be4d386883803df0b3d"><div class="ttname"><a href="classTstAceitacao.html#a8cf3f67af5379be4d386883803df0b3d">TstAceitacao::nucleo_</a></div><div class="ttdeci">INucleoUrbanFix * nucleo_</div><div class="ttdoc">componente de negócio</div><div class="ttdef"><b>Definição</b> <a href="tst__aceitacao_8h_source.html#l00071">tst_aceitacao.h:71</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_a9a7a071bdc9199959ba5b95db5eea213"><div class="ttname"><a href="classTstAceitacao.html#a9a7a071bdc9199959ba5b95db5eea213">TstAceitacao::abrirAplicativo</a></div><div class="ttdeci">void abrirAplicativo(const QString &amp;arquivo)</div><div class="ttdef"><b>Definição</b> <a href="#l00062">tst_aceitacao.cpp:62</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_aa0c3f7f8e160816d9d1d870e1caada98"><div class="ttname"><a href="classTstAceitacao.html#aa0c3f7f8e160816d9d1d870e1caada98">TstAceitacao::arvoreDeSistemasSomaAsOcorrenciasAtivas</a></div><div class="ttdeci">void arvoreDeSistemasSomaAsOcorrenciasAtivas()</div><div class="ttdef"><b>Definição</b> <a href="#l00218">tst_aceitacao.cpp:218</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_aa45b79be57c0b67e416f745a0d0db6f3"><div class="ttname"><a href="classTstAceitacao.html#aa45b79be57c0b67e416f745a0d0db6f3">TstAceitacao::janela_</a></div><div class="ttdeci">MainWindow * janela_</div><div class="ttdoc">componente de apresentação</div><div class="ttdef"><b>Definição</b> <a href="tst__aceitacao_8h_source.html#l00072">tst_aceitacao.h:72</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_aaaccb3e2a8ab1a4a0509356930f1567d"><div class="ttname"><a href="classTstAceitacao.html#aaaccb3e2a8ab1a4a0509356930f1567d">TstAceitacao::regraDeCapacidadeBloqueiaOcorrenciaExcedente</a></div><div class="ttdeci">void regraDeCapacidadeBloqueiaOcorrenciaExcedente()</div><div class="ttdef"><b>Definição</b> <a href="#l00150">tst_aceitacao.cpp:150</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_ab33018557f3eae66dfed01dbb5593018"><div class="ttname"><a href="classTstAceitacao.html#ab33018557f3eae66dfed01dbb5593018">TstAceitacao::entrarComo</a></div><div class="ttdeci">void entrarComo(const QString &amp;papel)</div><div class="ttdef"><b>Definição</b> <a href="#l00082">tst_aceitacao.cpp:82</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_ab6178ba6cf963efd17772d52c3c17dc1"><div class="ttname"><a href="classTstAceitacao.html#ab6178ba6cf963efd17772d52c3c17dc1">TstAceitacao::registrarOcorrencia</a></div><div class="ttdeci">void registrarOcorrencia(const QString &amp;titulo, const QString &amp;endereco)</div><div class="ttdef"><b>Definição</b> <a href="#l00094">tst_aceitacao.cpp:94</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_acc078c4d77cc598853d80ffa468874ed"><div class="ttname"><a href="classTstAceitacao.html#acc078c4d77cc598853d80ffa468874ed">TstAceitacao::dados_</a></div><div class="ttdeci">IAcessoDados * dados_</div><div class="ttdoc">componente de dados (SQLite)</div><div class="ttdef"><b>Definição</b> <a href="tst__aceitacao_8h_source.html#l00070">tst_aceitacao.h:70</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_adb1cbad4b36bf8472844d7e98117f651"><div class="ttname"><a href="classTstAceitacao.html#adb1cbad4b36bf8472844d7e98117f651">TstAceitacao::init</a></div><div class="ttdeci">void init()</div><div class="ttdef"><b>Definição</b> <a href="#l00048">tst_aceitacao.cpp:48</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_af73dceb86bc49747f4187b55042bc09c"><div class="ttname"><a href="classTstAceitacao.html#af73dceb86bc49747f4187b55042bc09c">TstAceitacao::pasta_</a></div><div class="ttdeci">QTemporaryDir * pasta_</div><div class="ttdoc">pasta do banco de teste</div><div class="ttdef"><b>Definição</b> <a href="tst__aceitacao_8h_source.html#l00069">tst_aceitacao.h:69</a></div></div>
+<div class="ttc" id="aclassTstAceitacao_html_afb060380b76b6ebf28754d42b0163034"><div class="ttname"><a href="classTstAceitacao.html#afb060380b76b6ebf28754d42b0163034">TstAceitacao::fecharAplicativo</a></div><div class="ttdeci">void fecharAplicativo()</div><div class="ttdef"><b>Definição</b> <a href="#l00073">tst_aceitacao.cpp:73</a></div></div>
+<div class="ttc" id="afabrica__acesso__dados_8h_html"><div class="ttname"><a href="fabrica__acesso__dados_8h.html">fabrica_acesso_dados.h</a></div><div class="ttdoc">Fronteira pública do componente de ACESSO A DADOS (UrbanFixDados).</div></div>
+<div class="ttc" id="afabrica__acesso__dados_8h_html_a16db2c41cbf717a6cecb6d301323099b"><div class="ttname"><a href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a></div><div class="ttdeci">URBANFIX_DADOS_EXPORT void destruirAcessoDados(IAcessoDados *dados)</div><div class="ttdef"><b>Definição</b> <a href="acesso__dados__sqlite_8cpp_source.html#l00047">acesso_dados_sqlite.cpp:47</a></div></div>
+<div class="ttc" id="afabrica__acesso__dados_8h_html_a67d3248a0eb82e290b0d798cad205d91"><div class="ttname"><a href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a></div><div class="ttdeci">URBANFIX_DADOS_EXPORT IAcessoDados * criarAcessoDadosSqlite(const char *caminhoArquivo)</div><div class="ttdef"><b>Definição</b> <a href="acesso__dados__sqlite_8cpp_source.html#l00043">acesso_dados_sqlite.cpp:43</a></div></div>
+<div class="ttc" id="ai__nucleo__urbanfix_8h_html_a1ec6c5d4147703a0818b68a734afb45b"><div class="ttname"><a href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a></div><div class="ttdeci">URBANFIX_EXPORT void destruirNucleoUrbanFix(INucleoUrbanFix *instancia)</div><div class="ttdef"><b>Definição</b> <a href="nucleo__urbanfix__impl_8cpp_source.html#l00612">nucleo_urbanfix_impl.cpp:612</a></div></div>
+<div class="ttc" id="ai__nucleo__urbanfix_8h_html_ad89f3629054e4170c7ca4c5c559e1ece"><div class="ttname"><a href="i__nucleo__urbanfix_8h.html#ad89f3629054e4170c7ca4c5c559e1ece">criarNucleoUrbanFixCom</a></div><div class="ttdeci">URBANFIX_EXPORT INucleoUrbanFix * criarNucleoUrbanFixCom(IAcessoDados *dados, const ConfiguracaoRegras *regras)</div><div class="ttdef"><b>Definição</b> <a href="nucleo__urbanfix__impl_8cpp_source.html#l00607">nucleo_urbanfix_impl.cpp:607</a></div></div>
+<div class="ttc" id="amainwindow_8h_html"><div class="ttname"><a href="mainwindow_8h.html">mainwindow.h</a></div><div class="ttdoc">Janela principal do UrbanFix (componente de APRESENTAÇÃO, DLL UrbanFixGUI).</div></div>
+<div class="ttc" id="astructConfiguracaoRegras_html"><div class="ttname"><a href="structConfiguracaoRegras.html">ConfiguracaoRegras</a></div><div class="ttdoc">Regras de negócio escolhidas pela APLICAÇÃO e injetadas no núcleo.</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00102">i_nucleo_urbanfix.h:102</a></div></div>
+<div class="ttc" id="atst__aceitacao_8h_html"><div class="ttname"><a href="tst__aceitacao_8h.html">tst_aceitacao.h</a></div><div class="ttdoc">Testes de ACEITAÇÃO no nível da GUI (QTest), escritos como cenários BDD.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a href="tst__aceitacao_8cpp.html">tst_aceitacao.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

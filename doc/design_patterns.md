@@ -1,13 +1,14 @@
-# Análise de Design Patterns — UrbanFix (Sprints 5 a 9)
+# Análise de Design Patterns — UrbanFix (Sprints 5 a 10)
 
-Este documento descreve os padrões de projeto aplicados na arquitetura em camadas do **UrbanFix** (`core/` como DLL, `gui/` em Qt Widgets e `tests/` em QTest), detalhando a motivação arquitetural e as classes concretas do repositório.
+Este documento descreve os padrões de projeto aplicados na arquitetura em 3 camadas do **UrbanFix** (executável `app/` + DLLs `dados/` acesso a dados, `core/` lógica de negócio e `gui/` apresentação em Qt Widgets; testes em `tests/` com QTest e em `test/` sem Qt), detalhando a motivação arquitetural e as classes concretas do repositório.
 
 ---
 
 ## 1. Singleton
-* **Onde está aplicado:** `Repositorio` (`core/src/repositorio.h`, `core/src/repositorio.cpp`).
+* **Onde está aplicado:** `Repositorio` (`src/persistencia/repositorio.h`, `src/persistencia/repositorio.cpp`).
 * **Como funciona:** O construtor, o construtor de cópia e o operador de atribuição são privados; o acesso é feito exclusivamente via `Repositorio::instance()`.
-* **Motivação:** Garantir uma única fonte de verdade em memória para usuários, ocorrências, execuções de OS, pendências de SLA e alertas, compartilhada de forma consistente entre todos os serviços e regras de negócio. A composição por valor nos vetores garante limpeza em cascata via `clear()`.
+* **Motivação:** Garantir uma única área de trabalho para usuários, ocorrências, execuções de OS, pendências de SLA e alertas, compartilhada de forma consistente entre todos os serviços e regras de negócio. A composição por valor nos vetores garante limpeza em cascata via `clear()`. Desde a Sprint 10 o repositório também grava no banco injetado (veja as seções 12 e 13).
+* **Segundo Singleton (Sprint 10):** `ConexaoBanco` (`dados/src/conexao_banco.*`) é a única conexão do aplicativo com o SQLite: todos os Data Mappers a obtêm por `ConexaoBanco::instancia()`. Ela conta os usos, fecha o banco com o último e recusa abrir um segundo arquivo enquanto o primeiro está em uso.
 
 ## 2. Facade (Fachada)
 * **Onde está aplicado:** `INucleoUrbanFix` (`core/include/i_nucleo_urbanfix.h`) e `NucleoUrbanFixImpl` (`core/src/nucleo_urbanfix_impl.cpp`).
@@ -15,17 +16,17 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
 * **Motivação:** Desacoplar completamente a camada de interface (`gui/`) e os testes (`tests/`) dos cabeçalhos internos de `core/src/`. A GUI nunca acessa entidades de domínio ou o repositório diretamente; toda comunicação passa pela fachada com um único identificador de sessão unificado.
 
 ## 3. Factory Method (Fábrica na Fronteira da DLL)
-* **Onde está aplicado:** Funções `criarNucleoUrbanFix()` e `destruirNucleoUrbanFix(INucleoUrbanFix*)` declaradas com `extern "C" URBANFIX_EXPORT` em `core/include/i_nucleo_urbanfix.h` e implementadas em `core/src/nucleo_urbanfix_impl.cpp`.
-* **Como funciona:** O executável (`UrbanFixGUI.exe` ou `UrbanFixGuiTests.exe`) solicita à DLL uma instância apontada pela interface abstrata `INucleoUrbanFix*` e devolve o ponteiro à própria DLL para destruição.
+* **Onde está aplicado:** na fronteira de cada DLL: `criarAcessoDadosSqlite()`/`destruirAcessoDados()` (`dados/include/fabrica_acesso_dados.h`), `criarNucleoUrbanFix()`/`criarNucleoUrbanFixCom()`/`destruirNucleoUrbanFix()` (`core/include/i_nucleo_urbanfix.h`) e `criarJanelaPrincipal()` (`gui/janela_principal.h`).
+* **Como funciona:** O executável (`UrbanFix.exe` ou `UrbanFixGuiTests.exe`) pede a cada DLL um objeto visto só pela interface (`IAcessoDados*`, `INucleoUrbanFix*`, `QMainWindow*`) e o devolve à própria DLL para destruição.
 * **Motivação:** Ocultar a classe concreta `NucleoUrbanFixImpl` da camada cliente (Princípio da Inversão de Dependência) e evitar conflitos de alocação/desalocação de memória entre módulos compilados separadamente no Windows.
 
 ## 4. Strategy / Specification (Regras de Negócio Plugáveis)
-* **Onde está aplicado:** Interface genérica `Regra<T>` (`core/src/regra.h`) e implementação concreta `RegraCapacidadeEquipe` (`core/src/regra_capacidade_equipe.h`, `core/src/regra_capacidade_equipe.cpp`), injetada em `ServicoOcorrencias::add(...)` na inicialização da fachada.
+* **Onde está aplicado:** Interface genérica `Regra<T>` (`src/api/regra.h`) e implementação concreta `RegraCapacidadeEquipe` (`src/servicos/regra_capacidade_equipe.h`, `src/servicos/regra_capacidade_equipe.cpp`), injetada em `ServicoOcorrencias::add(...)` na inicialização da fachada.
 * **Como funciona:** Cada serviço mantém um conjunto de ponteiros para `Regra<T>` e avalia `allows(...)` antes de confirmar o cadastro. A regra `RegraCapacidadeEquipe` aplica o limite de 5 ocorrências ativas por equipe e 1 serviço de porte `"Pesado"` por dia.
 * **Motivação:** Permitir que cada prefeitura adicione ou altere políticas de validação sem modificar o código interno dos serviços (Princípio Aberto-Fechado — OCP).
 
 ## 5. Iterator (Iterador)
-* **Onde está aplicado:** `Colecao<T>` e `Iterador<T>` (`core/src/colecao.h`), retornados pelas consultas polimórficas da interface `Consulta<T, F>` (`core/src/consulta.h`).
+* **Onde está aplicado:** `Colecao<T>` e `Iterador<T>` (`src/dominio/colecao.h`), retornados pelas consultas polimórficas da interface `Consulta<T, F>` (`src/api/consulta.h`).
 * **Como funciona:** `Colecao<T>` encapsula um `std::vector<T>` com cópia profunda e expõe `iterator()`, devolvendo um `Iterador<T>` com `hasNext()` e `next()`.
 * **Motivação:** Permitir percorrer resultados de buscas (ocorrências, histórico de OS e alertas) sem expor a estrutura interna de armazenamento nem permitir mutação direta dos registros do repositório.
 
@@ -37,13 +38,13 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
 ## 7. Data Transfer Object (DTO) e Value Object
 * **Onde está aplicado:**
   * **DTOs na fronteira da DLL:** `DtoDadosUsuario`, `DtoUsuario`, `DtoDadosOcorrencia`, `DtoOcorrencia`, `DtoExecucaoOS` e `DtoAlerta` (`core/include/i_nucleo_urbanfix.h`).
-  * **Value Objects no domínio:** `DadosUsuario`, `DadosOcorrencia`, `Data`, `FiltroOcorrencia`, `FiltroHistorico` (`core/src/`).
+  * **Value Objects no domínio:** `DadosUsuario`, `DadosOcorrencia`, `Data`, `FiltroOcorrencia`, `FiltroHistorico` (`src/dominio/`).
 * **Motivação:** Trafegar dados simples (tipos primitivos e `std::string`/`std::vector`) entre a DLL e a GUI sem vazar regras internas ou referências mutáveis do núcleo.
 
 ## 8. Separação Interface / Implementação e Fábrica (Sprint 6)
 * **Onde está aplicado:** interfaces `IServico`, `IServicoUsuarios`, `IServicoOcorrencias`,
-  `IServicoOrdensServico` e `IRepositorio` (`src/i_*.h`), implementadas por `Servico`, `ServicoUsuarios`,
-  `ServicoOcorrencias`, `ServicoOrdensServico` e `Repositorio`. A fábrica `src/fabrica.h`
+  `IServicoOrdensServico` e `IRepositorio` (`src/api/i_*.h` e `src/persistencia/i_repositorio.h`), implementadas por `Servico`, `ServicoUsuarios`,
+  `ServicoOcorrencias`, `ServicoOrdensServico` e `Repositorio`. A fábrica `src/servicos/fabrica.h`
   (`criarServicoUsuarios()`, `criarServicoOcorrencias()`, `criarServicoOrdensServico()`,
   `criarRegraCapacidadeEquipe()`) e a função global `repositorio()` são os únicos pontos que conhecem as
   classes concretas.
@@ -75,12 +76,13 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
 
 | Camada | Módulo | Responsabilidade | Padrões Principais |
 | :--- | :--- | :--- | :--- |
-| **Apresentação (GUI)** | `gui/` (`UrbanFixGUI.exe`) | Telas Qt Designer, captura de entradas e exibição de tabelas/SLA | Observer (Signals/Slots) |
+| **Executável** | `app/` (`UrbanFix.exe`) | Raiz de composição: cria os componentes e injeta um no outro | Inversão de Controle (FrameworkUrbanFix), Injeção de Dependência |
+| **Apresentação (GUI)** | `gui/` (`UrbanFixGUI.dll`) | Telas Qt Designer, captura de entradas e exibição de tabelas/SLA/sistemas | Observer (Signals/Slots), Factory Method |
 | **Fronteira / Contrato** | `core/include/` | Interface abstrata e DTOs públicos | Facade, Factory Method, DTO |
 | **API do componente** | `src/api/` | Interfaces dos serviços e fábrica abstrata `IFabricaUrbanFix` | Interface/Implementação, Abstract Factory |
 | **Serviços / Persistência / Domínio** | `src/servicos/`, `src/persistencia/`, `src/dominio/` | Regras de negócio, armazenamento e objetos de valor (componente `libUrbanFix.a` / `UrbanFixCore.dll`) | Layers, Singleton, Strategy, Iterator, Value Object |
-| **Domínio e Serviços** | `core/src/` (`UrbanFixCore.dll`) | Regras de negócio, sessões, SLA e armazenamento | Singleton, Strategy/Specification, Iterator, Value Object |
-| **Qualidade / Automação** | `tests/` (`UrbanFixGuiTests.exe`) | Testes automatizados de DLL e GUI via `QTest` | Consome a mesma fronteira `INucleoUrbanFix` |
+| **Acesso a dados** | `dados/` (`UrbanFixDados.dll`) | Banco SQLite, esquema e um mapeador por tabela | Data Mapper, Singleton, Factory Method |
+| **Qualidade / Automação** | `tests/` (`UrbanFixGuiTests.exe`), `test/` | QTest de componentes e de aceitação (GUI); unitários, funcionais e BDD sem Qt | Monta a aplicação como o executável (injeção) |
 
 ## 10. Handle-Body / Bridge (Sprint 8)
 * **Onde está aplicado:** em todas as classes concretas de `src/dominio`, `src/persistencia` e
@@ -113,4 +115,42 @@ Este documento descreve os padrões de projeto aplicados na arquitetura em camad
   todos do mesmo jeito, sem o cliente precisar saber se está falando com um sistema simples ou composto.
 * **Teste:** `test/unit/unit_Composite.cpp` (folha, três níveis, composto vazio, ciclo, repetido,
   remoção, destruição em qualquer ordem e criação pela fábrica).
+
+## 12. Data Mapper (Sprint 10)
+* **Onde está aplicado:** contrato `IMapeador<R>` e registros (`RegistroUsuario`, `RegistroOcorrencia`...)
+  em `src/persistencia/i_acesso_dados.h`; base genérica `MapeadorSql<R>` e um mapeador por tabela
+  (`MapeadorUsuarios`, `MapeadorOcorrencias`, `MapeadorExecucoes`, `MapeadorPendencias`,
+  `MapeadorAlertas`) em `dados/src/mapeadores_sql.*`; conversão entidade <-> registro em
+  `src/persistencia/conversor_registros.*`.
+* **Como funciona:** as entidades do domínio não sabem que existe banco (por isso Data Mapper e não Active
+  Record). O repositório converte cada entidade em um registro simples e o entrega ao mapeador da tabela, que
+  escreve o SQL (INSERT, UPDATE, SELECT, DELETE) a partir da lista de colunas. A leitura faz o caminho
+  inverso.
+* **Motivação:** manter o domínio independente da tecnologia de armazenamento. Trocar o SQLite por outro banco
+  exige só outra DLL de dados que implemente `IAcessoDados`; os testes sem Qt injetam
+  `AcessoDadosMemoria` (`test/apoio/`) no lugar do banco.
+
+## 13. Injeção de Dependência e as 3 camadas em componentes (Sprint 10)
+* **Onde está aplicado:** `criarNucleoUrbanFixCom(IAcessoDados*, const ConfiguracaoRegras*)` injeta o
+  acesso a dados e as regras no núcleo; `IRepositorio::setStorage(IAcessoDados*)` injeta o banco no
+  repositório; `MainWindow(INucleoUrbanFix*)` (via `criarJanelaPrincipal`) injeta o núcleo na janela.
+* **Como funciona:** cada componente recebe pronto o objeto de que depende, visto só pela interface. A DLL de
+  negócio não é ligada à de dados e a de apresentação não é ligada à de negócio; só o executável conhece as
+  três DLLs.
+* **Motivação:** fraco acoplamento entre as camadas e testabilidade: os testes montam a aplicação com um
+  banco temporário (QTest) ou com o dublê em memória (unitários e BDD) sem mudar o código de produção.
+
+## 14. Inversão de Controle em tempo de compilação (Sprint 10)
+* **Onde está aplicado:** `FrameworkUrbanFix<Aplicacao, Politica>` (`core/include/framework_urbanfix.h`),
+  usado por `AplicacaoUrbanFix` (`app/aplicacao_urbanfix.h`) com a política `PoliticaOuroPreto`
+  (`app/politica_ouro_preto.h`).
+* **Como funciona:** o framework é dono do fluxo (`executar()`, um Template Method): cria o núcleo, injeta
+  as dependências e chama os ganchos da aplicação na ordem que ele decide ("não nos chame, nós chamamos
+  você"). Os ganchos são resolvidos por CRTP (sem funções virtuais) e as regras vêm de uma classe de
+  política passada como parâmetro de template e validada por `static_assert`. Sem o gancho obrigatório
+  `apresentar` ou com uma política inválida, o programa não compila.
+* **Motivação:** permitir que cada aplicação (ou prefeitura) customize regras e montagem sem alterar o
+  framework nem o núcleo, com os erros de configuração descobertos pelo compilador.
+* **Teste:** `tests/tst_componentes.cpp` (`frameworkControlaOFluxoEInjetaAPolitica`) confere a ordem dos
+  ganchos e as regras recebidas pelo núcleo.
 

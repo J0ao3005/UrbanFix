@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['às_20interfaces_0',['Faz sentido aplicar às interfaces?',['../index.html#autotoc_md5',1,'']]]
+  ['windows_20mingw_0',['Negócio, produto de console e testes sem Qt (Linux ou Windows/MinGW)',['../index.html#autotoc_md20',1,'']]]
 ];

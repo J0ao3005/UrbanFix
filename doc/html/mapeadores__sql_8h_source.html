@@ -1,0 +1,306 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de dados/src/mapeadores_sql.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('mapeadores__sql_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">mapeadores_sql.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="mapeadores__sql_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef URBANFIX_MAPEADORES_SQL_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define URBANFIX_MAPEADORES_SQL_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#include &lt;QSqlQuery&gt;</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &lt;QVariant&gt;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="preprocessor">#include &quot;<a class="code" href="conexao__banco_8h.html">conexao_banco.h</a>&quot;</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="preprocessor">#include &quot;<a class="code" href="i__acesso__dados_8h.html">i_acesso_dados.h</a>&quot;</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> R&gt;</div>
+<div class="foldopen" id="foldopen00028" data-start="{" data-end="};">
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="classMapeadorSql.html">   28</a></span><span class="keyword">class </span><a class="code hl_function" href="classMapeadorSql.html#add6dd1a4c41f432043a6a35071177812">MapeadorSql</a> : <span class="keyword">public</span> <a class="code hl_function" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador</a>&lt;R&gt; {</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#aa13a6953c89e8b9b54375e7c55fc007f">   31</a></span>    <span class="keyword">virtual</span> <a class="code hl_function" href="classMapeadorSql.html#aa13a6953c89e8b9b54375e7c55fc007f">~MapeadorSql</a>() {}</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="}">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a1354a5deed7d49db6d1212fe2ead2aa4">   34</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classMapeadorSql.html#a1354a5deed7d49db6d1212fe2ead2aa4">inserir</a>(<span class="keyword">const</span> R&amp; registro) {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        std::string sql = <span class="stringliteral">&quot;INSERT INTO &quot;</span> + <a class="code hl_variable" href="classMapeadorSql.html#a2440919f3822267d0152339c709f26ef">tabela_</a> + <span class="stringliteral">&quot; (&quot;</span> + <a class="code hl_function" href="classMapeadorSql.html#a83af5a8d677d6c8b43af084ac5dbc477">lista</a>(<a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>) + <span class="stringliteral">&quot;) VALUES (&quot;</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>.size(); ++i) sql += (i ? <span class="stringliteral">&quot;, ?&quot;</span> : <span class="stringliteral">&quot;?&quot;</span>);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        sql += <span class="stringliteral">&quot;)&quot;</span>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>        QSqlQuery q(<a class="code hl_function" href="classConexaoBanco.html#ade50e4bd9a111a84dae9a78f0dfdb5aa">ConexaoBanco::instancia</a>().banco());</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <span class="keywordflow">if</span> (!q.prepare(QString::fromStdString(sql))) <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        <span class="keyword">const</span> std::vector&lt;QVariant&gt; v = <a class="code hl_function" href="classMapeadorSql.html#a1c5e2e8866e0bdfc8eb601d20b320a09">valores</a>(registro);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; v.size(); ++i) q.addBindValue(v[i]);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <span class="keywordflow">return</span> q.exec();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    }</div>
+</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span></div>
+<div class="foldopen" id="foldopen00047" data-start="{" data-end="}">
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a98268e17f00b4d09e51055ba4d221687">   47</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classMapeadorSql.html#a98268e17f00b4d09e51055ba4d221687">atualizar</a>(<span class="keyword">const</span> R&amp; registro) {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keyword">const</span> std::vector&lt;QVariant&gt; v = <a class="code hl_function" href="classMapeadorSql.html#a1c5e2e8866e0bdfc8eb601d20b320a09">valores</a>(registro);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>        QSqlQuery q(<a class="code hl_function" href="classConexaoBanco.html#ade50e4bd9a111a84dae9a78f0dfdb5aa">ConexaoBanco::instancia</a>().banco());</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a> == <a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>.size()) {</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>            <span class="comment">// tabela só de chave (alertas): não há o que regravar; basta existir</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>            std::string sql = <span class="stringliteral">&quot;SELECT COUNT(*) FROM &quot;</span> + <a class="code hl_variable" href="classMapeadorSql.html#a2440919f3822267d0152339c709f26ef">tabela_</a> + <span class="stringliteral">&quot; WHERE &quot;</span> + <a class="code hl_function" href="classMapeadorSql.html#a32d53a2fcd5da321d1e8cc495db28f4c">condicaoChave</a>();</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>            <span class="keywordflow">if</span> (!q.prepare(QString::fromStdString(sql))) <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>            <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a>; ++i) q.addBindValue(v[i]);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>            <span class="keywordflow">return</span> q.exec() &amp;&amp; q.next() &amp;&amp; q.value(0).toInt() &gt; 0;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        }</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        std::string sql = <span class="stringliteral">&quot;UPDATE &quot;</span> + <a class="code hl_variable" href="classMapeadorSql.html#a2440919f3822267d0152339c709f26ef">tabela_</a> + <span class="stringliteral">&quot; SET &quot;</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = <a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a>; i &lt; <a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>.size(); ++i)</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>            sql += (i &gt; <a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a> ? <span class="stringliteral">&quot;, &quot;</span> : <span class="stringliteral">&quot;&quot;</span>) + <a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>[i] + <span class="stringliteral">&quot; = ?&quot;</span>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>        sql += <span class="stringliteral">&quot; WHERE &quot;</span> + <a class="code hl_function" href="classMapeadorSql.html#a32d53a2fcd5da321d1e8cc495db28f4c">condicaoChave</a>();</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        <span class="keywordflow">if</span> (!q.prepare(QString::fromStdString(sql))) <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = <a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a>; i &lt; v.size(); ++i) q.addBindValue(v[i]);  <span class="comment">// colunas comuns</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a>; ++i) q.addBindValue(v[i]);         <span class="comment">// chave</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>        <span class="keywordflow">return</span> q.exec() &amp;&amp; q.numRowsAffected() &gt; 0;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    }</div>
+</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span></div>
+<div class="foldopen" id="foldopen00070" data-start="{" data-end="}">
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#ae877b5a0cca8034079b69a8699cce180">   70</a></span>    <span class="keyword">virtual</span> std::vector&lt;R&gt; <a class="code hl_function" href="classMapeadorSql.html#ae877b5a0cca8034079b69a8699cce180">listar</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        std::vector&lt;R&gt; lidos;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        std::vector&lt;std::string&gt; chave(<a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>.begin(), <a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>.begin() + <a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a>);</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        <span class="keyword">const</span> std::string sql = <span class="stringliteral">&quot;SELECT &quot;</span> + <a class="code hl_function" href="classMapeadorSql.html#a83af5a8d677d6c8b43af084ac5dbc477">lista</a>(<a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>) + <span class="stringliteral">&quot; FROM &quot;</span> + <a class="code hl_variable" href="classMapeadorSql.html#a2440919f3822267d0152339c709f26ef">tabela_</a> +</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>                                <span class="stringliteral">&quot; ORDER BY &quot;</span> + <a class="code hl_function" href="classMapeadorSql.html#a83af5a8d677d6c8b43af084ac5dbc477">lista</a>(chave);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        QSqlQuery q(<a class="code hl_function" href="classConexaoBanco.html#ade50e4bd9a111a84dae9a78f0dfdb5aa">ConexaoBanco::instancia</a>().banco());</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>        <span class="keywordflow">if</span> (!q.exec(QString::fromStdString(sql))) <span class="keywordflow">return</span> lidos;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>        <span class="keywordflow">while</span> (q.next()) lidos.push_back(<a class="code hl_function" href="classMapeadorSql.html#a9a4bd50ea35a21a64ef65d51913de39f">daLinha</a>(q));</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>        <span class="keywordflow">return</span> lidos;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    }</div>
+</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#ad9483e195e5a666170f1c95c7f7ab1e4">   82</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classMapeadorSql.html#ad9483e195e5a666170f1c95c7f7ab1e4">removerTodos</a>() { <a class="code hl_function" href="classConexaoBanco.html#ade50e4bd9a111a84dae9a78f0dfdb5aa">ConexaoBanco::instancia</a>().<a class="code hl_function" href="classConexaoBanco.html#a83f0eb88f5eb402d879778c4227bcb60">executar</a>(<span class="stringliteral">&quot;DELETE FROM &quot;</span> + <a class="code hl_variable" href="classMapeadorSql.html#a2440919f3822267d0152339c709f26ef">tabela_</a>); }</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="keyword">protected</span>:</div>
+<div class="foldopen" id="foldopen00091" data-start="{" data-end="}">
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#add6dd1a4c41f432043a6a35071177812">   91</a></span>    <a class="code hl_function" href="classMapeadorSql.html#add6dd1a4c41f432043a6a35071177812">MapeadorSql</a>(<span class="keyword">const</span> std::string&amp; tabela, <span class="keyword">const</span> std::vector&lt;std::string&gt;&amp; colunas, <span class="keywordtype">size_t</span> numChave)</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>        : <a class="code hl_function" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador</a>&lt;R&gt;(), <a class="code hl_variable" href="classMapeadorSql.html#a2440919f3822267d0152339c709f26ef">tabela_</a>(tabela), <a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>(colunas), <a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a>(numChave) {}</div>
+</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a1c5e2e8866e0bdfc8eb601d20b320a09">   95</a></span>    <span class="keyword">virtual</span> std::vector&lt;QVariant&gt; <a class="code hl_function" href="classMapeadorSql.html#a1c5e2e8866e0bdfc8eb601d20b320a09">valores</a>(<span class="keyword">const</span> R&amp; registro) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a9a4bd50ea35a21a64ef65d51913de39f">   98</a></span>    <span class="keyword">virtual</span> R <a class="code hl_function" href="classMapeadorSql.html#a9a4bd50ea35a21a64ef65d51913de39f">daLinha</a>(<span class="keyword">const</span> QSqlQuery&amp; linha) <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a9a3f99a7d59cccc3812ba76e52e1921e">  101</a></span>    <span class="keyword">static</span> std::string <a class="code hl_function" href="classMapeadorSql.html#a9a3f99a7d59cccc3812ba76e52e1921e">texto</a>(<span class="keyword">const</span> QVariant&amp; v) { <span class="keywordflow">return</span> v.toString().toStdString(); }</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a74b9cb975c5209f17f2baf50654f01f2">  104</a></span>    <span class="keyword">static</span> QVariant <a class="code hl_function" href="classMapeadorSql.html#a74b9cb975c5209f17f2baf50654f01f2">valor</a>(<span class="keyword">const</span> std::string&amp; s) { <span class="keywordflow">return</span> QVariant(QString::fromStdString(s)); }</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="keyword">private</span>:</div>
+<div class="foldopen" id="foldopen00108" data-start="{" data-end="}">
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a83af5a8d677d6c8b43af084ac5dbc477">  108</a></span>    <span class="keyword">static</span> std::string <a class="code hl_function" href="classMapeadorSql.html#a83af5a8d677d6c8b43af084ac5dbc477">lista</a>(<span class="keyword">const</span> std::vector&lt;std::string&gt;&amp; nomes) {</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        std::string s;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; nomes.size(); ++i) s += (i ? <span class="stringliteral">&quot;, &quot;</span> : <span class="stringliteral">&quot;&quot;</span>) + nomes[i];</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>        <span class="keywordflow">return</span> s;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    }</div>
+</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span></div>
+<div class="foldopen" id="foldopen00115" data-start="{" data-end="}">
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a32d53a2fcd5da321d1e8cc495db28f4c">  115</a></span>    std::string <a class="code hl_function" href="classMapeadorSql.html#a32d53a2fcd5da321d1e8cc495db28f4c">condicaoChave</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>        std::string s;</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a>; ++i) s += (i ? <span class="stringliteral">&quot; AND &quot;</span> : <span class="stringliteral">&quot;&quot;</span>) + <a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>[i] + <span class="stringliteral">&quot; = ?&quot;</span>;</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        <span class="keywordflow">return</span> s;</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    }</div>
+</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span> </div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a2440919f3822267d0152339c709f26ef">  121</a></span>    std::string <a class="code hl_variable" href="classMapeadorSql.html#a2440919f3822267d0152339c709f26ef">tabela_</a>;                </div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">  122</a></span>    std::vector&lt;std::string&gt; <a class="code hl_variable" href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">colunas_</a>;  </div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno"><a class="line" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">  123</a></span>    <span class="keywordtype">size_t</span> <a class="code hl_variable" href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">numChave_</a>;                   </div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>};</div>
+</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span></div>
+<div class="foldopen" id="foldopen00127" data-start="{" data-end="};">
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno"><a class="line" href="classMapeadorUsuarios.html">  127</a></span><span class="keyword">class </span><a class="code hl_function" href="classMapeadorUsuarios.html#af8bfc2c25f9b137381a851e39eaa9606">MapeadorUsuarios</a> : <span class="keyword">public</span> <a class="code hl_function" href="classMapeadorSql.html#add6dd1a4c41f432043a6a35071177812">MapeadorSql</a>&lt;RegistroUsuario&gt; {</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    <a class="code hl_function" href="classMapeadorUsuarios.html#af8bfc2c25f9b137381a851e39eaa9606">MapeadorUsuarios</a>();</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    <span class="keyword">virtual</span> std::vector&lt;QVariant&gt; <a class="code hl_function" href="classMapeadorUsuarios.html#a2e24b10b004e27a22a6d8c584d1e8ac0">valores</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroUsuario.html">RegistroUsuario</a>&amp; r) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <span class="keyword">virtual</span> <a class="code hl_struct" href="structRegistroUsuario.html">RegistroUsuario</a> <a class="code hl_function" href="classMapeadorUsuarios.html#a749b8b81a464c5aecc3a0f2c89af48a7">daLinha</a>(<span class="keyword">const</span> QSqlQuery&amp; linha) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>};</div>
+</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span></div>
+<div class="foldopen" id="foldopen00139" data-start="{" data-end="};">
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno"><a class="line" href="classMapeadorOcorrencias.html">  139</a></span><span class="keyword">class </span><a class="code hl_function" href="classMapeadorOcorrencias.html#a404f8f02ac0080b98729b23ec9127d13">MapeadorOcorrencias</a> : <span class="keyword">public</span> <a class="code hl_function" href="classMapeadorSql.html#add6dd1a4c41f432043a6a35071177812">MapeadorSql</a>&lt;RegistroOcorrencia&gt; {</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>    <a class="code hl_function" href="classMapeadorOcorrencias.html#a404f8f02ac0080b98729b23ec9127d13">MapeadorOcorrencias</a>();</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <span class="keyword">virtual</span> std::vector&lt;QVariant&gt; <a class="code hl_function" href="classMapeadorOcorrencias.html#ae87ce9f407898ca8f4578542de5ebb9a">valores</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroOcorrencia.html">RegistroOcorrencia</a>&amp; r) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    <span class="keyword">virtual</span> <a class="code hl_struct" href="structRegistroOcorrencia.html">RegistroOcorrencia</a> <a class="code hl_function" href="classMapeadorOcorrencias.html#a6388f7130cd812f538316ab9090811a4">daLinha</a>(<span class="keyword">const</span> QSqlQuery&amp; linha) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>};</div>
+</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span></div>
+<div class="foldopen" id="foldopen00151" data-start="{" data-end="};">
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno"><a class="line" href="classMapeadorExecucoes.html">  151</a></span><span class="keyword">class </span><a class="code hl_function" href="classMapeadorExecucoes.html#ae90f37089cc4f081ad0f3af4c1067486">MapeadorExecucoes</a> : <span class="keyword">public</span> <a class="code hl_function" href="classMapeadorSql.html#add6dd1a4c41f432043a6a35071177812">MapeadorSql</a>&lt;RegistroExecucao&gt; {</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    <a class="code hl_function" href="classMapeadorExecucoes.html#ae90f37089cc4f081ad0f3af4c1067486">MapeadorExecucoes</a>();</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    <span class="keyword">virtual</span> std::vector&lt;QVariant&gt; <a class="code hl_function" href="classMapeadorExecucoes.html#a48a450918e08fd3e07df6e8698166062">valores</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroExecucao.html">RegistroExecucao</a>&amp; r) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    <span class="keyword">virtual</span> <a class="code hl_struct" href="structRegistroExecucao.html">RegistroExecucao</a> <a class="code hl_function" href="classMapeadorExecucoes.html#aab5c3278473d667cbfee7a8931c04975">daLinha</a>(<span class="keyword">const</span> QSqlQuery&amp; linha) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>};</div>
+</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span></div>
+<div class="foldopen" id="foldopen00163" data-start="{" data-end="};">
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno"><a class="line" href="classMapeadorPendencias.html">  163</a></span><span class="keyword">class </span><a class="code hl_function" href="classMapeadorPendencias.html#a8e25764fef81e554c003b1db61501241">MapeadorPendencias</a> : <span class="keyword">public</span> <a class="code hl_function" href="classMapeadorSql.html#add6dd1a4c41f432043a6a35071177812">MapeadorSql</a>&lt;RegistroPendencia&gt; {</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    <a class="code hl_function" href="classMapeadorPendencias.html#a8e25764fef81e554c003b1db61501241">MapeadorPendencias</a>();</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>    <span class="keyword">virtual</span> std::vector&lt;QVariant&gt; <a class="code hl_function" href="classMapeadorPendencias.html#aa3681eb7c67ce6435fd57bfcf7537b60">valores</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroPendencia.html">RegistroPendencia</a>&amp; r) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    <span class="keyword">virtual</span> <a class="code hl_struct" href="structRegistroPendencia.html">RegistroPendencia</a> <a class="code hl_function" href="classMapeadorPendencias.html#a9d1bff71cf2e4f2696f1060529e213f2">daLinha</a>(<span class="keyword">const</span> QSqlQuery&amp; linha) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>};</div>
+</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span></div>
+<div class="foldopen" id="foldopen00175" data-start="{" data-end="};">
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno"><a class="line" href="classMapeadorAlertas.html">  175</a></span><span class="keyword">class </span><a class="code hl_function" href="classMapeadorAlertas.html#a4676a145597875c58ee822ac7438cc3a">MapeadorAlertas</a> : <span class="keyword">public</span> <a class="code hl_function" href="classMapeadorSql.html#add6dd1a4c41f432043a6a35071177812">MapeadorSql</a>&lt;RegistroAlerta&gt; {</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    <a class="code hl_function" href="classMapeadorAlertas.html#a4676a145597875c58ee822ac7438cc3a">MapeadorAlertas</a>();</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>    <span class="keyword">virtual</span> std::vector&lt;QVariant&gt; <a class="code hl_function" href="classMapeadorAlertas.html#ae7ac869c0f8a4af434a3e64bcf5575ff">valores</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroAlerta.html">RegistroAlerta</a>&amp; r) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>    <span class="keyword">virtual</span> <a class="code hl_struct" href="structRegistroAlerta.html">RegistroAlerta</a> <a class="code hl_function" href="classMapeadorAlertas.html#ae8941c95d2101196c430bb06b9d377ff">daLinha</a>(<span class="keyword">const</span> QSqlQuery&amp; linha) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>};</div>
+</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span> </div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span><span class="preprocessor">#endif </span><span class="comment">// URBANFIX_MAPEADORES_SQL_H</span></div>
+<div class="ttc" id="aclassConexaoBanco_html_a83f0eb88f5eb402d879778c4227bcb60"><div class="ttname"><a href="classConexaoBanco.html#a83f0eb88f5eb402d879778c4227bcb60">ConexaoBanco::executar</a></div><div class="ttdeci">bool executar(const std::string &amp;sql)</div><div class="ttdef"><b>Definição</b> <a href="conexao__banco_8cpp_source.html#l00123">conexao_banco.cpp:123</a></div></div>
+<div class="ttc" id="aclassConexaoBanco_html_ade50e4bd9a111a84dae9a78f0dfdb5aa"><div class="ttname"><a href="classConexaoBanco.html#ade50e4bd9a111a84dae9a78f0dfdb5aa">ConexaoBanco::instancia</a></div><div class="ttdeci">static ConexaoBanco &amp; instancia()</div><div class="ttdef"><b>Definição</b> <a href="conexao__banco_8cpp_source.html#l00063">conexao_banco.cpp:63</a></div></div>
+<div class="ttc" id="aclassIMapeador_html_a51ec2b9b28c9f12b3cf2aae0938d5d1f"><div class="ttname"><a href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador::IMapeador</a></div><div class="ttdeci">IMapeador()</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00122">i_acesso_dados.h:122</a></div></div>
+<div class="ttc" id="aclassMapeadorAlertas_html_a4676a145597875c58ee822ac7438cc3a"><div class="ttname"><a href="classMapeadorAlertas.html#a4676a145597875c58ee822ac7438cc3a">MapeadorAlertas::MapeadorAlertas</a></div><div class="ttdeci">MapeadorAlertas()</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00154">mapeadores_sql.cpp:154</a></div></div>
+<div class="ttc" id="aclassMapeadorAlertas_html_ae7ac869c0f8a4af434a3e64bcf5575ff"><div class="ttname"><a href="classMapeadorAlertas.html#ae7ac869c0f8a4af434a3e64bcf5575ff">MapeadorAlertas::valores</a></div><div class="ttdeci">virtual std::vector&lt; QVariant &gt; valores(const RegistroAlerta &amp;r) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00157">mapeadores_sql.cpp:157</a></div></div>
+<div class="ttc" id="aclassMapeadorAlertas_html_ae8941c95d2101196c430bb06b9d377ff"><div class="ttname"><a href="classMapeadorAlertas.html#ae8941c95d2101196c430bb06b9d377ff">MapeadorAlertas::daLinha</a></div><div class="ttdeci">virtual RegistroAlerta daLinha(const QSqlQuery &amp;linha) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00164">mapeadores_sql.cpp:164</a></div></div>
+<div class="ttc" id="aclassMapeadorExecucoes_html_a48a450918e08fd3e07df6e8698166062"><div class="ttname"><a href="classMapeadorExecucoes.html#a48a450918e08fd3e07df6e8698166062">MapeadorExecucoes::valores</a></div><div class="ttdeci">virtual std::vector&lt; QVariant &gt; valores(const RegistroExecucao &amp;r) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00104">mapeadores_sql.cpp:104</a></div></div>
+<div class="ttc" id="aclassMapeadorExecucoes_html_aab5c3278473d667cbfee7a8931c04975"><div class="ttname"><a href="classMapeadorExecucoes.html#aab5c3278473d667cbfee7a8931c04975">MapeadorExecucoes::daLinha</a></div><div class="ttdeci">virtual RegistroExecucao daLinha(const QSqlQuery &amp;linha) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00116">mapeadores_sql.cpp:116</a></div></div>
+<div class="ttc" id="aclassMapeadorExecucoes_html_ae90f37089cc4f081ad0f3af4c1067486"><div class="ttname"><a href="classMapeadorExecucoes.html#ae90f37089cc4f081ad0f3af4c1067486">MapeadorExecucoes::MapeadorExecucoes</a></div><div class="ttdeci">MapeadorExecucoes()</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00099">mapeadores_sql.cpp:99</a></div></div>
+<div class="ttc" id="aclassMapeadorOcorrencias_html_a404f8f02ac0080b98729b23ec9127d13"><div class="ttname"><a href="classMapeadorOcorrencias.html#a404f8f02ac0080b98729b23ec9127d13">MapeadorOcorrencias::MapeadorOcorrencias</a></div><div class="ttdeci">MapeadorOcorrencias()</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00058">mapeadores_sql.cpp:58</a></div></div>
+<div class="ttc" id="aclassMapeadorOcorrencias_html_a6388f7130cd812f538316ab9090811a4"><div class="ttname"><a href="classMapeadorOcorrencias.html#a6388f7130cd812f538316ab9090811a4">MapeadorOcorrencias::daLinha</a></div><div class="ttdeci">virtual RegistroOcorrencia daLinha(const QSqlQuery &amp;linha) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00081">mapeadores_sql.cpp:81</a></div></div>
+<div class="ttc" id="aclassMapeadorOcorrencias_html_ae87ce9f407898ca8f4578542de5ebb9a"><div class="ttname"><a href="classMapeadorOcorrencias.html#ae87ce9f407898ca8f4578542de5ebb9a">MapeadorOcorrencias::valores</a></div><div class="ttdeci">virtual std::vector&lt; QVariant &gt; valores(const RegistroOcorrencia &amp;r) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00065">mapeadores_sql.cpp:65</a></div></div>
+<div class="ttc" id="aclassMapeadorPendencias_html_a8e25764fef81e554c003b1db61501241"><div class="ttname"><a href="classMapeadorPendencias.html#a8e25764fef81e554c003b1db61501241">MapeadorPendencias::MapeadorPendencias</a></div><div class="ttdeci">MapeadorPendencias()</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00130">mapeadores_sql.cpp:130</a></div></div>
+<div class="ttc" id="aclassMapeadorPendencias_html_a9d1bff71cf2e4f2696f1060529e213f2"><div class="ttname"><a href="classMapeadorPendencias.html#a9d1bff71cf2e4f2696f1060529e213f2">MapeadorPendencias::daLinha</a></div><div class="ttdeci">virtual RegistroPendencia daLinha(const QSqlQuery &amp;linha) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00143">mapeadores_sql.cpp:143</a></div></div>
+<div class="ttc" id="aclassMapeadorPendencias_html_aa3681eb7c67ce6435fd57bfcf7537b60"><div class="ttname"><a href="classMapeadorPendencias.html#aa3681eb7c67ce6435fd57bfcf7537b60">MapeadorPendencias::valores</a></div><div class="ttdeci">virtual std::vector&lt; QVariant &gt; valores(const RegistroPendencia &amp;r) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00134">mapeadores_sql.cpp:134</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a1354a5deed7d49db6d1212fe2ead2aa4"><div class="ttname"><a href="classMapeadorSql.html#a1354a5deed7d49db6d1212fe2ead2aa4">MapeadorSql::inserir</a></div><div class="ttdeci">virtual bool inserir(const R &amp;registro)</div><div class="ttdef"><b>Definição</b> <a href="#l00034">mapeadores_sql.h:34</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a1c5e2e8866e0bdfc8eb601d20b320a09"><div class="ttname"><a href="classMapeadorSql.html#a1c5e2e8866e0bdfc8eb601d20b320a09">MapeadorSql::valores</a></div><div class="ttdeci">virtual std::vector&lt; QVariant &gt; valores(const R &amp;registro) const =0</div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a2103e3d333216b7b00cea9ad287a93dd"><div class="ttname"><a href="classMapeadorSql.html#a2103e3d333216b7b00cea9ad287a93dd">MapeadorSql::numChave_</a></div><div class="ttdeci">size_t numChave_</div><div class="ttdoc">colunas da chave primária</div><div class="ttdef"><b>Definição</b> <a href="#l00123">mapeadores_sql.h:123</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a2440919f3822267d0152339c709f26ef"><div class="ttname"><a href="classMapeadorSql.html#a2440919f3822267d0152339c709f26ef">MapeadorSql::tabela_</a></div><div class="ttdeci">std::string tabela_</div><div class="ttdoc">nome da tabela</div><div class="ttdef"><b>Definição</b> <a href="#l00121">mapeadores_sql.h:121</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a32d53a2fcd5da321d1e8cc495db28f4c"><div class="ttname"><a href="classMapeadorSql.html#a32d53a2fcd5da321d1e8cc495db28f4c">MapeadorSql::condicaoChave</a></div><div class="ttdeci">std::string condicaoChave() const</div><div class="ttdef"><b>Definição</b> <a href="#l00115">mapeadores_sql.h:115</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a74b9cb975c5209f17f2baf50654f01f2"><div class="ttname"><a href="classMapeadorSql.html#a74b9cb975c5209f17f2baf50654f01f2">MapeadorSql::valor</a></div><div class="ttdeci">static QVariant valor(const std::string &amp;s)</div><div class="ttdef"><b>Definição</b> <a href="#l00104">mapeadores_sql.h:104</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a83af5a8d677d6c8b43af084ac5dbc477"><div class="ttname"><a href="classMapeadorSql.html#a83af5a8d677d6c8b43af084ac5dbc477">MapeadorSql::lista</a></div><div class="ttdeci">static std::string lista(const std::vector&lt; std::string &gt; &amp;nomes)</div><div class="ttdef"><b>Definição</b> <a href="#l00108">mapeadores_sql.h:108</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a98268e17f00b4d09e51055ba4d221687"><div class="ttname"><a href="classMapeadorSql.html#a98268e17f00b4d09e51055ba4d221687">MapeadorSql::atualizar</a></div><div class="ttdeci">virtual bool atualizar(const R &amp;registro)</div><div class="ttdef"><b>Definição</b> <a href="#l00047">mapeadores_sql.h:47</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a9a3f99a7d59cccc3812ba76e52e1921e"><div class="ttname"><a href="classMapeadorSql.html#a9a3f99a7d59cccc3812ba76e52e1921e">MapeadorSql::texto</a></div><div class="ttdeci">static std::string texto(const QVariant &amp;v)</div><div class="ttdef"><b>Definição</b> <a href="#l00101">mapeadores_sql.h:101</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_a9a4bd50ea35a21a64ef65d51913de39f"><div class="ttname"><a href="classMapeadorSql.html#a9a4bd50ea35a21a64ef65d51913de39f">MapeadorSql::daLinha</a></div><div class="ttdeci">virtual R daLinha(const QSqlQuery &amp;linha) const =0</div></div>
+<div class="ttc" id="aclassMapeadorSql_html_aa13a6953c89e8b9b54375e7c55fc007f"><div class="ttname"><a href="classMapeadorSql.html#aa13a6953c89e8b9b54375e7c55fc007f">MapeadorSql::~MapeadorSql</a></div><div class="ttdeci">virtual ~MapeadorSql()</div><div class="ttdef"><b>Definição</b> <a href="#l00031">mapeadores_sql.h:31</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_acb65df48e60a7e760f27edba16cdf960"><div class="ttname"><a href="classMapeadorSql.html#acb65df48e60a7e760f27edba16cdf960">MapeadorSql::colunas_</a></div><div class="ttdeci">std::vector&lt; std::string &gt; colunas_</div><div class="ttdoc">colunas (chave primeiro)</div><div class="ttdef"><b>Definição</b> <a href="#l00122">mapeadores_sql.h:122</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_ad9483e195e5a666170f1c95c7f7ab1e4"><div class="ttname"><a href="classMapeadorSql.html#ad9483e195e5a666170f1c95c7f7ab1e4">MapeadorSql::removerTodos</a></div><div class="ttdeci">virtual void removerTodos()</div><div class="ttdef"><b>Definição</b> <a href="#l00082">mapeadores_sql.h:82</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_add6dd1a4c41f432043a6a35071177812"><div class="ttname"><a href="classMapeadorSql.html#add6dd1a4c41f432043a6a35071177812">MapeadorSql::MapeadorSql</a></div><div class="ttdeci">MapeadorSql(const std::string &amp;tabela, const std::vector&lt; std::string &gt; &amp;colunas, size_t numChave)</div><div class="ttdef"><b>Definição</b> <a href="#l00091">mapeadores_sql.h:91</a></div></div>
+<div class="ttc" id="aclassMapeadorSql_html_ae877b5a0cca8034079b69a8699cce180"><div class="ttname"><a href="classMapeadorSql.html#ae877b5a0cca8034079b69a8699cce180">MapeadorSql::listar</a></div><div class="ttdeci">virtual std::vector&lt; R &gt; listar() const</div><div class="ttdef"><b>Definição</b> <a href="#l00070">mapeadores_sql.h:70</a></div></div>
+<div class="ttc" id="aclassMapeadorUsuarios_html_a2e24b10b004e27a22a6d8c584d1e8ac0"><div class="ttname"><a href="classMapeadorUsuarios.html#a2e24b10b004e27a22a6d8c584d1e8ac0">MapeadorUsuarios::valores</a></div><div class="ttdeci">virtual std::vector&lt; QVariant &gt; valores(const RegistroUsuario &amp;r) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00034">mapeadores_sql.cpp:34</a></div></div>
+<div class="ttc" id="aclassMapeadorUsuarios_html_a749b8b81a464c5aecc3a0f2c89af48a7"><div class="ttname"><a href="classMapeadorUsuarios.html#a749b8b81a464c5aecc3a0f2c89af48a7">MapeadorUsuarios::daLinha</a></div><div class="ttdeci">virtual RegistroUsuario daLinha(const QSqlQuery &amp;linha) const</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00045">mapeadores_sql.cpp:45</a></div></div>
+<div class="ttc" id="aclassMapeadorUsuarios_html_af8bfc2c25f9b137381a851e39eaa9606"><div class="ttname"><a href="classMapeadorUsuarios.html#af8bfc2c25f9b137381a851e39eaa9606">MapeadorUsuarios::MapeadorUsuarios</a></div><div class="ttdeci">MapeadorUsuarios()</div><div class="ttdef"><b>Definição</b> <a href="mapeadores__sql_8cpp_source.html#l00030">mapeadores_sql.cpp:30</a></div></div>
+<div class="ttc" id="aconexao__banco_8h_html"><div class="ttname"><a href="conexao__banco_8h.html">conexao_banco.h</a></div><div class="ttdoc">SINGLETON da conexão com o banco SQLite (componente UrbanFixDados).</div></div>
+<div class="ttc" id="ai__acesso__dados_8h_html"><div class="ttname"><a href="i__acesso__dados_8h.html">i_acesso_dados.h</a></div><div class="ttdoc">Contrato entre a camada de negócio e o componente de acesso a dados (Sprint 10).</div></div>
+<div class="ttc" id="astructRegistroAlerta_html"><div class="ttname"><a href="structRegistroAlerta.html">RegistroAlerta</a></div><div class="ttdoc">Linha da tabela &quot;alertas&quot; (chave: destinatário + pendência).</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00082">i_acesso_dados.h:82</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html"><div class="ttname"><a href="structRegistroExecucao.html">RegistroExecucao</a></div><div class="ttdoc">Linha da tabela &quot;execucoes&quot; (uma por ocorrência).</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00056">i_acesso_dados.h:56</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html"><div class="ttname"><a href="structRegistroOcorrencia.html">RegistroOcorrencia</a></div><div class="ttdoc">Linha da tabela &quot;ocorrencias&quot;.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00036">i_acesso_dados.h:36</a></div></div>
+<div class="ttc" id="astructRegistroPendencia_html"><div class="ttname"><a href="structRegistroPendencia.html">RegistroPendencia</a></div><div class="ttdoc">Linha da tabela &quot;pendencias_sla&quot;.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00071">i_acesso_dados.h:71</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html"><div class="ttname"><a href="structRegistroUsuario.html">RegistroUsuario</a></div><div class="ttdoc">Linha da tabela &quot;usuarios&quot;.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00023">i_acesso_dados.h:23</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_eb8800cb0c3fd4fa9d40306d6b83386d.html">dados</a></li><li class="navelem"><a href="dir_f6b0d97e09c49e7e7089764e857000a1.html">src</a></li><li class="navelem"><a href="mapeadores__sql_8h.html">mapeadores_sql.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

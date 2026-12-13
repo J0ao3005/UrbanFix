@@ -4,6 +4,7 @@
 #include "unit_tests.h"
 #include "cenario_teste.h"
 #include "constantes.h"
+#include "conversor_registros.h"
 #include "fabrica.h"
 #include "fabrica_urbanfix.h"
 #include "i_fabrica_urbanfix.h"
@@ -130,6 +131,93 @@ void unit_criarFabricaUrbanFix(void) {
     delete b;
 }
 
+// ------------------------------------------------------------------ conversão entidade <-> registro (Sprint 10)
+
+void unit_dataParaRegistro(void) {
+    assert(dataParaRegistro(Data(2026, 3, 7)) == "2026-03-07");
+    assert(dataParaRegistro(Data()).empty());  // data nula vira texto vazio
+}
+
+void unit_registroParaData(void) {
+    assert(registroParaData("2026-03-07") == Data(2026, 3, 7));
+    assert(registroParaData("07/03/2026") == Data(2026, 3, 7));
+    assert(registroParaData("").isNull());
+    assert(registroParaData("2026-02-30").isNull());  // dia inexistente: nula
+    assert(registroParaData("texto").isNull());
+}
+
+void unit_paraRegistro(void) {
+    RegistroUsuario u = paraRegistro(Usuario(7, DadosUsuario("Ana", Data(1990, 1, 2), "Comunidade", Papel::CIDADAO)));
+    assert(u.id == 7 && u.nome == "Ana" && u.nascimento == "1990-01-02" && u.vinculo == "Comunidade" &&
+           u.papel == Papel::CIDADAO && u.idEquipe == 0);
+
+    const DadosOcorrencia d("Buraco", Data(2026, 10, 13), "10:15", "Rua A", "b.jpg", "Pavimentacao", Porte::PESADO, 2);
+    RegistroOcorrencia o = paraRegistro(Ocorrencia(9, 7, d, SituacaoOcorrencia::CONFIRMADA));
+    assert(o.id == 9 && o.idCidadao == 7 && o.titulo == "Buraco" && o.data == "2026-10-13" &&
+           o.horario == "10:15" && o.local == "Rua A" && o.foto == "b.jpg" && o.categoria == "Pavimentacao" &&
+           o.porte == Porte::PESADO && o.idEquipe == 2 && o.situacao == SituacaoOcorrencia::CONFIRMADA);
+
+    ExecucaoOS ex(9, SituacaoExecucao::CONCLUIDA, "r.jpg", Data(2026, 10, 14), "08:00");
+    ex.attach(2, 1800000000L);
+    RegistroExecucao e = paraRegistro(ex);
+    assert(e.idOcorrencia == 9 && e.situacao == SituacaoExecucao::CONCLUIDA && e.foto == "r.jpg" &&
+           e.data == "2026-10-14" && e.horario == "08:00" && e.idEquipe == 2 && e.registradaEm == 1800000000L);
+
+    RegistroPendencia p = paraRegistro(PendenciaSLA(11, 9, 2, SituacaoPendencia::TRATADA));
+    assert(p.id == 11 && p.idOcorrencia == 9 && p.idEquipe == 2 && p.estado == SituacaoPendencia::TRATADA);
+
+    RegistroAlerta a = paraRegistro(Alerta(7, 11));
+    assert(a.idDestinatario == 7 && a.idPendencia == 11);
+}
+
+void unit_paraUsuario(void) {
+    RegistroUsuario r;
+    r.id = 5; r.nome = "Carlos"; r.nascimento = "1985-05-10"; r.vinculo = "Prefeitura";
+    r.papel = Papel::EQUIPE_CAMPO; r.idEquipe = 2;
+    Usuario u = paraUsuario(r);
+    assert(u.id() == 5 && u.name() == "Carlos" && u.details().birth() == Data(1985, 5, 10) &&
+           u.role() == Papel::EQUIPE_CAMPO && u.teamId() == 2);
+    assert(paraRegistro(u).nascimento == r.nascimento);  // ida e volta
+}
+
+void unit_paraOcorrencia(void) {
+    RegistroOcorrencia r;
+    r.id = 9; r.idCidadao = 7; r.titulo = "Poste"; r.data = "2026-10-13"; r.horario = "21:00";
+    r.local = "Praca"; r.foto = "p.jpg"; r.categoria = "Iluminacao"; r.porte = Porte::LEVE;
+    r.idEquipe = 3; r.situacao = SituacaoOcorrencia::REALIZADA;
+    Ocorrencia o = paraOcorrencia(r);
+    assert(o.id() == 9 && o.citizenId() == 7 && o.teamId() == 3 && o.status() == SituacaoOcorrencia::REALIZADA);
+    assert(o.details().date() == Data(2026, 10, 13) && o.details().place() == "Praca" && o.weight() == Porte::LEVE);
+    RegistroOcorrencia volta = paraRegistro(o);
+    assert(volta.titulo == r.titulo && volta.horario == r.horario && volta.foto == r.foto && volta.categoria == r.categoria);
+}
+
+void unit_paraExecucao(void) {
+    RegistroExecucao r;
+    r.idOcorrencia = 9; r.situacao = SituacaoExecucao::IMPEDIDA; r.foto = "i.jpg";
+    r.idEquipe = 3; r.registradaEm = 1800000000L;  // sem data e horário informados
+    ExecucaoOS e = paraExecucao(r);
+    assert(e.occurrenceId() == 9 && e.status() == SituacaoExecucao::IMPEDIDA && e.proofPhoto() == "i.jpg");
+    assert(e.date().isNull() && e.time().empty() && e.teamId() == 3 && e.recordedAt() == 1800000000L);
+    RegistroExecucao nova;  // sem equipe nem instante: não anexa
+    nova.idOcorrencia = 1;
+    assert(paraExecucao(nova).teamId() == 0 && paraExecucao(nova).recordedAt() == 0);
+}
+
+void unit_paraPendencia(void) {
+    RegistroPendencia r;
+    r.id = 11; r.idOcorrencia = 9; r.idEquipe = 2; r.estado = SituacaoPendencia::ABERTA;
+    PendenciaSLA p = paraPendencia(r);
+    assert(p.id() == 11 && p.occurrenceId() == 9 && p.teamId() == 2 && p.status() == SituacaoPendencia::ABERTA);
+}
+
+void unit_paraAlerta(void) {
+    RegistroAlerta r;
+    r.idDestinatario = 7; r.idPendencia = 11;
+    Alerta a = paraAlerta(r);
+    assert(a.recipientId() == 7 && a.pendingSlaId() == 11);
+}
+
 void run_unit_tests_globals(void) {
     unit_aparar();
     unit_textoParaData();
@@ -145,5 +233,13 @@ void run_unit_tests_globals(void) {
     unit_criarServicoOrdensServico();
     unit_criarRegraCapacidadeEquipe();
     unit_criarFabricaUrbanFix();
-    aprovado("funcoes globais", 14);
+    unit_dataParaRegistro();
+    unit_registroParaData();
+    unit_paraRegistro();
+    unit_paraUsuario();
+    unit_paraOcorrencia();
+    unit_paraExecucao();
+    unit_paraPendencia();
+    unit_paraAlerta();
+    aprovado("funcoes globais", 22);
 }
