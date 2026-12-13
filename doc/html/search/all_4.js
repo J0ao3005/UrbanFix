@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['8_20—_20idioma_20handle_20body_20bridge_0',['Sprint 8 — Idioma Handle-Body (Bridge)',['../index.html#autotoc_md3',1,'']]]
+  ['7_20—_20arquitetura_20em_20camadas_3a_20componentização_20fábricas_0',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md13',1,'']]]
 ];

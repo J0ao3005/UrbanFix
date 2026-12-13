@@ -2,7 +2,7 @@
 
 DOXYFILE_ENCODING      = UTF-8
 PROJECT_NAME           = "UrbanFix"
-PROJECT_NUMBER         = "Sprint 9"
+PROJECT_NUMBER         = "Sprint 10"
 PROJECT_BRIEF          = "Sistema Integrado de Logistica para Reparos Publicos"
 OUTPUT_DIRECTORY       = doc
 OUTPUT_LANGUAGE        = Portuguese
@@ -15,7 +15,7 @@ EXTRACT_LOCAL_CLASSES  = YES
 HIDE_UNDOC_MEMBERS     = NO
 HIDE_UNDOC_CLASSES     = NO
 
-INPUT                  = README.md src test
+INPUT                  = README.md src test core dados gui app tests
 INPUT_ENCODING         = UTF-8
 FILE_PATTERNS          = *.cpp *.h *.md
 RECURSIVE              = YES

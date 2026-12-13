@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 9</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -138,13 +138,17 @@ $(function(){initNavTree('i__servico__ordens__servico_8h_source.html','',''); })
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="classIServicoOrdensServico.html#ab886bf15f887eee57cdf359e27e05801">   86</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classColecao.html">Colecao&lt;Alerta&gt;</a> <a class="code hl_function" href="classIServicoOrdensServico.html#ab886bf15f887eee57cdf359e27e05801">query</a>(<span class="keyword">const</span> <a class="code hl_class" href="classFiltroAlerta.html">FiltroAlerta</a>&amp; filtro, <span class="keywordtype">int</span> idSessao) = 0;</div>
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span></div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="classIServicoOrdensServico.html#a91a45ca9e989d67e9c352186c2d4054f">   96</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIServicoOrdensServico.html#a91a45ca9e989d67e9c352186c2d4054f">pendingSla</a>(<span class="keywordtype">int</span> idPendencia, <a class="code hl_class" href="classPendenciaSLA.html">PendenciaSLA</a>&amp; pendencia, <span class="keywordtype">int</span> idSessao) <span class="keyword">const</span> = 0;</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span> </div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="classIServicoOrdensServico.html#a53a0124b9abbb6d265fefdf93cc49b7f">  100</a></span>    <a class="code hl_function" href="classIServicoOrdensServico.html#a53a0124b9abbb6d265fefdf93cc49b7f">IServicoOrdensServico</a>() {}</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>};</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="classIServicoOrdensServico.html#a74e6a0b8266867e636ffb4448e424491">  103</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classIServicoOrdensServico.html#a74e6a0b8266867e636ffb4448e424491">setSlaHours</a>(<span class="keywordtype">int</span> horas) = 0;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="classIServicoOrdensServico.html#a6eb4e1804ba7321fb646bcf33986c8eb">  106</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">int</span> <a class="code hl_function" href="classIServicoOrdensServico.html#a6eb4e1804ba7321fb646bcf33986c8eb">slaHours</a>() <span class="keyword">const</span> = 0;</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="classIServicoOrdensServico.html#a53a0124b9abbb6d265fefdf93cc49b7f">  110</a></span>    <a class="code hl_function" href="classIServicoOrdensServico.html#a53a0124b9abbb6d265fefdf93cc49b7f">IServicoOrdensServico</a>() {}</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>};</div>
 </div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span> </div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aalerta_8h_html"><div class="ttname"><a href="alerta_8h.html">alerta.h</a></div></div>
 <div class="ttc" id="aclassAlerta_html"><div class="ttname"><a href="classAlerta.html">Alerta</a></div><div class="ttdef"><b>Definição</b> <a href="alerta_8h_source.html#l00029">alerta.h:29</a></div></div>
 <div class="ttc" id="aclassColecao_html"><div class="ttname"><a href="classColecao.html">Colecao</a></div><div class="ttdef"><b>Definição</b> <a href="colecao_8h_source.html#l00045">colecao.h:45</a></div></div>
@@ -156,7 +160,9 @@ $(function(){initNavTree('i__servico__ordens__servico_8h_source.html','',''); })
 <div class="ttc" id="aclassIServicoOrdensServico_html_a1912ee5f0e51de8a7475c1d0bb33358f"><div class="ttname"><a href="classIServicoOrdensServico.html#a1912ee5f0e51de8a7475c1d0bb33358f">IServicoOrdensServico::resolutionTime</a></div><div class="ttdeci">virtual bool resolutionTime(int idOcorrencia, int &amp;minutos, int idSessao) const =0</div></div>
 <div class="ttc" id="aclassIServicoOrdensServico_html_a1e7cee35c13aa0ec8e8462a73f9e7387"><div class="ttname"><a href="classIServicoOrdensServico.html#a1e7cee35c13aa0ec8e8462a73f9e7387">IServicoOrdensServico::record</a></div><div class="ttdeci">virtual bool record(int idEquipe, const Colecao&lt; ExecucaoOS &gt; &amp;lista, int idSessao)=0</div></div>
 <div class="ttc" id="aclassIServicoOrdensServico_html_a36255a104b64adf85ad3d2d583bb3f04"><div class="ttname"><a href="classIServicoOrdensServico.html#a36255a104b64adf85ad3d2d583bb3f04">IServicoOrdensServico::listPending</a></div><div class="ttdeci">virtual Colecao&lt; Ocorrencia &gt; listPending(int idEquipe, int idSessao) const =0</div></div>
-<div class="ttc" id="aclassIServicoOrdensServico_html_a53a0124b9abbb6d265fefdf93cc49b7f"><div class="ttname"><a href="classIServicoOrdensServico.html#a53a0124b9abbb6d265fefdf93cc49b7f">IServicoOrdensServico::IServicoOrdensServico</a></div><div class="ttdeci">IServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="#l00100">i_servico_ordens_servico.h:100</a></div></div>
+<div class="ttc" id="aclassIServicoOrdensServico_html_a53a0124b9abbb6d265fefdf93cc49b7f"><div class="ttname"><a href="classIServicoOrdensServico.html#a53a0124b9abbb6d265fefdf93cc49b7f">IServicoOrdensServico::IServicoOrdensServico</a></div><div class="ttdeci">IServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="#l00110">i_servico_ordens_servico.h:110</a></div></div>
+<div class="ttc" id="aclassIServicoOrdensServico_html_a6eb4e1804ba7321fb646bcf33986c8eb"><div class="ttname"><a href="classIServicoOrdensServico.html#a6eb4e1804ba7321fb646bcf33986c8eb">IServicoOrdensServico::slaHours</a></div><div class="ttdeci">virtual int slaHours() const =0</div></div>
+<div class="ttc" id="aclassIServicoOrdensServico_html_a74e6a0b8266867e636ffb4448e424491"><div class="ttname"><a href="classIServicoOrdensServico.html#a74e6a0b8266867e636ffb4448e424491">IServicoOrdensServico::setSlaHours</a></div><div class="ttdeci">virtual bool setSlaHours(int horas)=0</div></div>
 <div class="ttc" id="aclassIServicoOrdensServico_html_a91a45ca9e989d67e9c352186c2d4054f"><div class="ttname"><a href="classIServicoOrdensServico.html#a91a45ca9e989d67e9c352186c2d4054f">IServicoOrdensServico::pendingSla</a></div><div class="ttdeci">virtual bool pendingSla(int idPendencia, PendenciaSLA &amp;pendencia, int idSessao) const =0</div></div>
 <div class="ttc" id="aclassIServicoOrdensServico_html_a9ea37434c78cb895276bcb4e347f7d3a"><div class="ttname"><a href="classIServicoOrdensServico.html#a9ea37434c78cb895276bcb4e347f7d3a">IServicoOrdensServico::~IServicoOrdensServico</a></div><div class="ttdeci">virtual ~IServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="#l00024">i_servico_ordens_servico.h:24</a></div></div>
 <div class="ttc" id="aclassIServicoOrdensServico_html_ab886bf15f887eee57cdf359e27e05801"><div class="ttname"><a href="classIServicoOrdensServico.html#ab886bf15f887eee57cdf359e27e05801">IServicoOrdensServico::query</a></div><div class="ttdeci">virtual Colecao&lt; Alerta &gt; query(const FiltroAlerta &amp;filtro, int idSessao)=0</div></div>

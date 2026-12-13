@@ -1,0 +1,246 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/bdd/mundo.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('mundo_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">mundo.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="mundo_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#undef NDEBUG</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;<a class="code" href="mundo_8h.html">mundo.h</a>&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;cassert&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &quot;<a class="code" href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a>&quot;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &quot;<a class="code" href="dados__usuario_8h.html">dados_usuario.h</a>&quot;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="execucao__os_8h.html">execucao_os.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="}">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classMundo.html#a4f0895477acbef251f55568adf036b0f">   15</a></span><a class="code hl_function" href="classMundo.html#a4f0895477acbef251f55568adf036b0f">Mundo::Mundo</a>(<a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* dados)</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    : <a class="code hl_variable" href="classMundo.html#a4e0443a259a2e60bffb52de1cdf1e873">fabrica</a>(<a class="code hl_function" href="i__fabrica__urbanfix_8h.html#aa84d9686b9b7a04296bfe7e05c8e2439">criarFabricaUrbanFix</a>()),</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>      <a class="code hl_variable" href="classMundo.html#afe8853965af7756f9c5cc779d46d6d8b">usuarios</a>(<a class="code hl_variable" href="classMundo.html#a4e0443a259a2e60bffb52de1cdf1e873">fabrica</a>-&gt;<a class="code hl_function" href="fabrica_8cpp.html#a3486b1269216833f0b27a736103b21d3">criarServicoUsuarios</a>()),</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>      <a class="code hl_variable" href="classMundo.html#ab304467c30c70f563b15d7c88f8c5770">ocorrencias</a>(<a class="code hl_variable" href="classMundo.html#a4e0443a259a2e60bffb52de1cdf1e873">fabrica</a>-&gt;<a class="code hl_function" href="fabrica_8cpp.html#a71994899b8a1fddf9e8b024ab8d25b22">criarServicoOcorrencias</a>()),</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>      <a class="code hl_variable" href="classMundo.html#a356fe3135b9640b8fe02b0ad74e87c43">ordens</a>(<a class="code hl_variable" href="classMundo.html#a4e0443a259a2e60bffb52de1cdf1e873">fabrica</a>-&gt;<a class="code hl_function" href="fabrica_8cpp.html#a10a2223c64d649059b3bbbabaabaa13b">criarServicoOrdensServico</a>()),</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>      <a class="code hl_variable" href="classMundo.html#a0aac3f679b1df9243ce85bc92fa733a0">admin</a>(1, <a class="code hl_class" href="classDadosUsuario.html">DadosUsuario</a>(<span class="stringliteral">&quot;Admin&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(1975, 1, 1), <span class="stringliteral">&quot;Prefeitura&quot;</span>, <a class="code hl_namespace" href="namespacePapel.html">Papel</a>::ADMINISTRADOR)),</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>      <a class="code hl_variable" href="classMundo.html#af290e99afb1932bac4534e6a0e42293f">carlos</a>(), <a class="code hl_variable" href="classMundo.html#a65900fcc82cab7d2081c79fcf86d6543">pedro</a>(), <a class="code hl_variable" href="classMundo.html#a0a22dc7ffc429ad2189894d968dcef63">marina</a>(), <a class="code hl_variable" href="classMundo.html#a499b4779a40feb1b29caec79ef6690ed">joao</a>(),</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>      <a class="code hl_variable" href="classMundo.html#ad1e396c1fdaa8509d2c1ea8e087b2aaa">sAdmin</a>(<a class="code hl_variable" href="classMundo.html#a0aac3f679b1df9243ce85bc92fa733a0">admin</a>), <a class="code hl_variable" href="classMundo.html#aa2382c7102acf75251ce0596c81a95cf">sCarlos</a>(<a class="code hl_variable" href="classMundo.html#af290e99afb1932bac4534e6a0e42293f">carlos</a>), <a class="code hl_variable" href="classMundo.html#a32c11d2d39bb0ade50268a8f467da338">sPedro</a>(<a class="code hl_variable" href="classMundo.html#a65900fcc82cab7d2081c79fcf86d6543">pedro</a>), <a class="code hl_variable" href="classMundo.html#ac15a52423b353966ed88c67d9d1652f0">sMarina</a>(<a class="code hl_variable" href="classMundo.html#a0a22dc7ffc429ad2189894d968dcef63">marina</a>), <a class="code hl_variable" href="classMundo.html#aedb2d22644e85a1dc7903602e21a48d7">sJoao</a>(<a class="code hl_variable" href="classMundo.html#a499b4779a40feb1b29caec79ef6690ed">joao</a>),</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>      <a class="code hl_variable" href="classMundo.html#af9a713b93b642de13be1234450165046">ocJoao</a>(0), <a class="code hl_variable" href="classMundo.html#aad9dc53dd71f6449e2407977201747d0">ocMarina</a>(0), <a class="code hl_variable" href="classMundo.html#a6889486782ac01470576416c7650ff5e">osCarlos</a>(0), <a class="code hl_variable" href="classMundo.html#a96af28627f91f944f6b63da694653730">osPedro</a>(0), <a class="code hl_variable" href="classMundo.html#a93e9f57f6bbbb774506d7e730862ed33">osMarina</a>(0) {</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#adb05213e15eaae037bae5b72aab0f2a5">setStorage</a>(0);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordflow">if</span> (dados) {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        <span class="keyword">const</span> <span class="keywordtype">bool</span> conectou = <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#adb05213e15eaae037bae5b72aab0f2a5">setStorage</a>(dados);  <span class="comment">// injeção do armazenamento</span></div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        assert(conectou);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        (void)conectou;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    }</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_variable" href="classMundo.html#ab304467c30c70f563b15d7c88f8c5770">ocorrencias</a>.add(<a class="code hl_variable" href="classMundo.html#a4e0443a259a2e60bffb52de1cdf1e873">fabrica</a>-&gt;criarRegraCapacidadeEquipe(5, 1));</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> idAdmin = <a class="code hl_variable" href="classMundo.html#afe8853965af7756f9c5cc779d46d6d8b">usuarios</a>.add(<a class="code hl_variable" href="classMundo.html#ad1e396c1fdaa8509d2c1ea8e087b2aaa">sAdmin</a>);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    assert(<a class="code hl_variable" href="classMundo.html#afe8853965af7756f9c5cc779d46d6d8b">usuarios</a>.registrar(<a class="code hl_class" href="classDadosUsuario.html">DadosUsuario</a>(<span class="stringliteral">&quot;Carlos Mendes&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(1992, 7, 15), <span class="stringliteral">&quot;Prefeitura&quot;</span>,</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>                                           <a class="code hl_variable" href="namespacePapel.html#a13c82ad8bf8feb08bc3fac11146407d6">Papel::EQUIPE_CAMPO</a>, 2), <a class="code hl_variable" href="classMundo.html#af290e99afb1932bac4534e6a0e42293f">carlos</a>, idAdmin));</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    assert(<a class="code hl_variable" href="classMundo.html#afe8853965af7756f9c5cc779d46d6d8b">usuarios</a>.registrar(<a class="code hl_class" href="classDadosUsuario.html">DadosUsuario</a>(<span class="stringliteral">&quot;Pedro Alves&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(1990, 2, 3), <span class="stringliteral">&quot;Prefeitura&quot;</span>,</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>                                           <a class="code hl_variable" href="namespacePapel.html#a13c82ad8bf8feb08bc3fac11146407d6">Papel::EQUIPE_CAMPO</a>, 3), <a class="code hl_variable" href="classMundo.html#a65900fcc82cab7d2081c79fcf86d6543">pedro</a>, idAdmin));</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    assert(<a class="code hl_variable" href="classMundo.html#afe8853965af7756f9c5cc779d46d6d8b">usuarios</a>.registrar(<a class="code hl_class" href="classDadosUsuario.html">DadosUsuario</a>(<span class="stringliteral">&quot;Marina Costa&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(1985, 4, 10), <span class="stringliteral">&quot;Prefeitura&quot;</span>,</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>                                           <a class="code hl_variable" href="namespacePapel.html#ac13cdc245d37a262748d15941885de03">Papel::GESTOR</a>, 2), <a class="code hl_variable" href="classMundo.html#a0a22dc7ffc429ad2189894d968dcef63">marina</a>, idAdmin));</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    assert(<a class="code hl_variable" href="classMundo.html#afe8853965af7756f9c5cc779d46d6d8b">usuarios</a>.registrar(<a class="code hl_class" href="classDadosUsuario.html">DadosUsuario</a>(<span class="stringliteral">&quot;Joao Silva&quot;</span>, <a class="code hl_class" href="classData.html">Data</a>(1998, 5, 20), <span class="stringliteral">&quot;Comunidade&quot;</span>,</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>                                           <a class="code hl_variable" href="namespacePapel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a>), <a class="code hl_variable" href="classMundo.html#a499b4779a40feb1b29caec79ef6690ed">joao</a>, idAdmin));</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <a class="code hl_variable" href="classMundo.html#af9a713b93b642de13be1234450165046">ocJoao</a> = <a class="code hl_variable" href="classMundo.html#ab304467c30c70f563b15d7c88f8c5770">ocorrencias</a>.add(<a class="code hl_variable" href="classMundo.html#aedb2d22644e85a1dc7903602e21a48d7">sJoao</a>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <a class="code hl_variable" href="classMundo.html#aad9dc53dd71f6449e2407977201747d0">ocMarina</a> = <a class="code hl_variable" href="classMundo.html#ab304467c30c70f563b15d7c88f8c5770">ocorrencias</a>.add(<a class="code hl_variable" href="classMundo.html#ac15a52423b353966ed88c67d9d1652f0">sMarina</a>);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <a class="code hl_variable" href="classMundo.html#a6889486782ac01470576416c7650ff5e">osCarlos</a> = <a class="code hl_variable" href="classMundo.html#a356fe3135b9640b8fe02b0ad74e87c43">ordens</a>.add(<a class="code hl_variable" href="classMundo.html#aa2382c7102acf75251ce0596c81a95cf">sCarlos</a>);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <a class="code hl_variable" href="classMundo.html#a96af28627f91f944f6b63da694653730">osPedro</a> = <a class="code hl_variable" href="classMundo.html#a356fe3135b9640b8fe02b0ad74e87c43">ordens</a>.add(<a class="code hl_variable" href="classMundo.html#a32c11d2d39bb0ade50268a8f467da338">sPedro</a>);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <a class="code hl_variable" href="classMundo.html#a93e9f57f6bbbb774506d7e730862ed33">osMarina</a> = <a class="code hl_variable" href="classMundo.html#a356fe3135b9640b8fe02b0ad74e87c43">ordens</a>.add(<a class="code hl_variable" href="classMundo.html#ac15a52423b353966ed88c67d9d1652f0">sMarina</a>);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>}</div>
+</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="foldopen" id="foldopen00051" data-start="{" data-end="}">
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classMundo.html#a47347ff864960bd3375cc535218a1401">   51</a></span><a class="code hl_function" href="classMundo.html#a47347ff864960bd3375cc535218a1401">Mundo::~Mundo</a>() {</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    <span class="keyword">delete</span> <a class="code hl_variable" href="classMundo.html#a4e0443a259a2e60bffb52de1cdf1e873">fabrica</a>;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#adb05213e15eaae037bae5b72aab0f2a5">setStorage</a>(0);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">clear</a>();</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>}</div>
+</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="foldopen" id="foldopen00057" data-start="{" data-end="}">
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="classMundo.html#a5d703cb8f41de5346516cb92227e3330">   57</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="classMundo.html#a5d703cb8f41de5346516cb92227e3330">Mundo::joaoRegistra</a>(<span class="keyword">const</span> std::string&amp; local, <span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; data, <span class="keyword">const</span> std::string&amp; porte,</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>                        <span class="keywordtype">int</span> equipe, <span class="keyword">const</span> std::string&amp; horario) {</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <a class="code hl_class" href="classOcorrencia.html">Ocorrencia</a> criada;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keyword">const</span> <a class="code hl_class" href="classDadosOcorrencia.html">DadosOcorrencia</a> dados(<span class="stringliteral">&quot;Buraco na via&quot;</span>, data, horario, local, <span class="stringliteral">&quot;buraco.jpg&quot;</span>,</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>                                <span class="stringliteral">&quot;Pavimentacao&quot;</span>, porte, equipe);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="classMundo.html#ab304467c30c70f563b15d7c88f8c5770">ocorrencias</a>.registrar(dados, criada, <a class="code hl_variable" href="classMundo.html#af9a713b93b642de13be1234450165046">ocJoao</a>) ? criada.<a class="code hl_function" href="classOcorrencia.html#a565dc50988f1d32c53d2f4e454f1a94a">id</a>() : 0;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>}</div>
+</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="foldopen" id="foldopen00065" data-start="{" data-end="}">
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="classMundo.html#a2c48fe647b43fd146726eecb3ba0d404">   65</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classMundo.html#a2c48fe647b43fd146726eecb3ba0d404">Mundo::executa</a>(<span class="keywordtype">int</span> sessaoEquipe, <span class="keywordtype">int</span> protocolo, <span class="keyword">const</span> <a class="code hl_class" href="classData.html">Data</a>&amp; data, <span class="keyword">const</span> std::string&amp; horario) {</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="classMundo.html#a356fe3135b9640b8fe02b0ad74e87c43">ordens</a>.record(protocolo,</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>                         <a class="code hl_class" href="classExecucaoOS.html">ExecucaoOS</a>(protocolo, <a class="code hl_variable" href="namespaceSituacaoExecucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">SituacaoExecucao::CONCLUIDA</a>, <span class="stringliteral">&quot;reparo.jpg&quot;</span>, data, horario),</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>                         sessaoEquipe);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>}</div>
+</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="foldopen" id="foldopen00071" data-start="{" data-end="}">
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="classMundo.html#a0ec98fb203a2dbf0c21259763cad56b1">   71</a></span>std::string <a class="code hl_function" href="classMundo.html#a0ec98fb203a2dbf0c21259763cad56b1">Mundo::situacao</a>(<span class="keywordtype">int</span> protocolo)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keyword">const</span> <a class="code hl_class" href="classOcorrencia.html">Ocorrencia</a>* oc = <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">findOccurrence</a>(protocolo);</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keywordflow">return</span> oc ? oc-&gt;<a class="code hl_function" href="classOcorrencia.html#a03f482303a39810b97baea7e42abd7ea">status</a>() : <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>}</div>
+</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="foldopen" id="foldopen00076" data-start="{" data-end="}">
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno"><a class="line" href="classMundo.html#a3b02560084953f9fd82a8f2f61105c42">   76</a></span>std::string <a class="code hl_function" href="classMundo.html#a3b02560084953f9fd82a8f2f61105c42">Mundo::situacaoExecucao</a>(<span class="keywordtype">int</span> protocolo)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <span class="keyword">const</span> <a class="code hl_class" href="classExecucaoOS.html">ExecucaoOS</a>* ex = <a class="code hl_function" href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a>().<a class="code hl_function" href="classIRepositorio.html#af3663d2ace058d609f3c261de7391fe6">findExecution</a>(protocolo);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <span class="keywordflow">return</span> ex ? ex-&gt;<a class="code hl_function" href="classExecucaoOS.html#aa73f54f1ea4b316f3db455bda1e43728">status</a>() : <span class="stringliteral">&quot;&quot;</span>;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>}</div>
+</div>
+<div class="ttc" id="aclassDadosOcorrencia_html"><div class="ttname"><a href="classDadosOcorrencia.html">DadosOcorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="dados__ocorrencia_8h_source.html#l00051">dados_ocorrencia.h:51</a></div></div>
+<div class="ttc" id="aclassDadosUsuario_html"><div class="ttname"><a href="classDadosUsuario.html">DadosUsuario</a></div><div class="ttdef"><b>Definição</b> <a href="dados__usuario_8h_source.html#l00040">dados_usuario.h:40</a></div></div>
+<div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00050">data.h:50</a></div></div>
+<div class="ttc" id="aclassExecucaoOS_html"><div class="ttname"><a href="classExecucaoOS.html">ExecucaoOS</a></div><div class="ttdef"><b>Definição</b> <a href="execucao__os_8h_source.html#l00056">execucao_os.h:56</a></div></div>
+<div class="ttc" id="aclassExecucaoOS_html_aa73f54f1ea4b316f3db455bda1e43728"><div class="ttname"><a href="classExecucaoOS.html#aa73f54f1ea4b316f3db455bda1e43728">ExecucaoOS::status</a></div><div class="ttdeci">std::string status() const</div><div class="ttdef"><b>Definição</b> <a href="execucao__os_8cpp_source.html#l00058">execucao_os.cpp:58</a></div></div>
+<div class="ttc" id="aclassIAcessoDados_html"><div class="ttname"><a href="classIAcessoDados.html">IAcessoDados</a></div><div class="ttdoc">Componente de ACESSO A DADOS visto pela lógica de negócio.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00135">i_acesso_dados.h:135</a></div></div>
+<div class="ttc" id="aclassIRepositorio_html_a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95"><div class="ttname"><a href="classIRepositorio.html#a5ba0a5d5aed4a5c4f2e5d82e2b5f8c95">IRepositorio::findOccurrence</a></div><div class="ttdeci">virtual const Ocorrencia * findOccurrence(int id) const =0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_a60d027ea0129006fdc2036baf0ff5ada"><div class="ttname"><a href="classIRepositorio.html#a60d027ea0129006fdc2036baf0ff5ada">IRepositorio::clear</a></div><div class="ttdeci">virtual void clear()=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_adb05213e15eaae037bae5b72aab0f2a5"><div class="ttname"><a href="classIRepositorio.html#adb05213e15eaae037bae5b72aab0f2a5">IRepositorio::setStorage</a></div><div class="ttdeci">virtual bool setStorage(IAcessoDados *dados)=0</div></div>
+<div class="ttc" id="aclassIRepositorio_html_af3663d2ace058d609f3c261de7391fe6"><div class="ttname"><a href="classIRepositorio.html#af3663d2ace058d609f3c261de7391fe6">IRepositorio::findExecution</a></div><div class="ttdeci">virtual const ExecucaoOS * findExecution(int idOcorrencia) const =0</div></div>
+<div class="ttc" id="aclassMundo_html_a0a22dc7ffc429ad2189894d968dcef63"><div class="ttname"><a href="classMundo.html#a0a22dc7ffc429ad2189894d968dcef63">Mundo::marina</a></div><div class="ttdeci">Usuario marina</div><div class="ttdoc">gestora da equipe 2</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00064">mundo.h:64</a></div></div>
+<div class="ttc" id="aclassMundo_html_a0aac3f679b1df9243ce85bc92fa733a0"><div class="ttname"><a href="classMundo.html#a0aac3f679b1df9243ce85bc92fa733a0">Mundo::admin</a></div><div class="ttdeci">Usuario admin</div><div class="ttdoc">administrador da carga inicial</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00061">mundo.h:61</a></div></div>
+<div class="ttc" id="aclassMundo_html_a0ec98fb203a2dbf0c21259763cad56b1"><div class="ttname"><a href="classMundo.html#a0ec98fb203a2dbf0c21259763cad56b1">Mundo::situacao</a></div><div class="ttdeci">std::string situacao(int protocolo) const</div><div class="ttdef"><b>Definição</b> <a href="#l00071">mundo.cpp:71</a></div></div>
+<div class="ttc" id="aclassMundo_html_a2c48fe647b43fd146726eecb3ba0d404"><div class="ttname"><a href="classMundo.html#a2c48fe647b43fd146726eecb3ba0d404">Mundo::executa</a></div><div class="ttdeci">bool executa(int sessaoEquipe, int protocolo, const Data &amp;data, const std::string &amp;horario)</div><div class="ttdef"><b>Definição</b> <a href="#l00065">mundo.cpp:65</a></div></div>
+<div class="ttc" id="aclassMundo_html_a32c11d2d39bb0ade50268a8f467da338"><div class="ttname"><a href="classMundo.html#a32c11d2d39bb0ade50268a8f467da338">Mundo::sPedro</a></div><div class="ttdeci">Sessao sPedro</div><div class="ttdoc">sessão de Pedro</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00069">mundo.h:69</a></div></div>
+<div class="ttc" id="aclassMundo_html_a356fe3135b9640b8fe02b0ad74e87c43"><div class="ttname"><a href="classMundo.html#a356fe3135b9640b8fe02b0ad74e87c43">Mundo::ordens</a></div><div class="ttdeci">IServicoOrdensServico &amp; ordens</div><div class="ttdoc">serviço de ordens de serviço</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00059">mundo.h:59</a></div></div>
+<div class="ttc" id="aclassMundo_html_a3b02560084953f9fd82a8f2f61105c42"><div class="ttname"><a href="classMundo.html#a3b02560084953f9fd82a8f2f61105c42">Mundo::situacaoExecucao</a></div><div class="ttdeci">std::string situacaoExecucao(int protocolo) const</div><div class="ttdef"><b>Definição</b> <a href="#l00076">mundo.cpp:76</a></div></div>
+<div class="ttc" id="aclassMundo_html_a47347ff864960bd3375cc535218a1401"><div class="ttname"><a href="classMundo.html#a47347ff864960bd3375cc535218a1401">Mundo::~Mundo</a></div><div class="ttdeci">~Mundo()</div><div class="ttdef"><b>Definição</b> <a href="#l00051">mundo.cpp:51</a></div></div>
+<div class="ttc" id="aclassMundo_html_a499b4779a40feb1b29caec79ef6690ed"><div class="ttname"><a href="classMundo.html#a499b4779a40feb1b29caec79ef6690ed">Mundo::joao</a></div><div class="ttdeci">Usuario joao</div><div class="ttdoc">cidadão</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00065">mundo.h:65</a></div></div>
+<div class="ttc" id="aclassMundo_html_a4e0443a259a2e60bffb52de1cdf1e873"><div class="ttname"><a href="classMundo.html#a4e0443a259a2e60bffb52de1cdf1e873">Mundo::fabrica</a></div><div class="ttdeci">IFabricaUrbanFix * fabrica</div><div class="ttdoc">fábrica abstrata (dona dos serviços)</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00056">mundo.h:56</a></div></div>
+<div class="ttc" id="aclassMundo_html_a4f0895477acbef251f55568adf036b0f"><div class="ttname"><a href="classMundo.html#a4f0895477acbef251f55568adf036b0f">Mundo::Mundo</a></div><div class="ttdeci">Mundo(IAcessoDados *dados=0)</div><div class="ttdef"><b>Definição</b> <a href="#l00015">mundo.cpp:15</a></div></div>
+<div class="ttc" id="aclassMundo_html_a5d703cb8f41de5346516cb92227e3330"><div class="ttname"><a href="classMundo.html#a5d703cb8f41de5346516cb92227e3330">Mundo::joaoRegistra</a></div><div class="ttdeci">int joaoRegistra(const std::string &amp;local, const Data &amp;data, const std::string &amp;porte, int equipe, const std::string &amp;horario=&quot;10:15&quot;)</div><div class="ttdef"><b>Definição</b> <a href="#l00057">mundo.cpp:57</a></div></div>
+<div class="ttc" id="aclassMundo_html_a65900fcc82cab7d2081c79fcf86d6543"><div class="ttname"><a href="classMundo.html#a65900fcc82cab7d2081c79fcf86d6543">Mundo::pedro</a></div><div class="ttdeci">Usuario pedro</div><div class="ttdoc">equipe de campo 3</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00063">mundo.h:63</a></div></div>
+<div class="ttc" id="aclassMundo_html_a6889486782ac01470576416c7650ff5e"><div class="ttname"><a href="classMundo.html#a6889486782ac01470576416c7650ff5e">Mundo::osCarlos</a></div><div class="ttdeci">int osCarlos</div><div class="ttdoc">sessão de Carlos no serviço de OS</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00075">mundo.h:75</a></div></div>
+<div class="ttc" id="aclassMundo_html_a93e9f57f6bbbb774506d7e730862ed33"><div class="ttname"><a href="classMundo.html#a93e9f57f6bbbb774506d7e730862ed33">Mundo::osMarina</a></div><div class="ttdeci">int osMarina</div><div class="ttdoc">sessão de Marina no serviço de OS</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00077">mundo.h:77</a></div></div>
+<div class="ttc" id="aclassMundo_html_a96af28627f91f944f6b63da694653730"><div class="ttname"><a href="classMundo.html#a96af28627f91f944f6b63da694653730">Mundo::osPedro</a></div><div class="ttdeci">int osPedro</div><div class="ttdoc">sessão de Pedro no serviço de OS</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00076">mundo.h:76</a></div></div>
+<div class="ttc" id="aclassMundo_html_aa2382c7102acf75251ce0596c81a95cf"><div class="ttname"><a href="classMundo.html#aa2382c7102acf75251ce0596c81a95cf">Mundo::sCarlos</a></div><div class="ttdeci">Sessao sCarlos</div><div class="ttdoc">sessão de Carlos</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00068">mundo.h:68</a></div></div>
+<div class="ttc" id="aclassMundo_html_aad9dc53dd71f6449e2407977201747d0"><div class="ttname"><a href="classMundo.html#aad9dc53dd71f6449e2407977201747d0">Mundo::ocMarina</a></div><div class="ttdeci">int ocMarina</div><div class="ttdoc">sessão de Marina no serviço de ocorrências</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00074">mundo.h:74</a></div></div>
+<div class="ttc" id="aclassMundo_html_ab304467c30c70f563b15d7c88f8c5770"><div class="ttname"><a href="classMundo.html#ab304467c30c70f563b15d7c88f8c5770">Mundo::ocorrencias</a></div><div class="ttdeci">IServicoOcorrencias &amp; ocorrencias</div><div class="ttdoc">serviço de ocorrências</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00058">mundo.h:58</a></div></div>
+<div class="ttc" id="aclassMundo_html_ac15a52423b353966ed88c67d9d1652f0"><div class="ttname"><a href="classMundo.html#ac15a52423b353966ed88c67d9d1652f0">Mundo::sMarina</a></div><div class="ttdeci">Sessao sMarina</div><div class="ttdoc">sessão de Marina</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00070">mundo.h:70</a></div></div>
+<div class="ttc" id="aclassMundo_html_ad1e396c1fdaa8509d2c1ea8e087b2aaa"><div class="ttname"><a href="classMundo.html#ad1e396c1fdaa8509d2c1ea8e087b2aaa">Mundo::sAdmin</a></div><div class="ttdeci">Sessao sAdmin</div><div class="ttdoc">sessão do administrador</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00067">mundo.h:67</a></div></div>
+<div class="ttc" id="aclassMundo_html_aedb2d22644e85a1dc7903602e21a48d7"><div class="ttname"><a href="classMundo.html#aedb2d22644e85a1dc7903602e21a48d7">Mundo::sJoao</a></div><div class="ttdeci">Sessao sJoao</div><div class="ttdoc">sessão de João</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00071">mundo.h:71</a></div></div>
+<div class="ttc" id="aclassMundo_html_af290e99afb1932bac4534e6a0e42293f"><div class="ttname"><a href="classMundo.html#af290e99afb1932bac4534e6a0e42293f">Mundo::carlos</a></div><div class="ttdeci">Usuario carlos</div><div class="ttdoc">equipe de campo 2</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00062">mundo.h:62</a></div></div>
+<div class="ttc" id="aclassMundo_html_af9a713b93b642de13be1234450165046"><div class="ttname"><a href="classMundo.html#af9a713b93b642de13be1234450165046">Mundo::ocJoao</a></div><div class="ttdeci">int ocJoao</div><div class="ttdoc">sessão de João no serviço de ocorrências</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00073">mundo.h:73</a></div></div>
+<div class="ttc" id="aclassMundo_html_afe8853965af7756f9c5cc779d46d6d8b"><div class="ttname"><a href="classMundo.html#afe8853965af7756f9c5cc779d46d6d8b">Mundo::usuarios</a></div><div class="ttdeci">IServicoUsuarios &amp; usuarios</div><div class="ttdoc">serviço de usuários</div><div class="ttdef"><b>Definição</b> <a href="mundo_8h_source.html#l00057">mundo.h:57</a></div></div>
+<div class="ttc" id="aclassOcorrencia_html"><div class="ttname"><a href="classOcorrencia.html">Ocorrencia</a></div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8h_source.html#l00044">ocorrencia.h:44</a></div></div>
+<div class="ttc" id="aclassOcorrencia_html_a03f482303a39810b97baea7e42abd7ea"><div class="ttname"><a href="classOcorrencia.html#a03f482303a39810b97baea7e42abd7ea">Ocorrencia::status</a></div><div class="ttdeci">std::string status() const</div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8cpp_source.html#l00052">ocorrencia.cpp:52</a></div></div>
+<div class="ttc" id="aclassOcorrencia_html_a565dc50988f1d32c53d2f4e454f1a94a"><div class="ttname"><a href="classOcorrencia.html#a565dc50988f1d32c53d2f4e454f1a94a">Ocorrencia::id</a></div><div class="ttdeci">int id() const</div><div class="ttdef"><b>Definição</b> <a href="ocorrencia_8cpp_source.html#l00047">ocorrencia.cpp:47</a></div></div>
+<div class="ttc" id="adados__ocorrencia_8h_html"><div class="ttname"><a href="dados__ocorrencia_8h.html">dados_ocorrencia.h</a></div></div>
+<div class="ttc" id="adados__usuario_8h_html"><div class="ttname"><a href="dados__usuario_8h.html">dados_usuario.h</a></div></div>
+<div class="ttc" id="aexecucao__os_8h_html"><div class="ttname"><a href="execucao__os_8h.html">execucao_os.h</a></div></div>
+<div class="ttc" id="afabrica_8cpp_html_a10a2223c64d649059b3bbbabaabaa13b"><div class="ttname"><a href="fabrica_8cpp.html#a10a2223c64d649059b3bbbabaabaa13b">criarServicoOrdensServico</a></div><div class="ttdeci">IServicoOrdensServico * criarServicoOrdensServico()</div><div class="ttdef"><b>Definição</b> <a href="fabrica_8cpp_source.html#l00014">fabrica.cpp:14</a></div></div>
+<div class="ttc" id="afabrica_8cpp_html_a3486b1269216833f0b27a736103b21d3"><div class="ttname"><a href="fabrica_8cpp.html#a3486b1269216833f0b27a736103b21d3">criarServicoUsuarios</a></div><div class="ttdeci">IServicoUsuarios * criarServicoUsuarios()</div><div class="ttdef"><b>Definição</b> <a href="fabrica_8cpp_source.html#l00010">fabrica.cpp:10</a></div></div>
+<div class="ttc" id="afabrica_8cpp_html_a71994899b8a1fddf9e8b024ab8d25b22"><div class="ttname"><a href="fabrica_8cpp.html#a71994899b8a1fddf9e8b024ab8d25b22">criarServicoOcorrencias</a></div><div class="ttdeci">IServicoOcorrencias * criarServicoOcorrencias()</div><div class="ttdef"><b>Definição</b> <a href="fabrica_8cpp_source.html#l00012">fabrica.cpp:12</a></div></div>
+<div class="ttc" id="ai__fabrica__urbanfix_8h_html_aa84d9686b9b7a04296bfe7e05c8e2439"><div class="ttname"><a href="i__fabrica__urbanfix_8h.html#aa84d9686b9b7a04296bfe7e05c8e2439">criarFabricaUrbanFix</a></div><div class="ttdeci">IFabricaUrbanFix * criarFabricaUrbanFix()</div><div class="ttdef"><b>Definição</b> <a href="fabrica__urbanfix_8cpp_source.html#l00097">fabrica_urbanfix.cpp:97</a></div></div>
+<div class="ttc" id="ai__repositorio_8h_html_aec1a8408721134b98f4be92ff398816f"><div class="ttname"><a href="i__repositorio_8h.html#aec1a8408721134b98f4be92ff398816f">repositorio</a></div><div class="ttdeci">IRepositorio &amp; repositorio()</div><div class="ttdef"><b>Definição</b> <a href="repositorio_8cpp_source.html#l00235">repositorio.cpp:235</a></div></div>
+<div class="ttc" id="amundo_8h_html"><div class="ttname"><a href="mundo_8h.html">mundo.h</a></div><div class="ttdoc">O &quot;mundo&quot; dos cenários BDD: o componente montado e os atores do DER.</div></div>
+<div class="ttc" id="anamespacePapel_html"><div class="ttname"><a href="namespacePapel.html">Papel</a></div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00008">constantes.h:8</a></div></div>
+<div class="ttc" id="anamespacePapel_html_a13c82ad8bf8feb08bc3fac11146407d6"><div class="ttname"><a href="namespacePapel.html#a13c82ad8bf8feb08bc3fac11146407d6">Papel::EQUIPE_CAMPO</a></div><div class="ttdeci">const std::string EQUIPE_CAMPO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00010">constantes.h:10</a></div></div>
+<div class="ttc" id="anamespacePapel_html_a76c64c11d5d93e7aa360e6d5a2b77fa2"><div class="ttname"><a href="namespacePapel.html#a76c64c11d5d93e7aa360e6d5a2b77fa2">Papel::CIDADAO</a></div><div class="ttdeci">const std::string CIDADAO</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00009">constantes.h:9</a></div></div>
+<div class="ttc" id="anamespacePapel_html_ac13cdc245d37a262748d15941885de03"><div class="ttname"><a href="namespacePapel.html#ac13cdc245d37a262748d15941885de03">Papel::GESTOR</a></div><div class="ttdeci">const std::string GESTOR</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00011">constantes.h:11</a></div></div>
+<div class="ttc" id="anamespaceSituacaoExecucao_html_aa494cdc8804eb7e7fc4dce92afccdfbe"><div class="ttname"><a href="namespaceSituacaoExecucao.html#aa494cdc8804eb7e7fc4dce92afccdfbe">SituacaoExecucao::CONCLUIDA</a></div><div class="ttdeci">const std::string CONCLUIDA</div><div class="ttdef"><b>Definição</b> <a href="constantes_8h_source.html#l00023">constantes.h:23</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_49b2eb3535bdd37f8a51d1d52df6dbb1.html">bdd</a></li><li class="navelem"><a href="mundo_8cpp.html">mundo.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

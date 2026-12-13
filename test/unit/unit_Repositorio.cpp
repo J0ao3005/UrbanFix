@@ -5,6 +5,8 @@
 #include "cenario_teste.h"
 #include "constantes.h"
 #include "repositorio.h"
+#include "acesso_dados_memoria.h"
+#include "conversor_registros.h"
 
 namespace {
 /** Saída: o Repositorio limpo (ids reiniciados em 100). */
@@ -247,12 +249,80 @@ void unit_Repositorio_hasOpenPending(void) {
     r.clear();
 }
 
+void unit_Repositorio_setStorage(void) {
+    Repositorio& r = limpo();
+
+    // banco que não abriu: recusado, nada muda
+    AcessoDadosMemoria fechado(false);
+    r.addUser(equipe(r.newId(), 2));
+    assert(!r.setStorage(&fechado) && r.storage() == 0 && r.users().size() == 1);
+
+    // banco com dados: a memória passa a ser a cópia do banco e os ids continuam depois do maior
+    AcessoDadosMemoria db;
+    RegistroUsuario u;
+    u.id = 150; u.nome = "Equipe"; u.nascimento = "1990-01-01"; u.vinculo = "Prefeitura";
+    u.papel = Papel::EQUIPE_CAMPO; u.idEquipe = 2;
+    db.usuarios().inserir(u);
+    db.ocorrencias().inserir(paraRegistro(oc(151, "Rua A", Data(2026, 10, 13), Porte::PESADO)));
+    RegistroExecucao e;
+    e.idOcorrencia = 151; e.situacao = SituacaoExecucao::CONCLUIDA; e.foto = "f.jpg";
+    e.idEquipe = 2; e.registradaEm = 1800000000L;
+    db.execucoes().inserir(e);
+    db.pendencias().inserir(paraRegistro(PendenciaSLA(152, 151, 2)));
+    db.alertas().inserir(paraRegistro(Alerta(150, 152)));
+
+    assert(r.setStorage(&db) && r.storage() == &db);
+    assert(r.users().size() == 1 && r.users()[0].id() == 150 && r.teamExists(2));
+    assert(r.occurrences().size() == 1 && r.countHeavyByTeamAndDate(2, Data(2026, 10, 13)) == 1);
+    assert(r.findExecution(151) && r.findExecution(151)->teamId() == 2 &&
+           r.findExecution(151)->recordedAt() == 1800000000L);
+    assert(r.hasOpenPending(151) && r.alerts().size() == 1);
+    assert(r.newId() == 153);
+
+    // cada gravação também vai para o banco (write-through)
+    r.addUser(equipe(r.newId(), 3));
+    r.addOccurrence(oc(r.newId(), "Rua B", Data(2026, 10, 14), Porte::LEVE));
+    assert(db.usuarios().listar().size() == 2 && db.ocorrencias().listar().size() == 2);
+    assert(r.updateOccurrenceStatus(151, SituacaoOcorrencia::REALIZADA));
+    assert(db.ocorrencias().listar()[0].situacao == SituacaoOcorrencia::REALIZADA);
+    r.addExecution(ExecucaoOS(155, SituacaoExecucao::IMPEDIDA, "g.jpg"));
+    r.addPendingSla(PendenciaSLA(r.newId(), 155, 3));
+    assert(r.updatePendingSlaStatus(152, SituacaoPendencia::TRATADA));
+    assert(db.execucoes().listar().size() == 2 && db.pendencias().listar().size() == 2);
+    assert(db.pendencias().listar()[0].estado == SituacaoPendencia::TRATADA);
+    assert(r.addAlert(Alerta(154, 152)) && !r.addAlert(Alerta(154, 152)));
+    assert(db.alertas().listar().size() == 2);
+
+    // clear() apaga também o banco
+    r.clear();
+    assert(db.usuarios().listar().empty() && db.alertas().listar().empty());
+
+    // desligar: volta a ser só memória, o banco não recebe mais nada
+    assert(r.setStorage(0) && r.storage() == 0);
+    r.addUser(equipe(r.newId(), 2));
+    assert(db.usuarios().listar().empty());
+    r.clear();
+}
+
+void unit_Repositorio_storage(void) {
+    Repositorio& r = limpo();
+    assert(r.storage() == 0);  // padrão: só memória
+    AcessoDadosMemoria db;
+    r.setStorage(&db);
+    assert(r.storage() == &db);
+    r.setStorage(0);
+    assert(r.storage() == 0);
+    r.clear();
+}
+
 void run_unit_tests_Repositorio(void) {
     unit_Repositorio_constructor();
     unit_Repositorio_destructor();
     unit_Repositorio_instance();
     unit_Repositorio_clear();
     unit_Repositorio_newId();
+    unit_Repositorio_setStorage();
+    unit_Repositorio_storage();
     unit_Repositorio_users();
     unit_Repositorio_occurrences();
     unit_Repositorio_executions();
@@ -274,5 +344,5 @@ void run_unit_tests_Repositorio(void) {
     unit_Repositorio_teamExists();
     unit_Repositorio_hasActiveService();
     unit_Repositorio_hasOpenPending();
-    aprovado("Repositorio", 26);
+    aprovado("Repositorio", 28);
 }

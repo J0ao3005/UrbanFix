@@ -11,5 +11,7 @@ var unit__IServicoOrdensServico_8h =
     [ "unit_IServicoOrdensServico_record", "unit__IServicoOrdensServico_8h.html#ae5bffc8f509e274ebc55f85a4113bcde", null ],
     [ "unit_IServicoOrdensServico_recordLote", "unit__IServicoOrdensServico_8h.html#a7e630f88150519993418117ce7c61f46", null ],
     [ "unit_IServicoOrdensServico_resolutionTime", "unit__IServicoOrdensServico_8h.html#a3cbd61af6fe3bb37659a9b8450b28ad8", null ],
+    [ "unit_IServicoOrdensServico_setSlaHours", "unit__IServicoOrdensServico_8h.html#aef0201621bc3182d007ebd4c23ae7a14", null ],
+    [ "unit_IServicoOrdensServico_slaHours", "unit__IServicoOrdensServico_8h.html#a5a5da6715ac4e70b8d37f72fc7f16997", null ],
     [ "unit_IServicoOrdensServico_slaPercentage", "unit__IServicoOrdensServico_8h.html#a10852f6204d245e4f39defbac7ff75bb", null ]
 ];

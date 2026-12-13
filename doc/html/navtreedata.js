@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "UrbanFix", "index.html", [
-    [ "UrbanFix — Sprints 3 a 9", "index.html", "index" ],
+    [ "UrbanFix — Sprints 3 a 10", "index.html", "index" ],
     [ "Namespaces", "namespaces.html", [
       [ "Lista de namespaces", "namespaces.html", "namespaces_dup" ],
       [ "Membros do namespace", "namespacemembers.html", [
@@ -40,7 +40,7 @@ var NAVTREE =
       [ "Componentes membro", "functions.html", [
         [ "Tudo", "functions.html", "functions_dup" ],
         [ "Funções", "functions_func.html", "functions_func" ],
-        [ "Variáveis", "functions_vars.html", null ],
+        [ "Variáveis", "functions_vars.html", "functions_vars" ],
         [ "Símbolos relacionados", "functions_rela.html", null ]
       ] ]
     ] ],
@@ -57,14 +57,16 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"alerta_8cpp.html",
-"classFiltroHistorico.html#aa7d2f716663bffc5980171533dc7cdf7",
-"classRepositorioBody.html#a4f17e6351788587db60bf73e63fbdd11",
-"fabrica__urbanfix_8h.html",
-"test_2funcional_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4",
-"unit__FiltroAlerta_8h.html#a6126bf3a58c858155057d52713e702a5",
-"unit__Iterador_8h.html#aa8e89114f8d29d99ec696e13bd14fb62",
-"unit__Usuario_8h.html#a6edbb7ad3f4d799ef24c0a9dc8793bfa"
+"acesso__dados__memoria_8h.html",
+"classData.html#aa3e1b32497071dfcf0a10b54ff7db152",
+"classIServico.html#a77a66682f18084647b88321de260f7a4",
+"classRepositorio.html#ae7bff06f3d50884d4801898c78760cd9",
+"classes.html",
+"i__sistema_8h_source.html",
+"structRegistroUsuario.html",
+"unit__FabricaUrbanFix_8cpp.html#ac1656e82868f0b129653f509824d0a90",
+"unit__IServicoUsuarios_8h.html#a8b6b414cdfb15d6ed1f6666a101f8075",
+"unit__Servico_8h.html#a99a31a2859fb0f9f20c8c08dea5e00ed"
 ];
 
 var SYNCONMSG = 'clique para desativar a sincronização do painel';

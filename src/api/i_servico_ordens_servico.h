@@ -95,6 +95,16 @@ public:
      */
     virtual bool pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const = 0;
 
+    /**
+     * Ajusta o prazo do SLA usado para decidir entre "Concluida" e "Concluida com Atraso"
+     * (Sprint 10: a regra é escolhida pela aplicação, veja FrameworkUrbanFix).
+     * Entrada: horas (> 0). Saída: true se aceitou; false se horas <= 0 (o prazo não muda).
+     */
+    virtual bool setSlaHours(int horas) = 0;
+
+    /** Entradas: nenhuma. Saída: prazo do SLA em horas (48 se nunca foi ajustado). */
+    virtual int slaHours() const = 0;
+
 protected:
     /** Construtor protegido. Entradas: nenhuma. */
     IServicoOrdensServico() {}

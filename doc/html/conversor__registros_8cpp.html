@@ -1,0 +1,519 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Referência ao ficheiro src/persistencia/conversor_registros.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('conversor__registros_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência ao ficheiro conversor_registros.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementação da conversão entidade &lt;-&gt; registro.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="conversor__registros_8h_source.html">conversor_registros.h</a>&quot;</code><br />
+<code>#include &lt;cstdio&gt;</code><br />
+<code>#include &quot;<a class="el" href="dados__ocorrencia_8h_source.html">dados_ocorrencia.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="dados__usuario_8h_source.html">dados_usuario.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="utilitarios_8h_source.html">utilitarios.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Diagrama de dependências de inclusão para conversor_registros.cpp:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+</div>
+<p><a href="conversor__registros_8cpp_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a4e4f2daecc9e14de3bf837ba5bdaad9a" id="r_a4e4f2daecc9e14de3bf837ba5bdaad9a"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e4f2daecc9e14de3bf837ba5bdaad9a">dataParaRegistro</a> (const <a class="el" href="classData.html">Data</a> &amp;data)</td></tr>
+<tr class="memitem:a310b54e1234deaa67778445721ab5f54" id="r_a310b54e1234deaa67778445721ab5f54"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classData.html">Data</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a310b54e1234deaa67778445721ab5f54">registroParaData</a> (const std::string &amp;texto)</td></tr>
+<tr class="memitem:a4b8839d7fbbfe28b107b8fa9ba236518" id="r_a4b8839d7fbbfe28b107b8fa9ba236518"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRegistroUsuario.html">RegistroUsuario</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b8839d7fbbfe28b107b8fa9ba236518">paraRegistro</a> (const <a class="el" href="classUsuario.html">Usuario</a> &amp;usuario)</td></tr>
+<tr class="memitem:ab6bc9ef4be97203e617de49b836106da" id="r_ab6bc9ef4be97203e617de49b836106da"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRegistroOcorrencia.html">RegistroOcorrencia</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6bc9ef4be97203e617de49b836106da">paraRegistro</a> (const <a class="el" href="classOcorrencia.html">Ocorrencia</a> &amp;ocorrencia)</td></tr>
+<tr class="memitem:af40fb3326fdf9637cb50cc9286d8bb4c" id="r_af40fb3326fdf9637cb50cc9286d8bb4c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRegistroExecucao.html">RegistroExecucao</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af40fb3326fdf9637cb50cc9286d8bb4c">paraRegistro</a> (const <a class="el" href="classExecucaoOS.html">ExecucaoOS</a> &amp;execucao)</td></tr>
+<tr class="memitem:a376eeb7ac9138bcaf7740d5f8ad34626" id="r_a376eeb7ac9138bcaf7740d5f8ad34626"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRegistroPendencia.html">RegistroPendencia</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a376eeb7ac9138bcaf7740d5f8ad34626">paraRegistro</a> (const <a class="el" href="classPendenciaSLA.html">PendenciaSLA</a> &amp;pendencia)</td></tr>
+<tr class="memitem:a2c3303097d14909f15cd664232210839" id="r_a2c3303097d14909f15cd664232210839"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structRegistroAlerta.html">RegistroAlerta</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c3303097d14909f15cd664232210839">paraRegistro</a> (const <a class="el" href="classAlerta.html">Alerta</a> &amp;alerta)</td></tr>
+<tr class="memitem:af042e193d26ac55a2ee877a35395ec06" id="r_af042e193d26ac55a2ee877a35395ec06"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classUsuario.html">Usuario</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af042e193d26ac55a2ee877a35395ec06">paraUsuario</a> (const <a class="el" href="structRegistroUsuario.html">RegistroUsuario</a> &amp;r)</td></tr>
+<tr class="memitem:a102626169fb581b46960e4682e30c485" id="r_a102626169fb581b46960e4682e30c485"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classOcorrencia.html">Ocorrencia</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a102626169fb581b46960e4682e30c485">paraOcorrencia</a> (const <a class="el" href="structRegistroOcorrencia.html">RegistroOcorrencia</a> &amp;r)</td></tr>
+<tr class="memitem:a130b85c83203823508a52146371a42a7" id="r_a130b85c83203823508a52146371a42a7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classExecucaoOS.html">ExecucaoOS</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a130b85c83203823508a52146371a42a7">paraExecucao</a> (const <a class="el" href="structRegistroExecucao.html">RegistroExecucao</a> &amp;r)</td></tr>
+<tr class="memitem:a4b4351be30f3cde8591bf540c8a257a6" id="r_a4b4351be30f3cde8591bf540c8a257a6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPendenciaSLA.html">PendenciaSLA</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b4351be30f3cde8591bf540c8a257a6">paraPendencia</a> (const <a class="el" href="structRegistroPendencia.html">RegistroPendencia</a> &amp;r)</td></tr>
+<tr class="memitem:a077b4e6f1a0e47c9e63a70919e8f57bb" id="r_a077b4e6f1a0e47c9e63a70919e8f57bb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAlerta.html">Alerta</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a077b4e6f1a0e47c9e63a70919e8f57bb">paraAlerta</a> (const <a class="el" href="structRegistroAlerta.html">RegistroAlerta</a> &amp;r)</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Implementação da conversão entidade &lt;-&gt; registro. </p>
+
+<p class="definition">Definido no ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="a4e4f2daecc9e14de3bf837ba5bdaad9a" name="a4e4f2daecc9e14de3bf837ba5bdaad9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e4f2daecc9e14de3bf837ba5bdaad9a">&#9670;&#160;</a></span>dataParaRegistro()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string dataParaRegistro </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classData.html">Data</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: data. Saída: texto aaaa-mm-dd ("" se a data for nula). </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00014">14</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="data_8cpp_source.html#l00078">Data::day()</a>, <a class="el" href="data_8cpp_source.html#l00092">Data::isNull()</a>, <a class="el" href="data_8cpp_source.html#l00077">Data::month()</a> e <a class="el" href="data_8cpp_source.html#l00076">Data::year()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conversor__registros_8cpp_source.html#l00057">paraRegistro()</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00040">paraRegistro()</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00029">paraRegistro()</a> e <a class="el" href="unit__tests_8cpp_source.html#l00136">unit_dataParaRegistro()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a4e4f2daecc9e14de3bf837ba5bdaad9a_cgraph.svg" width="294" height="195"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a4e4f2daecc9e14de3bf837ba5bdaad9a_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a077b4e6f1a0e47c9e63a70919e8f57bb" name="a077b4e6f1a0e47c9e63a70919e8f57bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a077b4e6f1a0e47c9e63a70919e8f57bb">&#9670;&#160;</a></span>paraAlerta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classAlerta.html">Alerta</a> paraAlerta </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structRegistroAlerta.html">RegistroAlerta</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>registro</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: registro lido do banco. Saída: o alerta. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00110">110</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="i__acesso__dados_8h_source.html#l00083">RegistroAlerta::idDestinatario</a> e <a class="el" href="i__acesso__dados_8h_source.html#l00084">RegistroAlerta::idPendencia</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00041">RepositorioBody::setStorage()</a> e <a class="el" href="unit__tests_8cpp_source.html#l00214">unit_paraAlerta()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a077b4e6f1a0e47c9e63a70919e8f57bb_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a130b85c83203823508a52146371a42a7" name="a130b85c83203823508a52146371a42a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a130b85c83203823508a52146371a42a7">&#9670;&#160;</a></span>paraExecucao()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classExecucaoOS.html">ExecucaoOS</a> paraExecucao </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structRegistroExecucao.html">RegistroExecucao</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>registro</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: registro lido do banco. Saída: a execução de OS (com equipe e instante do registro). </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00099">99</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="i__acesso__dados_8h_source.html#l00060">RegistroExecucao::data</a>, <a class="el" href="bdd__qtest_8h_source.html#l00023">e()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00059">RegistroExecucao::foto</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00061">RegistroExecucao::horario</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00062">RegistroExecucao::idEquipe</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00057">RegistroExecucao::idOcorrencia</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00063">RegistroExecucao::registradaEm</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00021">registroParaData()</a> e <a class="el" href="i__acesso__dados_8h_source.html#l00058">RegistroExecucao::situacao</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00041">RepositorioBody::setStorage()</a> e <a class="el" href="unit__tests_8cpp_source.html#l00195">unit_paraExecucao()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a130b85c83203823508a52146371a42a7_cgraph.svg" width="575" height="143"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a130b85c83203823508a52146371a42a7_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a102626169fb581b46960e4682e30c485" name="a102626169fb581b46960e4682e30c485"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a102626169fb581b46960e4682e30c485">&#9670;&#160;</a></span>paraOcorrencia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classOcorrencia.html">Ocorrencia</a> paraOcorrencia </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structRegistroOcorrencia.html">RegistroOcorrencia</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>registro</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: registro lido do banco. Saída: a ocorrência. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00092">92</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="i__acesso__dados_8h_source.html#l00044">RegistroOcorrencia::categoria</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00040">RegistroOcorrencia::data</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00043">RegistroOcorrencia::foto</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00041">RegistroOcorrencia::horario</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00037">RegistroOcorrencia::id</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00038">RegistroOcorrencia::idCidadao</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00046">RegistroOcorrencia::idEquipe</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00042">RegistroOcorrencia::local</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00045">RegistroOcorrencia::porte</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00021">registroParaData()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00047">RegistroOcorrencia::situacao</a> e <a class="el" href="i__acesso__dados_8h_source.html#l00039">RegistroOcorrencia::titulo</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00041">RepositorioBody::setStorage()</a> e <a class="el" href="unit__tests_8cpp_source.html#l00183">unit_paraOcorrencia()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a102626169fb581b46960e4682e30c485_cgraph.svg" width="583" height="143"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a102626169fb581b46960e4682e30c485_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a4b4351be30f3cde8591bf540c8a257a6" name="a4b4351be30f3cde8591bf540c8a257a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b4351be30f3cde8591bf540c8a257a6">&#9670;&#160;</a></span>paraPendencia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classPendenciaSLA.html">PendenciaSLA</a> paraPendencia </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structRegistroPendencia.html">RegistroPendencia</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>registro</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: registro lido do banco. Saída: a pendência de SLA. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00106">106</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="i__acesso__dados_8h_source.html#l00075">RegistroPendencia::estado</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00072">RegistroPendencia::id</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00074">RegistroPendencia::idEquipe</a> e <a class="el" href="i__acesso__dados_8h_source.html#l00073">RegistroPendencia::idOcorrencia</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00041">RepositorioBody::setStorage()</a> e <a class="el" href="unit__tests_8cpp_source.html#l00207">unit_paraPendencia()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a4b4351be30f3cde8591bf540c8a257a6_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a2c3303097d14909f15cd664232210839" name="a2c3303097d14909f15cd664232210839"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c3303097d14909f15cd664232210839">&#9670;&#160;</a></span>paraRegistro() <span class="overload">[1/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structRegistroAlerta.html">RegistroAlerta</a> paraRegistro </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classAlerta.html">Alerta</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>alerta</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: alerta. Saída: registro da tabela alertas. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00078">78</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="i__acesso__dados_8h_source.html#l00083">RegistroAlerta::idDestinatario</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00084">RegistroAlerta::idPendencia</a>, <a class="el" href="alerta_8cpp_source.html#l00035">Alerta::pendingSlaId()</a> e <a class="el" href="alerta_8cpp_source.html#l00034">Alerta::recipientId()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a2c3303097d14909f15cd664232210839_cgraph.svg" width="316" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="af40fb3326fdf9637cb50cc9286d8bb4c" name="af40fb3326fdf9637cb50cc9286d8bb4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af40fb3326fdf9637cb50cc9286d8bb4c">&#9670;&#160;</a></span>paraRegistro() <span class="overload">[2/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structRegistroExecucao.html">RegistroExecucao</a> paraRegistro </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classExecucaoOS.html">ExecucaoOS</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>execucao</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: execução de OS. Saída: registro da tabela execucoes. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00057">57</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="i__acesso__dados_8h_source.html#l00060">RegistroExecucao::data</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00014">dataParaRegistro()</a>, <a class="el" href="execucao__os_8cpp_source.html#l00060">ExecucaoOS::date()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00059">RegistroExecucao::foto</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00061">RegistroExecucao::horario</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00062">RegistroExecucao::idEquipe</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00057">RegistroExecucao::idOcorrencia</a>, <a class="el" href="execucao__os_8cpp_source.html#l00057">ExecucaoOS::occurrenceId()</a>, <a class="el" href="execucao__os_8cpp_source.html#l00059">ExecucaoOS::proofPhoto()</a>, <a class="el" href="execucao__os_8cpp_source.html#l00063">ExecucaoOS::recordedAt()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00063">RegistroExecucao::registradaEm</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00058">RegistroExecucao::situacao</a>, <a class="el" href="execucao__os_8cpp_source.html#l00058">ExecucaoOS::status()</a>, <a class="el" href="execucao__os_8cpp_source.html#l00062">ExecucaoOS::teamId()</a> e <a class="el" href="execucao__os_8cpp_source.html#l00061">ExecucaoOS::time()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_af40fb3326fdf9637cb50cc9286d8bb4c_cgraph.svg" width="506" height="480"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab6bc9ef4be97203e617de49b836106da" name="ab6bc9ef4be97203e617de49b836106da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6bc9ef4be97203e617de49b836106da">&#9670;&#160;</a></span>paraRegistro() <span class="overload">[3/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structRegistroOcorrencia.html">RegistroOcorrencia</a> paraRegistro </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classOcorrencia.html">Ocorrencia</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>ocorrencia</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: ocorrência. Saída: registro da tabela ocorrencias. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00040">40</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="i__acesso__dados_8h_source.html#l00044">RegistroOcorrencia::categoria</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00068">DadosOcorrencia::category()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00048">Ocorrencia::citizenId()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00040">RegistroOcorrencia::data</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00014">dataParaRegistro()</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00064">DadosOcorrencia::date()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00050">Ocorrencia::details()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00043">RegistroOcorrencia::foto</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00041">RegistroOcorrencia::horario</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00047">Ocorrencia::id()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00037">RegistroOcorrencia::id</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00038">RegistroOcorrencia::idCidadao</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00046">RegistroOcorrencia::idEquipe</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00042">RegistroOcorrencia::local</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00067">DadosOcorrencia::photo()</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00066">DadosOcorrencia::place()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00045">RegistroOcorrencia::porte</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00047">RegistroOcorrencia::situacao</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00065">DadosOcorrencia::startTime()</a>, <a class="el" href="ocorrencia_8cpp_source.html#l00052">Ocorrencia::status()</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00070">DadosOcorrencia::teamId()</a>, <a class="el" href="dados__ocorrencia_8cpp_source.html#l00063">DadosOcorrencia::title()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00039">RegistroOcorrencia::titulo</a> e <a class="el" href="dados__ocorrencia_8cpp_source.html#l00069">DadosOcorrencia::weight()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_ab6bc9ef4be97203e617de49b836106da_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a376eeb7ac9138bcaf7740d5f8ad34626" name="a376eeb7ac9138bcaf7740d5f8ad34626"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a376eeb7ac9138bcaf7740d5f8ad34626">&#9670;&#160;</a></span>paraRegistro() <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structRegistroPendencia.html">RegistroPendencia</a> paraRegistro </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classPendenciaSLA.html">PendenciaSLA</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>pendencia</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: pendência de SLA. Saída: registro da tabela pendencias_sla. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00069">69</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="i__acesso__dados_8h_source.html#l00075">RegistroPendencia::estado</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00044">PendenciaSLA::id()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00072">RegistroPendencia::id</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00074">RegistroPendencia::idEquipe</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00073">RegistroPendencia::idOcorrencia</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00045">PendenciaSLA::occurrenceId()</a>, <a class="el" href="pendencia__sla_8cpp_source.html#l00047">PendenciaSLA::status()</a> e <a class="el" href="pendencia__sla_8cpp_source.html#l00046">PendenciaSLA::teamId()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a376eeb7ac9138bcaf7740d5f8ad34626_cgraph.svg" width="368" height="195"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a4b8839d7fbbfe28b107b8fa9ba236518" name="a4b8839d7fbbfe28b107b8fa9ba236518"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b8839d7fbbfe28b107b8fa9ba236518">&#9670;&#160;</a></span>paraRegistro() <span class="overload">[5/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structRegistroUsuario.html">RegistroUsuario</a> paraRegistro </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classUsuario.html">Usuario</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>usuario</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: usuário. Saída: registro da tabela usuarios. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00029">29</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="dados__usuario_8cpp_source.html#l00045">DadosUsuario::birth()</a>, <a class="el" href="dados__usuario_8cpp_source.html#l00046">DadosUsuario::bond()</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00014">dataParaRegistro()</a>, <a class="el" href="usuario_8cpp_source.html#l00040">Usuario::details()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00024">RegistroUsuario::id</a>, <a class="el" href="usuario_8cpp_source.html#l00039">Usuario::id()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00029">RegistroUsuario::idEquipe</a>, <a class="el" href="dados__usuario_8cpp_source.html#l00044">DadosUsuario::name()</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00026">RegistroUsuario::nascimento</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00025">RegistroUsuario::nome</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00028">RegistroUsuario::papel</a>, <a class="el" href="dados__usuario_8cpp_source.html#l00047">DadosUsuario::role()</a>, <a class="el" href="dados__usuario_8cpp_source.html#l00048">DadosUsuario::teamId()</a> e <a class="el" href="i__acesso__dados_8h_source.html#l00027">RegistroUsuario::vinculo</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00136">RepositorioBody::addAlert()</a>, <a class="el" href="repositorio_8cpp_source.html#l00115">RepositorioBody::addExecution()</a>, <a class="el" href="repositorio_8cpp_source.html#l00097">RepositorioBody::addOccurrence()</a>, <a class="el" href="repositorio_8cpp_source.html#l00120">RepositorioBody::addPendingSla()</a>, <a class="el" href="repositorio_8cpp_source.html#l00092">RepositorioBody::addUser()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00183">unit_paraOcorrencia()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00149">unit_paraRegistro()</a>, <a class="el" href="unit__tests_8cpp_source.html#l00173">unit_paraUsuario()</a>, <a class="el" href="unit__Repositorio_8cpp_source.html#l00252">unit_Repositorio_setStorage()</a>, <a class="el" href="repositorio_8cpp_source.html#l00103">RepositorioBody::updateOccurrenceStatus()</a> e <a class="el" href="repositorio_8cpp_source.html#l00125">RepositorioBody::updatePendingSlaStatus()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a4b8839d7fbbfe28b107b8fa9ba236518_cgraph.svg" width="480" height="403"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a4b8839d7fbbfe28b107b8fa9ba236518_icgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="af042e193d26ac55a2ee877a35395ec06" name="af042e193d26ac55a2ee877a35395ec06"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af042e193d26ac55a2ee877a35395ec06">&#9670;&#160;</a></span>paraUsuario()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classUsuario.html">Usuario</a> paraUsuario </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structRegistroUsuario.html">RegistroUsuario</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>registro</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: registro lido do banco. Saída: o usuário. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00087">87</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="i__acesso__dados_8h_source.html#l00024">RegistroUsuario::id</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00029">RegistroUsuario::idEquipe</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00026">RegistroUsuario::nascimento</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00025">RegistroUsuario::nome</a>, <a class="el" href="i__acesso__dados_8h_source.html#l00028">RegistroUsuario::papel</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00021">registroParaData()</a> e <a class="el" href="i__acesso__dados_8h_source.html#l00027">RegistroUsuario::vinculo</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="repositorio_8cpp_source.html#l00041">RepositorioBody::setStorage()</a> e <a class="el" href="unit__tests_8cpp_source.html#l00173">unit_paraUsuario()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_af042e193d26ac55a2ee877a35395ec06_cgraph.svg" width="563" height="143"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_af042e193d26ac55a2ee877a35395ec06_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a310b54e1234deaa67778445721ab5f54" name="a310b54e1234deaa67778445721ab5f54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a310b54e1234deaa67778445721ab5f54">&#9670;&#160;</a></span>registroParaData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classData.html">Data</a> registroParaData </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>texto</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entrada: texto aaaa-mm-dd ou dd/mm/aaaa. Saída: a data (nula se vazio ou inválido). </p>
+
+<p class="definition">Definido na linha <a class="el" href="conversor__registros_8cpp_source.html#l00021">21</a> do ficheiro <a class="el" href="conversor__registros_8cpp_source.html">conversor_registros.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="data_8cpp_source.html#l00092">Data::isNull()</a>, <a class="el" href="utilitarios_8cpp_source.html#l00017">textoParaData()</a> e <a class="el" href="data_8cpp_source.html#l00091">Data::valid()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conversor__registros_8cpp_source.html#l00099">paraExecucao()</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00092">paraOcorrencia()</a>, <a class="el" href="conversor__registros_8cpp_source.html#l00087">paraUsuario()</a> e <a class="el" href="unit__tests_8cpp_source.html#l00141">unit_registroParaData()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a310b54e1234deaa67778445721ab5f54_cgraph.svg" width="415" height="143"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="conversor__registros_8cpp_a310b54e1234deaa67778445721ab5f54_icgraph.svg" width="100%" height="484"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_b3fb8c7210201f67a5e2e8278a664531.html">persistencia</a></li><li class="navelem"><a href="conversor__registros_8cpp.html">conversor_registros.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

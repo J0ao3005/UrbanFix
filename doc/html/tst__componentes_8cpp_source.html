@@ -1,0 +1,399 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de tests/tst_componentes.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('tst__componentes_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">tst_componentes.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="tst__componentes_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="tst__componentes_8h.html">tst_componentes.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;QTemporaryDir&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;QtTest&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;<a class="code" href="fabrica__acesso__dados_8h.html">fabrica_acesso_dados.h</a>&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &quot;<a class="code" href="framework__urbanfix_8h.html">framework_urbanfix.h</a>&quot;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span>{</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>std::string arquivo(<span class="keyword">const</span> QTemporaryDir&amp; pasta, <span class="keyword">const</span> <span class="keywordtype">char</span>* nome) {</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordflow">return</span> pasta.filePath(nome).toLocal8Bit().toStdString();</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>}</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keywordtype">int</span> usuarioCom(<a class="code hl_class" href="classINucleoUrbanFix.html">INucleoUrbanFix</a>&amp; nucleo, <span class="keyword">const</span> std::string&amp; papel) {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; u : nucleo.<a class="code hl_function" href="classINucleoUrbanFix.html#a303de5dfe57329b6437d2eaf959020b1">listarUsuarios</a>())</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        <span class="keywordflow">if</span> (u.papel == papel) <span class="keywordflow">return</span> u.id;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordflow">return</span> 0;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>}</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">struct </span>PoliticaTeste {</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">int</span> MAX_ATIVAS_POR_EQUIPE = 3;  </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">int</span> MAX_PESADOS_POR_DIA = 2;    </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">int</span> PRAZO_SLA_HORAS = 24;       </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>};</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keyword">class </span>AplicacaoDeTeste : <span class="keyword">public</span> <a class="code hl_class" href="classFrameworkUrbanFix.html">FrameworkUrbanFix</a>&lt;AplicacaoDeTeste, PoliticaTeste&gt; {</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">explicit</span> AplicacaoDeTeste(<span class="keyword">const</span> std::string&amp; banco) : banco_(banco) {}</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    IAcessoDados* criarAcessoDados() {</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        ordem += <span class="stringliteral">&quot;criar &quot;</span>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keywordflow">return</span> <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a>(banco_.c_str());</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    }</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordtype">void</span> prepararDados(INucleoUrbanFix&amp; nucleo) {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        ordem += <span class="stringliteral">&quot;preparar &quot;</span>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        nucleo.<a class="code hl_function" href="classINucleoUrbanFix.html#a62f0d21057ddb7ea9adcecdfba27c9a9">inicializarDadosIniciais</a>();</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>    }</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordtype">int</span> apresentar(INucleoUrbanFix&amp; nucleo) {</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>        ordem += <span class="stringliteral">&quot;apresentar &quot;</span>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        regrasRecebidas = nucleo.<a class="code hl_function" href="classINucleoUrbanFix.html#a224d2f7717139aa2dec29d1635f48a59">regras</a>();</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        armazenamento = nucleo.<a class="code hl_function" href="classINucleoUrbanFix.html#a1901a20b922bfb01c1c5be4c9b1fcaff">descricaoArmazenamento</a>();</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        usuarios = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(nucleo.<a class="code hl_function" href="classINucleoUrbanFix.html#a303de5dfe57329b6437d2eaf959020b1">listarUsuarios</a>().size());</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        <span class="keywordflow">return</span> 42;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    }</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordtype">void</span> liberarAcessoDados(IAcessoDados* dados) {</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        ordem += <span class="stringliteral">&quot;liberar&quot;</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a>(dados);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    }</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    std::string ordem;                   </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    ConfiguracaoRegras regrasRecebidas;  </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    std::string armazenamento;           </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordtype">int</span> usuarios = 0;                    </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    std::string banco_;  </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>};</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span></div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="keyword">class </span>AplicacaoMinima : <span class="keyword">public</span> <a class="code hl_class" href="classFrameworkUrbanFix.html">FrameworkUrbanFix</a>&lt;AplicacaoMinima&gt; {</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <span class="keywordtype">int</span> apresentar(INucleoUrbanFix&amp;) { <span class="keywordflow">return</span> 0; }</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>};</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>}  <span class="comment">// namespace</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="foldopen" id="foldopen00085" data-start="{" data-end="}">
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="classTstComponentes.html#a568833411c1bb7d2c3a7c1e16cb51d5c">   85</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstComponentes.html#a568833411c1bb7d2c3a7c1e16cb51d5c">TstComponentes::dadosSqliteGravaELeComDataMappers</a>() {</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>    QTemporaryDir pasta;</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>    <span class="keyword">const</span> std::string banco = arquivo(pasta, <span class="stringliteral">&quot;dados.db&quot;</span>);</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* dados = <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a>(banco.c_str());</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    QVERIFY(dados-&gt;<a class="code hl_function" href="classIAcessoDados.html#a8ef7a0ecbdca4dc8f42421648917e80d">pronto</a>());</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>    <a class="code hl_struct" href="structRegistroUsuario.html">RegistroUsuario</a> u;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>    u.<a class="code hl_variable" href="structRegistroUsuario.html#a91bc7f748b06e9f6c874fcb4293f0eb6">id</a> = 100; u.<a class="code hl_variable" href="structRegistroUsuario.html#aac8674c75e64965ad7e93e1db1d0a68f">nome</a> = <span class="stringliteral">&quot;Ana&quot;</span>; u.<a class="code hl_variable" href="structRegistroUsuario.html#a600e2a4ec8a0f2aa45f8454a2cb91d9c">nascimento</a> = <span class="stringliteral">&quot;1990-01-02&quot;</span>; u.<a class="code hl_variable" href="structRegistroUsuario.html#a52bf755ea7eedbc016f956eb99dda09b">vinculo</a> = <span class="stringliteral">&quot;Comunidade&quot;</span>; u.<a class="code hl_variable" href="structRegistroUsuario.html#a539863012b8a8b992bcd2bf4e4ed9e19">papel</a> = <span class="stringliteral">&quot;Cidadao&quot;</span>;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    QVERIFY(dados-&gt;<a class="code hl_function" href="classIAcessoDados.html#a93d7a7dd58b3b2461456aa82881eb792">usuarios</a>().<a class="code hl_function" href="classIMapeador.html#aa1eb8bb99ae032100073923fe4b6cca3">inserir</a>(u));</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    QVERIFY(!dados-&gt;<a class="code hl_function" href="classIAcessoDados.html#a93d7a7dd58b3b2461456aa82881eb792">usuarios</a>().<a class="code hl_function" href="classIMapeador.html#aa1eb8bb99ae032100073923fe4b6cca3">inserir</a>(u));  <span class="comment">// chave primária repetida</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    u.<a class="code hl_variable" href="structRegistroUsuario.html#aac8674c75e64965ad7e93e1db1d0a68f">nome</a> = <span class="stringliteral">&quot;Ana Maria&quot;</span>;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    QVERIFY(dados-&gt;<a class="code hl_function" href="classIAcessoDados.html#a93d7a7dd58b3b2461456aa82881eb792">usuarios</a>().<a class="code hl_function" href="classIMapeador.html#a58277e39fd3a01f34b0e488854ea186d">atualizar</a>(u));</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>    <a class="code hl_struct" href="structRegistroAlerta.html">RegistroAlerta</a> a;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    a.<a class="code hl_variable" href="structRegistroAlerta.html#a5a1fdd4e5160741346e551c04bbcdd36">idDestinatario</a> = 100; a.<a class="code hl_variable" href="structRegistroAlerta.html#a3034d020b077b5f02658cce91dc50026">idPendencia</a> = 7;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>    QVERIFY(dados-&gt;<a class="code hl_function" href="classIAcessoDados.html#ae404a28ae9f536122e59bbaac211c193">alertas</a>().<a class="code hl_function" href="classIMapeador.html#aa1eb8bb99ae032100073923fe4b6cca3">inserir</a>(a));</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>    <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a>(dados);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    dados = <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a>(banco.c_str());  <span class="comment">// reabre: o que foi gravado continua</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    <span class="keyword">const</span> <span class="keyword">auto</span> usuarios = dados-&gt;<a class="code hl_function" href="classIAcessoDados.html#a93d7a7dd58b3b2461456aa82881eb792">usuarios</a>().<a class="code hl_function" href="classIMapeador.html#a1b2ebd3e97dd56b812fb9f33f7f0c17e">listar</a>();</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    QCOMPARE(<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(usuarios.size()), 1);</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    QCOMPARE(usuarios[0].nome, std::string(<span class="stringliteral">&quot;Ana Maria&quot;</span>));</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>    QCOMPARE(usuarios[0].nascimento, std::string(<span class="stringliteral">&quot;1990-01-02&quot;</span>));</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>    QCOMPARE(<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(dados-&gt;<a class="code hl_function" href="classIAcessoDados.html#ae404a28ae9f536122e59bbaac211c193">alertas</a>().<a class="code hl_function" href="classIMapeador.html#a1b2ebd3e97dd56b812fb9f33f7f0c17e">listar</a>().size()), 1);</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>    dados-&gt;<a class="code hl_function" href="classIAcessoDados.html#ab5075c0948bc6e0a73679d08b1da6a99">limparTudo</a>();</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    QVERIFY(dados-&gt;<a class="code hl_function" href="classIAcessoDados.html#a93d7a7dd58b3b2461456aa82881eb792">usuarios</a>().<a class="code hl_function" href="classIMapeador.html#a1b2ebd3e97dd56b812fb9f33f7f0c17e">listar</a>().empty());</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a>(dados);</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>}</div>
+</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span> </div>
+<div class="foldopen" id="foldopen00113" data-start="{" data-end="}">
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno"><a class="line" href="classTstComponentes.html#a5f2080f930c57515b255c4847aa51077">  113</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstComponentes.html#a5f2080f930c57515b255c4847aa51077">TstComponentes::conexaoUnicaRecusaOutroArquivo</a>() {</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    QTemporaryDir pasta;</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <span class="keyword">const</span> std::string a = arquivo(pasta, <span class="stringliteral">&quot;a.db&quot;</span>), b = arquivo(pasta, <span class="stringliteral">&quot;b.db&quot;</span>);</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    <a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* primeiro = <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a>(a.c_str());</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* mesmo = <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a>(a.c_str());</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    <a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* outro = <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a>(b.c_str());</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>    QVERIFY(primeiro-&gt;<a class="code hl_function" href="classIAcessoDados.html#a8ef7a0ecbdca4dc8f42421648917e80d">pronto</a>() &amp;&amp; mesmo-&gt;<a class="code hl_function" href="classIAcessoDados.html#a8ef7a0ecbdca4dc8f42421648917e80d">pronto</a>());  <span class="comment">// mesmo arquivo: compartilham a conexão</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    QVERIFY(!outro-&gt;<a class="code hl_function" href="classIAcessoDados.html#a8ef7a0ecbdca4dc8f42421648917e80d">pronto</a>());                       <span class="comment">// singleton: um banco por vez</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a>(outro);</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a>(mesmo);</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    QVERIFY(primeiro-&gt;<a class="code hl_function" href="classIAcessoDados.html#a8ef7a0ecbdca4dc8f42421648917e80d">pronto</a>());  <span class="comment">// ainda em uso pelo primeiro</span></div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a>(primeiro);</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>}</div>
+</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span> </div>
+<div class="foldopen" id="foldopen00127" data-start="{" data-end="}">
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno"><a class="line" href="classTstComponentes.html#ae2b1decc21238397e1d738a0f4410402">  127</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstComponentes.html#ae2b1decc21238397e1d738a0f4410402">TstComponentes::nucleoComBancoInjetadoPersiste</a>() {</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    QTemporaryDir pasta;</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    <span class="keyword">const</span> std::string banco = arquivo(pasta, <span class="stringliteral">&quot;nucleo.db&quot;</span>);</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    <span class="keywordtype">int</span> protocolo = 0;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    {</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        <a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* dados = <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a>(banco.c_str());</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>        <a class="code hl_class" href="classINucleoUrbanFix.html">INucleoUrbanFix</a>* nucleo = <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#ad89f3629054e4170c7ca4c5c559e1ece">criarNucleoUrbanFixCom</a>(dados, <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>        nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a62f0d21057ddb7ea9adcecdfba27c9a9">inicializarDadosIniciais</a>();</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        QVERIFY(QString::fromStdString(nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a1901a20b922bfb01c1c5be4c9b1fcaff">descricaoArmazenamento</a>()).contains(<span class="stringliteral">&quot;SQLite&quot;</span>));</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span> </div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> cidadao = nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#ad28e7d442a5129335168783e6332e5db">abrirSessao</a>(usuarioCom(*nucleo, <span class="stringliteral">&quot;Cidadao&quot;</span>));</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>        <a class="code hl_struct" href="structDtoDadosOcorrencia.html">DtoDadosOcorrencia</a> d;</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>        d.<a class="code hl_variable" href="structDtoDadosOcorrencia.html#a431bebd655b9ae75d0c73357656eb334">titulo</a> = <span class="stringliteral">&quot;Buraco na Rua Direita&quot;</span>; d.<a class="code hl_variable" href="structDtoDadosOcorrencia.html#aa5f592fc9a8d0abd956f436de076c7b0">data</a> = <span class="stringliteral">&quot;05/12/2026&quot;</span>; d.<a class="code hl_variable" href="structDtoDadosOcorrencia.html#a4bc617102470252b5e4205cac277c832">horario</a> = <span class="stringliteral">&quot;10:00&quot;</span>;</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>        d.<a class="code hl_variable" href="structDtoDadosOcorrencia.html#aadf4d1ef74a27525f578cd94d13cc4e9">endereco</a> = <span class="stringliteral">&quot;Rua Direita, 50&quot;</span>; d.<a class="code hl_variable" href="structDtoDadosOcorrencia.html#abca224153ab295421622668e2253f593">foto</a> = <span class="stringliteral">&quot;buraco.jpg&quot;</span>; d.<a class="code hl_variable" href="structDtoDadosOcorrencia.html#aac13e551c969b1589f39428c2af530dd">categoria</a> = <span class="stringliteral">&quot;Pavimentacao&quot;</span>;</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>        d.<a class="code hl_variable" href="structDtoDadosOcorrencia.html#a0d26c9c3a656b20eea76a85bd2caf181">porte</a> = <span class="stringliteral">&quot;Leve&quot;</span>; d.<a class="code hl_variable" href="structDtoDadosOcorrencia.html#aaa40180251ac1fe0bb281c625c9c5d04">idEquipe</a> = 1;</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>        <a class="code hl_struct" href="structDtoOcorrencia.html">DtoOcorrencia</a> criada;</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>        QVERIFY(nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a2f1fd31b249bb3d529b29a77ca3dd900">registrarOcorrencia</a>(d, criada, cidadao));</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>        protocolo = criada.<a class="code hl_variable" href="structDtoOcorrencia.html#a1f1217c5db6f620c3756ea2946932fec">protocolo</a>;</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span> </div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> equipe = nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#ad28e7d442a5129335168783e6332e5db">abrirSessao</a>(usuarioCom(*nucleo, <span class="stringliteral">&quot;Equipe de Campo&quot;</span>));</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>        <a class="code hl_struct" href="structDtoExecucaoOS.html">DtoExecucaoOS</a> exec;</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>        exec.<a class="code hl_variable" href="structDtoExecucaoOS.html#a683626f2359eb9ea3ecbd36c7c4ed9e1">situacao</a> = <span class="stringliteral">&quot;Concluida&quot;</span>; exec.<a class="code hl_variable" href="structDtoExecucaoOS.html#adf56c0f3174b0171c2ec3082288a9fb2">foto</a> = <span class="stringliteral">&quot;reparo.jpg&quot;</span>;</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>        exec.<a class="code hl_variable" href="structDtoExecucaoOS.html#a281faf818ec9f08a267dc9a7f282ee00">dataReparo</a> = <span class="stringliteral">&quot;05/12/2026&quot;</span>; exec.<a class="code hl_variable" href="structDtoExecucaoOS.html#a23f25cf97528811c17f5e9ec5bf3a14e">horarioReparo</a> = <span class="stringliteral">&quot;16:00&quot;</span>;</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>        QVERIFY(nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a5e14983b173dfa7fee68facab1c88737">registrarExecucaoOS</a>(protocolo, exec, equipe));</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>        <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a>(nucleo);</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>        <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a>(dados);</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    }</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    {</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>        <a class="code hl_class" href="classIAcessoDados.html">IAcessoDados</a>* dados = <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a>(banco.c_str());</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>        <a class="code hl_class" href="classINucleoUrbanFix.html">INucleoUrbanFix</a>* nucleo = <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#ad89f3629054e4170c7ca4c5c559e1ece">criarNucleoUrbanFixCom</a>(dados, <span class="keyword">nullptr</span>);</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>        QCOMPARE(nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a4253dee9182ffea9a4f1ccb35568fc12">totalOcorrencias</a>(), 1);</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> equipe = nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#ad28e7d442a5129335168783e6332e5db">abrirSessao</a>(usuarioCom(*nucleo, <span class="stringliteral">&quot;Equipe de Campo&quot;</span>));</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>        <span class="keyword">const</span> <span class="keyword">auto</span> historico = nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a5298caf741e089b357a6796bf4b5fa17">consultarHistoricoOS</a>(<span class="stringliteral">&quot;&quot;</span>, <span class="stringliteral">&quot;&quot;</span>, 0, 0, equipe);</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>        QCOMPARE(<span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(historico.size()), 1);</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>        QCOMPARE(historico[0].protocoloOcorrencia, protocolo);</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>        <span class="keywordtype">int</span> minutos = 0;</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>        QVERIFY(nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#aae0f60e1cfcd2b41f9af571f73b196cc">tempoResolucaoMinutos</a>(protocolo, minutos, equipe));</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>        QCOMPARE(minutos, 6 * 60);</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>        <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a>(nucleo);</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>        <a class="code hl_function" href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a>(dados);</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>    }</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>}</div>
+</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span> </div>
+<div class="foldopen" id="foldopen00171" data-start="{" data-end="}">
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno"><a class="line" href="classTstComponentes.html#a18f57c948eb24508c5c05ea02478136a">  171</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstComponentes.html#a18f57c948eb24508c5c05ea02478136a">TstComponentes::nucleoSemBancoFuncionaEmMemoria</a>() {</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>    <a class="code hl_class" href="classINucleoUrbanFix.html">INucleoUrbanFix</a>* nucleo = <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a2de2154310463a3bb39808017c76fc7f">criarNucleoUrbanFix</a>();</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>    nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a5200ea244aeea57ca185bac59d94f2d6">resetarEstado</a>();</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a62f0d21057ddb7ea9adcecdfba27c9a9">inicializarDadosIniciais</a>();</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    QVERIFY(QString::fromStdString(nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a1901a20b922bfb01c1c5be4c9b1fcaff">descricaoArmazenamento</a>()).contains(<span class="stringliteral">&quot;Memoria&quot;</span>));</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    QCOMPARE(nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a224d2f7717139aa2dec29d1635f48a59">regras</a>().<a class="code hl_variable" href="structConfiguracaoRegras.html#acc085dff223cf8a61fbf27a5a0e3f07a">maxAtivasPorEquipe</a>, 5);</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    QCOMPARE(nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a224d2f7717139aa2dec29d1635f48a59">regras</a>().<a class="code hl_variable" href="structConfiguracaoRegras.html#ab5038235b0e5d5a33e26283492735719">prazoSlaHoras</a>, 48);</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>    QVERIFY(!nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a303de5dfe57329b6437d2eaf959020b1">listarUsuarios</a>().empty());</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    nucleo-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a5200ea244aeea57ca185bac59d94f2d6">resetarEstado</a>();</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>    <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a>(nucleo);</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>}</div>
+</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span> </div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span><span class="comment">// Handle-Body na fachada da DLL (Sprint 8). O body fica escondido na DLL, então o teste</span></div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span><span class="comment">// observa o efeito: cada handle tem o seu body, e destruir um não afeta o outro.</span></div>
+<div class="foldopen" id="foldopen00185" data-start="{" data-end="}">
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno"><a class="line" href="classTstComponentes.html#ac637e434bb8cd0e7224568b13b08265c">  185</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstComponentes.html#ac637e434bb8cd0e7224568b13b08265c">TstComponentes::handleBodyCicloDeVidaDaFachada</a>() {</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>    <a class="code hl_class" href="classINucleoUrbanFix.html">INucleoUrbanFix</a> *a = <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a2de2154310463a3bb39808017c76fc7f">criarNucleoUrbanFix</a>();</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>    <a class="code hl_class" href="classINucleoUrbanFix.html">INucleoUrbanFix</a> *b = <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a2de2154310463a3bb39808017c76fc7f">criarNucleoUrbanFix</a>();</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    QVERIFY(a != <span class="keyword">nullptr</span> &amp;&amp; b != <span class="keyword">nullptr</span> &amp;&amp; a != b);</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span> </div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> sessaoA = a-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#afe624a6f24b3f681829d98ebe3e6485a">abrirSessaoSistema</a>();</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>    QVERIFY(a-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#aa386acc067eb173ffc38da0d486c7e80">gerarAlertasPendencia</a>(sessaoA));</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    QVERIFY(!b-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#aa386acc067eb173ffc38da0d486c7e80">gerarAlertasPendencia</a>(sessaoA));  <span class="comment">// a sessão pertence ao body de &quot;a&quot;</span></div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span> </div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span>    <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a>(a);</div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span> </div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> sessaoB = b-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#afe624a6f24b3f681829d98ebe3e6485a">abrirSessaoSistema</a>();</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    QVERIFY(sessaoB &gt; 0);</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>    QVERIFY(b-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#aa386acc067eb173ffc38da0d486c7e80">gerarAlertasPendencia</a>(sessaoB));</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>    b-&gt;<a class="code hl_function" href="classINucleoUrbanFix.html#a5200ea244aeea57ca185bac59d94f2d6">resetarEstado</a>();</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>    <a class="code hl_function" href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a>(b);</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>}</div>
+</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span> </div>
+<div class="foldopen" id="foldopen00203" data-start="{" data-end="}">
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno"><a class="line" href="classTstComponentes.html#af90b546b257f2006a75f04044e8319c0">  203</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstComponentes.html#af90b546b257f2006a75f04044e8319c0">TstComponentes::frameworkControlaOFluxoEInjetaAPolitica</a>() {</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    QTemporaryDir pasta;</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>    AplicacaoDeTeste app(arquivo(pasta, <span class="stringliteral">&quot;framework.db&quot;</span>));</div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span> </div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>    QCOMPARE(app.executar(), 42);  <span class="comment">// o código de apresentar() volta por executar()</span></div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span> </div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>    QCOMPARE(app.ordem, std::string(<span class="stringliteral">&quot;criar preparar apresentar liberar&quot;</span>));</div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>    QCOMPARE(app.regrasRecebidas.<a class="code hl_variable" href="structConfiguracaoRegras.html#acc085dff223cf8a61fbf27a5a0e3f07a">maxAtivasPorEquipe</a>, 3);</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>    QCOMPARE(app.regrasRecebidas.<a class="code hl_variable" href="structConfiguracaoRegras.html#a51f48dca58dd6ebfaf4f7e644d26b7af">maxPesadosPorDia</a>, 2);</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>    QCOMPARE(app.regrasRecebidas.<a class="code hl_variable" href="structConfiguracaoRegras.html#ab5038235b0e5d5a33e26283492735719">prazoSlaHoras</a>, 24);</div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>    QVERIFY(QString::fromStdString(app.armazenamento).contains(<span class="stringliteral">&quot;SQLite&quot;</span>));</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>    QVERIFY(app.usuarios &gt; 0);</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span> </div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>    AplicacaoMinima minima;  <span class="comment">// ganchos padrão: sem banco, usuários de demonstração</span></div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>    QCOMPARE(minima.executar(), 0);</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>}</div>
+</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span> </div>
+<div class="foldopen" id="foldopen00220" data-start="{" data-end="}">
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno"><a class="line" href="classTstComponentes.html#aa5cb3489be7c4dd2db5486f8436b6558">  220</a></span><span class="keywordtype">void</span> <a class="code hl_slot" href="classTstComponentes.html#aa5cb3489be7c4dd2db5486f8436b6558">TstComponentes::politicaPadraoTemOsValoresDoDER</a>() {</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>    <span class="keyword">const</span> <a class="code hl_struct" href="structConfiguracaoRegras.html">ConfiguracaoRegras</a> r = <a class="code hl_function" href="classFrameworkUrbanFix.html#a2e3f2f3470da9286bd5edc86fdd0ca46">FrameworkUrbanFix&lt;AplicacaoMinima&gt;::regrasDaPolitica</a>();</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>    QCOMPARE(r.<a class="code hl_variable" href="structConfiguracaoRegras.html#acc085dff223cf8a61fbf27a5a0e3f07a">maxAtivasPorEquipe</a>, 5);</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>    QCOMPARE(r.<a class="code hl_variable" href="structConfiguracaoRegras.html#a51f48dca58dd6ebfaf4f7e644d26b7af">maxPesadosPorDia</a>, 1);</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>    QCOMPARE(r.<a class="code hl_variable" href="structConfiguracaoRegras.html#ab5038235b0e5d5a33e26283492735719">prazoSlaHoras</a>, 48);</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>}</div>
+</div>
+<div class="ttc" id="aclassFrameworkUrbanFix_html"><div class="ttname"><a href="classFrameworkUrbanFix.html">FrameworkUrbanFix</a></div><div class="ttdoc">Framework do UrbanFix: dono do fluxo de inicialização (Template Method por CRTP).</div><div class="ttdef"><b>Definição</b> <a href="framework__urbanfix_8h_source.html#l00050">framework_urbanfix.h:50</a></div></div>
+<div class="ttc" id="aclassFrameworkUrbanFix_html_a2e3f2f3470da9286bd5edc86fdd0ca46"><div class="ttname"><a href="classFrameworkUrbanFix.html#a2e3f2f3470da9286bd5edc86fdd0ca46">FrameworkUrbanFix::regrasDaPolitica</a></div><div class="ttdeci">static ConfiguracaoRegras regrasDaPolitica()</div><div class="ttdef"><b>Definição</b> <a href="framework__urbanfix_8h_source.html#l00087">framework_urbanfix.h:87</a></div></div>
+<div class="ttc" id="aclassIAcessoDados_html"><div class="ttname"><a href="classIAcessoDados.html">IAcessoDados</a></div><div class="ttdoc">Componente de ACESSO A DADOS visto pela lógica de negócio.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00135">i_acesso_dados.h:135</a></div></div>
+<div class="ttc" id="aclassIAcessoDados_html_a8ef7a0ecbdca4dc8f42421648917e80d"><div class="ttname"><a href="classIAcessoDados.html#a8ef7a0ecbdca4dc8f42421648917e80d">IAcessoDados::pronto</a></div><div class="ttdeci">virtual bool pronto() const =0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_a93d7a7dd58b3b2461456aa82881eb792"><div class="ttname"><a href="classIAcessoDados.html#a93d7a7dd58b3b2461456aa82881eb792">IAcessoDados::usuarios</a></div><div class="ttdeci">virtual IMapeador&lt; RegistroUsuario &gt; &amp; usuarios()=0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_ab5075c0948bc6e0a73679d08b1da6a99"><div class="ttname"><a href="classIAcessoDados.html#ab5075c0948bc6e0a73679d08b1da6a99">IAcessoDados::limparTudo</a></div><div class="ttdeci">virtual void limparTudo()=0</div></div>
+<div class="ttc" id="aclassIAcessoDados_html_ae404a28ae9f536122e59bbaac211c193"><div class="ttname"><a href="classIAcessoDados.html#ae404a28ae9f536122e59bbaac211c193">IAcessoDados::alertas</a></div><div class="ttdeci">virtual IMapeador&lt; RegistroAlerta &gt; &amp; alertas()=0</div></div>
+<div class="ttc" id="aclassIMapeador_html_a1b2ebd3e97dd56b812fb9f33f7f0c17e"><div class="ttname"><a href="classIMapeador.html#a1b2ebd3e97dd56b812fb9f33f7f0c17e">IMapeador::listar</a></div><div class="ttdeci">virtual std::vector&lt; R &gt; listar() const =0</div></div>
+<div class="ttc" id="aclassIMapeador_html_a58277e39fd3a01f34b0e488854ea186d"><div class="ttname"><a href="classIMapeador.html#a58277e39fd3a01f34b0e488854ea186d">IMapeador::atualizar</a></div><div class="ttdeci">virtual bool atualizar(const R &amp;registro)=0</div></div>
+<div class="ttc" id="aclassIMapeador_html_aa1eb8bb99ae032100073923fe4b6cca3"><div class="ttname"><a href="classIMapeador.html#aa1eb8bb99ae032100073923fe4b6cca3">IMapeador::inserir</a></div><div class="ttdeci">virtual bool inserir(const R &amp;registro)=0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html"><div class="ttname"><a href="classINucleoUrbanFix.html">INucleoUrbanFix</a></div><div class="ttdoc">FACHADA do componente de negócio (o que a apresentação pode pedir).</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00114">i_nucleo_urbanfix.h:114</a></div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a1901a20b922bfb01c1c5be4c9b1fcaff"><div class="ttname"><a href="classINucleoUrbanFix.html#a1901a20b922bfb01c1c5be4c9b1fcaff">INucleoUrbanFix::descricaoArmazenamento</a></div><div class="ttdeci">virtual std::string descricaoArmazenamento() const =0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a224d2f7717139aa2dec29d1635f48a59"><div class="ttname"><a href="classINucleoUrbanFix.html#a224d2f7717139aa2dec29d1635f48a59">INucleoUrbanFix::regras</a></div><div class="ttdeci">virtual ConfiguracaoRegras regras() const =0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a2f1fd31b249bb3d529b29a77ca3dd900"><div class="ttname"><a href="classINucleoUrbanFix.html#a2f1fd31b249bb3d529b29a77ca3dd900">INucleoUrbanFix::registrarOcorrencia</a></div><div class="ttdeci">virtual bool registrarOcorrencia(const DtoDadosOcorrencia &amp;dados, DtoOcorrencia &amp;criada, int idSessao)=0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a303de5dfe57329b6437d2eaf959020b1"><div class="ttname"><a href="classINucleoUrbanFix.html#a303de5dfe57329b6437d2eaf959020b1">INucleoUrbanFix::listarUsuarios</a></div><div class="ttdeci">virtual std::vector&lt; DtoUsuario &gt; listarUsuarios() const =0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a4253dee9182ffea9a4f1ccb35568fc12"><div class="ttname"><a href="classINucleoUrbanFix.html#a4253dee9182ffea9a4f1ccb35568fc12">INucleoUrbanFix::totalOcorrencias</a></div><div class="ttdeci">virtual int totalOcorrencias() const =0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a5200ea244aeea57ca185bac59d94f2d6"><div class="ttname"><a href="classINucleoUrbanFix.html#a5200ea244aeea57ca185bac59d94f2d6">INucleoUrbanFix::resetarEstado</a></div><div class="ttdeci">virtual void resetarEstado()=0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a5298caf741e089b357a6796bf4b5fa17"><div class="ttname"><a href="classINucleoUrbanFix.html#a5298caf741e089b357a6796bf4b5fa17">INucleoUrbanFix::consultarHistoricoOS</a></div><div class="ttdeci">virtual std::vector&lt; DtoExecucaoOS &gt; consultarHistoricoOS(const std::string &amp;dataInicio, const std::string &amp;dataFim, int idCidadao, int idEquipe, int idSessao)=0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a5e14983b173dfa7fee68facab1c88737"><div class="ttname"><a href="classINucleoUrbanFix.html#a5e14983b173dfa7fee68facab1c88737">INucleoUrbanFix::registrarExecucaoOS</a></div><div class="ttdeci">virtual bool registrarExecucaoOS(int protocoloOcorrencia, const DtoExecucaoOS &amp;execucao, int idSessao)=0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_a62f0d21057ddb7ea9adcecdfba27c9a9"><div class="ttname"><a href="classINucleoUrbanFix.html#a62f0d21057ddb7ea9adcecdfba27c9a9">INucleoUrbanFix::inicializarDadosIniciais</a></div><div class="ttdeci">virtual void inicializarDadosIniciais()=0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_aa386acc067eb173ffc38da0d486c7e80"><div class="ttname"><a href="classINucleoUrbanFix.html#aa386acc067eb173ffc38da0d486c7e80">INucleoUrbanFix::gerarAlertasPendencia</a></div><div class="ttdeci">virtual bool gerarAlertasPendencia(int idSessaoSistema)=0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_aae0f60e1cfcd2b41f9af571f73b196cc"><div class="ttname"><a href="classINucleoUrbanFix.html#aae0f60e1cfcd2b41f9af571f73b196cc">INucleoUrbanFix::tempoResolucaoMinutos</a></div><div class="ttdeci">virtual bool tempoResolucaoMinutos(int protocoloOcorrencia, int &amp;minutos, int idSessao) const =0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_ad28e7d442a5129335168783e6332e5db"><div class="ttname"><a href="classINucleoUrbanFix.html#ad28e7d442a5129335168783e6332e5db">INucleoUrbanFix::abrirSessao</a></div><div class="ttdeci">virtual int abrirSessao(int idUsuario)=0</div></div>
+<div class="ttc" id="aclassINucleoUrbanFix_html_afe624a6f24b3f681829d98ebe3e6485a"><div class="ttname"><a href="classINucleoUrbanFix.html#afe624a6f24b3f681829d98ebe3e6485a">INucleoUrbanFix::abrirSessaoSistema</a></div><div class="ttdeci">virtual int abrirSessaoSistema()=0</div></div>
+<div class="ttc" id="aclassTstComponentes_html_a18f57c948eb24508c5c05ea02478136a"><div class="ttname"><a href="classTstComponentes.html#a18f57c948eb24508c5c05ea02478136a">TstComponentes::nucleoSemBancoFuncionaEmMemoria</a></div><div class="ttdeci">void nucleoSemBancoFuncionaEmMemoria()</div><div class="ttdef"><b>Definição</b> <a href="#l00171">tst_componentes.cpp:171</a></div></div>
+<div class="ttc" id="aclassTstComponentes_html_a568833411c1bb7d2c3a7c1e16cb51d5c"><div class="ttname"><a href="classTstComponentes.html#a568833411c1bb7d2c3a7c1e16cb51d5c">TstComponentes::dadosSqliteGravaELeComDataMappers</a></div><div class="ttdeci">void dadosSqliteGravaELeComDataMappers()</div><div class="ttdef"><b>Definição</b> <a href="#l00085">tst_componentes.cpp:85</a></div></div>
+<div class="ttc" id="aclassTstComponentes_html_a5f2080f930c57515b255c4847aa51077"><div class="ttname"><a href="classTstComponentes.html#a5f2080f930c57515b255c4847aa51077">TstComponentes::conexaoUnicaRecusaOutroArquivo</a></div><div class="ttdeci">void conexaoUnicaRecusaOutroArquivo()</div><div class="ttdef"><b>Definição</b> <a href="#l00113">tst_componentes.cpp:113</a></div></div>
+<div class="ttc" id="aclassTstComponentes_html_aa5cb3489be7c4dd2db5486f8436b6558"><div class="ttname"><a href="classTstComponentes.html#aa5cb3489be7c4dd2db5486f8436b6558">TstComponentes::politicaPadraoTemOsValoresDoDER</a></div><div class="ttdeci">void politicaPadraoTemOsValoresDoDER()</div><div class="ttdef"><b>Definição</b> <a href="#l00220">tst_componentes.cpp:220</a></div></div>
+<div class="ttc" id="aclassTstComponentes_html_ac637e434bb8cd0e7224568b13b08265c"><div class="ttname"><a href="classTstComponentes.html#ac637e434bb8cd0e7224568b13b08265c">TstComponentes::handleBodyCicloDeVidaDaFachada</a></div><div class="ttdeci">void handleBodyCicloDeVidaDaFachada()</div><div class="ttdef"><b>Definição</b> <a href="#l00185">tst_componentes.cpp:185</a></div></div>
+<div class="ttc" id="aclassTstComponentes_html_ae2b1decc21238397e1d738a0f4410402"><div class="ttname"><a href="classTstComponentes.html#ae2b1decc21238397e1d738a0f4410402">TstComponentes::nucleoComBancoInjetadoPersiste</a></div><div class="ttdeci">void nucleoComBancoInjetadoPersiste()</div><div class="ttdef"><b>Definição</b> <a href="#l00127">tst_componentes.cpp:127</a></div></div>
+<div class="ttc" id="aclassTstComponentes_html_af90b546b257f2006a75f04044e8319c0"><div class="ttname"><a href="classTstComponentes.html#af90b546b257f2006a75f04044e8319c0">TstComponentes::frameworkControlaOFluxoEInjetaAPolitica</a></div><div class="ttdeci">void frameworkControlaOFluxoEInjetaAPolitica()</div><div class="ttdef"><b>Definição</b> <a href="#l00203">tst_componentes.cpp:203</a></div></div>
+<div class="ttc" id="afabrica__acesso__dados_8h_html"><div class="ttname"><a href="fabrica__acesso__dados_8h.html">fabrica_acesso_dados.h</a></div><div class="ttdoc">Fronteira pública do componente de ACESSO A DADOS (UrbanFixDados).</div></div>
+<div class="ttc" id="afabrica__acesso__dados_8h_html_a16db2c41cbf717a6cecb6d301323099b"><div class="ttname"><a href="fabrica__acesso__dados_8h.html#a16db2c41cbf717a6cecb6d301323099b">destruirAcessoDados</a></div><div class="ttdeci">URBANFIX_DADOS_EXPORT void destruirAcessoDados(IAcessoDados *dados)</div><div class="ttdef"><b>Definição</b> <a href="acesso__dados__sqlite_8cpp_source.html#l00047">acesso_dados_sqlite.cpp:47</a></div></div>
+<div class="ttc" id="afabrica__acesso__dados_8h_html_a67d3248a0eb82e290b0d798cad205d91"><div class="ttname"><a href="fabrica__acesso__dados_8h.html#a67d3248a0eb82e290b0d798cad205d91">criarAcessoDadosSqlite</a></div><div class="ttdeci">URBANFIX_DADOS_EXPORT IAcessoDados * criarAcessoDadosSqlite(const char *caminhoArquivo)</div><div class="ttdef"><b>Definição</b> <a href="acesso__dados__sqlite_8cpp_source.html#l00043">acesso_dados_sqlite.cpp:43</a></div></div>
+<div class="ttc" id="aframework__urbanfix_8h_html"><div class="ttname"><a href="framework__urbanfix_8h.html">framework_urbanfix.h</a></div><div class="ttdoc">INVERSÃO DE CONTROLE em tempo de compilação: o framework UrbanFix (Sprint 10).</div></div>
+<div class="ttc" id="ai__nucleo__urbanfix_8h_html_a1ec6c5d4147703a0818b68a734afb45b"><div class="ttname"><a href="i__nucleo__urbanfix_8h.html#a1ec6c5d4147703a0818b68a734afb45b">destruirNucleoUrbanFix</a></div><div class="ttdeci">URBANFIX_EXPORT void destruirNucleoUrbanFix(INucleoUrbanFix *instancia)</div><div class="ttdef"><b>Definição</b> <a href="nucleo__urbanfix__impl_8cpp_source.html#l00612">nucleo_urbanfix_impl.cpp:612</a></div></div>
+<div class="ttc" id="ai__nucleo__urbanfix_8h_html_a2de2154310463a3bb39808017c76fc7f"><div class="ttname"><a href="i__nucleo__urbanfix_8h.html#a2de2154310463a3bb39808017c76fc7f">criarNucleoUrbanFix</a></div><div class="ttdeci">URBANFIX_EXPORT INucleoUrbanFix * criarNucleoUrbanFix()</div><div class="ttdef"><b>Definição</b> <a href="nucleo__urbanfix__impl_8cpp_source.html#l00603">nucleo_urbanfix_impl.cpp:603</a></div></div>
+<div class="ttc" id="ai__nucleo__urbanfix_8h_html_ad89f3629054e4170c7ca4c5c559e1ece"><div class="ttname"><a href="i__nucleo__urbanfix_8h.html#ad89f3629054e4170c7ca4c5c559e1ece">criarNucleoUrbanFixCom</a></div><div class="ttdeci">URBANFIX_EXPORT INucleoUrbanFix * criarNucleoUrbanFixCom(IAcessoDados *dados, const ConfiguracaoRegras *regras)</div><div class="ttdef"><b>Definição</b> <a href="nucleo__urbanfix__impl_8cpp_source.html#l00607">nucleo_urbanfix_impl.cpp:607</a></div></div>
+<div class="ttc" id="astructConfiguracaoRegras_html"><div class="ttname"><a href="structConfiguracaoRegras.html">ConfiguracaoRegras</a></div><div class="ttdoc">Regras de negócio escolhidas pela APLICAÇÃO e injetadas no núcleo.</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00102">i_nucleo_urbanfix.h:102</a></div></div>
+<div class="ttc" id="astructConfiguracaoRegras_html_a51f48dca58dd6ebfaf4f7e644d26b7af"><div class="ttname"><a href="structConfiguracaoRegras.html#a51f48dca58dd6ebfaf4f7e644d26b7af">ConfiguracaoRegras::maxPesadosPorDia</a></div><div class="ttdeci">int maxPesadosPorDia</div><div class="ttdoc">serviços pesados por equipe por dia</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00104">i_nucleo_urbanfix.h:104</a></div></div>
+<div class="ttc" id="astructConfiguracaoRegras_html_ab5038235b0e5d5a33e26283492735719"><div class="ttname"><a href="structConfiguracaoRegras.html#ab5038235b0e5d5a33e26283492735719">ConfiguracaoRegras::prazoSlaHoras</a></div><div class="ttdeci">int prazoSlaHoras</div><div class="ttdoc">prazo do SLA de resolução</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00105">i_nucleo_urbanfix.h:105</a></div></div>
+<div class="ttc" id="astructConfiguracaoRegras_html_acc085dff223cf8a61fbf27a5a0e3f07a"><div class="ttname"><a href="structConfiguracaoRegras.html#acc085dff223cf8a61fbf27a5a0e3f07a">ConfiguracaoRegras::maxAtivasPorEquipe</a></div><div class="ttdeci">int maxAtivasPorEquipe</div><div class="ttdoc">ocorrências ativas por equipe</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00103">i_nucleo_urbanfix.h:103</a></div></div>
+<div class="ttc" id="astructDtoDadosOcorrencia_html"><div class="ttname"><a href="structDtoDadosOcorrencia.html">DtoDadosOcorrencia</a></div><div class="ttdoc">Dados informados no registro de uma ocorrência.</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00040">i_nucleo_urbanfix.h:40</a></div></div>
+<div class="ttc" id="astructDtoDadosOcorrencia_html_a0d26c9c3a656b20eea76a85bd2caf181"><div class="ttname"><a href="structDtoDadosOcorrencia.html#a0d26c9c3a656b20eea76a85bd2caf181">DtoDadosOcorrencia::porte</a></div><div class="ttdeci">std::string porte</div><div class="ttdoc">&quot;Leve&quot; ou &quot;Pesado&quot;</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00047">i_nucleo_urbanfix.h:47</a></div></div>
+<div class="ttc" id="astructDtoDadosOcorrencia_html_a431bebd655b9ae75d0c73357656eb334"><div class="ttname"><a href="structDtoDadosOcorrencia.html#a431bebd655b9ae75d0c73357656eb334">DtoDadosOcorrencia::titulo</a></div><div class="ttdeci">std::string titulo</div><div class="ttdoc">título</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00041">i_nucleo_urbanfix.h:41</a></div></div>
+<div class="ttc" id="astructDtoDadosOcorrencia_html_a4bc617102470252b5e4205cac277c832"><div class="ttname"><a href="structDtoDadosOcorrencia.html#a4bc617102470252b5e4205cac277c832">DtoDadosOcorrencia::horario</a></div><div class="ttdeci">std::string horario</div><div class="ttdoc">HH:MM.</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00043">i_nucleo_urbanfix.h:43</a></div></div>
+<div class="ttc" id="astructDtoDadosOcorrencia_html_aa5f592fc9a8d0abd956f436de076c7b0"><div class="ttname"><a href="structDtoDadosOcorrencia.html#aa5f592fc9a8d0abd956f436de076c7b0">DtoDadosOcorrencia::data</a></div><div class="ttdeci">std::string data</div><div class="ttdoc">dd/mm/aaaa ou aaaa-mm-dd</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00042">i_nucleo_urbanfix.h:42</a></div></div>
+<div class="ttc" id="astructDtoDadosOcorrencia_html_aaa40180251ac1fe0bb281c625c9c5d04"><div class="ttname"><a href="structDtoDadosOcorrencia.html#aaa40180251ac1fe0bb281c625c9c5d04">DtoDadosOcorrencia::idEquipe</a></div><div class="ttdeci">int idEquipe</div><div class="ttdoc">equipe responsável</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00048">i_nucleo_urbanfix.h:48</a></div></div>
+<div class="ttc" id="astructDtoDadosOcorrencia_html_aac13e551c969b1589f39428c2af530dd"><div class="ttname"><a href="structDtoDadosOcorrencia.html#aac13e551c969b1589f39428c2af530dd">DtoDadosOcorrencia::categoria</a></div><div class="ttdeci">std::string categoria</div><div class="ttdoc">categoria do serviço</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00046">i_nucleo_urbanfix.h:46</a></div></div>
+<div class="ttc" id="astructDtoDadosOcorrencia_html_aadf4d1ef74a27525f578cd94d13cc4e9"><div class="ttname"><a href="structDtoDadosOcorrencia.html#aadf4d1ef74a27525f578cd94d13cc4e9">DtoDadosOcorrencia::endereco</a></div><div class="ttdeci">std::string endereco</div><div class="ttdoc">endereço</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00044">i_nucleo_urbanfix.h:44</a></div></div>
+<div class="ttc" id="astructDtoDadosOcorrencia_html_abca224153ab295421622668e2253f593"><div class="ttname"><a href="structDtoDadosOcorrencia.html#abca224153ab295421622668e2253f593">DtoDadosOcorrencia::foto</a></div><div class="ttdeci">std::string foto</div><div class="ttdoc">arquivo da foto</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00045">i_nucleo_urbanfix.h:45</a></div></div>
+<div class="ttc" id="astructDtoExecucaoOS_html"><div class="ttname"><a href="structDtoExecucaoOS.html">DtoExecucaoOS</a></div><div class="ttdoc">Execução de ordem de serviço (entrada e saída).</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00067">i_nucleo_urbanfix.h:67</a></div></div>
+<div class="ttc" id="astructDtoExecucaoOS_html_a23f25cf97528811c17f5e9ec5bf3a14e"><div class="ttname"><a href="structDtoExecucaoOS.html#a23f25cf97528811c17f5e9ec5bf3a14e">DtoExecucaoOS::horarioReparo</a></div><div class="ttdeci">std::string horarioReparo</div><div class="ttdoc">HH:MM (vazio = agora).</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00072">i_nucleo_urbanfix.h:72</a></div></div>
+<div class="ttc" id="astructDtoExecucaoOS_html_a281faf818ec9f08a267dc9a7f282ee00"><div class="ttname"><a href="structDtoExecucaoOS.html#a281faf818ec9f08a267dc9a7f282ee00">DtoExecucaoOS::dataReparo</a></div><div class="ttdeci">std::string dataReparo</div><div class="ttdoc">dd/mm/aaaa (vazio = agora)</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00071">i_nucleo_urbanfix.h:71</a></div></div>
+<div class="ttc" id="astructDtoExecucaoOS_html_a683626f2359eb9ea3ecbd36c7c4ed9e1"><div class="ttname"><a href="structDtoExecucaoOS.html#a683626f2359eb9ea3ecbd36c7c4ed9e1">DtoExecucaoOS::situacao</a></div><div class="ttdeci">std::string situacao</div><div class="ttdoc">Concluida, Concluida com Atraso ou Impedida.</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00069">i_nucleo_urbanfix.h:69</a></div></div>
+<div class="ttc" id="astructDtoExecucaoOS_html_adf56c0f3174b0171c2ec3082288a9fb2"><div class="ttname"><a href="structDtoExecucaoOS.html#adf56c0f3174b0171c2ec3082288a9fb2">DtoExecucaoOS::foto</a></div><div class="ttdeci">std::string foto</div><div class="ttdoc">foto de comprovação</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00070">i_nucleo_urbanfix.h:70</a></div></div>
+<div class="ttc" id="astructDtoOcorrencia_html"><div class="ttname"><a href="structDtoOcorrencia.html">DtoOcorrencia</a></div><div class="ttdoc">Ocorrência registrada, como a apresentação a vê.</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00052">i_nucleo_urbanfix.h:52</a></div></div>
+<div class="ttc" id="astructDtoOcorrencia_html_a1f1217c5db6f620c3756ea2946932fec"><div class="ttname"><a href="structDtoOcorrencia.html#a1f1217c5db6f620c3756ea2946932fec">DtoOcorrencia::protocolo</a></div><div class="ttdeci">int protocolo</div><div class="ttdoc">número do protocolo</div><div class="ttdef"><b>Definição</b> <a href="i__nucleo__urbanfix_8h_source.html#l00053">i_nucleo_urbanfix.h:53</a></div></div>
+<div class="ttc" id="astructRegistroAlerta_html"><div class="ttname"><a href="structRegistroAlerta.html">RegistroAlerta</a></div><div class="ttdoc">Linha da tabela &quot;alertas&quot; (chave: destinatário + pendência).</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00082">i_acesso_dados.h:82</a></div></div>
+<div class="ttc" id="astructRegistroAlerta_html_a3034d020b077b5f02658cce91dc50026"><div class="ttname"><a href="structRegistroAlerta.html#a3034d020b077b5f02658cce91dc50026">RegistroAlerta::idPendencia</a></div><div class="ttdeci">int idPendencia</div><div class="ttdoc">pendência de SLA que gerou o alerta</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00084">i_acesso_dados.h:84</a></div></div>
+<div class="ttc" id="astructRegistroAlerta_html_a5a1fdd4e5160741346e551c04bbcdd36"><div class="ttname"><a href="structRegistroAlerta.html#a5a1fdd4e5160741346e551c04bbcdd36">RegistroAlerta::idDestinatario</a></div><div class="ttdeci">int idDestinatario</div><div class="ttdoc">usuário que recebe o alerta</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00083">i_acesso_dados.h:83</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html"><div class="ttname"><a href="structRegistroUsuario.html">RegistroUsuario</a></div><div class="ttdoc">Linha da tabela &quot;usuarios&quot;.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00023">i_acesso_dados.h:23</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a52bf755ea7eedbc016f956eb99dda09b"><div class="ttname"><a href="structRegistroUsuario.html#a52bf755ea7eedbc016f956eb99dda09b">RegistroUsuario::vinculo</a></div><div class="ttdeci">std::string vinculo</div><div class="ttdoc">vínculo (Prefeitura, Comunidade...)</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00027">i_acesso_dados.h:27</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a539863012b8a8b992bcd2bf4e4ed9e19"><div class="ttname"><a href="structRegistroUsuario.html#a539863012b8a8b992bcd2bf4e4ed9e19">RegistroUsuario::papel</a></div><div class="ttdeci">std::string papel</div><div class="ttdoc">papel (Cidadao, Equipe de Campo, Gestor Publico...)</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00028">i_acesso_dados.h:28</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a600e2a4ec8a0f2aa45f8454a2cb91d9c"><div class="ttname"><a href="structRegistroUsuario.html#a600e2a4ec8a0f2aa45f8454a2cb91d9c">RegistroUsuario::nascimento</a></div><div class="ttdeci">std::string nascimento</div><div class="ttdoc">data de nascimento no formato aaaa-mm-dd</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00026">i_acesso_dados.h:26</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a91bc7f748b06e9f6c874fcb4293f0eb6"><div class="ttname"><a href="structRegistroUsuario.html#a91bc7f748b06e9f6c874fcb4293f0eb6">RegistroUsuario::id</a></div><div class="ttdeci">int id</div><div class="ttdoc">chave primária</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00024">i_acesso_dados.h:24</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_aac8674c75e64965ad7e93e1db1d0a68f"><div class="ttname"><a href="structRegistroUsuario.html#aac8674c75e64965ad7e93e1db1d0a68f">RegistroUsuario::nome</a></div><div class="ttdeci">std::string nome</div><div class="ttdoc">nome completo</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00025">i_acesso_dados.h:25</a></div></div>
+<div class="ttc" id="atst__componentes_8h_html"><div class="ttname"><a href="tst__componentes_8h.html">tst_componentes.h</a></div><div class="ttdoc">Testes dos componentes (DLLs) e do framework, sem a GUI.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_59425e443f801f1f2fd8bbe4959a3ccf.html">tests</a></li><li class="navelem"><a href="tst__componentes_8cpp.html">tst_componentes.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

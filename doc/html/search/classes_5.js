@@ -7,5 +7,7 @@ var searchData=
   ['filtrohistorico_4',['FiltroHistorico',['../classFiltroHistorico.html',1,'']]],
   ['filtrohistoricobody_5',['FiltroHistoricoBody',['../classFiltroHistoricoBody.html',1,'']]],
   ['filtroocorrencia_6',['FiltroOcorrencia',['../classFiltroOcorrencia.html',1,'']]],
-  ['filtroocorrenciabody_7',['FiltroOcorrenciaBody',['../classFiltroOcorrenciaBody.html',1,'']]]
+  ['filtroocorrenciabody_7',['FiltroOcorrenciaBody',['../classFiltroOcorrenciaBody.html',1,'']]],
+  ['frameworkurbanfix_8',['FrameworkUrbanFix',['../classFrameworkUrbanFix.html',1,'']]],
+  ['frameworkurbanfix_3c_20aplicacaourbanfix_2c_20politicaouropreto_20_3e_9',['FrameworkUrbanFix&lt; AplicacaoUrbanFix, PoliticaOuroPreto &gt;',['../classFrameworkUrbanFix.html',1,'']]]
 ];

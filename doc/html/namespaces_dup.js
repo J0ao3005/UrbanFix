@@ -27,5 +27,6 @@ var namespaces_dup =
     ] ],
     [ "Sla", "namespaceSla.html", [
       [ "HORAS", "namespaceSla.html#a9d607243edf8172e9ca6196f6f21dd34", null ]
-    ] ]
+    ] ],
+    [ "Ui", "namespaceUi.html", null ]
 ];

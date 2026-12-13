@@ -23,6 +23,8 @@ var unit__Repositorio_8h =
     [ "unit_Repositorio_newId", "unit__Repositorio_8h.html#a06aec7894b0db29cb6bf430b2459a301", null ],
     [ "unit_Repositorio_occurrences", "unit__Repositorio_8h.html#a062ceff9ee61f727adf31e8c3a3e8ecf", null ],
     [ "unit_Repositorio_pendingSlas", "unit__Repositorio_8h.html#afed43b44d9d62023de86c0473fd2e3ca", null ],
+    [ "unit_Repositorio_setStorage", "unit__Repositorio_8h.html#a3c2b5ad2b63fd5da8cbb414c27b55dde", null ],
+    [ "unit_Repositorio_storage", "unit__Repositorio_8h.html#a87e1385960c09ff669eeb288f2f6dfbf", null ],
     [ "unit_Repositorio_teamExists", "unit__Repositorio_8h.html#a220216f573f6a85b3a1ebfd9c41bc8ac", null ],
     [ "unit_Repositorio_updateOccurrenceStatus", "unit__Repositorio_8h.html#ab4e4029f6b8afd56a2898583ff01ebb9", null ],
     [ "unit_Repositorio_updatePendingSlaStatus", "unit__Repositorio_8h.html#aa413cf0d0ead5db9c6a4876691a5c536", null ],

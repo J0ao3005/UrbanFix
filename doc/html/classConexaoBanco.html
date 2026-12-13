@@ -1,0 +1,718 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Referência à classe ConexaoBanco</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classConexaoBanco.html','','classConexaoBanco-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência à classe ConexaoBanco</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Única conexão do aplicativo com o banco de dados (padrão SINGLETON).  
+ <a href="#details">Mais...</a></p>
+
+<p><code>#include &lt;<a class="el" href="conexao__banco_8h_source.html">conexao_banco.h</a>&gt;</code></p>
+<div class="dynheader">
+Diagrama de colaboração para ConexaoBanco:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco__coll__graph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Membros públicos</h2></td></tr>
+<tr class="memitem:a055273fd4fc831ef77a3e1c27e4a452f" id="r_a055273fd4fc831ef77a3e1c27e4a452f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a055273fd4fc831ef77a3e1c27e4a452f">abrir</a> (const std::string &amp;<a class="el" href="#a77f4a1c0b1d3320b5dd08ca94b3d1ad0">caminho</a>)</td></tr>
+<tr class="memitem:a09867635fb303271e8f4b98a02ef0982" id="r_a09867635fb303271e8f4b98a02ef0982"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09867635fb303271e8f4b98a02ef0982">liberar</a> ()</td></tr>
+<tr class="memitem:a99fe7cf7aaa56f23357d786a05d48acc" id="r_a99fe7cf7aaa56f23357d786a05d48acc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a99fe7cf7aaa56f23357d786a05d48acc">aberta</a> () const</td></tr>
+<tr class="memitem:a77f4a1c0b1d3320b5dd08ca94b3d1ad0" id="r_a77f4a1c0b1d3320b5dd08ca94b3d1ad0"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77f4a1c0b1d3320b5dd08ca94b3d1ad0">caminho</a> () const</td></tr>
+<tr class="memitem:aa8ad57702c71e0e2e3638e3eeaf94d79" id="r_aa8ad57702c71e0e2e3638e3eeaf94d79"><td class="memItemLeft" align="right" valign="top">QSqlDatabase&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa8ad57702c71e0e2e3638e3eeaf94d79">banco</a> () const</td></tr>
+<tr class="memitem:a83f0eb88f5eb402d879778c4227bcb60" id="r_a83f0eb88f5eb402d879778c4227bcb60"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83f0eb88f5eb402d879778c4227bcb60">executar</a> (const std::string &amp;sql)</td></tr>
+<tr class="memitem:a4030695bc0c1189cfafef89933bd52a0" id="r_a4030695bc0c1189cfafef89933bd52a0"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4030695bc0c1189cfafef89933bd52a0">ultimoErro</a> () const</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Membros públicos estáticos</h2></td></tr>
+<tr class="memitem:ade50e4bd9a111a84dae9a78f0dfdb5aa" id="r_ade50e4bd9a111a84dae9a78f0dfdb5aa"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classConexaoBanco.html">ConexaoBanco</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade50e4bd9a111a84dae9a78f0dfdb5aa">instancia</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-methods" class="groupheader"><a id="pri-methods" name="pri-methods"></a>
+Membros privados</h2></td></tr>
+<tr class="memitem:a11d38025345bc40d8a717e63cee506c4" id="r_a11d38025345bc40d8a717e63cee506c4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11d38025345bc40d8a717e63cee506c4">ConexaoBanco</a> ()</td></tr>
+<tr class="memitem:a627c9cfbf88d24532fc4c36c931f191a" id="r_a627c9cfbf88d24532fc4c36c931f191a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a627c9cfbf88d24532fc4c36c931f191a">~ConexaoBanco</a> ()</td></tr>
+<tr class="memitem:a6a7a03aad54345bd3e2b6678426427bf" id="r_a6a7a03aad54345bd3e2b6678426427bf"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a7a03aad54345bd3e2b6678426427bf">ConexaoBanco</a> (const <a class="el" href="classConexaoBanco.html">ConexaoBanco</a> &amp;)</td></tr>
+<tr class="memitem:afe321fe0bbc2c13b2265bf77c5cc6599" id="r_afe321fe0bbc2c13b2265bf77c5cc6599"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classConexaoBanco.html">ConexaoBanco</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe321fe0bbc2c13b2265bf77c5cc6599">operator=</a> (const <a class="el" href="classConexaoBanco.html">ConexaoBanco</a> &amp;)</td></tr>
+<tr class="memitem:a17bf45892ba11bf2403fad53c5da50d4" id="r_a17bf45892ba11bf2403fad53c5da50d4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17bf45892ba11bf2403fad53c5da50d4">criarEsquema</a> ()</td></tr>
+<tr class="memitem:a75a0abeb4f796a0bc945571055816d43" id="r_a75a0abeb4f796a0bc945571055816d43"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75a0abeb4f796a0bc945571055816d43">fechar</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Atributos Privados</h2></td></tr>
+<tr class="memitem:ae9e88a0327ed585bc4524da8e931ff20" id="r_ae9e88a0327ed585bc4524da8e931ff20"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9e88a0327ed585bc4524da8e931ff20">caminho_</a></td></tr>
+<tr class="memdesc:ae9e88a0327ed585bc4524da8e931ff20"><td class="mdescLeft">&#160;</td><td class="mdescRight">arquivo aberto ("" se fechado)  <br /></td></tr>
+<tr class="memitem:a95d0f8c05c5816bd910bfa5e9ced2690" id="r_a95d0f8c05c5816bd910bfa5e9ced2690"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95d0f8c05c5816bd910bfa5e9ced2690">usos_</a></td></tr>
+<tr class="memdesc:a95d0f8c05c5816bd910bfa5e9ced2690"><td class="mdescLeft">&#160;</td><td class="mdescRight">quantos objetos estão usando a conexão  <br /></td></tr>
+<tr class="memitem:ae3b1a59b23afd65ec16869f5c5cc46a9" id="r_ae3b1a59b23afd65ec16869f5c5cc46a9"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3b1a59b23afd65ec16869f5c5cc46a9">ultimoErro_</a></td></tr>
+<tr class="memdesc:ae3b1a59b23afd65ec16869f5c5cc46a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">mensagem do último erro  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Única conexão do aplicativo com o banco de dados (padrão SINGLETON). </p>
+<p>Todos os <a class="el" href="classData.html">Data</a> Mappers usam a mesma conexão, obtida por <a class="el" href="#ade50e4bd9a111a84dae9a78f0dfdb5aa">ConexaoBanco::instancia()</a>. A conexão conta quantos objetos a estão usando: abre no primeiro <a class="el" href="#a055273fd4fc831ef77a3e1c27e4a452f">abrir()</a> e fecha no último <a class="el" href="#a09867635fb303271e8f4b98a02ef0982">liberar()</a>. Enquanto estiver aberta, só aceita o mesmo arquivo. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8h_source.html#l00021">21</a> do ficheiro <a class="el" href="conexao__banco_8h_source.html">conexao_banco.h</a>.</p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentação dos Construtores &amp; Destrutor</h2>
+<a id="a11d38025345bc40d8a717e63cee506c4" name="a11d38025345bc40d8a717e63cee506c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11d38025345bc40d8a717e63cee506c4">&#9670;&#160;</a></span>ConexaoBanco() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ConexaoBanco::ConexaoBanco </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00068">68</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8h_source.html#l00070">caminho_</a>, <a class="el" href="conexao__banco_8h_source.html#l00072">ultimoErro_</a> e <a class="el" href="conexao__banco_8h_source.html#l00071">usos_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#a6a7a03aad54345bd3e2b6678426427bf">ConexaoBanco()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00063">instancia()</a> e <a class="el" href="#afe321fe0bbc2c13b2265bf77c5cc6599">operator=()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a11d38025345bc40d8a717e63cee506c4_icgraph.svg" width="100%" height="585"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a627c9cfbf88d24532fc4c36c931f191a" name="a627c9cfbf88d24532fc4c36c931f191a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a627c9cfbf88d24532fc4c36c931f191a">&#9670;&#160;</a></span>~ConexaoBanco()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ConexaoBanco::~ConexaoBanco </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00072">72</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8cpp_source.html#l00148">fechar()</a> e <a class="el" href="conexao__banco_8h_source.html#l00071">usos_</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a627c9cfbf88d24532fc4c36c931f191a_cgraph.svg" width="460" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6a7a03aad54345bd3e2b6678426427bf" name="a6a7a03aad54345bd3e2b6678426427bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a7a03aad54345bd3e2b6678426427bf">&#9670;&#160;</a></span>ConexaoBanco() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ConexaoBanco::ConexaoBanco </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classConexaoBanco.html">ConexaoBanco</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8cpp_source.html#l00068">ConexaoBanco()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a6a7a03aad54345bd3e2b6678426427bf_cgraph.svg" width="506" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="a99fe7cf7aaa56f23357d786a05d48acc" name="a99fe7cf7aaa56f23357d786a05d48acc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99fe7cf7aaa56f23357d786a05d48acc">&#9670;&#160;</a></span>aberta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConexaoBanco::aberta </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entradas: nenhuma. Saída: true se o banco está aberto. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00114">114</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8h_source.html#l00071">usos_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="acesso__dados__sqlite_8cpp_source.html#l00019">AcessoDadosSqlite::pronto()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a99fe7cf7aaa56f23357d786a05d48acc_icgraph.svg" width="582" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a055273fd4fc831ef77a3e1c27e4a452f" name="a055273fd4fc831ef77a3e1c27e4a452f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a055273fd4fc831ef77a3e1c27e4a452f">&#9670;&#160;</a></span>abrir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConexaoBanco::abrir </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>caminho</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Abre o banco (ou reaproveita a conexão já aberta no mesmo arquivo) e cria as tabelas que faltarem. Entrada: caminho do arquivo SQLite ou ":memory:". Saída: true se o banco está pronto; false se não abriu ou se já está aberto em outro arquivo. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00076">76</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8cpp_source.html#l00116">caminho()</a>, <a class="el" href="conexao__banco_8h_source.html#l00070">caminho_</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00138">criarEsquema()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00148">fechar()</a>, <a class="el" href="conexao__banco_8h_source.html#l00072">ultimoErro_</a> e <a class="el" href="conexao__banco_8h_source.html#l00071">usos_</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a055273fd4fc831ef77a3e1c27e4a452f_cgraph.svg" width="100%" height="407"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="aa8ad57702c71e0e2e3638e3eeaf94d79" name="aa8ad57702c71e0e2e3638e3eeaf94d79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8ad57702c71e0e2e3638e3eeaf94d79">&#9670;&#160;</a></span>banco()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QSqlDatabase ConexaoBanco::banco </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entradas: nenhuma. Saída: a conexão do Qt (inválida se o banco estiver fechado). </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00118">118</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8h_source.html#l00071">usos_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conexao__banco_8cpp_source.html#l00123">executar()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_aa8ad57702c71e0e2e3638e3eeaf94d79_icgraph.svg" width="100%" height="368"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a77f4a1c0b1d3320b5dd08ca94b3d1ad0" name="a77f4a1c0b1d3320b5dd08ca94b3d1ad0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77f4a1c0b1d3320b5dd08ca94b3d1ad0">&#9670;&#160;</a></span>caminho()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string ConexaoBanco::caminho </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entradas: nenhuma. Saída: arquivo em uso ("" se fechado). </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00116">116</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8h_source.html#l00070">caminho_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conexao__banco_8cpp_source.html#l00076">abrir()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a77f4a1c0b1d3320b5dd08ca94b3d1ad0_icgraph.svg" width="398" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a17bf45892ba11bf2403fad53c5da50d4" name="a17bf45892ba11bf2403fad53c5da50d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17bf45892ba11bf2403fad53c5da50d4">&#9670;&#160;</a></span>criarEsquema()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConexaoBanco::criarEsquema </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Cria as tabelas que ainda não existem. Saída: true se todas existem. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00138">138</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8cpp_source.html#l00123">executar()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conexao__banco_8cpp_source.html#l00076">abrir()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a17bf45892ba11bf2403fad53c5da50d4_cgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a17bf45892ba11bf2403fad53c5da50d4_icgraph.svg" width="431" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a83f0eb88f5eb402d879778c4227bcb60" name="a83f0eb88f5eb402d879778c4227bcb60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83f0eb88f5eb402d879778c4227bcb60">&#9670;&#160;</a></span>executar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ConexaoBanco::executar </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>sql</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Executa um comando SQL sem resultado (CREATE, DELETE...). Entrada: comando. Saída: true se executou sem erro. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00123">123</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8cpp_source.html#l00118">banco()</a>, <a class="el" href="conexao__banco_8h_source.html#l00072">ultimoErro_</a> e <a class="el" href="conexao__banco_8h_source.html#l00071">usos_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conexao__banco_8cpp_source.html#l00138">criarEsquema()</a> e <a class="el" href="mapeadores__sql_8h_source.html#l00082">MapeadorSql&lt; R &gt;::removerTodos()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a83f0eb88f5eb402d879778c4227bcb60_cgraph.svg" width="407" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a83f0eb88f5eb402d879778c4227bcb60_icgraph.svg" width="662" height="91"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a75a0abeb4f796a0bc945571055816d43" name="a75a0abeb4f796a0bc945571055816d43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75a0abeb4f796a0bc945571055816d43">&#9670;&#160;</a></span>fechar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConexaoBanco::fechar </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Fecha e remove a conexão do Qt. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00148">148</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8h_source.html#l00070">caminho_</a> e <a class="el" href="conexao__banco_8h_source.html#l00071">usos_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conexao__banco_8cpp_source.html#l00076">abrir()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00109">liberar()</a> e <a class="el" href="conexao__banco_8cpp_source.html#l00072">~ConexaoBanco()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a75a0abeb4f796a0bc945571055816d43_icgraph.svg" width="666" height="143"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ade50e4bd9a111a84dae9a78f0dfdb5aa" name="ade50e4bd9a111a84dae9a78f0dfdb5aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade50e4bd9a111a84dae9a78f0dfdb5aa">&#9670;&#160;</a></span>instancia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classConexaoBanco.html">ConexaoBanco</a> &amp; ConexaoBanco::instancia </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Entradas: nenhuma. Saída: a instância única da conexão. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00063">63</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8cpp_source.html#l00068">ConexaoBanco()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="mapeadores__sql_8h_source.html#l00047">MapeadorSql&lt; R &gt;::atualizar()</a>, <a class="el" href="acesso__dados__sqlite_8cpp_source.html#l00021">AcessoDadosSqlite::descricao()</a>, <a class="el" href="mapeadores__sql_8h_source.html#l00034">MapeadorSql&lt; R &gt;::inserir()</a>, <a class="el" href="mapeadores__sql_8h_source.html#l00070">MapeadorSql&lt; R &gt;::listar()</a>, <a class="el" href="acesso__dados__sqlite_8cpp_source.html#l00019">AcessoDadosSqlite::pronto()</a>, <a class="el" href="mapeadores__sql_8h_source.html#l00082">MapeadorSql&lt; R &gt;::removerTodos()</a> e <a class="el" href="acesso__dados__sqlite_8cpp_source.html#l00015">AcessoDadosSqlite::~AcessoDadosSqlite()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_ade50e4bd9a111a84dae9a78f0dfdb5aa_cgraph.svg" width="468" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_ade50e4bd9a111a84dae9a78f0dfdb5aa_icgraph.svg" width="652" height="380"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a09867635fb303271e8f4b98a02ef0982" name="a09867635fb303271e8f4b98a02ef0982"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09867635fb303271e8f4b98a02ef0982">&#9670;&#160;</a></span>liberar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ConexaoBanco::liberar </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Devolve um uso da conexão; no último uso o banco é fechado. Entradas: nenhuma. Saída: nenhuma. </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00109">109</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8cpp_source.html#l00148">fechar()</a> e <a class="el" href="conexao__banco_8h_source.html#l00071">usos_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="acesso__dados__sqlite_8cpp_source.html#l00015">AcessoDadosSqlite::~AcessoDadosSqlite()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a09867635fb303271e8f4b98a02ef0982_cgraph.svg" width="395" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a09867635fb303271e8f4b98a02ef0982_icgraph.svg" width="384" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="afe321fe0bbc2c13b2265bf77c5cc6599" name="afe321fe0bbc2c13b2265bf77c5cc6599"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe321fe0bbc2c13b2265bf77c5cc6599">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classConexaoBanco.html">ConexaoBanco</a> &amp; ConexaoBanco::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classConexaoBanco.html">ConexaoBanco</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8cpp_source.html#l00068">ConexaoBanco()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_afe321fe0bbc2c13b2265bf77c5cc6599_cgraph.svg" width="475" height="39"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a4030695bc0c1189cfafef89933bd52a0" name="a4030695bc0c1189cfafef89933bd52a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4030695bc0c1189cfafef89933bd52a0">&#9670;&#160;</a></span>ultimoErro()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string ConexaoBanco::ultimoErro </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entradas: nenhuma. Saída: texto do último erro do banco ("" se não houve). </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8cpp_source.html#l00136">136</a> do ficheiro <a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="conexao__banco_8h_source.html#l00072">ultimoErro_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="acesso__dados__sqlite_8cpp_source.html#l00021">AcessoDadosSqlite::descricao()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classConexaoBanco_a4030695bc0c1189cfafef89933bd52a0_icgraph.svg" width="407" height="56"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Documentação dos dados membro</h2>
+<a id="ae9e88a0327ed585bc4524da8e931ff20" name="ae9e88a0327ed585bc4524da8e931ff20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9e88a0327ed585bc4524da8e931ff20">&#9670;&#160;</a></span>caminho_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string ConexaoBanco::caminho_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>arquivo aberto ("" se fechado) </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8h_source.html#l00070">70</a> do ficheiro <a class="el" href="conexao__banco_8h_source.html">conexao_banco.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conexao__banco_8cpp_source.html#l00076">abrir()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00116">caminho()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00068">ConexaoBanco()</a> e <a class="el" href="conexao__banco_8cpp_source.html#l00148">fechar()</a>.</p>
+
+</div>
+</div>
+<a id="ae3b1a59b23afd65ec16869f5c5cc46a9" name="ae3b1a59b23afd65ec16869f5c5cc46a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3b1a59b23afd65ec16869f5c5cc46a9">&#9670;&#160;</a></span>ultimoErro_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string ConexaoBanco::ultimoErro_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>mensagem do último erro </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8h_source.html#l00072">72</a> do ficheiro <a class="el" href="conexao__banco_8h_source.html">conexao_banco.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conexao__banco_8cpp_source.html#l00076">abrir()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00068">ConexaoBanco()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00123">executar()</a> e <a class="el" href="conexao__banco_8cpp_source.html#l00136">ultimoErro()</a>.</p>
+
+</div>
+</div>
+<a id="a95d0f8c05c5816bd910bfa5e9ced2690" name="a95d0f8c05c5816bd910bfa5e9ced2690"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95d0f8c05c5816bd910bfa5e9ced2690">&#9670;&#160;</a></span>usos_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int ConexaoBanco::usos_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>quantos objetos estão usando a conexão </p>
+
+<p class="definition">Definido na linha <a class="el" href="conexao__banco_8h_source.html#l00071">71</a> do ficheiro <a class="el" href="conexao__banco_8h_source.html">conexao_banco.h</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="conexao__banco_8cpp_source.html#l00114">aberta()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00076">abrir()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00118">banco()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00068">ConexaoBanco()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00123">executar()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00148">fechar()</a>, <a class="el" href="conexao__banco_8cpp_source.html#l00109">liberar()</a> e <a class="el" href="conexao__banco_8cpp_source.html#l00072">~ConexaoBanco()</a>.</p>
+
+</div>
+</div>
+<hr/>A documentação para esta classe foi gerada a partir dos seguintes ficheiros:<ul>
+<li>dados/src/<a class="el" href="conexao__banco_8h_source.html">conexao_banco.h</a></li>
+<li>dados/src/<a class="el" href="conexao__banco_8cpp_source.html">conexao_banco.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="classConexaoBanco.html">ConexaoBanco</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

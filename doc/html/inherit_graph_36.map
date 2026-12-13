@@ -1,0 +1,7 @@
+<map id="Representação gráfica da hiearquia da classe" name="Representação gráfica da hiearquia da classe">
+<area shape="rect" id="Node000000" href="$classIAcessoDados.html" title="Componente de ACESSO A DADOS visto pela lógica de negócio." alt="" coords="5,32,118,60"/>
+<area shape="rect" id="Node000001" href="$classAcessoDadosMemoria.html" title="Acesso a dados em memória (as cinco &quot;tabelas&quot;), para injetar nos testes." alt="" coords="166,5,332,33"/>
+<area shape="poly" id="edge64_Node000000_Node000001" title=" " alt="" coords="133,33,168,30,163,32,134,38"/>
+<area shape="rect" id="Node000002" href="$classAcessoDadosSqlite.html" title="Acesso a dados em SQLite: abre o banco pelo singleton ConexaoBanco e reúne os cinco Data Mappers." alt="" coords="176,57,322,85"/>
+<area shape="poly" id="edge65_Node000000_Node000002" title=" " alt="" coords="133,53,178,61,173,62,133,58"/>
+</map>

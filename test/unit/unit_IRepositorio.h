@@ -8,6 +8,8 @@ void unit_IRepositorio_constructor(void);
 void unit_IRepositorio_destructor(void);
 void unit_IRepositorio_clear(void);
 void unit_IRepositorio_newId(void);
+void unit_IRepositorio_setStorage(void);
+void unit_IRepositorio_storage(void);
 void unit_IRepositorio_users(void);
 void unit_IRepositorio_occurrences(void);
 void unit_IRepositorio_executions(void);

@@ -1,3 +1,11 @@
+/**
+ * \file nucleo_urbanfix_impl.cpp
+ * \brief Implementação da fachada INucleoUrbanFix (DLL UrbanFixCore, lógica de negócio).
+ *
+ * Adapta os DTOs da fronteira da DLL para a API do componente (serviços, fábrica e
+ * repositório). Recebe por injeção o acesso a dados e as regras (Sprint 10).
+ */
+
 #include "../include/i_nucleo_urbanfix.h"
 
 #include <map>
@@ -26,6 +34,10 @@
 #include "usuario.h"
 #include "utilitarios.h"
 #include "handle_body.h"
+#include "handle_body_apoio.h"
+#include "i_acesso_dados.h"
+#include "sistema_composto.h"
+#include "sistema_equipe.h"
 
 namespace {
 
@@ -108,27 +120,72 @@ struct SessaoHandles {
 };
 
 // Body (Sprint 8): guarda os dados da fachada e faz o trabalho.
+// Sprint 10: recebe por INJEÇÃO o acesso a dados e as regras escolhidas pela aplicação.
 class NucleoUrbanFixImplBody : public Body {
 public:
-    NucleoUrbanFixImplBody()
+    // Corpo padrão (usado pelo Handle<T>): só memória e regras padrão.
+    NucleoUrbanFixImplBody() : NucleoUrbanFixImplBody(nullptr, ConfiguracaoRegras()) {}
+
+    NucleoUrbanFixImplBody(IAcessoDados* dados, const ConfiguracaoRegras& regras)
         : fabrica_(criarFabricaUrbanFix())
-        , regraCapacidade_(fabrica_->criarRegraCapacidadeEquipe(5, 1))
+        , regras_(regras)
+        , regraCapacidade_(fabrica_->criarRegraCapacidadeEquipe(regras.maxAtivasPorEquipe,
+                                                                regras.maxPesadosPorDia))
         , servicoUsuarios_(fabrica_->criarServicoUsuarios())
         , servicoOcorrencias_(fabrica_->criarServicoOcorrencias())
         , servicoOrdens_(fabrica_->criarServicoOrdensServico())
+        , dados_(nullptr)
         , proximoIdSessaoFachada_(1)
     {
         servicoOcorrencias_.add(regraCapacidade_);
+        servicoOrdens_.setSlaHours(regras.prazoSlaHoras);
+        // injeção do acesso a dados no repositório (o singleton carrega o que está no banco)
+        if (dados && repositorio().setStorage(dados)) dados_ = dados;
     }
 
     ~NucleoUrbanFixImplBody() {
         limparSessoes();
+        // devolve o repositório ao modo memória se o banco injetado ainda for o deste núcleo
+        if (dados_ && repositorio().storage() == dados_) repositorio().setStorage(nullptr);
+    }
+
+    std::string descricaoArmazenamento() const {
+        return dados_ ? dados_->descricao() : std::string("Memoria (sem banco)");
+    }
+
+    ConfiguracaoRegras regras() const { return regras_; }
+
+    // Composite: raiz (município) -> regional -> uma folha por equipe de campo. O valor de
+    // cada nó é calculado pela recursão do padrão (o composto soma os filhos).
+    std::vector<DtoNoSistema> consultarSistemas() const {
+        SistemaComposto municipio("Prefeitura de Ouro Preto");
+        SistemaComposto infraestrutura("Zeladoria urbana");
+        municipio.add(infraestrutura);
+
+        std::vector<std::unique_ptr<SistemaEquipe>> equipes;
+        std::vector<int> vistas;
+        for (const auto& u : repositorio().users()) {
+            if (u.role() != Papel::EQUIPE_CAMPO) continue;
+            bool repetida = false;
+            for (int id : vistas) repetida = repetida || id == u.teamId();
+            if (repetida) continue;  // uma folha por equipe (não conta duas vezes)
+            vistas.push_back(u.teamId());
+            equipes.push_back(std::make_unique<SistemaEquipe>(
+                "Equipe " + std::to_string(u.teamId()) + " - " + u.name(), u.teamId()));
+            infraestrutura.add(*equipes.back());
+        }
+
+        std::vector<DtoNoSistema> nos;
+        nos.push_back(no(municipio, 0, true));
+        nos.push_back(no(infraestrutura, 1, true));
+        for (const auto& e : equipes) nos.push_back(no(*e, 2, false));
+        return nos;
     }
 
     std::string versaoNucleo() const {
         const IRepositorio& repo = repositorio();
         const int total = static_cast<int>(repo.occurrences().size());
-        return "UrbanFixCore DLL v1.2 | Usuarios: " +
+        return "UrbanFixCore DLL v2.0 | Usuarios: " +
                std::to_string(repo.users().size()) +
                " | Ocorrencias: " + std::to_string(total);
     }
@@ -397,6 +454,15 @@ public:
     }
 
 private:
+    static DtoNoSistema no(const Sistema& sistema, int nivel, bool composto) {
+        DtoNoSistema dto;
+        dto.nome = sistema.getName();
+        dto.nivel = nivel;
+        dto.ocorrenciasAtivas = sistema.getValue();
+        dto.composto = composto;
+        return dto;
+    }
+
     void limparSessoes() {
         for (const auto& par : sessoes_) {
             servicoUsuarios_.remove(par.second.idUsuarios);
@@ -408,10 +474,12 @@ private:
 
     // Fábrica abstrata do componente (Sprint 7): dona dos serviços e da regra abaixo.
     std::unique_ptr<IFabricaUrbanFix> fabrica_;
+    ConfiguracaoRegras regras_;
     Regra<DadosOcorrencia>& regraCapacidade_;
     IServicoUsuarios& servicoUsuarios_;
     IServicoOcorrencias& servicoOcorrencias_;
     IServicoOrdensServico& servicoOrdens_;
+    IAcessoDados* dados_;  // acesso a dados injetado (não pertence ao núcleo)
     std::map<int, SessaoHandles> sessoes_;
     int proximoIdSessaoFachada_;
 };
@@ -421,6 +489,10 @@ private:
 class NucleoUrbanFixImpl final : public INucleoUrbanFix, public Handle<NucleoUrbanFixImplBody> {
 public:
     NucleoUrbanFixImpl() = default;
+    // Injeção (Sprint 10): troca o corpo padrão pelo corpo com o banco e as regras recebidos.
+    NucleoUrbanFixImpl(IAcessoDados* dados, const ConfiguracaoRegras& regras) {
+        trocarCorpo(pImpl_, new NucleoUrbanFixImplBody(dados, regras));
+    }
     // As sessões abertas pertencem a uma única fachada: cópia proibida, como nos serviços.
     NucleoUrbanFixImpl(const NucleoUrbanFixImpl&) = delete;
     NucleoUrbanFixImpl& operator=(const NucleoUrbanFixImpl&) = delete;
@@ -514,12 +586,27 @@ public:
     std::vector<DtoAlerta> consultarAlertas(int idSessao) override {
         return pImpl_->consultarAlertas(idSessao);
     }
+
+    std::string descricaoArmazenamento() const override {
+        return pImpl_->descricaoArmazenamento();
+    }
+
+    ConfiguracaoRegras regras() const override { return pImpl_->regras(); }
+
+    std::vector<DtoNoSistema> consultarSistemas() const override {
+        return pImpl_->consultarSistemas();
+    }
 };
 
 } // namespace
 
 extern "C" URBANFIX_EXPORT INucleoUrbanFix* criarNucleoUrbanFix() {
     return new NucleoUrbanFixImpl();
+}
+
+extern "C" URBANFIX_EXPORT INucleoUrbanFix* criarNucleoUrbanFixCom(IAcessoDados* dados,
+                                                                   const ConfiguracaoRegras* regras) {
+    return new NucleoUrbanFixImpl(dados, regras ? *regras : ConfiguracaoRegras());
 }
 
 extern "C" URBANFIX_EXPORT void destruirNucleoUrbanFix(INucleoUrbanFix* instancia) {

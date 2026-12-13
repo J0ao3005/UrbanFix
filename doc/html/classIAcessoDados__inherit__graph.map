@@ -1,0 +1,7 @@
+<map id="IAcessoDados" name="IAcessoDados">
+<area shape="rect" id="Node000001" title="Componente de ACESSO A DADOS visto pela lógica de negócio." alt="" coords="127,5,266,323"/>
+<area shape="rect" id="Node000002" href="$classAcessoDadosMemoria.html" title="Acesso a dados em memória (as cinco &quot;tabelas&quot;), para injetar nos testes." alt="" coords="5,394,187,756"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,335,143,395,138,393,153,340"/>
+<area shape="rect" id="Node000003" href="$classAcessoDadosSqlite.html" title="Acesso a dados em SQLite: abre o banco pelo singleton ConexaoBanco e reúne os cinco Data Mappers." alt="" coords="212,371,384,779"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="239,335,250,372,245,371,239,340"/>
+</map>

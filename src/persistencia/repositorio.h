@@ -21,6 +21,8 @@ public:
 
     void clear();
     int newId();
+    bool setStorage(IAcessoDados* dados);
+    IAcessoDados* storage() const;
 
     const std::vector<Usuario>& users() const;
     const std::vector<Ocorrencia>& occurrences() const;
@@ -52,6 +54,7 @@ private:
     RepositorioBody& operator=(const RepositorioBody&);  // atribuição proibida
 
     int proximoId_;
+    IAcessoDados* dados_;  // armazenamento injetado (0 = só memória); não pertence ao corpo
     std::vector<Usuario> usuarios_;
     std::vector<Ocorrencia> ocorrencias_;
     std::vector<ExecucaoOS> execucoesOS_;
@@ -74,6 +77,8 @@ public:
 
     /** Entradas: nenhuma. Saída: um id novo e único (a partir de 100). */
     virtual int newId();
+    virtual bool setStorage(IAcessoDados* dados);
+    virtual IAcessoDados* storage() const;
 
     // ---------------- leitura ----------------
 

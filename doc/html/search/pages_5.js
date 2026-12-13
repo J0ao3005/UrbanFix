@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['9_0',['9',['../index.html#autotoc_md17',1,'Design Patterns (Sprints 5 a 9)'],['../index.html',1,'UrbanFix — Sprints 3 a 9']]],
-  ['9_20—_20composite_1',['Sprint 9 — Composite',['../index.html#autotoc_md2',1,'']]]
+  ['8_20—_20idioma_20handle_20body_20bridge_0',['Sprint 8 — Idioma Handle-Body (Bridge)',['../index.html#autotoc_md8',1,'']]]
 ];

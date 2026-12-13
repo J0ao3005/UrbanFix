@@ -31,6 +31,8 @@ public:
     bool generatePendingAlerts(int idSessao);
     Colecao<Alerta> query(const FiltroAlerta& f, int idSessao);
     bool pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const;
+    bool setSlaHours(int horas);
+    int slaHours() const;
 
 private:
     ServicoOrdensServicoBody(const ServicoOrdensServicoBody&);             // cópia proibida
@@ -52,6 +54,8 @@ private:
      * Saída: execuções encontradas.
      */
     Colecao<ExecucaoOS> history(const FiltroHistorico& f, int idSessao, bool& permitido) const;
+
+    int horasSla_;  ///< prazo do SLA em horas (padrão Sla::HORAS)
 };
 
 // CLASSE CONCRETA da interface IServicoOrdensServico: execução de Ordens de
@@ -153,6 +157,12 @@ public:
      * Saída: true se a pendência existe e está no escopo ('pendencia' recebe a cópia); false caso contrário.
      */
     virtual bool pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const;
+
+    /** \copydoc IServicoOrdensServico::setSlaHours */
+    virtual bool setSlaHours(int horas);
+
+    /** \copydoc IServicoOrdensServico::slaHours */
+    virtual int slaHours() const;
 
 private:
     ServicoOrdensServico(const ServicoOrdensServico&);             // cópia proibida

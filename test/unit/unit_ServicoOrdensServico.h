@@ -15,6 +15,8 @@ void unit_ServicoOrdensServico_slaPercentage(void);
 void unit_ServicoOrdensServico_generatePendingAlerts(void);
 void unit_ServicoOrdensServico_queryAlertas(void);
 void unit_ServicoOrdensServico_pendingSla(void);
+void unit_ServicoOrdensServico_setSlaHours(void);
+void unit_ServicoOrdensServico_slaHours(void);
 
 /** Executa todos os testes unitários de ServicoOrdensServico. */
 void run_unit_tests_ServicoOrdensServico(void);
