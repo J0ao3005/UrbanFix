@@ -1,0 +1,14 @@
+<map id="dados/src/conexao_banco.h" name="dados/src/conexao_banco.h">
+<area shape="rect" id="Node000001" title="SINGLETON da conexão com o banco SQLite (componente UrbanFixDados)." alt="" coords="58,5,259,33"/>
+<area shape="rect" id="Node000002" href="$acesso__dados__sqlite_8cpp.html" title="AcessoDadosSqlite e as funções exportadas pela DLL UrbanFixDados." alt="" coords="5,266,184,311"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,42,63,58,41,82,31,105,28,130,30,155,37,180,58,228,81,265,76,266,53,230,32,182,25,156,23,130,26,104,36,80,60,54,92,37"/>
+<area shape="rect" id="Node000003" href="$conexao__banco_8cpp.html" title="Implementação do singleton ConexaoBanco e do esquema do banco SQLite." alt="" coords="51,90,266,117"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="159,46,161,90,156,89,158,51"/>
+<area shape="rect" id="Node000004" href="$mapeadores__sql_8h.html" title="DATA MAPPERS em SQLite: um por tabela, todos sobre a mesma base genérica." alt="" coords="290,81,459,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="207,36,320,79,315,82,207,42"/>
+<area shape="rect" id="Node000005" href="$acesso__dados__sqlite_8h.html" title="Implementação de IAcessoDados com SQLite (só existe dentro da DLL UrbanFixDados)." alt="" coords="69,174,248,218"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="306,134,211,176,209,171,311,131"/>
+<area shape="rect" id="Node000006" href="$mapeadores__sql_8cpp.html" title="Colunas e conversões registro &lt;&#45;&gt; linha de cada Data Mapper." alt="" coords="290,174,459,218"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="376,139,377,175,372,172,373,143"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="137,230,111,268,108,264,132,232"/>
+</map>

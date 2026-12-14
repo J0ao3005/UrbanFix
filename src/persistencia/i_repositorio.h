@@ -6,15 +6,17 @@
 
 #include "alerta.h"
 #include "data.h"
+#include "i_acesso_dados.h"
 #include "execucao_os.h"
 #include "ocorrencia.h"
 #include "pendencia_sla.h"
 #include "usuario.h"
 
-// INTERFACE do armazenamento em memória. Os serviços e as regras dependem só deste
-// contrato; a classe concreta é o singleton Repositorio (repositorio.h), obtido pela
-// função global repositorio(). Os dados só são alterados pelas operações de gravação
-// abaixo (não há acesso de escrita direto aos vetores).
+// INTERFACE do armazenamento. Os serviços e as regras dependem só deste contrato; a
+// classe concreta é o singleton Repositorio (repositorio.h), obtido pela função global
+// repositorio(). A partir da Sprint 10 ele também grava num banco injetado (setStorage).
+// Os dados só são alterados pelas operações de gravação abaixo (não há acesso de
+// escrita direto aos vetores).
 // Classe abstrata: só existe por referência; cópia proibida.
 class IRepositorio {
 public:
@@ -28,6 +30,21 @@ public:
 
     /** Entradas: nenhuma. Saída: um id novo e único (a partir de 100). */
     virtual int newId() = 0;
+
+    // ---------------- armazenamento persistente (Sprint 10) ----------------
+
+    /**
+     * INJEÇÃO do componente de acesso a dados. A partir daqui o repositório carrega o
+     * conteúdo do banco e grava nele cada alteração (a memória continua sendo a área de
+     * trabalho das regras). Sem armazenamento, o repositório funciona só em memória.
+     * Entrada: acesso a dados (não passa a pertencer ao repositório) ou 0 para desligar.
+     * Saída: true se o armazenamento foi aceito e carregado (ou desligado); false se ele não
+     *        está pronto (nesse caso nada muda).
+     */
+    virtual bool setStorage(IAcessoDados* dados) = 0;
+
+    /** Entradas: nenhuma. Saída: o armazenamento injetado (0 se só em memória). */
+    virtual IAcessoDados* storage() const = 0;
 
     // ---------------- leitura ----------------
 

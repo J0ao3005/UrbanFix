@@ -22,6 +22,8 @@ var unit__IRepositorio_8cpp =
     [ "unit_IRepositorio_newId", "unit__IRepositorio_8cpp.html#a62ac69d6906b968cad0f700a6be567c3", null ],
     [ "unit_IRepositorio_occurrences", "unit__IRepositorio_8cpp.html#ab76d202f09d82e1c1c2938951dce3dd8", null ],
     [ "unit_IRepositorio_pendingSlas", "unit__IRepositorio_8cpp.html#a637863bd643a7c730e8ecde31e21665f", null ],
+    [ "unit_IRepositorio_setStorage", "unit__IRepositorio_8cpp.html#a36eb98095682a47c8058b0da33571852", null ],
+    [ "unit_IRepositorio_storage", "unit__IRepositorio_8cpp.html#ad9470a56f36cd8f76e9bc7b8bb7301f6", null ],
     [ "unit_IRepositorio_teamExists", "unit__IRepositorio_8cpp.html#a67abf2a36006af09680f43128b18425e", null ],
     [ "unit_IRepositorio_updateOccurrenceStatus", "unit__IRepositorio_8cpp.html#aef86eadbe03dbaabcec9da7c15d3e8e5", null ],
     [ "unit_IRepositorio_updatePendingSlaStatus", "unit__IRepositorio_8cpp.html#a67189ffe754fbdff0d330c5ea81ecd4f", null ],

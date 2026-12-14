@@ -1,9 +1,10 @@
-# UrbanFix - componente do núcleo (Sprints 7 e 8)
+# UrbanFix - componente de lógica de negócio (Sprints 7 a 10)
 # Lista ÚNICA dos arquivos do componente, compartilhada pelo qmake (core/core.pro).
 # O Makefile da raiz usa as mesmas pastas, então os dois builds compilam o mesmo código.
 #
 # Camadas: api (interfaces e fábrica abstrata), dominio (objetos de valor),
-# persistencia (Repositorio) e servicos (regras de negócio e fábrica concreta).
+# persistencia (Repositorio, que grava no banco injetado pelo contrato IAcessoDados)
+# e servicos (regras de negócio e fábrica concreta).
 
 INCLUDEPATH += \
     $$PWD/api \
@@ -18,6 +19,7 @@ HEADERS += \
     $$PWD/api/i_servico_ocorrencias.h \
     $$PWD/api/i_servico_ordens_servico.h \
     $$PWD/api/i_servico_usuarios.h \
+    $$PWD/api/i_sistema.h \
     $$PWD/api/regra.h \
     $$PWD/dominio/alerta.h \
     $$PWD/dominio/colecao.h \
@@ -36,6 +38,8 @@ HEADERS += \
     $$PWD/dominio/sessao.h \
     $$PWD/dominio/usuario.h \
     $$PWD/dominio/utilitarios.h \
+    $$PWD/persistencia/conversor_registros.h \
+    $$PWD/persistencia/i_acesso_dados.h \
     $$PWD/persistencia/i_repositorio.h \
     $$PWD/persistencia/repositorio.h \
     $$PWD/servicos/fabrica.h \
@@ -44,7 +48,9 @@ HEADERS += \
     $$PWD/servicos/servico.h \
     $$PWD/servicos/servico_ocorrencias.h \
     $$PWD/servicos/servico_ordens_servico.h \
-    $$PWD/servicos/servico_usuarios.h
+    $$PWD/servicos/servico_usuarios.h \
+    $$PWD/servicos/sistema_composto.h \
+    $$PWD/servicos/sistema_equipe.h
 
 SOURCES += \
     $$PWD/dominio/alerta.cpp \
@@ -60,6 +66,7 @@ SOURCES += \
     $$PWD/dominio/sessao.cpp \
     $$PWD/dominio/usuario.cpp \
     $$PWD/dominio/utilitarios.cpp \
+    $$PWD/persistencia/conversor_registros.cpp \
     $$PWD/persistencia/repositorio.cpp \
     $$PWD/servicos/fabrica.cpp \
     $$PWD/servicos/fabrica_urbanfix.cpp \
@@ -67,4 +74,6 @@ SOURCES += \
     $$PWD/servicos/servico.cpp \
     $$PWD/servicos/servico_ocorrencias.cpp \
     $$PWD/servicos/servico_ordens_servico.cpp \
-    $$PWD/servicos/servico_usuarios.cpp
+    $$PWD/servicos/servico_usuarios.cpp \
+    $$PWD/servicos/sistema_composto.cpp \
+    $$PWD/servicos/sistema_equipe.cpp

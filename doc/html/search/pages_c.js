@@ -1,6 +1,10 @@
 var searchData=
 [
-  ['idioma_20handle_20body_20bridge_0',['Sprint 8 — Idioma Handle-Body (Bridge)',['../index.html#autotoc_md2',1,'']]],
-  ['implementação_1',['Decisões de implementação',['../index.html#autotoc_md22',1,'']]],
-  ['interfaces_2',['interfaces',['../index.html#autotoc_md4',1,'Faz sentido aplicar às interfaces?'],['../index.html#autotoc_md11',1,'Sprint 6 — API definida por interfaces']]]
+  ['fábricas_0',['Fábricas',['../index.html#autotoc_md16',1,'']]],
+  ['fábricas_1',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md13',1,'']]],
+  ['faz_20sentido_20aplicar_20às_20interfaces_2',['Faz sentido aplicar às interfaces?',['../index.html#autotoc_md10',1,'']]],
+  ['foi_20aplicado_3',['Como foi aplicado',['../index.html#autotoc_md9',1,'']]],
+  ['forma_20canônica_4',['Forma canônica',['../index.html#autotoc_md26',1,'']]],
+  ['funções_5',['Comentários das funções',['../index.html#autotoc_md24',1,'']]],
+  ['funcionais_20e_20automatizados_6',['Testes funcionais e automatizados',['../index.html#autotoc_md27',1,'']]]
 ];

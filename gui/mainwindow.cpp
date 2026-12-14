@@ -1,14 +1,34 @@
+/**
+ * \file mainwindow.cpp
+ * \brief Comportamento da janela principal (componente de apresentação).
+ */
+
 #include "mainwindow.h"
 #include "ui_mainwindow.h"
+
+#include <vector>
 
 #include <QHeaderView>
 #include <QMessageBox>
 #include <QTableWidgetItem>
+#include <QTreeWidgetItem>
 
-MainWindow::MainWindow(QWidget *parent)
+namespace {
+
+/** Entrada: núcleo. Saída: texto do rótulo de status (versão + onde os dados estão). */
+QString textoStatus(const INucleoUrbanFix& nucleo) {
+    return QString("%1 | %2")
+        .arg(QString::fromStdString(nucleo.versaoNucleo()))
+        .arg(QString::fromStdString(nucleo.descricaoArmazenamento()));
+}
+
+}  // namespace
+
+// O núcleo chega pronto (injetado): a janela não cria o negócio nem os dados.
+MainWindow::MainWindow(INucleoUrbanFix* nucleo, QWidget *parent)
     : QMainWindow(parent)
     , ui(new Ui::MainWindow)
-    , nucleo_(criarNucleoUrbanFix())
+    , nucleo_(nucleo)
     , idSessaoAtual_(0)
     , idUsuarioAtual_(0)
 {
@@ -17,6 +37,7 @@ MainWindow::MainWindow(QWidget *parent)
     ui->tabelaOcorrencias->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
     ui->tabelaHistoricoOS->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
     ui->tabelaUsuarios->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
+    ui->arvoreSistemas->header()->setSectionResizeMode(0, QHeaderView::Stretch);
 
     connect(ui->btnTrocarSessao, &QPushButton::clicked, this, &MainWindow::onTrocarSessao);
     connect(ui->btnCadastrarUsuario, &QPushButton::clicked, this, &MainWindow::onRegistrarUsuario);
@@ -25,9 +46,9 @@ MainWindow::MainWindow(QWidget *parent)
     connect(ui->btnRegistrarExecucaoOS, &QPushButton::clicked, this, &MainWindow::onRegistrarExecucaoOS);
     connect(ui->btnGerarAlertas, &QPushButton::clicked, this, &MainWindow::onGerarAlertasSLA);
     connect(ui->btnAtualizarOS, &QPushButton::clicked, this, &MainWindow::onAtualizarOS);
+    connect(ui->btnAtualizarSistemas, &QPushButton::clicked, this, &MainWindow::onAtualizarSistemas);
 
     if (nucleo_) {
-        nucleo_->inicializarDadosIniciais();
         carregarComboUsuarios();
         // Inicia logado como Joao Cidadao (ou o primeiro usuario disponivel)
         const auto usuarios = nucleo_->listarUsuarios();
@@ -41,8 +62,8 @@ MainWindow::MainWindow(QWidget *parent)
     }
 }
 
+// O núcleo pertence a quem o injetou (o framework); a janela só libera os widgets.
 MainWindow::~MainWindow() {
-    destruirNucleoUrbanFix(nucleo_);
     delete ui;
 }
 
@@ -90,10 +111,11 @@ void MainWindow::onTrocarSessao() {
 
 void MainWindow::recarregarTudo() {
     if (!nucleo_) return;
-    ui->labelStatusNucleo->setText(QString::fromStdString(nucleo_->versaoNucleo()));
+    ui->labelStatusNucleo->setText(textoStatus(*nucleo_));
     atualizarTabelaUsuarios();
     onAtualizarOcorrencias();
     onAtualizarOS();
+    onAtualizarSistemas();
 }
 
 void MainWindow::atualizarTabelaUsuarios() {
@@ -161,14 +183,17 @@ void MainWindow::onRegistrarOcorrencia() {
 
     DtoOcorrencia criada;
     if (!nucleo_->registrarOcorrencia(dados, criada, idSessaoAtual_)) {
+        const ConfiguracaoRegras regras = nucleo_->regras();  // regras escolhidas pela aplicação
         QMessageBox::warning(
             this,
             "Registro de Ocorrencia",
-            "Falha ao registrar ocorrencia. Verifique:\n"
-            "- Sessao atual deve ser de Cidadao;\n"
-            "- Campos obrigatorios preenchidos e equipe existente;\n"
-            "- Nao haver ocorrencia ativa no mesmo endereco/categoria;\n"
-            "- Limite de capacidade da equipe (5 ativas / 1 Pesado por dia).");
+            QString("Falha ao registrar ocorrencia. Verifique:\n"
+                    "- Sessao atual deve ser de Cidadao;\n"
+                    "- Campos obrigatorios preenchidos e equipe existente;\n"
+                    "- Nao haver ocorrencia ativa no mesmo endereco/categoria;\n"
+                    "- Limite de capacidade da equipe (%1 ativas / %2 Pesado por dia).")
+                .arg(regras.maxAtivasPorEquipe)
+                .arg(regras.maxPesadosPorDia));
         return;
     }
 
@@ -203,7 +228,7 @@ void MainWindow::onAtualizarOcorrencias() {
         ui->tabelaOcorrencias->setItem(r, 6, new QTableWidgetItem(QString::number(o.idEquipe)));
         ui->tabelaOcorrencias->setItem(r, 7, new QTableWidgetItem(QString::fromStdString(o.situacao)));
     }
-    ui->labelStatusNucleo->setText(QString::fromStdString(nucleo_->versaoNucleo()));
+    ui->labelStatusNucleo->setText(textoStatus(*nucleo_));
 }
 
 void MainWindow::onRegistrarExecucaoOS() {
@@ -266,9 +291,12 @@ void MainWindow::onAtualizarOS() {
 
     double perc = 0.0;
     if (nucleo_->percentualSLA("", "", 0, 0, perc, idSessaoAtual_)) {
-        ui->labelResumoSLA->setText(QString("Cumprimento de SLA (<= 48h): %1%").arg(perc, 0, 'f', 1));
+        ui->labelResumoSLA->setText(QString("Cumprimento de SLA (<= %1h): %2%")
+                                        .arg(nucleo_->regras().prazoSlaHoras)
+                                        .arg(perc, 0, 'f', 1));
     } else {
-        ui->labelResumoSLA->setText("Cumprimento de SLA (<= 48h): sem execucoes no escopo atual");
+        ui->labelResumoSLA->setText(QString("Cumprimento de SLA (<= %1h): sem execucoes no escopo atual")
+                                        .arg(nucleo_->regras().prazoSlaHoras));
     }
 
     ui->listaAlertas->clear();
@@ -276,4 +304,32 @@ void MainWindow::onAtualizarOS() {
     for (const auto& a : alertas) {
         ui->listaAlertas->addItem(QString::fromStdString(a.descricao));
     }
+}
+
+// Monta a árvore a partir da lista em pré-ordem: cada nó fica embaixo do último nó do
+// nível anterior.
+void MainWindow::onAtualizarSistemas() {
+    if (!nucleo_) return;
+
+    ui->arvoreSistemas->clear();
+    std::vector<QTreeWidgetItem*> ultimoPorNivel;
+    const auto nos = nucleo_->consultarSistemas();
+    for (const auto& no : nos) {
+        QTreeWidgetItem* item = nullptr;
+        if (no.nivel == 0 || ultimoPorNivel.size() < static_cast<size_t>(no.nivel)) {
+            item = new QTreeWidgetItem(ui->arvoreSistemas);
+        } else {
+            item = new QTreeWidgetItem(ultimoPorNivel[no.nivel - 1]);
+        }
+        item->setText(0, QString::fromStdString(no.nome) + (no.composto ? " (composto)" : ""));
+        item->setText(1, QString::number(no.ocorrenciasAtivas));
+
+        ultimoPorNivel.resize(no.nivel + 1);
+        ultimoPorNivel[no.nivel] = item;
+    }
+    ui->arvoreSistemas->expandAll();
+}
+
+QMainWindow* criarJanelaPrincipal(INucleoUrbanFix& nucleo) {
+    return new MainWindow(&nucleo);
 }

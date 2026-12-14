@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 8</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -113,6 +113,8 @@ Membros públicos</h2></td></tr>
 <tr class="memitem:ae57e1f8f530babca0778a5166a5d3a72" id="r_ae57e1f8f530babca0778a5166a5d3a72"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classIServicoOcorrencias.html">IServicoOcorrencias</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae57e1f8f530babca0778a5166a5d3a72">criarServicoOcorrencias</a> ()</td></tr>
 <tr class="memitem:ad0f568c8ccf6ae3eeebf46a9274439b8" id="r_ad0f568c8ccf6ae3eeebf46a9274439b8"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classIServicoOrdensServico.html">IServicoOrdensServico</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0f568c8ccf6ae3eeebf46a9274439b8">criarServicoOrdensServico</a> ()</td></tr>
 <tr class="memitem:ad125ccc5c16799c90730a103169a8cc0" id="r_ad125ccc5c16799c90730a103169a8cc0"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classRegra.html">Regra</a>&lt; <a class="el" href="classDadosOcorrencia.html">DadosOcorrencia</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad125ccc5c16799c90730a103169a8cc0">criarRegraCapacidadeEquipe</a> (int maxAtivas, int maxPesadosDia)</td></tr>
+<tr class="memitem:ab4ec28105a7a1f0d0c2f9820fdfd0845" id="r_ab4ec28105a7a1f0d0c2f9820fdfd0845"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classSistema.html">Sistema</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4ec28105a7a1f0d0c2f9820fdfd0845">criarSistemaEquipe</a> (const std::string &amp;nome, int idEquipe)</td></tr>
+<tr class="memitem:af2bccffc83d831c4e159df6d219b87d2" id="r_af2bccffc83d831c4e159df6d219b87d2"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classISistemaComposto.html">ISistemaComposto</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2bccffc83d831c4e159df6d219b87d2">criarSistemaComposto</a> (const std::string &amp;nome)</td></tr>
 <tr class="memitem:aebf95804abc2c600fdece1386a5c85dd" id="r_aebf95804abc2c600fdece1386a5c85dd"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aebf95804abc2c600fdece1386a5c85dd">quantidadeObjetos</a> () const</td></tr>
 <tr class="inherit_header pub_methods_classIFabricaUrbanFix"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classIFabricaUrbanFix')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Membros públicos herdados de <a class="el" href="classIFabricaUrbanFix.html">IFabricaUrbanFix</a></td></tr>
 <tr class="memitem:a4f619a56bd3188642665210ac2d06e75 inherit pub_methods_classIFabricaUrbanFix" id="r_a4f619a56bd3188642665210ac2d06e75"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIFabricaUrbanFix.html#a4f619a56bd3188642665210ac2d06e75">~IFabricaUrbanFix</a> ()</td></tr>
@@ -139,7 +141,7 @@ Outros membros herdados</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
 <div class="textblock">
-<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8h_source.html#l00043">43</a> do ficheiro <a class="el" href="fabrica__urbanfix_8h_source.html">fabrica_urbanfix.h</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8h_source.html#l00048">48</a> do ficheiro <a class="el" href="fabrica__urbanfix_8h_source.html">fabrica_urbanfix.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentação dos Construtores &amp; Destrutor</h2>
 <a id="a765b43eae29d5bc9564cffa160723c39" name="a765b43eae29d5bc9564cffa160723c39"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a765b43eae29d5bc9564cffa160723c39">&#9670;&#160;</a></span>FabricaUrbanFix() <span class="overload">[1/2]</span></h2>
@@ -157,9 +159,9 @@ Outros membros herdados</h2></td></tr>
 </div><div class="memdoc">
 <p>Construtor padrão. Entradas: nenhuma. Saída: fábrica sem objetos. </p>
 
-<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00052">52</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00067">67</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00026">Handle&lt; FabricaUrbanFixBody &gt;::Handle()</a> e <a class="el" href="i__fabrica__urbanfix_8h_source.html#l00061">IFabricaUrbanFix::IFabricaUrbanFix()</a>.</p>
+<p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00026">Handle&lt; FabricaUrbanFixBody &gt;::Handle()</a> e <a class="el" href="i__fabrica__urbanfix_8h_source.html#l00074">IFabricaUrbanFix::IFabricaUrbanFix()</a>.</p>
 
 <p class="reference">Referenciado por <a class="el" href="#ad7b12bbf123c9d3b5c4990e0543461b7">FabricaUrbanFix()</a> e <a class="el" href="#a9745ceae16b0218c50cc6fbae081ac56">operator=()</a>.</p>
 <div class="dynheader">
@@ -199,7 +201,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </div><div class="memdoc">
 <p>Destrutor. Entradas: nenhuma. Saída: nenhuma (destrói todos os objetos criados). </p>
 
-<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00055">55</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00070">70</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
 
 </div>
 </div>
@@ -226,7 +228,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referências <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00052">FabricaUrbanFix()</a>.</p>
+<p class="reference">Referências <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00067">FabricaUrbanFix()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -266,7 +268,7 @@ Grafo de chamadas desta função:</div>
 
 <p>Implementa <a class="el" href="classIFabricaUrbanFix.html#a61e38efba8f62463cbed5fa5a2d7818a">IFabricaUrbanFix</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00067">67</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00082">82</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; FabricaUrbanFixBody &gt;::pImpl_</a>.</p>
 
@@ -305,7 +307,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIFabricaUrbanFix.html#a11bab62f98d7acf5527bc4a94af42e81">IFabricaUrbanFix</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00059">59</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00074">74</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; FabricaUrbanFixBody &gt;::pImpl_</a>.</p>
 
@@ -344,7 +346,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIFabricaUrbanFix.html#a7cafa2da8c36320eaebe22d9254f386a">IFabricaUrbanFix</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00063">63</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00078">78</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; FabricaUrbanFixBody &gt;::pImpl_</a>.</p>
 
@@ -383,7 +385,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIFabricaUrbanFix.html#a32a20cd01e18f794d9ee6500659bc0e5">IFabricaUrbanFix</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00057">57</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00072">72</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; FabricaUrbanFixBody &gt;::pImpl_</a>.</p>
 
@@ -392,6 +394,88 @@ Este é o diagrama das funções que utilizam esta função:</div>
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classFabricaUrbanFix_aaefb9e60b92d42eca472e3846443fad1_icgraph.svg" width="100%" height="394"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="af2bccffc83d831c4e159df6d219b87d2" name="af2bccffc83d831c4e159df6d219b87d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2bccffc83d831c4e159df6d219b87d2">&#9670;&#160;</a></span>criarSistemaComposto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classISistemaComposto.html">ISistemaComposto</a> &amp; FabricaUrbanFix::criarSistemaComposto </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>nome</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Entrada: nome. Saída: novo <a class="el" href="classSistemaComposto.html">SistemaComposto</a> (pertence à fábrica). </p>
+
+<p>Implementa <a class="el" href="classIFabricaUrbanFix.html#a36cc20fe6bf9bf5684fb5be009757bf9">IFabricaUrbanFix</a>.</p>
+
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00090">90</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; FabricaUrbanFixBody &gt;::pImpl_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit__Composite_8cpp_source.html#l00109">unit_Composite_fabrica()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classFabricaUrbanFix_af2bccffc83d831c4e159df6d219b87d2_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ab4ec28105a7a1f0d0c2f9820fdfd0845" name="ab4ec28105a7a1f0d0c2f9820fdfd0845"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4ec28105a7a1f0d0c2f9820fdfd0845">&#9670;&#160;</a></span>criarSistemaEquipe()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classSistema.html">Sistema</a> &amp; FabricaUrbanFix::criarSistemaEquipe </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>nome</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>idEquipe</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Entradas: nome e id da equipe. Saída: nova folha do Composite (pertence à fábrica). </p>
+
+<p>Implementa <a class="el" href="classIFabricaUrbanFix.html#a61053793a1c19096222e5a915a4cf382">IFabricaUrbanFix</a>.</p>
+
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00086">86</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; FabricaUrbanFixBody &gt;::pImpl_</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit__Composite_8cpp_source.html#l00109">unit_Composite_fabrica()</a>.</p>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classFabricaUrbanFix_ab4ec28105a7a1f0d0c2f9820fdfd0845_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -419,7 +503,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referências <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00052">FabricaUrbanFix()</a>.</p>
+<p class="reference">Referências <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00067">FabricaUrbanFix()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -454,11 +538,11 @@ Grafo de chamadas desta função:</div>
 
 <p>Implementa <a class="el" href="classIFabricaUrbanFix.html#a68074ec85285d063791f750beb3593d4">IFabricaUrbanFix</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00071">71</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="fabrica__urbanfix_8cpp_source.html#l00094">94</a> do ficheiro <a class="el" href="fabrica__urbanfix_8cpp_source.html">fabrica_urbanfix.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; FabricaUrbanFixBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00016">unit_FabricaUrbanFix_constructor()</a>, <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00063">unit_FabricaUrbanFix_criarRegraCapacidadeEquipe()</a>, <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00046">unit_FabricaUrbanFix_criarServicoOcorrencias()</a>, <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00055">unit_FabricaUrbanFix_criarServicoOrdensServico()</a>, <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00034">unit_FabricaUrbanFix_criarServicoUsuarios()</a> e <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00071">unit_FabricaUrbanFix_quantidadeObjetos()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__Composite_8cpp_source.html#l00109">unit_Composite_fabrica()</a>, <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00016">unit_FabricaUrbanFix_constructor()</a>, <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00063">unit_FabricaUrbanFix_criarRegraCapacidadeEquipe()</a>, <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00046">unit_FabricaUrbanFix_criarServicoOcorrencias()</a>, <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00055">unit_FabricaUrbanFix_criarServicoOrdensServico()</a>, <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00034">unit_FabricaUrbanFix_criarServicoUsuarios()</a> e <a class="el" href="unit__FabricaUrbanFix_8cpp_source.html#l00071">unit_FabricaUrbanFix_quantidadeObjetos()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">

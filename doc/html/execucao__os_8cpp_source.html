@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 8</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -126,9 +126,9 @@ $(function(){initNavTree('execucao__os_8cpp_source.html','',''); });
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="comment">// Guarda a equipe e o instante do registro.</span></div>
 <div class="foldopen" id="foldopen00030" data-start="{" data-end="}">
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classExecucaoOSBody.html#a8f36e259545d6cc93f243a68d4fa54f6">   30</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classExecucaoOSBody.html#a5d53322c76a6952d096cb7564ac86db1">ExecucaoOSBody::attach</a>(<span class="keywordtype">int</span> idEquipe, std::time_t quando) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="classExecucaoOSBody.html#a8f36e259545d6cc93f243a68d4fa54f6">   30</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classExecucaoOSBody.html#a5d53322c76a6952d096cb7564ac86db1">ExecucaoOSBody::attach</a>(<span class="keywordtype">int</span> idEquipe, std::time_t <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>) {</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <a class="code hl_variable" href="classExecucaoOSBody.html#a4e7c8617250169f8ecfb8a06c1120920">idEquipe_</a> = idEquipe;</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_variable" href="classExecucaoOSBody.html#a2cac8b1edecbcdf5360d070768307c21">recordedAt_</a> = quando;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <a class="code hl_variable" href="classExecucaoOSBody.html#a2cac8b1edecbcdf5360d070768307c21">recordedAt_</a> = <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>;</div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>}</div>
 </div>
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
@@ -168,11 +168,12 @@ $(function(){initNavTree('execucao__os_8cpp_source.html','',''); });
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
 <div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment">// Altera a execução: copy-on-write, para não mudar as outras cópias que dividem o corpo.</span></div>
 <div class="foldopen" id="foldopen00066" data-start="{" data-end="}">
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="classExecucaoOS.html#a11320ff614379c3877912e41c02d800a">   66</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classExecucaoOS.html#a11320ff614379c3877912e41c02d800a">ExecucaoOS::attach</a>(<span class="keywordtype">int</span> idEquipe, std::time_t quando) {</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="classExecucaoOS.html#a11320ff614379c3877912e41c02d800a">   66</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classExecucaoOS.html#a11320ff614379c3877912e41c02d800a">ExecucaoOS::attach</a>(<span class="keywordtype">int</span> idEquipe, std::time_t <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>) {</div>
 <div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <a class="code hl_function" href="handle__body__apoio_8h.html#ad6832f77957b9efd4bc0fed7bf593ee6">separarCorpo</a>(<a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>);</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;attach(idEquipe, quando);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;attach(idEquipe, <a class="code hl_function" href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a>);</div>
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>}</div>
 </div>
+<div class="ttc" id="abdd__qtest_8h_html_ab67322c1403a9927384ab9838e8079b6"><div class="ttname"><a href="bdd__qtest_8h.html#ab67322c1403a9927384ab9838e8079b6">quando</a></div><div class="ttdeci">void quando(const char *frase)</div><div class="ttdef"><b>Definição</b> <a href="bdd__qtest_8h_source.html#l00019">bdd_qtest.h:19</a></div></div>
 <div class="ttc" id="aclassBody_html_a7727b0d8c998bbc2942e4c802e31e2eb"><div class="ttname"><a href="classBody.html#a7727b0d8c998bbc2942e4c802e31e2eb">Body::Body</a></div><div class="ttdeci">Body()</div><div class="ttdoc">Constructor: zero references when the object is being built.</div><div class="ttdef"><b>Definição</b> <a href="handle__body_8h_source.html#l00064">handle_body.h:64</a></div></div>
 <div class="ttc" id="aclassData_html"><div class="ttname"><a href="classData.html">Data</a></div><div class="ttdef"><b>Definição</b> <a href="data_8h_source.html#l00050">data.h:50</a></div></div>
 <div class="ttc" id="aclassExecucaoOSBody_html"><div class="ttname"><a href="classExecucaoOSBody.html">ExecucaoOSBody</a></div><div class="ttdef"><b>Definição</b> <a href="execucao__os_8h_source.html#l00015">execucao_os.h:15</a></div></div>

@@ -26,7 +26,7 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 8</span>
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
    </div>
    <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
   </td>
@@ -118,6 +118,8 @@ Membros públicos</h2></td></tr>
 <tr class="memitem:acd60adbbfb5fe540458a3d7169cdf80e" id="r_acd60adbbfb5fe540458a3d7169cdf80e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd60adbbfb5fe540458a3d7169cdf80e">generatePendingAlerts</a> (int idSessao)</td></tr>
 <tr class="memitem:ab255f038fbc0d9c5f9ecd9155d91af2b" id="r_ab255f038fbc0d9c5f9ecd9155d91af2b"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classColecao.html">Colecao</a>&lt; <a class="el" href="classAlerta.html">Alerta</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab255f038fbc0d9c5f9ecd9155d91af2b">query</a> (const <a class="el" href="classFiltroAlerta.html">FiltroAlerta</a> &amp;f, int idSessao)</td></tr>
 <tr class="memitem:a2c261088b71f077cf28539b90435f2d5" id="r_a2c261088b71f077cf28539b90435f2d5"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c261088b71f077cf28539b90435f2d5">pendingSla</a> (int idPendencia, <a class="el" href="classPendenciaSLA.html">PendenciaSLA</a> &amp;pendencia, int idSessao) const</td></tr>
+<tr class="memitem:a514d270f92ada3add03385f609196a5e" id="r_a514d270f92ada3add03385f609196a5e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a514d270f92ada3add03385f609196a5e">setSlaHours</a> (int horas)</td></tr>
+<tr class="memitem:ae83b6a478f2c78dd10ca1a071847706c" id="r_ae83b6a478f2c78dd10ca1a071847706c"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae83b6a478f2c78dd10ca1a071847706c">slaHours</a> () const</td></tr>
 <tr class="inherit_header pub_methods_classIServicoOrdensServico"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classIServicoOrdensServico')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Membros públicos herdados de <a class="el" href="classIServicoOrdensServico.html">IServicoOrdensServico</a></td></tr>
 <tr class="memitem:a9ea37434c78cb895276bcb4e347f7d3a inherit pub_methods_classIServicoOrdensServico" id="r_a9ea37434c78cb895276bcb4e347f7d3a"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIServicoOrdensServico.html#a9ea37434c78cb895276bcb4e347f7d3a">~IServicoOrdensServico</a> ()</td></tr>
 <tr class="inherit_header pub_methods_classIServico"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classIServico')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Membros públicos herdados de <a class="el" href="classIServico.html">IServico</a></td></tr>
@@ -162,7 +164,7 @@ Outros membros herdados</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
 <div class="textblock">
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8h_source.html#l00062">62</a> do ficheiro <a class="el" href="servico__ordens__servico_8h_source.html">servico_ordens_servico.h</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8h_source.html#l00066">66</a> do ficheiro <a class="el" href="servico__ordens__servico_8h_source.html">servico_ordens_servico.h</a>.</p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Documentação dos Construtores &amp; Destrutor</h2>
 <a id="afd95a8cc1279ce0512ce11d12c06d580" name="afd95a8cc1279ce0512ce11d12c06d580"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afd95a8cc1279ce0512ce11d12c06d580">&#9670;&#160;</a></span>ServicoOrdensServico() <span class="overload">[1/2]</span></h2>
@@ -180,9 +182,9 @@ Outros membros herdados</h2></td></tr>
 </div><div class="memdoc">
 <p>Construtor padrão. Entradas: nenhuma. Saída: serviço sem sessões. </p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00259">259</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00268">268</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="i__servico_8h_source.html#l00032">IServico::IServico()</a>, <a class="el" href="i__servico__ordens__servico_8h_source.html#l00100">IServicoOrdensServico::IServicoOrdensServico()</a>, <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; ServicoBody &gt;::pImpl_</a>, <a class="el" href="servico_8cpp_source.html#l00039">Servico::Servico()</a> e <a class="el" href="handle__body__apoio_8h_source.html#l00016">trocarCorpo()</a>.</p>
+<p class="reference">Referências <a class="el" href="i__servico_8h_source.html#l00032">IServico::IServico()</a>, <a class="el" href="i__servico__ordens__servico_8h_source.html#l00110">IServicoOrdensServico::IServicoOrdensServico()</a>, <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; ServicoBody &gt;::pImpl_</a>, <a class="el" href="servico_8cpp_source.html#l00039">Servico::Servico()</a> e <a class="el" href="handle__body__apoio_8h_source.html#l00016">trocarCorpo()</a>.</p>
 
 <p class="reference">Referenciado por <a class="el" href="#a41f726e724bcfec8d1881303b7cb04ed">operator=()</a> e <a class="el" href="#a7aa28556e2d3d7a09295b3826aabf811">ServicoOrdensServico()</a>.</p>
 <div class="dynheader">
@@ -222,7 +224,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </div><div class="memdoc">
 <p>Destrutor. Entradas: nenhuma. Saída: nenhuma (libera o corpo). </p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00264">264</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00273">273</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
 </div>
 </div>
@@ -249,7 +251,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00259">ServicoOrdensServico()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00268">ServicoOrdensServico()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -283,11 +285,11 @@ Grafo de chamadas desta função:</div>
 </div><div class="memdoc">
 <p>Entradas: nenhuma. Saída: o corpo, visto como <a class="el" href="classServicoOrdensServicoBody.html">ServicoOrdensServicoBody</a>. </p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">267</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">276</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
 <p class="reference">Referências <a class="el" href="handle__body_8h_source.html#l00050">Handle&lt; ServicoBody &gt;::pImpl_</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00295">generatePendingAlerts()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00271">listPending()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00303">pendingSla()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00299">query()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00287">query()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00279">record()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00275">record()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00283">resolutionTime()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00291">slaPercentage()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="servico__ordens__servico_8cpp_source.html#l00304">generatePendingAlerts()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00280">listPending()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00312">pendingSla()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00308">query()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00296">query()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00288">record()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00284">record()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00292">resolutionTime()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00316">setSlaHours()</a>, <a class="el" href="servico__ordens__servico_8cpp_source.html#l00318">slaHours()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00300">slaPercentage()</a>.</p>
 <div class="dynheader">
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
@@ -318,13 +320,13 @@ Este é o diagrama das funções que utilizam esta função:</div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Rotina interna de alertas (somente a sessão do Sistema). Entrada: idSessao do Sistema. Efeitos: 1) cria pendência para ocorrência "Confirmada" com prazo vencido; 2) marca "Tratada" a pendência cuja ocorrência deixou de estar Confirmada; 3) cria um alerta por Gestor da equipe de cada pendência aberta, sem duplicar. Saída: true se a rotina rodou; false se a sessão não for do Sistema. </p>
+<p>Rotina interna de alertas (somente a sessão do <a class="el" href="classSistema.html">Sistema</a>). Entrada: idSessao do <a class="el" href="classSistema.html">Sistema</a>. Efeitos: 1) cria pendência para ocorrência "Confirmada" com prazo vencido; 2) marca "Tratada" a pendência cuja ocorrência deixou de estar Confirmada; 3) cria um alerta por Gestor da equipe de cada pendência aberta, sem duplicar. Saída: true se a rotina rodou; false se a sessão não for do <a class="el" href="classSistema.html">Sistema</a>. </p>
 
 <p>Implementa <a class="el" href="classIServicoOrdensServico.html#ad8835445f5ac48d3c7d46dda6cb85520">IServicoOrdensServico</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00295">295</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00304">304</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00192">ServicoOrdensServicoBody::generatePendingAlerts()</a>.</p>
 
 <p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00214">unit_ServicoOrdensServico_generatePendingAlerts()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00263">unit_ServicoOrdensServico_pendingSla()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00243">unit_ServicoOrdensServico_queryAlertas()</a>.</p>
 <div class="dynheader">
@@ -370,9 +372,9 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIServicoOrdensServico.html#a36255a104b64adf85ad3d2d583bb3f04">IServicoOrdensServico</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00271">271</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00280">280</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00020">ServicoOrdensServicoBody::listPending()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00020">ServicoOrdensServicoBody::listPending()</a>.</p>
 
 <p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00041">unit_ServicoOrdensServico_constructor()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00057">unit_ServicoOrdensServico_listPending()</a>.</p>
 <div class="dynheader">
@@ -411,7 +413,7 @@ Este é o diagrama das funções que utilizam esta função:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00259">ServicoOrdensServico()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00268">ServicoOrdensServico()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -455,9 +457,9 @@ Grafo de chamadas desta função:</div>
 
 <p>Implementa <a class="el" href="classIServicoOrdensServico.html#a91a45ca9e989d67e9c352186c2d4054f">IServicoOrdensServico</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00303">303</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00312">312</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00245">ServicoOrdensServicoBody::pendingSla()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00245">ServicoOrdensServicoBody::pendingSla()</a>.</p>
 
 <p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00263">unit_ServicoOrdensServico_pendingSla()</a>.</p>
 <div class="dynheader">
@@ -503,9 +505,9 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIServicoOrdensServico.html#ab886bf15f887eee57cdf359e27e05801">IServicoOrdensServico</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00299">299</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00308">308</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00172">ServicoOrdensServicoBody::query()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00172">ServicoOrdensServicoBody::query()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -544,9 +546,9 @@ Grafo de chamadas desta função:</div>
 
 <p>Implementa <a class="el" href="classIServicoOrdensServico.html#ad3aa74340b49d06120e63fcec190300b">IServicoOrdensServico</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00287">287</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00296">296</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00172">ServicoOrdensServicoBody::query()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00172">ServicoOrdensServicoBody::query()</a>.</p>
 
 <p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00263">unit_ServicoOrdensServico_pendingSla()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00243">unit_ServicoOrdensServico_queryAlertas()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00166">unit_ServicoOrdensServico_queryHistorico()</a>.</p>
 <div class="dynheader">
@@ -597,9 +599,9 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIServicoOrdensServico.html#a1e7cee35c13aa0ec8e8462a73f9e7387">IServicoOrdensServico</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00279">279</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00288">288</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00088">ServicoOrdensServicoBody::record()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00088">ServicoOrdensServicoBody::record()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -643,11 +645,11 @@ Grafo de chamadas desta função:</div>
 
 <p>Implementa <a class="el" href="classIServicoOrdensServico.html#aec7d0f69932132d9d344b6bebc33b5bf">IServicoOrdensServico</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00275">275</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00284">284</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00088">ServicoOrdensServicoBody::record()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00088">ServicoOrdensServicoBody::record()</a>.</p>
 
-<p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00214">unit_ServicoOrdensServico_generatePendingAlerts()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00243">unit_ServicoOrdensServico_queryAlertas()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00166">unit_ServicoOrdensServico_queryHistorico()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00071">unit_ServicoOrdensServico_record()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00116">unit_ServicoOrdensServico_recordLote()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00143">unit_ServicoOrdensServico_resolutionTime()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00189">unit_ServicoOrdensServico_slaPercentage()</a>.</p>
+<p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00214">unit_ServicoOrdensServico_generatePendingAlerts()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00243">unit_ServicoOrdensServico_queryAlertas()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00166">unit_ServicoOrdensServico_queryHistorico()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00071">unit_ServicoOrdensServico_record()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00116">unit_ServicoOrdensServico_recordLote()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00143">unit_ServicoOrdensServico_resolutionTime()</a>, <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00285">unit_ServicoOrdensServico_setSlaHours()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00189">unit_ServicoOrdensServico_slaPercentage()</a>.</p>
 <div class="dynheader">
 Grafo de chamadas desta função:</div>
 <div class="dyncontent">
@@ -696,9 +698,9 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIServicoOrdensServico.html#a1912ee5f0e51de8a7475c1d0bb33358f">IServicoOrdensServico</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00283">283</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00292">292</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00119">ServicoOrdensServicoBody::resolutionTime()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00119">ServicoOrdensServicoBody::resolutionTime()</a>.</p>
 
 <p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00143">unit_ServicoOrdensServico_resolutionTime()</a>.</p>
 <div class="dynheader">
@@ -710,6 +712,98 @@ Grafo de chamadas desta função:</div>
 Este é o diagrama das funções que utilizam esta função:</div>
 <div class="dyncontent">
 <div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classServicoOrdensServico_aac506bf6429fcb5baef917fa9acfc34f_icgraph.svg" width="100%" height="300"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="a514d270f92ada3add03385f609196a5e" name="a514d270f92ada3add03385f609196a5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a514d270f92ada3add03385f609196a5e">&#9670;&#160;</a></span>setSlaHours()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ServicoOrdensServico::setSlaHours </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>horas</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p></p>
+<p>Ajusta o prazo do SLA usado para decidir entre "Concluida" e "Concluida com Atraso" (Sprint 10: a regra é escolhida pela aplicação, veja <a class="el" href="classFrameworkUrbanFix.html" title="Framework do UrbanFix: dono do fluxo de inicialização (Template Method por CRTP).">FrameworkUrbanFix</a>). Entrada: horas (&gt; 0). Saída: true se aceitou; false se horas &lt;= 0 (o prazo não muda).    </p>
+
+<p>Implementa <a class="el" href="classIServicoOrdensServico.html#a74e6a0b8266867e636ffb4448e424491">IServicoOrdensServico</a>.</p>
+
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00316">316</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00257">ServicoOrdensServicoBody::setSlaHours()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00285">unit_ServicoOrdensServico_setSlaHours()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00303">unit_ServicoOrdensServico_slaHours()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classServicoOrdensServico_a514d270f92ada3add03385f609196a5e_cgraph.svg" width="419" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classServicoOrdensServico_a514d270f92ada3add03385f609196a5e_icgraph.svg" width="100%" height="394"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+</div>
+
+</div>
+</div>
+<a id="ae83b6a478f2c78dd10ca1a071847706c" name="ae83b6a478f2c78dd10ca1a071847706c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae83b6a478f2c78dd10ca1a071847706c">&#9670;&#160;</a></span>slaHours()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int ServicoOrdensServico::slaHours </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p></p>
+<p>Entradas: nenhuma. Saída: prazo do SLA em horas (48 se nunca foi ajustado).    </p>
+
+<p>Implementa <a class="el" href="classIServicoOrdensServico.html#a6eb4e1804ba7321fb646bcf33986c8eb">IServicoOrdensServico</a>.</p>
+
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00318">318</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00263">ServicoOrdensServicoBody::slaHours()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00285">unit_ServicoOrdensServico_setSlaHours()</a> e <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00303">unit_ServicoOrdensServico_slaHours()</a>.</p>
+<div class="dynheader">
+Grafo de chamadas desta função:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="classServicoOrdensServico_ae83b6a478f2c78dd10ca1a071847706c_cgraph.svg" width="419" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Este é o diagrama das funções que utilizam esta função:</div>
+<div class="dyncontent">
+<div class="center"><div class="zoom"><iframe scrolling="no" loading="lazy" frameborder="0" src="classServicoOrdensServico_ae83b6a478f2c78dd10ca1a071847706c_icgraph.svg" width="100%" height="394"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 
 </div>
@@ -749,9 +843,9 @@ Este é o diagrama das funções que utilizam esta função:</div>
 
 <p>Implementa <a class="el" href="classIServicoOrdensServico.html#af87b0d57001fcd8d50e07b252e081087">IServicoOrdensServico</a>.</p>
 
-<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00291">291</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
+<p class="definition">Definido na linha <a class="el" href="servico__ordens__servico_8cpp_source.html#l00300">300</a> do ficheiro <a class="el" href="servico__ordens__servico_8cpp_source.html">servico_ordens_servico.cpp</a>.</p>
 
-<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00267">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00178">ServicoOrdensServicoBody::slaPercentage()</a>.</p>
+<p class="reference">Referências <a class="el" href="servico__ordens__servico_8cpp_source.html#l00276">corpo()</a> e <a class="el" href="servico__ordens__servico_8cpp_source.html#l00178">ServicoOrdensServicoBody::slaPercentage()</a>.</p>
 
 <p class="reference">Referenciado por <a class="el" href="unit__ServicoOrdensServico_8cpp_source.html#l00189">unit_ServicoOrdensServico_slaPercentage()</a>.</p>
 <div class="dynheader">

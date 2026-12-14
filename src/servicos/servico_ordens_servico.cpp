@@ -9,7 +9,7 @@
 // ------------------------------------------------------------------ corpo (ServicoOrdensServicoBody)
 
 // Construtor padrão.
-ServicoOrdensServicoBody::ServicoOrdensServicoBody() : ServicoBody() {}
+ServicoOrdensServicoBody::ServicoOrdensServicoBody() : ServicoBody(), horasSla_(Sla::HORAS) {}
 
 // Destrutor.
 ServicoOrdensServicoBody::~ServicoOrdensServicoBody() {}
@@ -62,7 +62,7 @@ bool ServicoOrdensServicoBody::prepare(const Usuario& equipe, int idOc, const Ex
 
     std::time_t abertura, prazo;
     oc->details().limitTime(0, abertura);
-    oc->details().limitTime(Sla::HORAS, prazo);
+    oc->details().limitTime(horasSla_, prazo);
     if (quando < abertura) return false;
 
     // situação final decidida pelo serviço
@@ -253,6 +253,15 @@ bool ServicoOrdensServicoBody::pendingSla(int idPendencia, PendenciaSLA& pendenc
     return true;
 }
 
+// Prazo do SLA escolhido pela aplicação (Sprint 10).
+bool ServicoOrdensServicoBody::setSlaHours(int horas) {
+    if (horas <= 0) return false;
+    horasSla_ = horas;
+    return true;
+}
+
+int ServicoOrdensServicoBody::slaHours() const { return horasSla_; }
+
 // ------------------------------------------------------------------ handle (ServicoOrdensServico)
 
 // Construtor padrão: troca o corpo de Servico pelo ServicoOrdensServicoBody.
@@ -303,3 +312,7 @@ Colecao<Alerta> ServicoOrdensServico::query(const FiltroAlerta& f, int idSessao)
 bool ServicoOrdensServico::pendingSla(int idPendencia, PendenciaSLA& pendencia, int idSessao) const {
     return corpo()->pendingSla(idPendencia, pendencia, idSessao);
 }
+
+bool ServicoOrdensServico::setSlaHours(int horas) { return corpo()->setSlaHours(horas); }
+
+int ServicoOrdensServico::slaHours() const { return corpo()->slaHours(); }

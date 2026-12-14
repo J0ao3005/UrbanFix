@@ -15,5 +15,8 @@ var classServicoOrdensServicoBody =
     [ "record", "classServicoOrdensServicoBody.html#a5c460b245440d46ecb352faaf5ccddd3", null ],
     [ "record", "classServicoOrdensServicoBody.html#a69268812e207aed29cdafc5bea14dd06", null ],
     [ "resolutionTime", "classServicoOrdensServicoBody.html#aec2225af6b512ede2facd0ce206add45", null ],
-    [ "slaPercentage", "classServicoOrdensServicoBody.html#a9c69cb80978c71f43d213037751173c3", null ]
+    [ "setSlaHours", "classServicoOrdensServicoBody.html#aa51a34492d9f24f9ec88697fcc57d88c", null ],
+    [ "slaHours", "classServicoOrdensServicoBody.html#a8b1dd7f8542b5bf228d1938974d17879", null ],
+    [ "slaPercentage", "classServicoOrdensServicoBody.html#a9c69cb80978c71f43d213037751173c3", null ],
+    [ "horasSla_", "classServicoOrdensServicoBody.html#a095d452774fbe7aa4b263f1c0616accb", null ]
 ];

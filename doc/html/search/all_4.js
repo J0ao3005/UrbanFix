@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['8_0',['8',['../index.html#autotoc_md16',1,'Design Patterns (Sprints 5 a 8)'],['../index.html',1,'UrbanFix — Sprints 3 a 8']]],
-  ['8_20—_20idioma_20handle_20body_20bridge_1',['Sprint 8 — Idioma Handle-Body (Bridge)',['../index.html#autotoc_md2',1,'']]]
+  ['7_20—_20arquitetura_20em_20camadas_3a_20componentização_20fábricas_0',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md13',1,'']]]
 ];

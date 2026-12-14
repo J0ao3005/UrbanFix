@@ -15,6 +15,8 @@ void unit_Repositorio_executions(void);
 void unit_Repositorio_pendingSlas(void);
 void unit_Repositorio_alerts(void);
 void unit_Repositorio_addUser(void);
+void unit_Repositorio_setStorage(void);
+void unit_Repositorio_storage(void);
 void unit_Repositorio_addOccurrence(void);
 void unit_Repositorio_updateOccurrenceStatus(void);
 void unit_Repositorio_addExecution(void);

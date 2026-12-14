@@ -282,6 +282,31 @@ void unit_ServicoOrdensServico_pendingSla(void) {
     assert(!s.pendingSla(idPend, intacta, 999999));                        // sessão inexistente
 }
 
+void unit_ServicoOrdensServico_setSlaHours(void) {
+    CenarioTeste c;
+    ServicoOrdensServico s;
+    int id = s.add(c.sCarlos);
+    assert(!s.setSlaHours(0) && !s.setSlaHours(-5) && s.slaHours() == Sla::HORAS);  // recusa e mantém
+
+    // aberta 13/10 10:15 e executada 15/10 11:15 = 49 h depois
+    int a = abrir(c.joao, "Rua A", Data(2026, 10, 13), "10:15", 2);
+    assert(s.record(a, ExecucaoOS(a, SituacaoExecucao::CONCLUIDA, "f.jpg", Data(2026, 10, 15), "11:15"), id));
+    assert(repositorio().findExecution(a)->status() == SituacaoExecucao::CONCLUIDA_ATRASO);  // 49 h > 48 h
+
+    // com prazo de 72 h a mesma execução fica dentro do SLA
+    assert(s.setSlaHours(72) && s.slaHours() == 72);
+    int b = abrir(c.joao, "Rua B", Data(2026, 10, 13), "10:15", 2);
+    assert(s.record(b, ExecucaoOS(b, SituacaoExecucao::CONCLUIDA, "f.jpg", Data(2026, 10, 15), "11:15"), id));
+    assert(repositorio().findExecution(b)->status() == SituacaoExecucao::CONCLUIDA);
+}
+
+void unit_ServicoOrdensServico_slaHours(void) {
+    ServicoOrdensServico s;
+    assert(s.slaHours() == 48);  // padrão do DER
+    s.setSlaHours(24);
+    assert(s.slaHours() == 24);
+}
+
 void run_unit_tests_ServicoOrdensServico(void) {
     unit_ServicoOrdensServico_constructor();
     unit_ServicoOrdensServico_destructor();
@@ -294,5 +319,7 @@ void run_unit_tests_ServicoOrdensServico(void) {
     unit_ServicoOrdensServico_generatePendingAlerts();
     unit_ServicoOrdensServico_queryAlertas();
     unit_ServicoOrdensServico_pendingSla();
-    aprovado("ServicoOrdensServico", 11);
+    unit_ServicoOrdensServico_setSlaHours();
+    unit_ServicoOrdensServico_slaHours();
+    aprovado("ServicoOrdensServico", 13);
 }

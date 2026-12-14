@@ -1,0 +1,36 @@
+<map id="dados/src/acesso_dados_sqlite.cpp" name="dados/src/acesso_dados_sqlite.cpp">
+<area shape="rect" id="Node000001" title="AcessoDadosSqlite e as funções exportadas pela DLL UrbanFixDados." alt="" coords="312,5,490,50"/>
+<area shape="rect" id="Node000002" href="$acesso__dados__sqlite_8h.html" title="Implementação de IAcessoDados com SQLite (só existe dentro da DLL UrbanFixDados)." alt="" coords="82,98,250,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="337,52,219,95,217,90,340,49"/>
+<area shape="rect" id="Node000009" href="$conexao__banco_8h.html" title="SINGLETON da conexão com o banco SQLite (componente UrbanFixDados)." alt="" coords="498,249,632,277"/>
+<area shape="poly" id="edge16_Node000001_Node000009" title=" " alt="" coords="443,48,475,69,503,96,525,131,542,168,562,235,557,233,537,170,520,133,499,100,472,73,443,53"/>
+<area shape="rect" id="Node000012" href="$fabrica__acesso__dados_8h.html" title="Fronteira pública do componente de ACESSO A DADOS (UrbanFixDados)." alt="" coords="313,98,489,126"/>
+<area shape="poly" id="edge17_Node000001_Node000012" title=" " alt="" coords="402,48,403,84,398,81,399,53"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="78,325,137,353"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="139,128,110,148,73,175,38,210,11,250,8,261,9,271,21,290,41,306,66,320,61,322,38,310,17,293,4,273,3,261,6,248,34,206,69,171,107,143,142,124"/>
+<area shape="rect" id="Node000004" href="$i__acesso__dados_8h.html" title="Contrato entre a camada de negócio e o componente de acesso a dados (Sprint 10)." alt="" coords="21,249,156,277"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="153,129,123,175,99,235,94,233,118,172,156,124"/>
+<area shape="rect" id="Node000006" href="$mapeadores__sql_8h.html" title="DATA MAPPERS em SQLite: um por tabela, todos sobre a mesma base genérica." alt="" coords="177,174,318,201"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="181,124,225,163,219,164,180,129"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="94,275,103,310,98,309,91,280"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="178,325,240,353"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="111,275,177,316,172,318,109,280"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="239,201,171,279,133,316,130,312,167,275,234,203"/>
+<area shape="poly" id="edge15_Node000006_Node000004" title=" " alt="" coords="217,204,132,245,129,240,221,200"/>
+<area shape="poly" id="edge8_Node000006_Node000005" title=" " alt="" coords="246,200,218,311,214,309,242,203"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="282,249,373,277"/>
+<area shape="poly" id="edge9_Node000006_Node000007" title=" " alt="" coords="262,199,305,239,299,239,261,204"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="397,249,474,277"/>
+<area shape="poly" id="edge10_Node000006_Node000008" title=" " alt="" coords="281,199,391,243,385,244,281,205"/>
+<area shape="poly" id="edge11_Node000006_Node000009" title=" " alt="" coords="305,199,495,244,490,246,304,205"/>
+<area shape="poly" id="edge12_Node000009_Node000003" title=" " alt="" coords="494,276,486,280,326,302,167,328,153,330,152,325,166,322,325,297,486,274,500,275"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="449,325,563,353"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="557,276,527,315,525,310,552,279"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="587,325,657,353"/>
+<area shape="poly" id="edge14_Node000009_Node000011" title=" " alt="" coords="576,275,605,314,600,312,574,280"/>
+<area shape="poly" id="edge20_Node000012_Node000004" title=" " alt="" coords="310,124,238,144,201,158,166,176,132,205,106,238,102,235,128,202,163,171,199,153,237,138,314,121"/>
+<area shape="rect" id="Node000013" href="$urbanfix__dados__global_8h.html" title="Macro de exportação do componente de acesso a dados (UrbanFixDados)." alt="" coords="606,174,785,201"/>
+<area shape="poly" id="edge18_Node000012_Node000013" title=" " alt="" coords="454,124,630,169,625,170,454,129"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="656,249,786,277"/>
+<area shape="poly" id="edge19_Node000013_Node000014" title=" " alt="" coords="701,200,714,236,709,233,699,204"/>
+</map>

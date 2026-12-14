@@ -1,4 +1,4 @@
-# UrbanFix - arquitetura em camadas e componente (Sprint 7)
+# UrbanFix - arquitetura em camadas e componente (Sprints 7 a 10)
 #   Linux/macOS: make            Windows (MinGW): mingw32-make
 #
 # COMPONENTE: as camadas de domínio, persistência e serviços são compiladas UMA vez
@@ -16,8 +16,9 @@
 #   bin/urbanfix          produto            (src/main.cpp)
 #   bin/funcional_tests   testes funcionais  (test/funcional/main.cpp)
 #   bin/unit_tests        testes unitários   (test/unit/main.cpp)
+#   bin/bdd_tests         cenários BDD funcionais (test/bdd, cenários em test/bdd/features/*.feature)
 #
-# A arquitetura Qt/DLL (core, gui, tests) é compilada pelo qmake com OUTRO nome de
+# A arquitetura Qt (exe + 3 DLLs: dados, core, gui; e os QTest) é compilada pelo qmake com OUTRO nome de
 # Makefile, para não sobrescrever este:  qmake -o Makefile.qt Urbanfix.pro
 
 CXX      ?= g++
@@ -28,14 +29,16 @@ ifeq ($(OS),Windows_NT)
   EXE := .exe
   RUN_UNIT := bin\unit_tests.exe
   RUN_FUNC := bin\funcional_tests.exe
+  RUN_BDD := bin\bdd_tests.exe
   RMF := del /Q
   LIMPAR := bin\*.o bin\*.d bin\*.a bin\*.exe
 else
   EXE :=
   RUN_UNIT := ./bin/unit_tests
   RUN_FUNC := ./bin/funcional_tests
+  RUN_BDD := ./bin/bdd_tests
   RMF := rm -f
-  LIMPAR := bin/*.o bin/*.d bin/*.a bin/urbanfix bin/funcional_tests bin/unit_tests
+  LIMPAR := bin/*.o bin/*.d bin/*.a bin/urbanfix bin/funcional_tests bin/unit_tests bin/bdd_tests
 endif
 
 # ---------------------------------------------------------------- caminhos por camada
@@ -47,7 +50,9 @@ INC_APRESENTACAO := $(INC_API)
 # testes funcionais: só a API (+ persistência como oráculo de verificação, nunca os serviços concretos)
 INC_FUNCIONAL    := $(INC_API) -Isrc/persistencia
 # testes unitários: testam cada classe concreta, então enxergam todas as camadas
-INC_UNIT         := $(INC_SERVICOS)
+INC_UNIT         := $(INC_SERVICOS) -Itest/apoio
+# cenários BDD: nível funcional, só a API (+ o dublê de banco em memória)
+INC_BDD          := $(INC_FUNCIONAL) -Itest/apoio -Itest/bdd
 
 # ---------------------------------------------------------------- componente
 DOMINIO_SRC      := $(wildcard src/dominio/*.cpp)
@@ -60,8 +65,9 @@ LIB := bin/libUrbanFix.a
 
 FUNC_SRC := $(wildcard test/funcional/*.cpp)
 UNIT_SRC := $(wildcard test/unit/*.cpp)
+BDD_SRC  := $(wildcard test/bdd/*.cpp)
 
-all: $(LIB) bin/urbanfix$(EXE) bin/funcional_tests$(EXE) bin/unit_tests$(EXE)
+all: $(LIB) bin/urbanfix$(EXE) bin/funcional_tests$(EXE) bin/unit_tests$(EXE) bin/bdd_tests$(EXE)
 
 lib: $(LIB)
 
@@ -87,17 +93,23 @@ bin/funcional_tests$(EXE): $(FUNC_SRC) $(wildcard test/funcional/*.h) $(LIB)
 bin/unit_tests$(EXE): $(UNIT_SRC) $(wildcard test/unit/*.h) $(LIB)
 	$(CXX) $(CXXFLAGS) $(INC_UNIT) $(UNIT_SRC) -Lbin -lUrbanFix -o $@
 
+bin/bdd_tests$(EXE): $(BDD_SRC) $(wildcard test/bdd/*.h test/apoio/*.h) $(LIB)
+	$(CXX) $(CXXFLAGS) $(INC_BDD) $(BDD_SRC) -Lbin -lUrbanFix -o $@
+
 unit: bin/unit_tests$(EXE)
 	$(RUN_UNIT)
 
 funcional: bin/funcional_tests$(EXE)
 	$(RUN_FUNC)
 
-test: unit funcional
+bdd: bin/bdd_tests$(EXE)
+	$(RUN_BDD)
+
+test: unit funcional bdd
 
 clean:
 	-$(RMF) $(LIMPAR)
 
-.PHONY: all lib unit funcional test clean
+.PHONY: all lib unit funcional bdd test clean
 
 -include $(LIB_OBJ:.o=.d)

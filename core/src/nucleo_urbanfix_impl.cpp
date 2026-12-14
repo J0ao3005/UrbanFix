@@ -1,3 +1,11 @@
+/**
+ * \file nucleo_urbanfix_impl.cpp
+ * \brief Implementação da fachada INucleoUrbanFix (DLL UrbanFixCore, lógica de negócio).
+ *
+ * Adapta os DTOs da fronteira da DLL para a API do componente (serviços, fábrica e
+ * repositório). Recebe por injeção o acesso a dados e as regras (Sprint 10).
+ */
+
 #include "../include/i_nucleo_urbanfix.h"
 
 #include <map>
@@ -25,6 +33,11 @@
 #include "sessao.h"
 #include "usuario.h"
 #include "utilitarios.h"
+#include "handle_body.h"
+#include "handle_body_apoio.h"
+#include "i_acesso_dados.h"
+#include "sistema_composto.h"
+#include "sistema_equipe.h"
 
 namespace {
 
@@ -106,36 +119,82 @@ struct SessaoHandles {
     int idOrdens = 0;
 };
 
-class NucleoUrbanFixImpl final : public INucleoUrbanFix {
+// Body (Sprint 8): guarda os dados da fachada e faz o trabalho.
+// Sprint 10: recebe por INJEÇÃO o acesso a dados e as regras escolhidas pela aplicação.
+class NucleoUrbanFixImplBody : public Body {
 public:
-    NucleoUrbanFixImpl()
+    // Corpo padrão (usado pelo Handle<T>): só memória e regras padrão.
+    NucleoUrbanFixImplBody() : NucleoUrbanFixImplBody(nullptr, ConfiguracaoRegras()) {}
+
+    NucleoUrbanFixImplBody(IAcessoDados* dados, const ConfiguracaoRegras& regras)
         : fabrica_(criarFabricaUrbanFix())
-        , regraCapacidade_(fabrica_->criarRegraCapacidadeEquipe(5, 1))
+        , regras_(regras)
+        , regraCapacidade_(fabrica_->criarRegraCapacidadeEquipe(regras.maxAtivasPorEquipe,
+                                                                regras.maxPesadosPorDia))
         , servicoUsuarios_(fabrica_->criarServicoUsuarios())
         , servicoOcorrencias_(fabrica_->criarServicoOcorrencias())
         , servicoOrdens_(fabrica_->criarServicoOrdensServico())
+        , dados_(nullptr)
         , proximoIdSessaoFachada_(1)
     {
         servicoOcorrencias_.add(regraCapacidade_);
+        servicoOrdens_.setSlaHours(regras.prazoSlaHoras);
+        // injeção do acesso a dados no repositório (o singleton carrega o que está no banco)
+        if (dados && repositorio().setStorage(dados)) dados_ = dados;
     }
 
-    ~NucleoUrbanFixImpl() override {
+    ~NucleoUrbanFixImplBody() {
         limparSessoes();
+        // devolve o repositório ao modo memória se o banco injetado ainda for o deste núcleo
+        if (dados_ && repositorio().storage() == dados_) repositorio().setStorage(nullptr);
     }
 
-    std::string versaoNucleo() const override {
+    std::string descricaoArmazenamento() const {
+        return dados_ ? dados_->descricao() : std::string("Memoria (sem banco)");
+    }
+
+    ConfiguracaoRegras regras() const { return regras_; }
+
+    // Composite: raiz (município) -> regional -> uma folha por equipe de campo. O valor de
+    // cada nó é calculado pela recursão do padrão (o composto soma os filhos).
+    std::vector<DtoNoSistema> consultarSistemas() const {
+        SistemaComposto municipio("Prefeitura de Ouro Preto");
+        SistemaComposto infraestrutura("Zeladoria urbana");
+        municipio.add(infraestrutura);
+
+        std::vector<std::unique_ptr<SistemaEquipe>> equipes;
+        std::vector<int> vistas;
+        for (const auto& u : repositorio().users()) {
+            if (u.role() != Papel::EQUIPE_CAMPO) continue;
+            bool repetida = false;
+            for (int id : vistas) repetida = repetida || id == u.teamId();
+            if (repetida) continue;  // uma folha por equipe (não conta duas vezes)
+            vistas.push_back(u.teamId());
+            equipes.push_back(std::make_unique<SistemaEquipe>(
+                "Equipe " + std::to_string(u.teamId()) + " - " + u.name(), u.teamId()));
+            infraestrutura.add(*equipes.back());
+        }
+
+        std::vector<DtoNoSistema> nos;
+        nos.push_back(no(municipio, 0, true));
+        nos.push_back(no(infraestrutura, 1, true));
+        for (const auto& e : equipes) nos.push_back(no(*e, 2, false));
+        return nos;
+    }
+
+    std::string versaoNucleo() const {
         const IRepositorio& repo = repositorio();
         const int total = static_cast<int>(repo.occurrences().size());
-        return "UrbanFixCore DLL v1.2 | Usuarios: " +
+        return "UrbanFixCore DLL v2.0 | Usuarios: " +
                std::to_string(repo.users().size()) +
                " | Ocorrencias: " + std::to_string(total);
     }
 
-    int totalOcorrencias() const override {
+    int totalOcorrencias() const {
         return static_cast<int>(repositorio().occurrences().size());
     }
 
-    void inicializarDadosIniciais() override {
+    void inicializarDadosIniciais() {
         IRepositorio& repo = repositorio();
         if (!repo.users().empty()) {
             return;
@@ -158,12 +217,12 @@ public:
             DadosUsuario("Joao Cidadao", Data(1998, 7, 15), "Comunidade", Papel::CIDADAO, 0)));
     }
 
-    void resetarEstado() override {
+    void resetarEstado() {
         limparSessoes();
         repositorio().clear();
     }
 
-    int abrirSessao(int idUsuario) override {
+    int abrirSessao(int idUsuario) {
         const Usuario* encontrado = repositorio().findUser(idUsuario);
         if (!encontrado) {
             return 0;
@@ -181,7 +240,7 @@ public:
         return idFachada;
     }
 
-    int abrirSessaoSistema() override {
+    int abrirSessaoSistema() {
         IRepositorio& repo = repositorio();
         for (const auto& u : repo.users()) {
             if (u.role() == Papel::SISTEMA) {
@@ -197,7 +256,7 @@ public:
 
     bool registrarUsuario(const DtoDadosUsuario& dados,
                           DtoUsuario& criado,
-                          int idSessao) override {
+                          int idSessao) {
         const auto it = sessoes_.find(idSessao);
         if (it == sessoes_.end()) {
             return false;
@@ -219,7 +278,7 @@ public:
         return true;
     }
 
-    std::vector<DtoUsuario> listarUsuarios() const override {
+    std::vector<DtoUsuario> listarUsuarios() const {
         std::vector<DtoUsuario> resultado;
         const auto& usuarios = repositorio().users();
         resultado.reserve(usuarios.size());
@@ -231,7 +290,7 @@ public:
 
     bool registrarOcorrencia(const DtoDadosOcorrencia& dados,
                              DtoOcorrencia& criada,
-                             int idSessao) override {
+                             int idSessao) {
         const auto it = sessoes_.find(idSessao);
         if (it == sessoes_.end()) {
             return false;
@@ -260,7 +319,7 @@ public:
                                                     const std::string& dataFim,
                                                     const std::string& situacao,
                                                     int idEquipe,
-                                                    int idSessao) override {
+                                                    int idSessao) {
         std::vector<DtoOcorrencia> resultado;
         const auto it = sessoes_.find(idSessao);
         if (it == sessoes_.end()) {
@@ -282,7 +341,7 @@ public:
     }
 
     std::vector<DtoOcorrencia> listarFilaPendenteEquipe(int idEquipe,
-                                                        int idSessao) const override {
+                                                        int idSessao) const {
         std::vector<DtoOcorrencia> resultado;
         const auto it = sessoes_.find(idSessao);
         if (it == sessoes_.end()) {
@@ -299,7 +358,7 @@ public:
 
     bool registrarExecucaoOS(int protocoloOcorrencia,
                              const DtoExecucaoOS& execucao,
-                             int idSessao) override {
+                             int idSessao) {
         const auto it = sessoes_.find(idSessao);
         if (it == sessoes_.end()) {
             return false;
@@ -317,7 +376,7 @@ public:
 
     bool tempoResolucaoMinutos(int protocoloOcorrencia,
                                int& minutos,
-                               int idSessao) const override {
+                               int idSessao) const {
         const auto it = sessoes_.find(idSessao);
         if (it == sessoes_.end()) {
             return false;
@@ -329,7 +388,7 @@ public:
                                                     const std::string& dataFim,
                                                     int idCidadao,
                                                     int idEquipe,
-                                                    int idSessao) override {
+                                                    int idSessao) {
         std::vector<DtoExecucaoOS> resultado;
         const auto it = sessoes_.find(idSessao);
         if (it == sessoes_.end()) {
@@ -355,7 +414,7 @@ public:
                        int idCidadao,
                        int idEquipe,
                        double& percentual,
-                       int idSessao) override {
+                       int idSessao) {
         const auto it = sessoes_.find(idSessao);
         if (it == sessoes_.end()) {
             return false;
@@ -370,7 +429,7 @@ public:
         return servicoOrdens_.slaPercentage(filtro, percentual, it->second.idOrdens);
     }
 
-    bool gerarAlertasPendencia(int idSessaoSistema) override {
+    bool gerarAlertasPendencia(int idSessaoSistema) {
         const auto it = sessoes_.find(idSessaoSistema);
         if (it == sessoes_.end()) {
             return false;
@@ -378,7 +437,7 @@ public:
         return servicoOrdens_.generatePendingAlerts(it->second.idOrdens);
     }
 
-    std::vector<DtoAlerta> consultarAlertas(int idSessao) override {
+    std::vector<DtoAlerta> consultarAlertas(int idSessao) {
         std::vector<DtoAlerta> resultado;
         const auto it = sessoes_.find(idSessao);
         if (it == sessoes_.end()) {
@@ -395,6 +454,15 @@ public:
     }
 
 private:
+    static DtoNoSistema no(const Sistema& sistema, int nivel, bool composto) {
+        DtoNoSistema dto;
+        dto.nome = sistema.getName();
+        dto.nivel = nivel;
+        dto.ocorrenciasAtivas = sistema.getValue();
+        dto.composto = composto;
+        return dto;
+    }
+
     void limparSessoes() {
         for (const auto& par : sessoes_) {
             servicoUsuarios_.remove(par.second.idUsuarios);
@@ -406,18 +474,139 @@ private:
 
     // Fábrica abstrata do componente (Sprint 7): dona dos serviços e da regra abaixo.
     std::unique_ptr<IFabricaUrbanFix> fabrica_;
+    ConfiguracaoRegras regras_;
     Regra<DadosOcorrencia>& regraCapacidade_;
     IServicoUsuarios& servicoUsuarios_;
     IServicoOcorrencias& servicoOcorrencias_;
     IServicoOrdensServico& servicoOrdens_;
+    IAcessoDados* dados_;  // acesso a dados injetado (não pertence ao núcleo)
     std::map<int, SessaoHandles> sessoes_;
     int proximoIdSessaoFachada_;
+};
+
+// Handle (Sprint 8): implementa a interface da DLL e delega ao body. O Handle<T> do
+// professor cria o body (new T) e o destrói junto com a última referência.
+class NucleoUrbanFixImpl final : public INucleoUrbanFix, public Handle<NucleoUrbanFixImplBody> {
+public:
+    NucleoUrbanFixImpl() = default;
+    // Injeção (Sprint 10): troca o corpo padrão pelo corpo com o banco e as regras recebidos.
+    NucleoUrbanFixImpl(IAcessoDados* dados, const ConfiguracaoRegras& regras) {
+        trocarCorpo(pImpl_, new NucleoUrbanFixImplBody(dados, regras));
+    }
+    // As sessões abertas pertencem a uma única fachada: cópia proibida, como nos serviços.
+    NucleoUrbanFixImpl(const NucleoUrbanFixImpl&) = delete;
+    NucleoUrbanFixImpl& operator=(const NucleoUrbanFixImpl&) = delete;
+
+    std::string versaoNucleo() const override {
+        return pImpl_->versaoNucleo();
+    }
+
+    int totalOcorrencias() const override {
+        return pImpl_->totalOcorrencias();
+    }
+
+    void inicializarDadosIniciais() override {
+        pImpl_->inicializarDadosIniciais();
+    }
+
+    void resetarEstado() override {
+        pImpl_->resetarEstado();
+    }
+
+    int abrirSessao(int idUsuario) override {
+        return pImpl_->abrirSessao(idUsuario);
+    }
+
+    int abrirSessaoSistema() override {
+        return pImpl_->abrirSessaoSistema();
+    }
+
+    bool registrarUsuario(const DtoDadosUsuario& dados,
+                          DtoUsuario& criado,
+                          int idSessao) override {
+        return pImpl_->registrarUsuario(dados, criado, idSessao);
+    }
+
+    std::vector<DtoUsuario> listarUsuarios() const override {
+        return pImpl_->listarUsuarios();
+    }
+
+    bool registrarOcorrencia(const DtoDadosOcorrencia& dados,
+                             DtoOcorrencia& criada,
+                             int idSessao) override {
+        return pImpl_->registrarOcorrencia(dados, criada, idSessao);
+    }
+
+    std::vector<DtoOcorrencia> consultarOcorrencias(const std::string& dataInicio,
+                                                    const std::string& dataFim,
+                                                    const std::string& situacao,
+                                                    int idEquipe,
+                                                    int idSessao) override {
+        return pImpl_->consultarOcorrencias(dataInicio, dataFim, situacao, idEquipe, idSessao);
+    }
+
+    std::vector<DtoOcorrencia> listarFilaPendenteEquipe(int idEquipe,
+                                                        int idSessao) const override {
+        return pImpl_->listarFilaPendenteEquipe(idEquipe, idSessao);
+    }
+
+    bool registrarExecucaoOS(int protocoloOcorrencia,
+                             const DtoExecucaoOS& execucao,
+                             int idSessao) override {
+        return pImpl_->registrarExecucaoOS(protocoloOcorrencia, execucao, idSessao);
+    }
+
+    bool tempoResolucaoMinutos(int protocoloOcorrencia,
+                               int& minutos,
+                               int idSessao) const override {
+        return pImpl_->tempoResolucaoMinutos(protocoloOcorrencia, minutos, idSessao);
+    }
+
+    std::vector<DtoExecucaoOS> consultarHistoricoOS(const std::string& dataInicio,
+                                                    const std::string& dataFim,
+                                                    int idCidadao,
+                                                    int idEquipe,
+                                                    int idSessao) override {
+        return pImpl_->consultarHistoricoOS(dataInicio, dataFim, idCidadao, idEquipe, idSessao);
+    }
+
+    bool percentualSLA(const std::string& dataInicio,
+                       const std::string& dataFim,
+                       int idCidadao,
+                       int idEquipe,
+                       double& percentual,
+                       int idSessao) override {
+        return pImpl_->percentualSLA(dataInicio, dataFim, idCidadao, idEquipe, percentual, idSessao);
+    }
+
+    bool gerarAlertasPendencia(int idSessaoSistema) override {
+        return pImpl_->gerarAlertasPendencia(idSessaoSistema);
+    }
+
+    std::vector<DtoAlerta> consultarAlertas(int idSessao) override {
+        return pImpl_->consultarAlertas(idSessao);
+    }
+
+    std::string descricaoArmazenamento() const override {
+        return pImpl_->descricaoArmazenamento();
+    }
+
+    ConfiguracaoRegras regras() const override { return pImpl_->regras(); }
+
+    std::vector<DtoNoSistema> consultarSistemas() const override {
+        return pImpl_->consultarSistemas();
+    }
 };
 
 } // namespace
 
 extern "C" URBANFIX_EXPORT INucleoUrbanFix* criarNucleoUrbanFix() {
     return new NucleoUrbanFixImpl();
+}
+
+extern "C" URBANFIX_EXPORT INucleoUrbanFix* criarNucleoUrbanFixCom(IAcessoDados* dados,
+                                                                   const ConfiguracaoRegras* regras) {
+    return new NucleoUrbanFixImpl(dados, regras ? *regras : ConfiguracaoRegras());
 }
 
 extern "C" URBANFIX_EXPORT void destruirNucleoUrbanFix(INucleoUrbanFix* instancia) {

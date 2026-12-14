@@ -47,7 +47,7 @@
   </g>
 </defs>
 <script type="application/ecmascript">
-var viewWidth = 777;
+var viewWidth = 1221;
 var viewHeight = 168;
 var sectionId = 'dynsection-1';
 </script>
@@ -59,17 +59,18 @@ var sectionId = 'dynsection-1';
 <g id="Node000001" class="node">
 <title>Node1</title>
 <g id="a_Node000001"><a xlink:title=" ">
-<polygon fill="#999999" stroke="#666666" points="621.88,-159.75 474.62,-159.75 474.62,-139 621.88,-139 621.88,-159.75"/>
-<text xml:space="preserve" text-anchor="middle" x="548.25" y="-146.25" font-family="Helvetica,sans-Serif" font-size="10.00">src/api/i_fabrica_urbanfix.h</text>
+<polygon fill="#999999" stroke="#666666" points="825.88,-159.75 678.62,-159.75 678.62,-139 825.88,-139 825.88,-159.75"/>
+<text xml:space="preserve" text-anchor="middle" x="752.25" y="-146.25" font-family="Helvetica,sans-Serif" font-size="10.00">src/api/i_fabrica_urbanfix.h</text>
 </a>
 </g>
 </g>
 <!-- Node2 -->
 <g id="Node000002" class="node">
 <title>Node2</title>
-<g id="a_Node000002"><a xlink:href="src_2main_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="392.38,-96.62 314.12,-96.62 314.12,-75.88 392.38,-75.88 392.38,-96.62"/>
-<text xml:space="preserve" text-anchor="middle" x="353.25" y="-83.12" font-family="Helvetica,sans-Serif" font-size="10.00">src/main.cpp</text>
+<g id="a_Node000002"><a xlink:href="nucleo__urbanfix__impl_8cpp.html" target="_top" xlink:title="Implementação da fachada INucleoUrbanFix (DLL UrbanFixCore, lógica de negócio).">
+<polygon fill="white" stroke="#666666" points="500.5,-103 366,-103 366,-69.5 500.5,-69.5 500.5,-103"/>
+<text xml:space="preserve" text-anchor="start" x="374" y="-89.5" font-family="Helvetica,sans-Serif" font-size="10.00">core/src/nucleo_urbanfix</text>
+<text xml:space="preserve" text-anchor="middle" x="433.25" y="-76.75" font-family="Helvetica,sans-Serif" font-size="10.00">_impl.cpp</text>
 </a>
 </g>
 </g>
@@ -77,18 +78,17 @@ var sectionId = 'dynsection-1';
 <g id="edge1_Node000001_Node000002" class="edge">
 <title>Node1&#45;&gt;Node2</title>
 <g id="a_edge1_Node000001_Node000002"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M505.09,-135.27C475.76,-126.31 436.12,-114.1 401.25,-103 395.32,-101.11 388.98,-99.06 382.93,-97.08"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="503.76,-138.52 514.34,-138.09 505.8,-131.83 503.76,-138.52"/>
+<path fill="none" stroke="#63b8ff" d="M686.6,-136.48C637.66,-127.52 569.21,-114.81 509.25,-103 506.47,-102.45 503.64,-101.89 500.78,-101.32"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="685.71,-139.87 696.17,-138.23 686.97,-132.99 685.71,-139.87"/>
 </a>
 </g>
 </g>
 <!-- Node3 -->
 <g id="Node000003" class="node">
 <title>Node3</title>
-<g id="a_Node000003"><a xlink:href="fabrica__urbanfix_8h.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="520.5,-103 410,-103 410,-69.5 520.5,-69.5 520.5,-103"/>
-<text xml:space="preserve" text-anchor="start" x="418" y="-89.5" font-family="Helvetica,sans-Serif" font-size="10.00">src/servicos/fabrica</text>
-<text xml:space="preserve" text-anchor="middle" x="465.25" y="-76.75" font-family="Helvetica,sans-Serif" font-size="10.00">_urbanfix.h</text>
+<g id="a_Node000003"><a xlink:href="src_2main_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="596.38,-96.62 518.12,-96.62 518.12,-75.88 596.38,-75.88 596.38,-96.62"/>
+<text xml:space="preserve" text-anchor="middle" x="557.25" y="-83.12" font-family="Helvetica,sans-Serif" font-size="10.00">src/main.cpp</text>
 </a>
 </g>
 </g>
@@ -96,138 +96,229 @@ var sectionId = 'dynsection-1';
 <g id="edge2_Node000001_Node000003" class="edge">
 <title>Node1&#45;&gt;Node3</title>
 <g id="a_edge2_Node000001_Node000003"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M525.99,-131.98C514,-123.15 499.25,-112.29 487.29,-103.48"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="523.57,-134.54 533.7,-137.66 527.72,-128.91 523.57,-134.54"/>
-</a>
-</g>
-</g>
-<!-- Node7 -->
-<g id="Node000007" class="node">
-<title>Node7</title>
-<g id="a_Node000007"><a xlink:href="unit__IFabricaUrbanFix_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="623.38,-33.5 473.12,-33.5 473.12,0 623.38,0 623.38,-33.5"/>
-<text xml:space="preserve" text-anchor="start" x="481.12" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">test/unit/unit_IFabricaUrban</text>
-<text xml:space="preserve" text-anchor="middle" x="548.25" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">Fix.cpp</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node7 -->
-<g id="edge9_Node000001_Node000007" class="edge">
-<title>Node1&#45;&gt;Node7</title>
-<g id="a_edge9_Node000001_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M548.25,-127.32C548.25,-101.17 548.25,-57.13 548.25,-33.63"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="544.75,-127.04 548.25,-137.04 551.75,-127.04 544.75,-127.04"/>
-</a>
-</g>
-</g>
-<!-- Node8 -->
-<g id="Node000008" class="node">
-<title>Node8</title>
-<g id="a_Node000008"><a xlink:href="unit__tests_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="769.12,-27.12 641.38,-27.12 641.38,-6.38 769.12,-6.38 769.12,-27.12"/>
-<text xml:space="preserve" text-anchor="middle" x="705.25" y="-13.62" font-family="Helvetica,sans-Serif" font-size="10.00">test/unit/unit_tests.cpp</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node8 -->
-<g id="edge10_Node000001_Node000008" class="edge">
-<title>Node1&#45;&gt;Node8</title>
-<g id="a_edge10_Node000001_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M558.79,-128.89C568.91,-111.59 585.54,-86.49 605.25,-69.5 627.17,-50.61 657.16,-36.27 678.58,-27.53"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="555.97,-126.76 554.11,-137.19 562.07,-130.2 555.97,-126.76"/>
-</a>
-</g>
-</g>
-<!-- Node9 -->
-<g id="Node000009" class="node">
-<title>Node9</title>
-<g id="a_Node000009"><a xlink:href="funcional__tests_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="744.62,-103 613.88,-103 613.88,-69.5 744.62,-69.5 744.62,-103"/>
-<text xml:space="preserve" text-anchor="start" x="621.88" y="-89.5" font-family="Helvetica,sans-Serif" font-size="10.00">test/funcional/funcional</text>
-<text xml:space="preserve" text-anchor="middle" x="679.25" y="-76.75" font-family="Helvetica,sans-Serif" font-size="10.00">_tests.cpp</text>
-</a>
-</g>
-</g>
-<!-- Node1&#45;&gt;Node9 -->
-<g id="edge8_Node000001_Node000009" class="edge">
-<title>Node1&#45;&gt;Node9</title>
-<g id="a_edge8_Node000001_Node000009"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M579.51,-133.79C599.06,-124.67 624.27,-112.9 644.46,-103.48"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="578.25,-130.51 570.67,-137.91 581.21,-136.86 578.25,-130.51"/>
+<path fill="none" stroke="#63b8ff" d="M709.09,-135.27C679.76,-126.31 640.12,-114.1 605.25,-103 599.32,-101.11 592.98,-99.06 586.93,-97.08"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="707.76,-138.52 718.34,-138.09 709.8,-131.83 707.76,-138.52"/>
 </a>
 </g>
 </g>
 <!-- Node4 -->
 <g id="Node000004" class="node">
 <title>Node4</title>
-<g id="a_Node000004"><a xlink:href="fabrica__urbanfix_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="110.5,-33.5 0,-33.5 0,0 110.5,0 110.5,-33.5"/>
-<text xml:space="preserve" text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">src/servicos/fabrica</text>
-<text xml:space="preserve" text-anchor="middle" x="55.25" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">_urbanfix.cpp</text>
+<g id="a_Node000004"><a xlink:href="fabrica__urbanfix_8h.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="724.5,-103 614,-103 614,-69.5 724.5,-69.5 724.5,-103"/>
+<text xml:space="preserve" text-anchor="start" x="622" y="-89.5" font-family="Helvetica,sans-Serif" font-size="10.00">src/servicos/fabrica</text>
+<text xml:space="preserve" text-anchor="middle" x="669.25" y="-76.75" font-family="Helvetica,sans-Serif" font-size="10.00">_urbanfix.h</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node4 -->
-<g id="edge3_Node000003_Node000004" class="edge">
-<title>Node3&#45;&gt;Node4</title>
-<g id="a_edge3_Node000003_Node000004"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M398.78,-69.17C275.06,-46.92 239.95,-55.98 119.25,-33.5 116.44,-32.98 113.56,-32.4 110.67,-31.8"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="397.88,-72.57 408.34,-70.93 399.14,-65.68 397.88,-72.57"/>
+<!-- Node1&#45;&gt;Node4 -->
+<g id="edge3_Node000001_Node000004" class="edge">
+<title>Node1&#45;&gt;Node4</title>
+<g id="a_edge3_Node000001_Node000004"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M729.99,-131.98C718,-123.15 703.25,-112.29 691.29,-103.48"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="727.57,-134.54 737.7,-137.66 731.72,-128.91 727.57,-134.54"/>
+</a>
+</g>
+</g>
+<!-- Node9 -->
+<g id="Node000009" class="node">
+<title>Node9</title>
+<g id="a_Node000009"><a xlink:href="unit__IFabricaUrbanFix_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="797.38,-33.5 647.12,-33.5 647.12,0 797.38,0 797.38,-33.5"/>
+<text xml:space="preserve" text-anchor="start" x="655.12" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">test/unit/unit_IFabricaUrban</text>
+<text xml:space="preserve" text-anchor="middle" x="722.25" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">Fix.cpp</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node9 -->
+<g id="edge14_Node000001_Node000009" class="edge">
+<title>Node1&#45;&gt;Node9</title>
+<g id="a_edge14_Node000001_Node000009"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M747.5,-127.68C741.5,-101.57 731.32,-57.23 725.9,-33.63"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="744.01,-128.12 749.66,-137.08 750.83,-126.55 744.01,-128.12"/>
+</a>
+</g>
+</g>
+<!-- Node10 -->
+<g id="Node000010" class="node">
+<title>Node10</title>
+<g id="a_Node000010"><a xlink:href="unit__tests_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="943.12,-27.12 815.38,-27.12 815.38,-6.38 943.12,-6.38 943.12,-27.12"/>
+<text xml:space="preserve" text-anchor="middle" x="879.25" y="-13.62" font-family="Helvetica,sans-Serif" font-size="10.00">test/unit/unit_tests.cpp</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node10 -->
+<g id="edge15_Node000001_Node000010" class="edge">
+<title>Node1&#45;&gt;Node10</title>
+<g id="a_edge15_Node000001_Node000010"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M769.73,-130.4C797.02,-102.33 848.82,-49.05 869.94,-27.33"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="767.31,-127.86 762.85,-137.47 772.33,-132.74 767.31,-127.86"/>
+</a>
+</g>
+</g>
+<!-- Node11 -->
+<g id="Node000011" class="node">
+<title>Node11</title>
+<g id="a_Node000011"><a xlink:href="mundo_8h.html" target="_top" xlink:title="O &quot;mundo&quot; dos cenários BDD: o componente montado e os atores do DER.">
+<polygon fill="white" stroke="#666666" points="1040,-96.62 938.5,-96.62 938.5,-75.88 1040,-75.88 1040,-96.62"/>
+<text xml:space="preserve" text-anchor="middle" x="989.25" y="-83.12" font-family="Helvetica,sans-Serif" font-size="10.00">test/bdd/mundo.h</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node11 -->
+<g id="edge10_Node000001_Node000011" class="edge">
+<title>Node1&#45;&gt;Node11</title>
+<g id="a_edge10_Node000001_Node000011"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M801.47,-135.68C845.99,-124.2 910.62,-107.53 951.27,-97.05"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="800.6,-132.29 791.79,-138.18 802.35,-139.07 800.6,-132.29"/>
+</a>
+</g>
+</g>
+<!-- Node14 -->
+<g id="Node000014" class="node">
+<title>Node14</title>
+<g id="a_Node000014"><a xlink:href="funcional__tests_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="1188.62,-103 1057.88,-103 1057.88,-69.5 1188.62,-69.5 1188.62,-103"/>
+<text xml:space="preserve" text-anchor="start" x="1065.88" y="-89.5" font-family="Helvetica,sans-Serif" font-size="10.00">test/funcional/funcional</text>
+<text xml:space="preserve" text-anchor="middle" x="1123.25" y="-76.75" font-family="Helvetica,sans-Serif" font-size="10.00">_tests.cpp</text>
+</a>
+</g>
+</g>
+<!-- Node1&#45;&gt;Node14 -->
+<g id="edge13_Node000001_Node000014" class="edge">
+<title>Node1&#45;&gt;Node14</title>
+<g id="a_edge13_Node000001_Node000014"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M835.71,-136.95C895.35,-128.46 977.42,-116.12 1049.25,-103 1051.96,-102.5 1054.73,-101.98 1057.52,-101.45"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="835.37,-133.46 825.96,-138.33 836.35,-140.39 835.37,-133.46"/>
 </a>
 </g>
 </g>
 <!-- Node5 -->
 <g id="Node000005" class="node">
 <title>Node5</title>
-<g id="a_Node000005"><a xlink:href="unit__FabricaUrbanFix_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="275.88,-33.5 128.62,-33.5 128.62,0 275.88,0 275.88,-33.5"/>
-<text xml:space="preserve" text-anchor="start" x="136.62" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">test/unit/unit_FabricaUrban</text>
-<text xml:space="preserve" text-anchor="middle" x="202.25" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">Fix.cpp</text>
+<g id="a_Node000005"><a xlink:href="fabrica__urbanfix_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="110.5,-33.5 0,-33.5 0,0 110.5,0 110.5,-33.5"/>
+<text xml:space="preserve" text-anchor="start" x="8" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">src/servicos/fabrica</text>
+<text xml:space="preserve" text-anchor="middle" x="55.25" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">_urbanfix.cpp</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node5 -->
-<g id="edge4_Node000003_Node000005" class="edge">
-<title>Node3&#45;&gt;Node5</title>
-<g id="a_edge4_Node000003_Node000005"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M398.84,-68.21C357.94,-57.71 305.79,-44.32 265.48,-33.98"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="397.77,-71.55 408.33,-70.64 399.51,-64.77 397.77,-71.55"/>
+<!-- Node4&#45;&gt;Node5 -->
+<g id="edge4_Node000004_Node000005" class="edge">
+<title>Node4&#45;&gt;Node5</title>
+<g id="a_edge4_Node000004_Node000005"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M602.27,-69.19C389.31,-36.58 329.5,-66.92 119.25,-33.5 116.54,-33.07 113.77,-32.58 110.99,-32.05"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="601.6,-72.63 612.02,-70.72 602.68,-65.71 601.6,-72.63"/>
 </a>
 </g>
 </g>
 <!-- Node6 -->
 <g id="Node000006" class="node">
 <title>Node6</title>
-<g id="a_Node000006"><a xlink:href="unit__HandleBody_8cpp.html" target="_top" xlink:title=" ">
-<polygon fill="white" stroke="#666666" points="455,-27.12 293.5,-27.12 293.5,-6.38 455,-6.38 455,-27.12"/>
-<text xml:space="preserve" text-anchor="middle" x="374.25" y="-13.62" font-family="Helvetica,sans-Serif" font-size="10.00">test/unit/unit_HandleBody.cpp</text>
+<g id="a_Node000006"><a xlink:href="unit__Composite_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="284.38,-27.12 128.12,-27.12 128.12,-6.38 284.38,-6.38 284.38,-27.12"/>
+<text xml:space="preserve" text-anchor="middle" x="206.25" y="-13.62" font-family="Helvetica,sans-Serif" font-size="10.00">test/unit/unit_Composite.cpp</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node6 -->
-<g id="edge5_Node000003_Node000006" class="edge">
-<title>Node3&#45;&gt;Node6</title>
-<g id="a_edge5_Node000003_Node000006"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M434.64,-62.54C418.6,-50.65 399.8,-36.7 387.49,-27.57"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="432.35,-65.21 442.47,-68.35 436.52,-59.58 432.35,-65.21"/>
+<!-- Node4&#45;&gt;Node6 -->
+<g id="edge5_Node000004_Node000006" class="edge">
+<title>Node4&#45;&gt;Node6</title>
+<g id="a_edge5_Node000004_Node000006"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M602.52,-69.14C465.87,-45.24 427.69,-53.4 293.25,-33.5 281.56,-31.77 269.03,-29.65 257.22,-27.54"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="601.89,-72.59 612.35,-70.89 603.12,-65.7 601.89,-72.59"/>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node7 -->
-<g id="edge6_Node000003_Node000007" class="edge">
-<title>Node3&#45;&gt;Node7</title>
-<g id="a_edge6_Node000003_Node000007"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M493.7,-62.11C505.14,-52.81 518.05,-42.31 528.43,-33.87"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="491.64,-59.27 486.09,-68.3 496.06,-64.7 491.64,-59.27"/>
+<!-- Node7 -->
+<g id="Node000007" class="node">
+<title>Node7</title>
+<g id="a_Node000007"><a xlink:href="unit__FabricaUrbanFix_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="449.88,-33.5 302.62,-33.5 302.62,0 449.88,0 449.88,-33.5"/>
+<text xml:space="preserve" text-anchor="start" x="310.62" y="-20" font-family="Helvetica,sans-Serif" font-size="10.00">test/unit/unit_FabricaUrban</text>
+<text xml:space="preserve" text-anchor="middle" x="376.25" y="-7.25" font-family="Helvetica,sans-Serif" font-size="10.00">Fix.cpp</text>
 </a>
 </g>
 </g>
-<!-- Node3&#45;&gt;Node8 -->
-<g id="edge7_Node000003_Node000008" class="edge">
-<title>Node3&#45;&gt;Node8</title>
-<g id="a_edge7_Node000003_Node000008"><a xlink:title=" ">
-<path fill="none" stroke="#63b8ff" d="M531.75,-66.55C576.65,-53.92 634.12,-37.76 670.32,-27.57"/>
-<polygon fill="#63b8ff" stroke="#63b8ff" points="531.05,-63.11 522.37,-69.18 532.95,-69.85 531.05,-63.11"/>
+<!-- Node4&#45;&gt;Node7 -->
+<g id="edge6_Node000004_Node000007" class="edge">
+<title>Node4&#45;&gt;Node7</title>
+<g id="a_edge6_Node000004_Node000007"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M602.8,-68.94C546.22,-55.64 491.81,-43.36 449.56,-33.94"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="601.75,-72.29 612.29,-71.18 603.36,-65.48 601.75,-72.29"/>
+</a>
+</g>
+</g>
+<!-- Node8 -->
+<g id="Node000008" class="node">
+<title>Node8</title>
+<g id="a_Node000008"><a xlink:href="unit__HandleBody_8cpp.html" target="_top" xlink:title=" ">
+<polygon fill="white" stroke="#666666" points="629,-27.12 467.5,-27.12 467.5,-6.38 629,-6.38 629,-27.12"/>
+<text xml:space="preserve" text-anchor="middle" x="548.25" y="-13.62" font-family="Helvetica,sans-Serif" font-size="10.00">test/unit/unit_HandleBody.cpp</text>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node8 -->
+<g id="edge7_Node000004_Node000008" class="edge">
+<title>Node4&#45;&gt;Node8</title>
+<g id="a_edge7_Node000004_Node000008"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M630.32,-63.53C608.59,-51.41 582.59,-36.91 565.77,-27.52"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="628.51,-66.53 638.95,-68.34 631.92,-60.42 628.51,-66.53"/>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node9 -->
+<g id="edge8_Node000004_Node000009" class="edge">
+<title>Node4&#45;&gt;Node9</title>
+<g id="a_edge8_Node000004_Node000009"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M688.78,-60.38C695.8,-51.44 703.52,-41.6 709.78,-33.63"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="686.17,-58.04 682.74,-68.06 691.67,-62.36 686.17,-58.04"/>
+</a>
+</g>
+</g>
+<!-- Node4&#45;&gt;Node10 -->
+<g id="edge9_Node000004_Node000010" class="edge">
+<title>Node4&#45;&gt;Node10</title>
+<g id="a_edge9_Node000004_Node000010"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M730.21,-65.66C769.01,-53.19 817.6,-37.57 848.54,-27.62"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="729.44,-62.23 720.99,-68.62 731.58,-68.89 729.44,-62.23"/>
+</a>
+</g>
+</g>
+<!-- Node12 -->
+<g id="Node000012" class="node">
+<title>Node12</title>
+<g id="a_Node000012"><a xlink:href="cenarios_8cpp.html" target="_top" xlink:title="Passos dos cenários BDD (um bloco por cenário dos arquivos .feature da pasta features).">
+<polygon fill="white" stroke="#666666" points="1081.38,-27.12 961.12,-27.12 961.12,-6.38 1081.38,-6.38 1081.38,-27.12"/>
+<text xml:space="preserve" text-anchor="middle" x="1021.25" y="-13.62" font-family="Helvetica,sans-Serif" font-size="10.00">test/bdd/cenarios.cpp</text>
+</a>
+</g>
+</g>
+<!-- Node11&#45;&gt;Node12 -->
+<g id="edge11_Node000011_Node000012" class="edge">
+<title>Node11&#45;&gt;Node12</title>
+<g id="a_edge11_Node000011_Node000012"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M998.75,-65.21C1004.67,-52.72 1012.02,-37.22 1016.67,-27.4"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="995.6,-63.68 994.48,-74.21 1001.93,-66.67 995.6,-63.68"/>
+</a>
+</g>
+</g>
+<!-- Node13 -->
+<g id="Node000013" class="node">
+<title>Node13</title>
+<g id="a_Node000013"><a xlink:href="mundo_8cpp.html" target="_top" xlink:title="Montagem do componente e dos atores usados pelos cenários BDD.">
+<polygon fill="white" stroke="#666666" points="1212.62,-27.12 1099.88,-27.12 1099.88,-6.38 1212.62,-6.38 1212.62,-27.12"/>
+<text xml:space="preserve" text-anchor="middle" x="1156.25" y="-13.62" font-family="Helvetica,sans-Serif" font-size="10.00">test/bdd/mundo.cpp</text>
+</a>
+</g>
+</g>
+<!-- Node11&#45;&gt;Node13 -->
+<g id="edge12_Node000011_Node000013" class="edge">
+<title>Node11&#45;&gt;Node13</title>
+<g id="a_edge12_Node000011_Node000013"><a xlink:title=" ">
+<path fill="none" stroke="#63b8ff" d="M1023.86,-71.26C1056.14,-58.21 1103.48,-39.08 1131.94,-27.58"/>
+<polygon fill="#63b8ff" stroke="#63b8ff" points="1022.9,-67.88 1014.94,-74.87 1025.52,-74.37 1022.9,-67.88"/>
 </a>
 </g>
 </g>

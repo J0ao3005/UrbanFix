@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['linux_20ou_20windows_20mingw_0',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md14',1,'']]]
+  ['handle_20body_20bridge_0',['Sprint 8 — Idioma Handle-Body (Bridge)',['../index.html#autotoc_md8',1,'']]]
 ];

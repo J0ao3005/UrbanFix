@@ -1,0 +1,43 @@
+<map id="app/main.cpp" name="app/main.cpp">
+<area shape="rect" id="Node000001" title="Ponto de entrada do executável UrbanFix (exe + 3 DLLs)." alt="" coords="448,5,558,33"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,157,110,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="463,36,112,154,110,149,464,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="604,81,655,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="526,31,597,73,592,73,525,36"/>
+<area shape="rect" id="Node000004" href="$aplicacao__urbanfix_8h.html" title="A aplicação UrbanFix: ganchos do framework e RAIZ DE COMPOSIÇÃO das 3 camadas." alt="" coords="425,81,580,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="504,31,505,66,500,64,502,36"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="424,110,126,159,124,154,425,105"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="498,308,556,336"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="581,105,904,154,919,176,924,195,921,213,911,229,894,244,873,256,819,278,755,294,688,306,572,320,571,315,687,301,754,289,817,273,871,252,891,239,907,226,916,211,919,195,914,178,901,159,581,110"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="696,232,811,260"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="559,107,616,126,672,154,709,186,738,221,733,219,705,189,669,159,614,131,559,112"/>
+<area shape="rect" id="Node000007" href="$fabrica__acesso__dados_8h.html" title="Fronteira pública do componente de ACESSO A DADOS (UrbanFixDados)." alt="" coords="133,157,310,184"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="450,111,287,155,285,150,455,108"/>
+<area shape="rect" id="Node000012" href="$framework__urbanfix_8h.html" title="INVERSÃO DE CONTROLE em tempo de compilação: o framework UrbanFix (Sprint 10)." alt="" coords="334,157,498,184"/>
+<area shape="poly" id="edge13_Node000004_Node000012" title=" " alt="" coords="490,108,444,149,441,145,485,111"/>
+<area shape="rect" id="Node000015" href="$janela__principal_8h.html" title="Fronteira pública do componente de APRESENTAÇÃO (DLL UrbanFixGUI)." alt="" coords="523,157,659,184"/>
+<area shape="poly" id="edge19_Node000004_Node000015" title=" " alt="" coords="519,107,566,147,561,147,518,112"/>
+<area shape="rect" id="Node000017" href="$politica__ouro__preto_8h.html" title="Política de regras escolhida por ESTA aplicação (customização em tempo de compilação)." alt="" coords="733,157,891,184"/>
+<area shape="poly" id="edge24_Node000004_Node000017" title=" " alt="" coords="558,107,744,152,739,153,558,112"/>
+<area shape="rect" id="Node000008" href="$urbanfix__dados__global_8h.html" title="Macro de exportação do componente de acesso a dados (UrbanFixDados)." alt="" coords="50,308,230,336"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="206,187,190,208,172,234,158,264,149,295,144,292,153,262,167,231,186,204,210,183"/>
+<area shape="rect" id="Node000010" href="$i__acesso__dados_8h.html" title="Contrato entre a camada de negócio e o componente de acesso a dados (Sprint 10)." alt="" coords="182,232,317,260"/>
+<area shape="poly" id="edge10_Node000007_Node000010" title=" " alt="" coords="227,182,242,218,236,217,226,187"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="342,384,472,411"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="188,334,347,378,343,381,187,339"/>
+<area shape="poly" id="edge11_Node000010_Node000005" title=" " alt="" coords="304,258,485,306,480,308,303,263"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="254,308,317,336"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="257,258,275,294,270,293,255,263"/>
+<area shape="rect" id="Node000013" href="$i__nucleo__urbanfix_8h.html" title="Fronteira pública do componente de LÓGICA DE NEGÓCIO (DLL UrbanFixCore)." alt="" coords="341,232,488,260"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="417,183,418,218,413,215,414,187"/>
+<area shape="poly" id="edge17_Node000013_Node000005" title=" " alt="" coords="435,258,497,300,492,299,434,263"/>
+<area shape="poly" id="edge18_Node000013_Node000011" title=" " alt="" coords="394,260,323,303,320,298,389,262"/>
+<area shape="rect" id="Node000014" href="$urbanfix__global_8h.html" title=" " alt="" coords="340,308,474,336"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="415,259,412,294,408,291,412,263"/>
+<area shape="poly" id="edge16_Node000014_Node000009" title=" " alt="" coords="409,334,409,370,405,366,405,338"/>
+<area shape="poly" id="edge20_Node000015_Node000006" title=" " alt="" coords="620,182,714,226,708,226,620,188"/>
+<area shape="poly" id="edge21_Node000015_Node000013" title=" " alt="" coords="562,184,461,229,459,224,557,186"/>
+<area shape="rect" id="Node000016" href="$urbanfix__gui__global_8h.html" title="Macro de exportação do componente de APRESENTAÇÃO (DLL UrbanFixGUI)." alt="" coords="512,232,672,260"/>
+<area shape="poly" id="edge22_Node000015_Node000016" title=" " alt="" coords="593,183,594,218,589,215,589,187"/>
+<area shape="poly" id="edge23_Node000016_Node000009" title=" " alt="" coords="594,259,590,298,582,319,570,337,552,354,532,367,488,385,486,379,529,362,549,349,566,334,578,317,585,297,590,262"/>
+</map>

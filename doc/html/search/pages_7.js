@@ -1,16 +1,13 @@
 var searchData=
 [
-  ['código_20doxygen_0',['Documentação de código (Doxygen)',['../index.html#autotoc_md17',1,'']]],
-  ['camadas_1',['Camadas',['../index.html#autotoc_md8',1,'']]],
-  ['camadas_3a_20componentização_20fábricas_2',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md7',1,'']]],
-  ['canônica_3',['Forma canônica',['../index.html#autotoc_md20',1,'']]],
-  ['com_20o_20uml_20revisado_4',['Correspondência com o UML revisado',['../index.html#autotoc_md19',1,'']]],
-  ['comentários_20das_20funções_5',['Comentários das funções',['../index.html#autotoc_md18',1,'']]],
-  ['como_20compilar_20e_20rodar_6',['Como compilar e rodar',['../index.html#autotoc_md13',1,'']]],
-  ['como_20foi_20aplicado_7',['Como foi aplicado',['../index.html#autotoc_md3',1,'']]],
-  ['compilar_20e_20rodar_8',['Como compilar e rodar',['../index.html#autotoc_md13',1,'']]],
-  ['componente_9',['Componente',['../index.html#autotoc_md9',1,'']]],
-  ['componentização_20fábricas_10',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md7',1,'']]],
-  ['console_20linux_20ou_20windows_20mingw_11',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md14',1,'']]],
-  ['correspondência_20com_20o_20uml_20revisado_12',['Correspondência com o UML revisado',['../index.html#autotoc_md19',1,'']]]
+  ['a_2010_0',['a 10',['../index.html#autotoc_md22',1,'Design Patterns (Sprints 5 a 10)'],['../index.html#autotoc_md18',1,'Testes unitários (Sprints 6 a 10)'],['../index.html',1,'UrbanFix — Sprints 3 a 10']]],
+  ['a_20injeção_1',['As 3 camadas e a injeção',['../index.html#autotoc_md4',1,'']]],
+  ['api_20definida_20por_20interfaces_2',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md17',1,'']]],
+  ['aplicação_20qt_3a_20exe_203_20dlls_20e_20qtest_3',['Aplicação Qt: exe + 3 DLLs e QTest',['../index.html#autotoc_md21',1,'']]],
+  ['aplicado_4',['Como foi aplicado',['../index.html#autotoc_md9',1,'']]],
+  ['aplicar_20às_20interfaces_5',['Faz sentido aplicar às interfaces?',['../index.html#autotoc_md10',1,'']]],
+  ['arquitetura_20em_203_20camadas_20ioc_20injeção_20e_20banco_20de_20dados_6',['Sprint 10 — Arquitetura em 3 camadas, IoC, injeção e banco de dados',['../index.html#autotoc_md2',1,'']]],
+  ['arquitetura_20em_20camadas_3a_20componentização_20fábricas_7',['Sprint 7 — Arquitetura em camadas: componentização + fábricas',['../index.html#autotoc_md13',1,'']]],
+  ['as_203_20camadas_20e_20a_20injeção_8',['As 3 camadas e a injeção',['../index.html#autotoc_md4',1,'']]],
+  ['automatizados_9',['Testes funcionais e automatizados',['../index.html#autotoc_md27',1,'']]]
 ];

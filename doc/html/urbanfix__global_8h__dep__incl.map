@@ -1,0 +1,30 @@
+<map id="core/include/urbanfix_global.h" name="core/include/urbanfix_global.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="420,5,577,50"/>
+<area shape="rect" id="Node000002" href="$i__nucleo__urbanfix_8h.html" title="Fronteira pública do componente de LÓGICA DE NEGÓCIO (DLL UrbanFixCore)." alt="" coords="419,98,577,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="500,63,501,99,496,97,497,68"/>
+<area shape="rect" id="Node000003" href="$framework__urbanfix_8h.html" title="INVERSÃO DE CONTROLE em tempo de compilação: o framework UrbanFix (Sprint 10)." alt="" coords="16,191,191,235"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="403,145,193,194,191,189,406,141"/>
+<area shape="rect" id="Node000007" href="$nucleo__urbanfix__impl_8cpp.html" title="Implementação da fachada INucleoUrbanFix (DLL UrbanFixCore, lógica de negócio)." alt="" coords="215,191,394,235"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="436,151,352,193,350,188,440,148"/>
+<area shape="rect" id="Node000008" href="$janela__principal_8h.html" title="Fronteira pública do componente de APRESENTAÇÃO (DLL UrbanFixGUI)." alt="" coords="418,199,578,227"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="500,156,500,200,496,197,497,160"/>
+<area shape="rect" id="Node000009" href="$mainwindow_8h.html" title="Janela principal do UrbanFix (componente de APRESENTAÇÃO, DLL UrbanFixGUI)." alt="" coords="490,283,629,311"/>
+<area shape="poly" id="edge12_Node000002_Node000009" title=" " alt="" coords="556,149,577,167,593,190,598,215,593,242,583,266,571,285,568,281,578,263,588,240,593,215,588,192,573,171,555,154"/>
+<area shape="rect" id="Node000012" href="$tst__aceitacao_8h.html" title="Testes de ACEITAÇÃO no nível da GUI (QTest), escritos como cenários BDD." alt="" coords="653,199,810,227"/>
+<area shape="poly" id="edge13_Node000002_Node000012" title=" " alt="" coords="568,146,700,198,695,199,568,151"/>
+<area shape="rect" id="Node000004" href="$aplicacao__urbanfix_8h.html" title="A aplicação UrbanFix: ganchos do framework e RAIZ DE COMPOSIÇÃO das 3 camadas." alt="" coords="241,283,424,311"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="179,238,298,282,294,284,178,244"/>
+<area shape="rect" id="Node000006" href="$tst__componentes_8cpp.html" title="Testes das DLLs UrbanFixDados e UrbanFixCore e do FrameworkUrbanFix." alt="" coords="5,283,202,311"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="105,249,106,283,101,282,102,253"/>
+<area shape="rect" id="Node000005" href="$app_2main_8cpp.html" title="Ponto de entrada do executável UrbanFix (exe + 3 DLLs)." alt="" coords="278,359,388,387"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="335,325,335,360,331,357,331,329"/>
+<area shape="poly" id="edge8_Node000008_Node000004" title=" " alt="" coords="460,233,360,285,358,280,455,235"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="518,237,552,284,547,282,516,242"/>
+<area shape="rect" id="Node000010" href="$mainwindow_8cpp.html" title="Comportamento da janela principal (componente de apresentação)." alt="" coords="442,359,597,387"/>
+<area shape="poly" id="edge10_Node000009_Node000010" title=" " alt="" coords="547,324,528,361,525,356,543,326"/>
+<area shape="rect" id="Node000011" href="$tst__aceitacao_8cpp.html" title="Cenários BDD de aceitação executados na GUI com QTest." alt="" coords="620,359,792,387"/>
+<area shape="poly" id="edge11_Node000009_Node000011" title=" " alt="" coords="600,316,683,359,678,358,599,321"/>
+<area shape="poly" id="edge15_Node000012_Node000011" title=" " alt="" coords="729,240,710,360,706,357,725,244"/>
+<area shape="rect" id="Node000013" href="$tests_2main_8cpp.html" title="Executa as duas suítes QTest: componentes e aceitação da GUI." alt="" coords="744,283,861,311"/>
+<area shape="poly" id="edge14_Node000012_Node000013" title=" " alt="" coords="754,236,794,284,789,282,752,241"/>
+</map>

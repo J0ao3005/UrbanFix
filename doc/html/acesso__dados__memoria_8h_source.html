@@ -1,0 +1,257 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de test/apoio/acesso_dados_memoria.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('acesso__dados__memoria_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">acesso_dados_memoria.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="acesso__dados__memoria_8h.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef URBANFIX_ACESSO_DADOS_MEMORIA_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define URBANFIX_ACESSO_DADOS_MEMORIA_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;algorithm&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &quot;<a class="code" href="i__acesso__dados_8h.html">i_acesso_dados.h</a>&quot;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">   21</a></span><span class="keyword">inline</span> std::pair&lt;int, int&gt; <a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroUsuario.html">RegistroUsuario</a>&amp; r) { <span class="keywordflow">return</span> std::make_pair(r.<a class="code hl_variable" href="structRegistroUsuario.html#a91bc7f748b06e9f6c874fcb4293f0eb6">id</a>, 0); }</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="acesso__dados__memoria_8h.html#a1d8946b4221f177dd5dba05a7f5489b8">   23</a></span><span class="keyword">inline</span> std::pair&lt;int, int&gt; <a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroOcorrencia.html">RegistroOcorrencia</a>&amp; r) { <span class="keywordflow">return</span> std::make_pair(r.<a class="code hl_variable" href="structRegistroOcorrencia.html#a4c4e51dbcd2bef423643a75b33b29005">id</a>, 0); }</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="acesso__dados__memoria_8h.html#a6200c2b60747dda625814257dcce4076">   25</a></span><span class="keyword">inline</span> std::pair&lt;int, int&gt; <a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroExecucao.html">RegistroExecucao</a>&amp; r) { <span class="keywordflow">return</span> std::make_pair(r.<a class="code hl_variable" href="structRegistroExecucao.html#aa32d5bdad9db537cdb364fb3782dbfd9">idOcorrencia</a>, 0); }</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="acesso__dados__memoria_8h.html#aefccfecc072315a1517db01ec025d30b">   27</a></span><span class="keyword">inline</span> std::pair&lt;int, int&gt; <a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroPendencia.html">RegistroPendencia</a>&amp; r) { <span class="keywordflow">return</span> std::make_pair(r.<a class="code hl_variable" href="structRegistroPendencia.html#a5cb7d8b9c0b6fa96d7e4170909fb0a0f">id</a>, 0); }</div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="}">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="acesso__dados__memoria_8h.html#a1fbc992d8106e11780ae137758b36607">   29</a></span><span class="keyword">inline</span> std::pair&lt;int, int&gt; <a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structRegistroAlerta.html">RegistroAlerta</a>&amp; r) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordflow">return</span> std::make_pair(r.<a class="code hl_variable" href="structRegistroAlerta.html#a5a1fdd4e5160741346e551c04bbcdd36">idDestinatario</a>, r.<a class="code hl_variable" href="structRegistroAlerta.html#a3034d020b077b5f02658cce91dc50026">idPendencia</a>);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">template</span> &lt;<span class="keyword">class</span> R&gt;</div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="};">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html">   35</a></span><span class="keyword">class </span><a class="code hl_function" href="classMapeadorMemoria.html#ac9b45e01e801621d4c62b57c341cd432">MapeadorMemoria</a> : <span class="keyword">public</span> <a class="code hl_function" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador</a>&lt;R&gt; {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#ac9b45e01e801621d4c62b57c341cd432">   38</a></span>    <a class="code hl_function" href="classMapeadorMemoria.html#ac9b45e01e801621d4c62b57c341cd432">MapeadorMemoria</a>() : <a class="code hl_function" href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador</a>&lt;R&gt;(), <a class="code hl_variable" href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">linhas_</a>(), <a class="code hl_variable" href="classMapeadorMemoria.html#a6f5f41f3bcb142461e84824df0c005d5">escritas_</a>(0) {}</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span></div>
+<div class="foldopen" id="foldopen00041" data-start="{" data-end="}">
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#a1929193ead6a06f613344bdeba16d8bc">   41</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classMapeadorMemoria.html#a1929193ead6a06f613344bdeba16d8bc">inserir</a>(<span class="keyword">const</span> R&amp; r) {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        <span class="keywordflow">if</span> (<a class="code hl_function" href="classMapeadorMemoria.html#ae816a57d4fee77d706dc725c297141a2">posicao</a>(<a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(r)) &gt;= 0) <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>        <a class="code hl_variable" href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">linhas_</a>.push_back(r);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>        ++<a class="code hl_variable" href="classMapeadorMemoria.html#a6f5f41f3bcb142461e84824df0c005d5">escritas_</a>;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    }</div>
+</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span></div>
+<div class="foldopen" id="foldopen00049" data-start="{" data-end="}">
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#ae3981196f56059c79f15ab861b49616f">   49</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classMapeadorMemoria.html#ae3981196f56059c79f15ab861b49616f">atualizar</a>(<span class="keyword">const</span> R&amp; r) {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> i = <a class="code hl_function" href="classMapeadorMemoria.html#ae816a57d4fee77d706dc725c297141a2">posicao</a>(<a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(r));</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>        <span class="keywordflow">if</span> (i &lt; 0) <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <a class="code hl_variable" href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">linhas_</a>[i] = r;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>        ++<a class="code hl_variable" href="classMapeadorMemoria.html#a6f5f41f3bcb142461e84824df0c005d5">escritas_</a>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    }</div>
+</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="foldopen" id="foldopen00058" data-start="{" data-end="}">
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#a2fc4a66966a3b656e5d7e1ddcf04e35f">   58</a></span>    <span class="keyword">virtual</span> std::vector&lt;R&gt; <a class="code hl_function" href="classMapeadorMemoria.html#a2fc4a66966a3b656e5d7e1ddcf04e35f">listar</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>        std::vector&lt;R&gt; copia(<a class="code hl_variable" href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">linhas_</a>);</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        std::sort(copia.begin(), copia.end(), <a class="code hl_function" href="classMapeadorMemoria.html#adb0482de566568dfd9b8016461d1fd3a">menor</a>);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        <span class="keywordflow">return</span> copia;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    }</div>
+</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span></div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#a61ae9df1d9d00a1ef642b8134e1f63a6">   65</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classMapeadorMemoria.html#a61ae9df1d9d00a1ef642b8134e1f63a6">removerTodos</a>() { <a class="code hl_variable" href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">linhas_</a>.clear(); }</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#abdc94fe34a06d6c3d9f514577c2edb6a">   68</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classMapeadorMemoria.html#abdc94fe34a06d6c3d9f514577c2edb6a">escritas</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classMapeadorMemoria.html#a6f5f41f3bcb142461e84824df0c005d5">escritas_</a>; }</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="keyword">private</span>:</div>
+<div class="foldopen" id="foldopen00072" data-start="{" data-end="}">
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#ae816a57d4fee77d706dc725c297141a2">   72</a></span>    <span class="keywordtype">int</span> <a class="code hl_function" href="classMapeadorMemoria.html#ae816a57d4fee77d706dc725c297141a2">posicao</a>(<span class="keyword">const</span> std::pair&lt;int, int&gt;&amp; chave)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>        <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_variable" href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">linhas_</a>.size(); ++i)</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            <span class="keywordflow">if</span> (<a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(<a class="code hl_variable" href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">linhas_</a>[i]) == chave) <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(i);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        <span class="keywordflow">return</span> -1;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    }</div>
+</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#adb0482de566568dfd9b8016461d1fd3a">   79</a></span>    <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classMapeadorMemoria.html#adb0482de566568dfd9b8016461d1fd3a">menor</a>(<span class="keyword">const</span> R&amp; a, <span class="keyword">const</span> R&amp; b) { <span class="keywordflow">return</span> <a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(a) &lt; <a class="code hl_function" href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a>(b); }</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">   81</a></span>    std::vector&lt;R&gt; <a class="code hl_variable" href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">linhas_</a>;  </div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno"><a class="line" href="classMapeadorMemoria.html#a6f5f41f3bcb142461e84824df0c005d5">   82</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="classMapeadorMemoria.html#a6f5f41f3bcb142461e84824df0c005d5">escritas_</a>;           </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>};</div>
+</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
+<div class="foldopen" id="foldopen00086" data-start="{" data-end="};">
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html">   86</a></span><span class="keyword">class </span><a class="code hl_function" href="classAcessoDadosMemoria.html#a03a486839654bc08f1e947afb6260a47">AcessoDadosMemoria</a> : <span class="keyword">public</span> <a class="code hl_function" href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">IAcessoDados</a> {</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="keyword">public</span>:</div>
+<div class="foldopen" id="foldopen00089" data-start="{" data-end="}">
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a03a486839654bc08f1e947afb6260a47">   89</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="classAcessoDadosMemoria.html#a03a486839654bc08f1e947afb6260a47">AcessoDadosMemoria</a>(<span class="keywordtype">bool</span> <a class="code hl_function" href="classAcessoDadosMemoria.html#ae4a5320aada4972a57630c027b9fd460">pronto</a> = <span class="keyword">true</span>)</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        : <a class="code hl_function" href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">IAcessoDados</a>(), <a class="code hl_variable" href="classAcessoDadosMemoria.html#ac3331d8c462c2d775d4cc0d9ef64b1da">pronto_</a>(<a class="code hl_function" href="classAcessoDadosMemoria.html#ae4a5320aada4972a57630c027b9fd460">pronto</a>), <a class="code hl_variable" href="classAcessoDadosMemoria.html#a608965a2a70d3631c226dc004f7851a8">usuarios_</a>(), <a class="code hl_variable" href="classAcessoDadosMemoria.html#a79c2149b6982346e68b5e04b71e03fc4">ocorrencias_</a>(), <a class="code hl_variable" href="classAcessoDadosMemoria.html#aecdb4aecfea3919cd790812a94be2a82">execucoes_</a>(),</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>          <a class="code hl_variable" href="classAcessoDadosMemoria.html#a2ee55aea6853d3918f5892afce96cde4">pendencias_</a>(), <a class="code hl_variable" href="classAcessoDadosMemoria.html#a6b52f2fa666f4bb8b1c040a6dd7e74be">alertas_</a>() {}</div>
+</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#ae4a5320aada4972a57630c027b9fd460">   94</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="classAcessoDadosMemoria.html#ae4a5320aada4972a57630c027b9fd460">pronto</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classAcessoDadosMemoria.html#ac3331d8c462c2d775d4cc0d9ef64b1da">pronto_</a>; }</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#ae46b138db9044333afdd45835b240772">   96</a></span>    <span class="keyword">virtual</span> std::string <a class="code hl_function" href="classAcessoDadosMemoria.html#ae46b138db9044333afdd45835b240772">descricao</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <span class="stringliteral">&quot;Memoria (teste)&quot;</span>; }</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a4684c02f38e31de2d79e14082976d3ba">   98</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroUsuario&gt;</a>&amp; <a class="code hl_function" href="classAcessoDadosMemoria.html#a4684c02f38e31de2d79e14082976d3ba">usuarios</a>() { <span class="keywordflow">return</span> <a class="code hl_variable" href="classAcessoDadosMemoria.html#a608965a2a70d3631c226dc004f7851a8">usuarios_</a>; }</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a2a7884132347ee9c0bab62bf2e36713f">  100</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroOcorrencia&gt;</a>&amp; <a class="code hl_function" href="classAcessoDadosMemoria.html#a2a7884132347ee9c0bab62bf2e36713f">ocorrencias</a>() { <span class="keywordflow">return</span> <a class="code hl_variable" href="classAcessoDadosMemoria.html#a79c2149b6982346e68b5e04b71e03fc4">ocorrencias_</a>; }</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a95b337803f84266c007c42aef4704010">  102</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroExecucao&gt;</a>&amp; <a class="code hl_function" href="classAcessoDadosMemoria.html#a95b337803f84266c007c42aef4704010">execucoes</a>() { <span class="keywordflow">return</span> <a class="code hl_variable" href="classAcessoDadosMemoria.html#aecdb4aecfea3919cd790812a94be2a82">execucoes_</a>; }</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a99fa31cfec1a509d5e1d830b7f1cc7a2">  104</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroPendencia&gt;</a>&amp; <a class="code hl_function" href="classAcessoDadosMemoria.html#a99fa31cfec1a509d5e1d830b7f1cc7a2">pendencias</a>() { <span class="keywordflow">return</span> <a class="code hl_variable" href="classAcessoDadosMemoria.html#a2ee55aea6853d3918f5892afce96cde4">pendencias_</a>; }</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a52159cc931b4ccd5b6c42d3d15bd8d15">  106</a></span>    <span class="keyword">virtual</span> <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroAlerta&gt;</a>&amp; <a class="code hl_function" href="classAcessoDadosMemoria.html#a52159cc931b4ccd5b6c42d3d15bd8d15">alertas</a>() { <span class="keywordflow">return</span> <a class="code hl_variable" href="classAcessoDadosMemoria.html#a6b52f2fa666f4bb8b1c040a6dd7e74be">alertas_</a>; }</div>
+<div class="foldopen" id="foldopen00108" data-start="{" data-end="}">
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#ab2d57ab5cf66cd10cb4b7cfd6d425ba1">  108</a></span>    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code hl_function" href="classAcessoDadosMemoria.html#ab2d57ab5cf66cd10cb4b7cfd6d425ba1">limparTudo</a>() {</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>        <a class="code hl_variable" href="classAcessoDadosMemoria.html#a608965a2a70d3631c226dc004f7851a8">usuarios_</a>.removerTodos();</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>        <a class="code hl_variable" href="classAcessoDadosMemoria.html#a79c2149b6982346e68b5e04b71e03fc4">ocorrencias_</a>.removerTodos();</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>        <a class="code hl_variable" href="classAcessoDadosMemoria.html#aecdb4aecfea3919cd790812a94be2a82">execucoes_</a>.removerTodos();</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>        <a class="code hl_variable" href="classAcessoDadosMemoria.html#a2ee55aea6853d3918f5892afce96cde4">pendencias_</a>.removerTodos();</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>        <a class="code hl_variable" href="classAcessoDadosMemoria.html#a6b52f2fa666f4bb8b1c040a6dd7e74be">alertas_</a>.removerTodos();</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    }</div>
+</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#ac3331d8c462c2d775d4cc0d9ef64b1da">  117</a></span>    <span class="keywordtype">bool</span> <a class="code hl_variable" href="classAcessoDadosMemoria.html#ac3331d8c462c2d775d4cc0d9ef64b1da">pronto_</a>;                                  </div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a608965a2a70d3631c226dc004f7851a8">  118</a></span>    <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroUsuario&gt;</a> <a class="code hl_variable" href="classAcessoDadosMemoria.html#a608965a2a70d3631c226dc004f7851a8">usuarios_</a>;       </div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a79c2149b6982346e68b5e04b71e03fc4">  119</a></span>    <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroOcorrencia&gt;</a> <a class="code hl_variable" href="classAcessoDadosMemoria.html#a79c2149b6982346e68b5e04b71e03fc4">ocorrencias_</a>; </div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#aecdb4aecfea3919cd790812a94be2a82">  120</a></span>    <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroExecucao&gt;</a> <a class="code hl_variable" href="classAcessoDadosMemoria.html#aecdb4aecfea3919cd790812a94be2a82">execucoes_</a>;     </div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a2ee55aea6853d3918f5892afce96cde4">  121</a></span>    <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroPendencia&gt;</a> <a class="code hl_variable" href="classAcessoDadosMemoria.html#a2ee55aea6853d3918f5892afce96cde4">pendencias_</a>;   </div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno"><a class="line" href="classAcessoDadosMemoria.html#a6b52f2fa666f4bb8b1c040a6dd7e74be">  122</a></span>    <a class="code hl_class" href="classMapeadorMemoria.html">MapeadorMemoria&lt;RegistroAlerta&gt;</a> <a class="code hl_variable" href="classAcessoDadosMemoria.html#a6b52f2fa666f4bb8b1c040a6dd7e74be">alertas_</a>;         </div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>};</div>
+</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span> </div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aacesso__dados__memoria_8h_html_a2940b11bb27c3763429ada4fb25655dd"><div class="ttname"><a href="acesso__dados__memoria_8h.html#a2940b11bb27c3763429ada4fb25655dd">chaveDe</a></div><div class="ttdeci">std::pair&lt; int, int &gt; chaveDe(const RegistroUsuario &amp;r)</div><div class="ttdef"><b>Definição</b> <a href="#l00021">acesso_dados_memoria.h:21</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a03a486839654bc08f1e947afb6260a47"><div class="ttname"><a href="classAcessoDadosMemoria.html#a03a486839654bc08f1e947afb6260a47">AcessoDadosMemoria::AcessoDadosMemoria</a></div><div class="ttdeci">AcessoDadosMemoria(bool pronto=true)</div><div class="ttdef"><b>Definição</b> <a href="#l00089">acesso_dados_memoria.h:89</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a2a7884132347ee9c0bab62bf2e36713f"><div class="ttname"><a href="classAcessoDadosMemoria.html#a2a7884132347ee9c0bab62bf2e36713f">AcessoDadosMemoria::ocorrencias</a></div><div class="ttdeci">virtual MapeadorMemoria&lt; RegistroOcorrencia &gt; &amp; ocorrencias()</div><div class="ttdef"><b>Definição</b> <a href="#l00100">acesso_dados_memoria.h:100</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a2ee55aea6853d3918f5892afce96cde4"><div class="ttname"><a href="classAcessoDadosMemoria.html#a2ee55aea6853d3918f5892afce96cde4">AcessoDadosMemoria::pendencias_</a></div><div class="ttdeci">MapeadorMemoria&lt; RegistroPendencia &gt; pendencias_</div><div class="ttdoc">tabela pendencias_sla</div><div class="ttdef"><b>Definição</b> <a href="#l00121">acesso_dados_memoria.h:121</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a4684c02f38e31de2d79e14082976d3ba"><div class="ttname"><a href="classAcessoDadosMemoria.html#a4684c02f38e31de2d79e14082976d3ba">AcessoDadosMemoria::usuarios</a></div><div class="ttdeci">virtual MapeadorMemoria&lt; RegistroUsuario &gt; &amp; usuarios()</div><div class="ttdef"><b>Definição</b> <a href="#l00098">acesso_dados_memoria.h:98</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a52159cc931b4ccd5b6c42d3d15bd8d15"><div class="ttname"><a href="classAcessoDadosMemoria.html#a52159cc931b4ccd5b6c42d3d15bd8d15">AcessoDadosMemoria::alertas</a></div><div class="ttdeci">virtual MapeadorMemoria&lt; RegistroAlerta &gt; &amp; alertas()</div><div class="ttdef"><b>Definição</b> <a href="#l00106">acesso_dados_memoria.h:106</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a608965a2a70d3631c226dc004f7851a8"><div class="ttname"><a href="classAcessoDadosMemoria.html#a608965a2a70d3631c226dc004f7851a8">AcessoDadosMemoria::usuarios_</a></div><div class="ttdeci">MapeadorMemoria&lt; RegistroUsuario &gt; usuarios_</div><div class="ttdoc">tabela usuarios</div><div class="ttdef"><b>Definição</b> <a href="#l00118">acesso_dados_memoria.h:118</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a6b52f2fa666f4bb8b1c040a6dd7e74be"><div class="ttname"><a href="classAcessoDadosMemoria.html#a6b52f2fa666f4bb8b1c040a6dd7e74be">AcessoDadosMemoria::alertas_</a></div><div class="ttdeci">MapeadorMemoria&lt; RegistroAlerta &gt; alertas_</div><div class="ttdoc">tabela alertas</div><div class="ttdef"><b>Definição</b> <a href="#l00122">acesso_dados_memoria.h:122</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a79c2149b6982346e68b5e04b71e03fc4"><div class="ttname"><a href="classAcessoDadosMemoria.html#a79c2149b6982346e68b5e04b71e03fc4">AcessoDadosMemoria::ocorrencias_</a></div><div class="ttdeci">MapeadorMemoria&lt; RegistroOcorrencia &gt; ocorrencias_</div><div class="ttdoc">tabela ocorrencias</div><div class="ttdef"><b>Definição</b> <a href="#l00119">acesso_dados_memoria.h:119</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a95b337803f84266c007c42aef4704010"><div class="ttname"><a href="classAcessoDadosMemoria.html#a95b337803f84266c007c42aef4704010">AcessoDadosMemoria::execucoes</a></div><div class="ttdeci">virtual MapeadorMemoria&lt; RegistroExecucao &gt; &amp; execucoes()</div><div class="ttdef"><b>Definição</b> <a href="#l00102">acesso_dados_memoria.h:102</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_a99fa31cfec1a509d5e1d830b7f1cc7a2"><div class="ttname"><a href="classAcessoDadosMemoria.html#a99fa31cfec1a509d5e1d830b7f1cc7a2">AcessoDadosMemoria::pendencias</a></div><div class="ttdeci">virtual MapeadorMemoria&lt; RegistroPendencia &gt; &amp; pendencias()</div><div class="ttdef"><b>Definição</b> <a href="#l00104">acesso_dados_memoria.h:104</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_ab2d57ab5cf66cd10cb4b7cfd6d425ba1"><div class="ttname"><a href="classAcessoDadosMemoria.html#ab2d57ab5cf66cd10cb4b7cfd6d425ba1">AcessoDadosMemoria::limparTudo</a></div><div class="ttdeci">virtual void limparTudo()</div><div class="ttdef"><b>Definição</b> <a href="#l00108">acesso_dados_memoria.h:108</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_ac3331d8c462c2d775d4cc0d9ef64b1da"><div class="ttname"><a href="classAcessoDadosMemoria.html#ac3331d8c462c2d775d4cc0d9ef64b1da">AcessoDadosMemoria::pronto_</a></div><div class="ttdeci">bool pronto_</div><div class="ttdoc">simula o banco aberto</div><div class="ttdef"><b>Definição</b> <a href="#l00117">acesso_dados_memoria.h:117</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_ae46b138db9044333afdd45835b240772"><div class="ttname"><a href="classAcessoDadosMemoria.html#ae46b138db9044333afdd45835b240772">AcessoDadosMemoria::descricao</a></div><div class="ttdeci">virtual std::string descricao() const</div><div class="ttdef"><b>Definição</b> <a href="#l00096">acesso_dados_memoria.h:96</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_ae4a5320aada4972a57630c027b9fd460"><div class="ttname"><a href="classAcessoDadosMemoria.html#ae4a5320aada4972a57630c027b9fd460">AcessoDadosMemoria::pronto</a></div><div class="ttdeci">virtual bool pronto() const</div><div class="ttdef"><b>Definição</b> <a href="#l00094">acesso_dados_memoria.h:94</a></div></div>
+<div class="ttc" id="aclassAcessoDadosMemoria_html_aecdb4aecfea3919cd790812a94be2a82"><div class="ttname"><a href="classAcessoDadosMemoria.html#aecdb4aecfea3919cd790812a94be2a82">AcessoDadosMemoria::execucoes_</a></div><div class="ttdeci">MapeadorMemoria&lt; RegistroExecucao &gt; execucoes_</div><div class="ttdoc">tabela execucoes</div><div class="ttdef"><b>Definição</b> <a href="#l00120">acesso_dados_memoria.h:120</a></div></div>
+<div class="ttc" id="aclassIAcessoDados_html_abcb296294132acfbcb0f79259919b470"><div class="ttname"><a href="classIAcessoDados.html#abcb296294132acfbcb0f79259919b470">IAcessoDados::IAcessoDados</a></div><div class="ttdeci">IAcessoDados()</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00162">i_acesso_dados.h:162</a></div></div>
+<div class="ttc" id="aclassIMapeador_html_a51ec2b9b28c9f12b3cf2aae0938d5d1f"><div class="ttname"><a href="classIMapeador.html#a51ec2b9b28c9f12b3cf2aae0938d5d1f">IMapeador::IMapeador</a></div><div class="ttdeci">IMapeador()</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00122">i_acesso_dados.h:122</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html"><div class="ttname"><a href="classMapeadorMemoria.html">MapeadorMemoria</a></div><div class="ttdoc">Data Mapper em memória (uma &quot;tabela&quot; num vetor).</div><div class="ttdef"><b>Definição</b> <a href="#l00035">acesso_dados_memoria.h:35</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_a1929193ead6a06f613344bdeba16d8bc"><div class="ttname"><a href="classMapeadorMemoria.html#a1929193ead6a06f613344bdeba16d8bc">MapeadorMemoria::inserir</a></div><div class="ttdeci">virtual bool inserir(const R &amp;r)</div><div class="ttdef"><b>Definição</b> <a href="#l00041">acesso_dados_memoria.h:41</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_a2fc4a66966a3b656e5d7e1ddcf04e35f"><div class="ttname"><a href="classMapeadorMemoria.html#a2fc4a66966a3b656e5d7e1ddcf04e35f">MapeadorMemoria::listar</a></div><div class="ttdeci">virtual std::vector&lt; R &gt; listar() const</div><div class="ttdef"><b>Definição</b> <a href="#l00058">acesso_dados_memoria.h:58</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_a61ae9df1d9d00a1ef642b8134e1f63a6"><div class="ttname"><a href="classMapeadorMemoria.html#a61ae9df1d9d00a1ef642b8134e1f63a6">MapeadorMemoria::removerTodos</a></div><div class="ttdeci">virtual void removerTodos()</div><div class="ttdef"><b>Definição</b> <a href="#l00065">acesso_dados_memoria.h:65</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_a67cb513fbf78f6a04133fa6e307e9a95"><div class="ttname"><a href="classMapeadorMemoria.html#a67cb513fbf78f6a04133fa6e307e9a95">MapeadorMemoria::linhas_</a></div><div class="ttdeci">std::vector&lt; R &gt; linhas_</div><div class="ttdoc">linhas da &quot;tabela&quot;</div><div class="ttdef"><b>Definição</b> <a href="#l00081">acesso_dados_memoria.h:81</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_a6f5f41f3bcb142461e84824df0c005d5"><div class="ttname"><a href="classMapeadorMemoria.html#a6f5f41f3bcb142461e84824df0c005d5">MapeadorMemoria::escritas_</a></div><div class="ttdeci">int escritas_</div><div class="ttdoc">inserções e atualizações aceitas</div><div class="ttdef"><b>Definição</b> <a href="#l00082">acesso_dados_memoria.h:82</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_abdc94fe34a06d6c3d9f514577c2edb6a"><div class="ttname"><a href="classMapeadorMemoria.html#abdc94fe34a06d6c3d9f514577c2edb6a">MapeadorMemoria::escritas</a></div><div class="ttdeci">int escritas() const</div><div class="ttdef"><b>Definição</b> <a href="#l00068">acesso_dados_memoria.h:68</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_ac9b45e01e801621d4c62b57c341cd432"><div class="ttname"><a href="classMapeadorMemoria.html#ac9b45e01e801621d4c62b57c341cd432">MapeadorMemoria::MapeadorMemoria</a></div><div class="ttdeci">MapeadorMemoria()</div><div class="ttdef"><b>Definição</b> <a href="#l00038">acesso_dados_memoria.h:38</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_adb0482de566568dfd9b8016461d1fd3a"><div class="ttname"><a href="classMapeadorMemoria.html#adb0482de566568dfd9b8016461d1fd3a">MapeadorMemoria::menor</a></div><div class="ttdeci">static bool menor(const R &amp;a, const R &amp;b)</div><div class="ttdef"><b>Definição</b> <a href="#l00079">acesso_dados_memoria.h:79</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_ae3981196f56059c79f15ab861b49616f"><div class="ttname"><a href="classMapeadorMemoria.html#ae3981196f56059c79f15ab861b49616f">MapeadorMemoria::atualizar</a></div><div class="ttdeci">virtual bool atualizar(const R &amp;r)</div><div class="ttdef"><b>Definição</b> <a href="#l00049">acesso_dados_memoria.h:49</a></div></div>
+<div class="ttc" id="aclassMapeadorMemoria_html_ae816a57d4fee77d706dc725c297141a2"><div class="ttname"><a href="classMapeadorMemoria.html#ae816a57d4fee77d706dc725c297141a2">MapeadorMemoria::posicao</a></div><div class="ttdeci">int posicao(const std::pair&lt; int, int &gt; &amp;chave) const</div><div class="ttdef"><b>Definição</b> <a href="#l00072">acesso_dados_memoria.h:72</a></div></div>
+<div class="ttc" id="ai__acesso__dados_8h_html"><div class="ttname"><a href="i__acesso__dados_8h.html">i_acesso_dados.h</a></div><div class="ttdoc">Contrato entre a camada de negócio e o componente de acesso a dados (Sprint 10).</div></div>
+<div class="ttc" id="astructRegistroAlerta_html"><div class="ttname"><a href="structRegistroAlerta.html">RegistroAlerta</a></div><div class="ttdoc">Linha da tabela &quot;alertas&quot; (chave: destinatário + pendência).</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00082">i_acesso_dados.h:82</a></div></div>
+<div class="ttc" id="astructRegistroAlerta_html_a3034d020b077b5f02658cce91dc50026"><div class="ttname"><a href="structRegistroAlerta.html#a3034d020b077b5f02658cce91dc50026">RegistroAlerta::idPendencia</a></div><div class="ttdeci">int idPendencia</div><div class="ttdoc">pendência de SLA que gerou o alerta</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00084">i_acesso_dados.h:84</a></div></div>
+<div class="ttc" id="astructRegistroAlerta_html_a5a1fdd4e5160741346e551c04bbcdd36"><div class="ttname"><a href="structRegistroAlerta.html#a5a1fdd4e5160741346e551c04bbcdd36">RegistroAlerta::idDestinatario</a></div><div class="ttdeci">int idDestinatario</div><div class="ttdoc">usuário que recebe o alerta</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00083">i_acesso_dados.h:83</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html"><div class="ttname"><a href="structRegistroExecucao.html">RegistroExecucao</a></div><div class="ttdoc">Linha da tabela &quot;execucoes&quot; (uma por ocorrência).</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00056">i_acesso_dados.h:56</a></div></div>
+<div class="ttc" id="astructRegistroExecucao_html_aa32d5bdad9db537cdb364fb3782dbfd9"><div class="ttname"><a href="structRegistroExecucao.html#aa32d5bdad9db537cdb364fb3782dbfd9">RegistroExecucao::idOcorrencia</a></div><div class="ttdeci">int idOcorrencia</div><div class="ttdoc">chave primária: a ocorrência executada</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00057">i_acesso_dados.h:57</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html"><div class="ttname"><a href="structRegistroOcorrencia.html">RegistroOcorrencia</a></div><div class="ttdoc">Linha da tabela &quot;ocorrencias&quot;.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00036">i_acesso_dados.h:36</a></div></div>
+<div class="ttc" id="astructRegistroOcorrencia_html_a4c4e51dbcd2bef423643a75b33b29005"><div class="ttname"><a href="structRegistroOcorrencia.html#a4c4e51dbcd2bef423643a75b33b29005">RegistroOcorrencia::id</a></div><div class="ttdeci">int id</div><div class="ttdoc">chave primária (protocolo)</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00037">i_acesso_dados.h:37</a></div></div>
+<div class="ttc" id="astructRegistroPendencia_html"><div class="ttname"><a href="structRegistroPendencia.html">RegistroPendencia</a></div><div class="ttdoc">Linha da tabela &quot;pendencias_sla&quot;.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00071">i_acesso_dados.h:71</a></div></div>
+<div class="ttc" id="astructRegistroPendencia_html_a5cb7d8b9c0b6fa96d7e4170909fb0a0f"><div class="ttname"><a href="structRegistroPendencia.html#a5cb7d8b9c0b6fa96d7e4170909fb0a0f">RegistroPendencia::id</a></div><div class="ttdeci">int id</div><div class="ttdoc">chave primária</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00072">i_acesso_dados.h:72</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html"><div class="ttname"><a href="structRegistroUsuario.html">RegistroUsuario</a></div><div class="ttdoc">Linha da tabela &quot;usuarios&quot;.</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00023">i_acesso_dados.h:23</a></div></div>
+<div class="ttc" id="astructRegistroUsuario_html_a91bc7f748b06e9f6c874fcb4293f0eb6"><div class="ttname"><a href="structRegistroUsuario.html#a91bc7f748b06e9f6c874fcb4293f0eb6">RegistroUsuario::id</a></div><div class="ttdeci">int id</div><div class="ttdoc">chave primária</div><div class="ttdef"><b>Definição</b> <a href="i__acesso__dados_8h_source.html#l00024">i_acesso_dados.h:24</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_13e138d54eb8818da29c3992edef070a.html">test</a></li><li class="navelem"><a href="dir_feadcbb6fda211e7f60221e8595fd774.html">apoio</a></li><li class="navelem"><a href="acesso__dados__memoria_8h.html">acesso_dados_memoria.h</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

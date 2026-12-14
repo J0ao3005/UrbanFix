@@ -23,6 +23,8 @@ var classIRepositorio =
     [ "occurrences", "classIRepositorio.html#ad8f7703e50bfdbdfa51664ac5125031b", null ],
     [ "operator=", "classIRepositorio.html#a429dbdb60a64c03ffcdffff9766fb885", null ],
     [ "pendingSlas", "classIRepositorio.html#a7a504e9d1db26fecb307905f41b82b22", null ],
+    [ "setStorage", "classIRepositorio.html#adb05213e15eaae037bae5b72aab0f2a5", null ],
+    [ "storage", "classIRepositorio.html#a738c876f51ed4fdc01babcd6d0ac3dbf", null ],
     [ "teamExists", "classIRepositorio.html#a8cb9926d52187e6d5f841e872f57104e", null ],
     [ "updateOccurrenceStatus", "classIRepositorio.html#ae59ecd3cabb35395ac60144afaa2567a", null ],
     [ "updatePendingSlaStatus", "classIRepositorio.html#a456fcf48ceb7133992712220fe518d7c", null ],

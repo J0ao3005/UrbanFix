@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['o_20uml_20revisado_0',['Correspondência com o UML revisado',['../index.html#autotoc_md19',1,'']]],
-  ['ou_20windows_20mingw_1',['Núcleo, produto e testes de console (Linux ou Windows/MinGW)',['../index.html#autotoc_md14',1,'']]]
+  ['medição_0',['Critérios da segunda medição',['../index.html#autotoc_md3',1,'']]],
+  ['mingw_1',['Negócio, produto de console e testes sem Qt (Linux ou Windows/MinGW)',['../index.html#autotoc_md20',1,'']]]
 ];

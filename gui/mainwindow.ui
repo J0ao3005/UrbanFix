@@ -372,6 +372,34 @@
         </item>
        </layout>
       </widget>
+      <widget class="QWidget" name="tabSistemas">
+       <attribute name="title">
+        <string>Sistemas (Composite)</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayoutSistemas">
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayoutSistemas">
+          <item>
+           <widget class="QLabel" name="labelSistemas">
+            <property name="text"><string>Ocorrencias ativas por sistema (o composto soma os subsistemas)</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnAtualizarSistemas">
+            <property name="text"><string>Atualizar Sistemas</string></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTreeWidget" name="arvoreSistemas">
+          <property name="columnCount"><number>2</number></property>
+          <column><property name="text"><string>Sistema</string></property></column>
+          <column><property name="text"><string>Ocorrencias ativas</string></property></column>
+         </widget>
+        </item>
+       </layout>
+      </widget>
      </widget>
     </item>
    </layout>

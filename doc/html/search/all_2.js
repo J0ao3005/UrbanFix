@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['6_20—_20api_20definida_20por_20interfaces_0',['Sprint 6 — API definida por interfaces',['../index.html#autotoc_md11',1,'']]],
-  ['6_20e_207_1',['Testes unitários (Sprints 6 e 7)',['../index.html#autotoc_md12',1,'']]]
+  ['5_20a_2010_0',['Design Patterns (Sprints 5 a 10)',['../index.html#autotoc_md22',1,'']]]
 ];

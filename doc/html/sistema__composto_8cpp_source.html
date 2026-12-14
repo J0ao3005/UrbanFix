@@ -1,0 +1,207 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>UrbanFix: Código-Fonte de src/servicos/sistema_composto.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">UrbanFix<span id="projectnumber">&#160;Sprint 10</span>
+   </div>
+   <div id="projectbrief">Sistema Integrado de Logistica para Reparos Publicos</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Localizar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('sistema__composto_8cpp_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">sistema_composto.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="sistema__composto_8cpp.html">Ir para a documentação deste ficheiro.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#include &quot;<a class="code" href="sistema__composto_8h.html">sistema_composto.h</a>&quot;</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="foldopen" id="foldopen00003" data-start="{" data-end="}">
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno"><a class="line" href="classSistemaCompostoBody.html#a2ef3044962f0eecef6521eead6b84f6d">    3</a></span><a class="code hl_function" href="classSistemaCompostoBody.html#a2ef3044962f0eecef6521eead6b84f6d">SistemaCompostoBody::~SistemaCompostoBody</a>() {</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span>    <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>.size(); ++i) <a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>[i]-&gt;definirPai(0);</div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span>}</div>
+</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="foldopen" id="foldopen00007" data-start="{" data-end="}">
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="classSistemaCompostoBody.html#a74d6ed21355dc2d4684b7e51f7cd55d8">    7</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classSistemaCompostoBody.html#a74d6ed21355dc2d4684b7e51f7cd55d8">SistemaCompostoBody::add</a>(<span class="keyword">const</span> <a class="code hl_class" href="classSistema.html">Sistema</a>&amp; dono, <a class="code hl_class" href="classSistema.html">Sistema</a>&amp; filho) {</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>    <span class="keywordflow">if</span> (filho.<a class="code hl_function" href="classSistema.html#afb0b78c872bb13ddfe1955e0621749df">pai</a>() != 0) <span class="keywordflow">return</span> <span class="keyword">false</span>;   <span class="comment">// já pertence a alguém (evita contar duas vezes)</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <span class="keywordflow">if</span> (filho.<a class="code hl_function" href="classSistema.html#a980e681f80eb0eeadfa8f728a922810e">contem</a>(dono)) <span class="keywordflow">return</span> <span class="keyword">false</span>; <span class="comment">// ele mesmo ou um ancestral (evita ciclo)</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>    <a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>.push_back(&amp;filho);</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>    filho.<a class="code hl_function" href="classSistema.html#af701f62ddaa9207ff5a05d47a0a73164">definirPai</a>(<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>}</div>
+</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="}">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classSistemaCompostoBody.html#a31a5894d7983b30f170acd825b1aab44">   15</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classSistemaCompostoBody.html#a31a5894d7983b30f170acd825b1aab44">SistemaCompostoBody::remove</a>(<a class="code hl_class" href="classSistema.html">Sistema</a>&amp; filho) {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>.size(); ++i) {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>[i] == &amp;filho) {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>            <a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>.erase(<a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>.begin() + i);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>            filho.<a class="code hl_function" href="classSistema.html#af701f62ddaa9207ff5a05d47a0a73164">definirPai</a>(0);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>            <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>        }</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    }</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>}</div>
+</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="comment">// Recursão do Composite: cada filho responde por si, seja folha ou outro composto.</span></div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="}">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classSistemaCompostoBody.html#a2ffa1b3cd8d176c88c2e186095ebd819">   27</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="classSistemaCompostoBody.html#a2ffa1b3cd8d176c88c2e186095ebd819">SistemaCompostoBody::getValue</a>()<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    <span class="keywordtype">int</span> total = 0;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>.size(); ++i) total += <a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>[i]-&gt;<a class="code hl_function" href="classSistemaCompostoBody.html#a2ffa1b3cd8d176c88c2e186095ebd819">getValue</a>();</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordflow">return</span> total;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
+</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classSistemaCompostoBody.html#a0b34d52f0a6231e613eed2e1a59b2d07">   33</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classSistemaCompostoBody.html#a0b34d52f0a6231e613eed2e1a59b2d07">SistemaCompostoBody::contem</a>(<span class="keyword">const</span> <a class="code hl_class" href="classSistema.html">Sistema</a>&amp; outro)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; <a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>.size(); ++i)</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">filhos_</a>[i]-&gt;<a class="code hl_function" href="classSistemaCompostoBody.html#a0b34d52f0a6231e613eed2e1a59b2d07">contem</a>(outro)) <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>}</div>
+</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#a8c285fee6e35676b9218a7878fade195">   39</a></span><a class="code hl_function" href="classSistemaComposto.html#a8c285fee6e35676b9218a7878fade195">SistemaComposto::SistemaComposto</a>(<span class="keyword">const</span> std::string&amp; nome) {</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <a class="code hl_function" href="handle__body__apoio_8h.html#a7237c8af327c0dcc6df8015d9dc55b4c">trocarCorpo</a>(<a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>, <span class="keyword">new</span> <a class="code hl_friend" href="classSistema.html#a9141de6e6bf1f50eed5054cb6347d387">SistemaCompostoBody</a>(nome));</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>}</div>
+</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="foldopen" id="foldopen00043" data-start="{" data-end="}">
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#af2d6ada29e1b3cb762c9fe4cc77f3c39">   43</a></span><a class="code hl_function" href="classSistemaComposto.html#af2d6ada29e1b3cb762c9fe4cc77f3c39">SistemaComposto::~SistemaComposto</a>() {</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;pai_) <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;pai_-&gt;remove(*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>}</div>
+</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">   47</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">SistemaComposto::add</a>(<a class="code hl_function" href="classSistema.html#a815b07845ef6b03247b239333fe75e28">Sistema</a>&amp; filho) { <span class="keywordflow">return</span> <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;add(*<span class="keyword">this</span>, filho); }</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#a55136c88ead50050a0a8a0200b4c3bdc">   48</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classSistemaComposto.html#a55136c88ead50050a0a8a0200b4c3bdc">SistemaComposto::remove</a>(<a class="code hl_function" href="classSistema.html#a815b07845ef6b03247b239333fe75e28">Sistema</a>&amp; filho) { <span class="keywordflow">return</span> <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;remove(filho); }</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#ad146eee90136b68a502b835572f34cd3">   49</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="classSistemaComposto.html#ad146eee90136b68a502b835572f34cd3">SistemaComposto::size</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(<a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;filhos_.size()); }</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#a0343793f81a4be326d18ad51dea8a635">   50</a></span>std::string <a class="code hl_function" href="classSistemaComposto.html#a0343793f81a4be326d18ad51dea8a635">SistemaComposto::getName</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;nome_; }</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">   51</a></span><span class="keywordtype">int</span> <a class="code hl_function" href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">SistemaComposto::getValue</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;getValue(); }</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="foldopen" id="foldopen00053" data-start="{" data-end="}">
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#a1a6695927fa72ecdf1f6e3d9e2aa67d2">   53</a></span><span class="keywordtype">bool</span> <a class="code hl_function" href="classSistemaComposto.html#a1a6695927fa72ecdf1f6e3d9e2aa67d2">SistemaComposto::contem</a>(<span class="keyword">const</span> <a class="code hl_function" href="classSistema.html#a815b07845ef6b03247b239333fe75e28">Sistema</a>&amp; outro)<span class="keyword"> const </span>{</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordflow">return</span> &amp;outro == <span class="keyword">this</span> || <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;contem(outro);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>}</div>
+</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#a4c2b1e61934561daba45bb233ced3de8">   57</a></span><a class="code hl_class" href="classSistemaCompostoBody.html">SistemaCompostoBody</a>* <a class="code hl_function" href="classSistemaComposto.html#a4c2b1e61934561daba45bb233ced3de8">SistemaComposto::pai</a>()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;pai_; }</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="classSistemaComposto.html#a66c460f5622d1dadca92eace297f44bb">   59</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="classSistemaComposto.html#a66c460f5622d1dadca92eace297f44bb">SistemaComposto::definirPai</a>(<a class="code hl_class" href="classSistemaCompostoBody.html">SistemaCompostoBody</a>* <a class="code hl_function" href="classSistemaComposto.html#a4c2b1e61934561daba45bb233ced3de8">pai</a>) { <a class="code hl_variable" href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">pImpl_</a>-&gt;pai_ = <a class="code hl_function" href="classSistemaComposto.html#a4c2b1e61934561daba45bb233ced3de8">pai</a>; }</div>
+<div class="ttc" id="aclassHandle_html_a16021e57596d7369dfa1a9fadc35c06f"><div class="ttname"><a href="classHandle.html#a16021e57596d7369dfa1a9fadc35c06f">Handle&lt; SistemaCompostoBody &gt;::pImpl_</a></div><div class="ttdeci">SistemaCompostoBody * pImpl_</div><div class="ttdef"><b>Definição</b> <a href="handle__body_8h_source.html#l00050">handle_body.h:50</a></div></div>
+<div class="ttc" id="aclassSistemaCompostoBody_html"><div class="ttname"><a href="classSistemaCompostoBody.html">SistemaCompostoBody</a></div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8h_source.html#l00013">sistema_composto.h:13</a></div></div>
+<div class="ttc" id="aclassSistemaCompostoBody_html_a0b34d52f0a6231e613eed2e1a59b2d07"><div class="ttname"><a href="classSistemaCompostoBody.html#a0b34d52f0a6231e613eed2e1a59b2d07">SistemaCompostoBody::contem</a></div><div class="ttdeci">bool contem(const Sistema &amp;outro) const</div><div class="ttdef"><b>Definição</b> <a href="#l00033">sistema_composto.cpp:33</a></div></div>
+<div class="ttc" id="aclassSistemaCompostoBody_html_a2ef3044962f0eecef6521eead6b84f6d"><div class="ttname"><a href="classSistemaCompostoBody.html#a2ef3044962f0eecef6521eead6b84f6d">SistemaCompostoBody::~SistemaCompostoBody</a></div><div class="ttdeci">virtual ~SistemaCompostoBody()</div><div class="ttdef"><b>Definição</b> <a href="#l00003">sistema_composto.cpp:3</a></div></div>
+<div class="ttc" id="aclassSistemaCompostoBody_html_a2ffa1b3cd8d176c88c2e186095ebd819"><div class="ttname"><a href="classSistemaCompostoBody.html#a2ffa1b3cd8d176c88c2e186095ebd819">SistemaCompostoBody::getValue</a></div><div class="ttdeci">int getValue() const</div><div class="ttdef"><b>Definição</b> <a href="#l00027">sistema_composto.cpp:27</a></div></div>
+<div class="ttc" id="aclassSistemaCompostoBody_html_a31a5894d7983b30f170acd825b1aab44"><div class="ttname"><a href="classSistemaCompostoBody.html#a31a5894d7983b30f170acd825b1aab44">SistemaCompostoBody::remove</a></div><div class="ttdeci">bool remove(Sistema &amp;filho)</div><div class="ttdef"><b>Definição</b> <a href="#l00015">sistema_composto.cpp:15</a></div></div>
+<div class="ttc" id="aclassSistemaCompostoBody_html_a749937483fdaadd18c6523295889619a"><div class="ttname"><a href="classSistemaCompostoBody.html#a749937483fdaadd18c6523295889619a">SistemaCompostoBody::filhos_</a></div><div class="ttdeci">std::vector&lt; Sistema * &gt; filhos_</div><div class="ttdef"><b>Definição</b> <a href="sistema__composto_8h_source.html#l00025">sistema_composto.h:25</a></div></div>
+<div class="ttc" id="aclassSistemaCompostoBody_html_a74d6ed21355dc2d4684b7e51f7cd55d8"><div class="ttname"><a href="classSistemaCompostoBody.html#a74d6ed21355dc2d4684b7e51f7cd55d8">SistemaCompostoBody::add</a></div><div class="ttdeci">bool add(const Sistema &amp;dono, Sistema &amp;filho)</div><div class="ttdef"><b>Definição</b> <a href="#l00007">sistema_composto.cpp:7</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a0343793f81a4be326d18ad51dea8a635"><div class="ttname"><a href="classSistemaComposto.html#a0343793f81a4be326d18ad51dea8a635">SistemaComposto::getName</a></div><div class="ttdeci">virtual std::string getName() const</div><div class="ttdef"><b>Definição</b> <a href="#l00050">sistema_composto.cpp:50</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a177d7defeddea79a2b55aad8e1f1594b"><div class="ttname"><a href="classSistemaComposto.html#a177d7defeddea79a2b55aad8e1f1594b">SistemaComposto::getValue</a></div><div class="ttdeci">virtual int getValue() const</div><div class="ttdef"><b>Definição</b> <a href="#l00051">sistema_composto.cpp:51</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a1a6695927fa72ecdf1f6e3d9e2aa67d2"><div class="ttname"><a href="classSistemaComposto.html#a1a6695927fa72ecdf1f6e3d9e2aa67d2">SistemaComposto::contem</a></div><div class="ttdeci">virtual bool contem(const Sistema &amp;outro) const</div><div class="ttdef"><b>Definição</b> <a href="#l00053">sistema_composto.cpp:53</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a4c2b1e61934561daba45bb233ced3de8"><div class="ttname"><a href="classSistemaComposto.html#a4c2b1e61934561daba45bb233ced3de8">SistemaComposto::pai</a></div><div class="ttdeci">virtual SistemaCompostoBody * pai() const</div><div class="ttdef"><b>Definição</b> <a href="#l00057">sistema_composto.cpp:57</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a55136c88ead50050a0a8a0200b4c3bdc"><div class="ttname"><a href="classSistemaComposto.html#a55136c88ead50050a0a8a0200b4c3bdc">SistemaComposto::remove</a></div><div class="ttdeci">virtual bool remove(Sistema &amp;filho)</div><div class="ttdef"><b>Definição</b> <a href="#l00048">sistema_composto.cpp:48</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a66c460f5622d1dadca92eace297f44bb"><div class="ttname"><a href="classSistemaComposto.html#a66c460f5622d1dadca92eace297f44bb">SistemaComposto::definirPai</a></div><div class="ttdeci">virtual void definirPai(SistemaCompostoBody *pai)</div><div class="ttdef"><b>Definição</b> <a href="#l00059">sistema_composto.cpp:59</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_a8c285fee6e35676b9218a7878fade195"><div class="ttname"><a href="classSistemaComposto.html#a8c285fee6e35676b9218a7878fade195">SistemaComposto::SistemaComposto</a></div><div class="ttdeci">SistemaComposto(const std::string &amp;nome)</div><div class="ttdef"><b>Definição</b> <a href="#l00039">sistema_composto.cpp:39</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_ad146eee90136b68a502b835572f34cd3"><div class="ttname"><a href="classSistemaComposto.html#ad146eee90136b68a502b835572f34cd3">SistemaComposto::size</a></div><div class="ttdeci">virtual int size() const</div><div class="ttdef"><b>Definição</b> <a href="#l00049">sistema_composto.cpp:49</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_ad8025292ea6261230c7a6124ac4f3aa6"><div class="ttname"><a href="classSistemaComposto.html#ad8025292ea6261230c7a6124ac4f3aa6">SistemaComposto::add</a></div><div class="ttdeci">virtual bool add(Sistema &amp;filho)</div><div class="ttdef"><b>Definição</b> <a href="#l00047">sistema_composto.cpp:47</a></div></div>
+<div class="ttc" id="aclassSistemaComposto_html_af2d6ada29e1b3cb762c9fe4cc77f3c39"><div class="ttname"><a href="classSistemaComposto.html#af2d6ada29e1b3cb762c9fe4cc77f3c39">SistemaComposto::~SistemaComposto</a></div><div class="ttdeci">virtual ~SistemaComposto()</div><div class="ttdef"><b>Definição</b> <a href="#l00043">sistema_composto.cpp:43</a></div></div>
+<div class="ttc" id="aclassSistema_html"><div class="ttname"><a href="classSistema.html">Sistema</a></div><div class="ttdef"><b>Definição</b> <a href="i__sistema_8h_source.html#l00012">i_sistema.h:12</a></div></div>
+<div class="ttc" id="aclassSistema_html_a815b07845ef6b03247b239333fe75e28"><div class="ttname"><a href="classSistema.html#a815b07845ef6b03247b239333fe75e28">Sistema::Sistema</a></div><div class="ttdeci">Sistema()</div><div class="ttdef"><b>Definição</b> <a href="i__sistema_8h_source.html#l00026">i_sistema.h:26</a></div></div>
+<div class="ttc" id="aclassSistema_html_a9141de6e6bf1f50eed5054cb6347d387"><div class="ttname"><a href="classSistema.html#a9141de6e6bf1f50eed5054cb6347d387">Sistema::SistemaCompostoBody</a></div><div class="ttdeci">friend class SistemaCompostoBody</div><div class="ttdef"><b>Definição</b> <a href="i__sistema_8h_source.html#l00033">i_sistema.h:33</a></div></div>
+<div class="ttc" id="aclassSistema_html_a980e681f80eb0eeadfa8f728a922810e"><div class="ttname"><a href="classSistema.html#a980e681f80eb0eeadfa8f728a922810e">Sistema::contem</a></div><div class="ttdeci">virtual bool contem(const Sistema &amp;outro) const =0</div></div>
+<div class="ttc" id="aclassSistema_html_af701f62ddaa9207ff5a05d47a0a73164"><div class="ttname"><a href="classSistema.html#af701f62ddaa9207ff5a05d47a0a73164">Sistema::definirPai</a></div><div class="ttdeci">virtual void definirPai(SistemaCompostoBody *pai)=0</div></div>
+<div class="ttc" id="aclassSistema_html_afb0b78c872bb13ddfe1955e0621749df"><div class="ttname"><a href="classSistema.html#afb0b78c872bb13ddfe1955e0621749df">Sistema::pai</a></div><div class="ttdeci">virtual SistemaCompostoBody * pai() const =0</div></div>
+<div class="ttc" id="ahandle__body__apoio_8h_html_a7237c8af327c0dcc6df8015d9dc55b4c"><div class="ttname"><a href="handle__body__apoio_8h.html#a7237c8af327c0dcc6df8015d9dc55b4c">trocarCorpo</a></div><div class="ttdeci">void trocarCorpo(T *&amp;pImpl, U *novo)</div><div class="ttdef"><b>Definição</b> <a href="handle__body__apoio_8h_source.html#l00016">handle_body_apoio.h:16</a></div></div>
+<div class="ttc" id="asistema__composto_8h_html"><div class="ttname"><a href="sistema__composto_8h.html">sistema_composto.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_4daaa68401ba710d3cea2ea94efbecdd.html">servicos</a></li><li class="navelem"><a href="sistema__composto_8cpp.html">sistema_composto.cpp</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>

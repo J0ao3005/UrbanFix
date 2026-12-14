@@ -1,7 +1,12 @@
 var searchData=
 [
-  ['main_0',['main',['../src_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main():&#160;main.cpp'],['../test_2funcional_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main():&#160;main.cpp'],['../test_2unit_2main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main():&#160;main.cpp']]],
-  ['maxactive_1',['maxActive',['../classRegraCapacidadeEquipeBody.html#ab0e7f49845234c42af85c67e5c9304d5',1,'RegraCapacidadeEquipeBody::maxActive()'],['../classRegraCapacidadeEquipe.html#a4e62721dab294fa5f8a211a5ea0a03ff',1,'RegraCapacidadeEquipe::maxActive()']]],
-  ['maxheavyperday_2',['maxHeavyPerDay',['../classRegraCapacidadeEquipeBody.html#a8685d751285e1486d5c925d52e620bbb',1,'RegraCapacidadeEquipeBody::maxHeavyPerDay()'],['../classRegraCapacidadeEquipe.html#ac59250ad69236c7eb49f8bdb004cc438',1,'RegraCapacidadeEquipe::maxHeavyPerDay()']]],
-  ['month_3',['month',['../classDataBody.html#a4a8ea46711cb302f0ca3bc12e40bf7a7',1,'DataBody::month()'],['../classData.html#ace122dff1acb120059fbf41c6b0975fb',1,'Data::month()']]]
+  ['liberar_0',['liberar',['../classConexaoBanco.html#a09867635fb303271e8f4b98a02ef0982',1,'ConexaoBanco']]],
+  ['liberaracessodados_1',['liberarAcessoDados',['../classFrameworkUrbanFix.html#a6b1e7b0b53556081113676a78f0eb164',1,'FrameworkUrbanFix::liberarAcessoDados()'],['../classAplicacaoUrbanFix.html#ab710c740b26a078a093ae09c29957b5c',1,'AplicacaoUrbanFix::liberarAcessoDados()']]],
+  ['limittime_2',['limitTime',['../classDadosOcorrenciaBody.html#a93e09219b9c052dbfd360ab65ffe60da',1,'DadosOcorrenciaBody::limitTime()'],['../classDadosOcorrencia.html#a56687e1bb994f743b3e7ac098c907295',1,'DadosOcorrencia::limitTime()']]],
+  ['limpartudo_3',['limparTudo',['../classIAcessoDados.html#ab5075c0948bc6e0a73679d08b1da6a99',1,'IAcessoDados::limparTudo()'],['../classAcessoDadosMemoria.html#ab2d57ab5cf66cd10cb4b7cfd6d425ba1',1,'AcessoDadosMemoria::limparTudo()'],['../classAcessoDadosSqlite.html#a2935ca3776c1445629d24eb89db63e0f',1,'AcessoDadosSqlite::limparTudo()']]],
+  ['lista_4',['lista',['../classMapeadorSql.html#a83af5a8d677d6c8b43af084ac5dbc477',1,'MapeadorSql']]],
+  ['listar_5',['listar',['../classIMapeador.html#a1b2ebd3e97dd56b812fb9f33f7f0c17e',1,'IMapeador::listar()'],['../classMapeadorMemoria.html#a2fc4a66966a3b656e5d7e1ddcf04e35f',1,'MapeadorMemoria::listar()'],['../classMapeadorSql.html#ae877b5a0cca8034079b69a8699cce180',1,'MapeadorSql::listar()']]],
+  ['listarfilapendenteequipe_6',['listarFilaPendenteEquipe',['../classINucleoUrbanFix.html#ac6dfd4b6e213c47822ffffe8ca03883b',1,'INucleoUrbanFix']]],
+  ['listarusuarios_7',['listarUsuarios',['../classINucleoUrbanFix.html#a303de5dfe57329b6437d2eaf959020b1',1,'INucleoUrbanFix']]],
+  ['listpending_8',['listPending',['../classIServicoOrdensServico.html#a36255a104b64adf85ad3d2d583bb3f04',1,'IServicoOrdensServico::listPending()'],['../classServicoOrdensServicoBody.html#ad55d26ebe1f8f3e0feccea64af979315',1,'ServicoOrdensServicoBody::listPending()'],['../classServicoOrdensServico.html#aef504c613ce861236dd82994e43b98be',1,'ServicoOrdensServico::listPending()']]]
 ];
